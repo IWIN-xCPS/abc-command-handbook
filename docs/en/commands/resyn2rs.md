@@ -10,6 +10,8 @@ If you suspect unused sharing opportunities across outputs after [`resyn2`](resy
 
 ## Quick start
 
+Start ABC in the handbook root and enter `source abc.rc` to load the example scripts.
+
 ```abc
 read examples/lab/adder8.blif
 strash

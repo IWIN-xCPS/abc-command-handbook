@@ -8,7 +8,7 @@ Hash first, then rewrite, balance, rewrite and refactor with relaxed level const
 
 Before running the example · [`read`](read.md)
 
-Run `alias rwsat` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias rwsat` to inspect this sequence.
 
 ## Quick start
 

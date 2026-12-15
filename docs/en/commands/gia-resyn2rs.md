@@ -10,7 +10,7 @@ The example converts a circuit to an AND-inverter graph (AIG) and imports it int
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)
 
-Run `alias &resyn2rs` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias &resyn2rs` to inspect this sequence.
 
 ## Quick start
 

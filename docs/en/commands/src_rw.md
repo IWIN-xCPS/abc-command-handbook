@@ -8,7 +8,7 @@ Run three rewrites with relaxed level limits. The last two allow zero gain to ch
 
 Before running the example · [`read`](read.md)
 
-Run `alias src_rw` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias src_rw` to inspect this sequence.
 
 ## Quick start
 

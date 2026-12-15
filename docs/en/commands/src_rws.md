@@ -8,7 +8,7 @@ Alternate rewriting and resubstitution while increasing the cut bound from 6 to 
 
 Before running the example · [`read`](read.md)
 
-Run `alias src_rws` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias src_rws` to inspect this sequence.
 
 ## Quick start
 

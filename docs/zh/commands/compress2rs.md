@@ -12,7 +12,7 @@
 
 别名与简写 · `c2rs`
 
-用 `alias compress2rs` 查看它依次执行哪些命令。
+在手册根目录启动 ABC。先输入 `source abc.rc` 加载脚本，再用 `alias compress2rs` 查看它依次执行哪些命令。
 
 ## 快速上手
 

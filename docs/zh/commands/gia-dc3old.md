@@ -10,7 +10,7 @@
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)
 
-用 `alias &dc3old` 查看它依次执行哪些命令。
+在手册根目录启动 ABC。先输入 `source abc.rc` 加载脚本，再用 `alias &dc3old` 查看它依次执行哪些命令。
 
 ## 快速上手
 

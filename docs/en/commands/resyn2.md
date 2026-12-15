@@ -12,7 +12,7 @@ Try `resyn2` as a baseline before FPGA or standard-cell mapping. It works on the
 
 ## Quick start
 
-**Run the standard script.** Load the `abc.rc` for this revision first. The first line shows the sequence bound to the alias in your session.
+Start ABC in the handbook root and enter `source abc.rc`. The first line below shows the sequence bound to the alias in your session.
 
 ```abc
 alias resyn2

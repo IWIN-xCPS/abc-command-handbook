@@ -6,7 +6,7 @@ Derive a network from an existing gate abstraction, write `2.aig` and run PDR. C
 
 ## When to use
 
-Run `alias g2p` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias g2p` to inspect this sequence.
 
 ## Quick start
 

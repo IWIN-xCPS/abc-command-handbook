@@ -8,7 +8,7 @@ Hash first, alternate DAR rewriting, refactoring and balancing, and merge signal
 
 Before running the example · [`read`](read.md)
 
-Run `alias drwsat2` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias drwsat2` to inspect this sequence.
 
 ## Quick start
 

@@ -10,6 +10,8 @@
 
 ## 快速上手
 
+在手册根目录启动 ABC，先输入 `source abc.rc` 加载示例用到的别名。
+
 ```abc
 unalias rw
 alias rw

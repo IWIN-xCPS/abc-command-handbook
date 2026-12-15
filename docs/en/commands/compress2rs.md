@@ -12,7 +12,7 @@ Before running the example · [`read`](read.md) → [`strash`](strash.md)
 
 Aliases and shortcuts · `c2rs`
 
-Run `alias compress2rs` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias compress2rs` to inspect this sequence.
 
 ## Quick start
 

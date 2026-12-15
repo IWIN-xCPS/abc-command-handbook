@@ -10,7 +10,7 @@ The example maps the circuit to lookup tables (LUTs) first, then uses the mappin
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md)
 
-Run `alias &fx_` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias &fx_` to inspect this sequence.
 
 ## Quick start
 

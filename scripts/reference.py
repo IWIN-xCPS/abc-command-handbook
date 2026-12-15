@@ -118,6 +118,8 @@ def opts(n,lang):
             arg,zh,en=extras[n,k]
             desc=t(zh,en)
             if n=='pdr2' and k=='B':default='4'
+        elif n=='help' and k=='d':
+            desc=t('依次执行各命令的 `-h`，可能改变当前设计','Run each listed command with `-h`. This can change the current design')
         elif k=='/':
             desc=t('查看完整帮助','Show the extended help')
         elif k=='h' and n in ('read_profile','abcrc'):
@@ -215,12 +217,14 @@ def page(n,lang):
             short.append('`'+x+(' = '+aa['expansion'] if aa.get('kind')=='preset' else '')+'`')
         p.append(t('别名与简写','Aliases and shortcuts')+' · '+' · '.join(short))
     if is_script:
-        p.append(t('用 ','Run ')+'`alias '+n+'`'+t(' 查看它依次执行哪些命令。',' to see the commands in this script.'))
+        p.append(t('在手册根目录启动 ABC。先输入 `source abc.rc` 加载脚本，再用 ','Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run ')+'`alias '+n+'`'+t(' 查看它依次执行哪些命令。',' to inspect this sequence.'))
     elif n in SYNTAX:
         synopsis=n+' '+SYNTAX[n]
     elif synopsis and n in ('fold2','&rrr','&genlutcas'):
         synopsis=n+' '+(synopsis[synopsis.index('['):] if '[' in synopsis else ' '.join(synopsis.split()[1:]))
     p.append(t('## 快速上手','## Quick start'))
+    if n in {'alias','unalias'}:
+        p.append(t('在手册根目录启动 ABC，先输入 `source abc.rc` 加载示例用到的别名。','Start ABC in the handbook root and enter `source abc.rc` to load the aliases used below.'))
     if state(n)=='tested':
         if n in {'&mulfind3','&trace','|merge','|test'}:
             p.append(t('可以用下面的例子观察它返回的内容。','Use this example to see what the command returns.'))
@@ -253,6 +257,12 @@ def page(n,lang):
         p.append('```text\n'+synopsis+'\n```')
     if n=='read_lib':
         p.append(t('只加载一个库时，给出一个文件名即可。第二个文件是可选的。','Pass one filename to load a single library. The second file is optional.'))
+    if n=='help':
+        warn='查命令列表时用 `help` 或 `help -a`。`help -d` 会逐条执行 `命令 -h`。例如，GIA 工作区已有电路时，[`&if -h`](gia-if.md) 会启动映射。请先保存设计。'
+        warn_en='Use `help` or `help -a` to list commands. `help -d` runs each command with `-h`. For example, [`&if -h`](gia-if.md) starts mapping when the GIA workspace contains a circuit. Save your design first.'
+    if n=='alias':
+        warn='查询未定义的别名时，ABC 不显示任何内容。输入 `alias` 查看当前会话中的全部别名。'
+        warn_en='Querying an undefined alias produces no output. Enter `alias` to list the aliases in the current session.'
     if n=='&write_truth':
         warn='先核对输入的排列顺序。可以用同一电路分别写出带 `-r` 和不带 `-r` 的文件，两份文件的位序相同。'
         warn_en='Check the input order first. Export the same circuit with and without `-r` to see that the bit order stays the same.'
@@ -280,6 +290,8 @@ def page(n,lang):
     if n in FRONTENDS:
         path,parser,apply=FRONTENDS[n]
         sources.extend([url(t('参数解析','Option parser'),path,parser),url(t('参数处理','Option handling'),path,apply)])
+    if n=='help':
+        sources.append(url('`CmdCommandPrint`','src/base/cmd/cmdUtils.c',599))
     if n in BACKENDS:
         sources.append(url(t('后端与限制','Backend and limitations'),*BACKENDS[n]))
     p.append(' · '.join(sources))

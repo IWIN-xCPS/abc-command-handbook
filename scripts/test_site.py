@@ -30,6 +30,24 @@ def check(browser):
     assert p.locator('html').get_attribute('lang')=='en'
     assert p.locator('#lang').inner_text()=='中文'
     assert p.evaluate("key==='home'")
+    p.locator('#query').fill('counterexample')
+    for _ in range(2):
+        p.locator('#lang').click()
+        assert p.locator('#query').input_value()=='counterexample'
+        assert p.locator('#hits').is_visible()
+    p.locator('#query').press('Enter')
+    p.wait_for_selector('#iq')
+    assert 1<p.locator('#results tbody tr').count()<827
+    go('home')
+    p.locator('.directory a[href="#index"]').click()
+    p.wait_for_selector('#iq')
+    assert p.locator('#iq').input_value()=='' and p.locator('#results tbody tr').count()==827
+    p.go_back()
+    p.wait_for_selector('#query')
+    p.go_back()
+    p.wait_for_selector('#iq')
+    assert p.locator('#iq').input_value()=='counterexample'
+    go('home')
     p.locator('#query').fill('&if -K 4')
     p.locator('#query').press('Enter')
     p.wait_for_function("key==='gia-if'")
@@ -52,6 +70,10 @@ def check(browser):
     p.locator('#search').fill('a')
     assert p.evaluate("match('a').length>32 && match('a').length===nav.querySelectorAll('#list [data-cmd]').length")
     p.locator('#search').fill('')
+    assert p.evaluate('''()=>{
+        const item=$('#list a.current'), rect=item.getBoundingClientRect();
+        return item.contains(document.elementFromPoint(rect.x+20,rect.y+rect.height/2))
+    }''')
     p.locator('#list summary[title="Word level"]').click()
     p.locator('#list [data-cmd="word-read"]').click()
     p.wait_for_function("key==='word-read'")
@@ -126,7 +148,6 @@ def check(browser):
         p.wait_for_function("key==='audit'")
         assert p.locator('article .unresolved').count()==1
         p.locator('#search').fill('')
-        p.evaluate("q=''")
         go('index')
         p.evaluate("location.hash='unlisted-query'")
         p.wait_for_function("document.querySelector('#iq')?.value==='unlisted-query'")
@@ -207,6 +228,22 @@ def check(browser):
         p.keyboard.press('Escape')
         p.set_viewport_size({'width':1320,'height':930})
         p.locator('#lang').click()
+    # A language switch must keep the selected evidence, even for different verdicts.
+    go('pdr')
+    p.locator('.tu-evidence summary').click()
+    for i,case in enumerate(['safe','unsafe','two','three']):
+        p.locator('.tu-evidence .tu-options button').nth(i).click()
+        expected=p.evaluate("c=>D.tutorials.runs.find(r=>r.design==='pdr' && r.case===c)",case)
+        p.locator('#lang').click()
+        assert p.locator('.tu-evidence').evaluate('e=>e.open')
+        assert p.locator('.tu-evidence .snippet code').text_content()==expected['local']
+        assert p.locator('.tu-evidence .tu-record > pre').text_content()==expected['output']
+    p.set_viewport_size({'width':365,'height':780})
+    go('resyn2')
+    p.locator('.zoom').click()
+    p.locator('.plot').evaluate('e=>e.scrollLeft=75')
+    p.locator('#lang').click()
+    assert p.locator('.plot.magnified').evaluate('e=>e.scrollLeft')==75
     assert not errors,errors[:6]
     ctx.close()
     print('Offline site passed 1654 command views, mobile layouts, routes, filters, downloads and language switches.')

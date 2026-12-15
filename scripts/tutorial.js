@@ -49,7 +49,7 @@ const enhanceTutorial = (() => {
 
  // The formula panels below recompute examples. This separate disclosure always shows
  // the exact command and output captured in tutorials.json for the selected experiment.
- function evidence(f, runs, selected) {
+ function evidence(f, runs, state) {
   const box = document.createElement('details');
   box.className = 'tu-evidence';
   box.innerHTML = '<summary></summary><div class="tu-record"><pre></pre></div>';
@@ -63,9 +63,13 @@ const enhanceTutorial = (() => {
   };
   if (runs) {
    const list = Object.entries(runs);
+   const select = key => {
+    state.record = key;
+    draw(runs[key].data, runs[key].label);
+   };
    text.before(group(t('选择实测记录','Choose a recorded run'), list.map(([key, item]) => [key, item.label]),
-     selected, key => draw(runs[key].data, runs[key].label)));
-   draw(runs[selected].data, runs[selected].label);
+     state.record, select));
+   select(state.record);
   }
   f.append(box);
   return draw;
@@ -273,7 +277,8 @@ const enhanceTutorial = (() => {
    f.querySelector('.tu-note').innerHTML = '<b>' + message + '</b><span>bad₂ · ' + bad.join(' / ') + '</span>';
   }
   update();
-  evidence(f, cases, 'unsafe');
+  state.record ??= 'unsafe';
+  evidence(f, cases, state);
   return true;
  }
 

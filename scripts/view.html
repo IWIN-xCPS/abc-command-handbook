@@ -152,7 +152,7 @@ nav{padding-top:0;scroll-padding-top:calc(var(--pinned,175px) + 48px)}
 <script>
 const D=/*CATALOG*/;
 const $=s=>document.querySelector(s), art=$('article'), nav=$('nav'), rail=$('aside'), search=$('#search');
-let zh=false,key='rewrite',q='',observer;
+let zh=false,key='rewrite',pendingIndexQuery='',observer;
 const t=(a,b)=>zh?a:b, esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const keys=new Map(D.items.map(r=>[r.id,r])), resolve=new Map(), corpus=new Map(), statuses=['tested','conditional','limited'];
 const core=new Set(D.core),raw=new Set([...D.raw,...D.aliases.map(a=>a.name)]),previous=new Set(D.previous.map(x=>x.name));
@@ -335,12 +335,11 @@ function menu(){
  }
 }
 function openIndex(query){
- q=query;
  if($('#iq')){
-  $('#iq').value=q;
+  $('#iq').value=query;
   for(const field of ['#st','#group','#tier'])$(field).value='';
   $('#iq').oninput();drawer(false);$('#iq').focus();$('#iq').scrollIntoView({block:'center'})
- }else go('index')
+ }else{pendingIndexQuery=query;go('index')}
 }
 function saveFilters(values){
  // Store filters on this history entry, keeping command links portable.
@@ -360,7 +359,10 @@ function indexPage(){
  <div class="filter"><input id="iq" type="search" aria-label="Search" placeholder="${t('搜索全部内容','Search all guides')}"><select id="st" aria-label="Status"><option value="">${t('全部示例类型','All examples')}</option>${options(statuses.map(v=>[v,label(v)]))}</select><select id="group" aria-label="Group">${opts([...new Set(D.items.map(r=>r.group))].sort(),t('全部分类','All groups'))}</select><select id="tier" aria-label="Depth"><option value="">${t('全部篇幅','All guides')}</option>${options([['core',t('核心 50','Core 50')],['A',t('带图解','Illustrated')],['B',t('标准手册','Standard')],['C',t('速查','Quick reference')]])}</select></div>
  <div class="filterInfo"><p class="tiny" id="n" aria-live="polite"></p><button id="resetIndex" hidden>${t('清除筛选','Clear filters')}</button></div><div id="results"></div><p><a href="#audit">${t('关于这本手册','About this handbook')}</a></p>`;
  const saved=filters();
- $('#iq').value=saved.query??q;
+ // A submitted query applies only to the next index visit. Back restores that entry's filters.
+ let q=saved.query??pendingIndexQuery;
+ pendingIndexQuery='';
+ $('#iq').value=q;
  for(const field of ['st','group','tier'])$('#'+field).value=saved[field]||'';
  for(const [id,cn,en] of [['iq','搜索所有条目','Search all guides'],['st','示例状态','Example status'],['group','命令分类','Command group'],['tier','手册层级','Guide depth']]){
   $('#'+id).setAttribute('aria-label',t(cn,en))
@@ -539,7 +541,8 @@ function render(target){
  key=route(h);
  if(priorKey!==key&&keys.has(key)&&!core.has(key))coreOnly=false;
  if(priorKey!==key&&!keys.has(key))nav.scrollTop=0;
- if(!key){q=h;key='index'}
+ if(!key){pendingIndexQuery=h;key='index'}
+ if(key==='home')search.value='';
  drawer(false);document.documentElement.lang=zh?'zh-CN':'en';
  $('#skip').textContent=t('跳到正文','Skip to content');
  $('#hamb').setAttribute('aria-label',t('命令导航','Command navigation'));
@@ -603,14 +606,21 @@ function render(target){
  revealCurrent();
 }
 $('#lang').onclick=()=>{
+ const homeQuery=$('#query')?.value;
  const anchors='h2, h3.experiment, .sample, .lab, .flagTable tbody tr, #results tbody tr, details.capture';
  const entries=[...art.querySelectorAll(anchors)];
  const prev=entries.findLastIndex(s=>s.offsetHeight&&s.getBoundingClientRect().top<=110);
  const top=entries[prev]?.getBoundingClientRect().top;
  const logs=[...art.querySelectorAll('.sample .result')].map(e=>!e.hidden);
  const expanded=[...art.querySelectorAll('details')].map(e=>e.open);
+ const zoomOffset=art.querySelector('.plot.magnified')?.scrollLeft;
  const offsets=[...art.querySelectorAll('pre')].map(e=>[e.scrollLeft,e.scrollTop]);
  zh=!zh;pref('lang',viewLang());render();
+ if(homeQuery&&$('#query')){$('#query').value=homeQuery;$('#query').focus({preventScroll:true})}
+ if(zoomOffset!==undefined){
+  art.querySelector('.zoom').click();
+  art.querySelector('.plot').scrollLeft=zoomOffset
+ }
  art.querySelectorAll('details').forEach((e,i)=>e.open=!!expanded[i]);
  art.querySelectorAll('.sample .log').forEach((b,i)=>{if(logs[i])b.click()});
  art.querySelectorAll('pre').forEach((e,i)=>{if(offsets[i])e.scrollTo(...offsets[i])});
@@ -622,14 +632,14 @@ $('#hamb').onclick=()=>drawer(!nav.classList.contains('show'),true);
 $('#shade').onclick=()=>drawer(false,true);
 narrow.addEventListener('change',()=>drawer(false));
 nav.onclick=e=>{if(e.target.closest('a'))drawer(false)};
-search.oninput=()=>{menu();nav.scrollTop=0};
+search.oninput=()=>{menu();nav.scrollTop=0;revealCurrent()};
 document.addEventListener('keydown',e=>{
  if(e.isComposing||e.keyCode===229||e.altKey||e.metaKey||e.ctrlKey)return;
  if(e.key==='/'&&!e.target.matches('input,select,textarea,[contenteditable]')){
   e.preventDefault();if(key==='home')$('#query').focus();else drawer(true);return
  }
  if(e.key==='Escape'&&(nav.contains(e.target)||nav.classList.contains('show'))){
-  e.preventDefault();search.value='';menu();nav.scrollTop=0;
+  e.preventDefault();search.value='';search.oninput();
   if(narrow.matches)drawer(false,true);
   else if(e.target===search)search.blur();else search.focus();
   return

@@ -10,6 +10,8 @@ Sourcing abc.rc restores the aliases defined there.
 
 ## Quick start
 
+Start ABC in the handbook root and enter `source abc.rc` to load the aliases used below.
+
 ```abc
 unalias rw
 alias rw

@@ -8,7 +8,7 @@ Load the matching `.init` file, handle unspecified initial values, hash the circ
 
 Before running the example · [`read`](read.md)
 
-Run `alias addinit` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias addinit` to inspect this sequence.
 
 ## Quick start
 

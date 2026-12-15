@@ -10,7 +10,7 @@ The example works on an AND-inverter graph (AIG) in the ordinary workspace.
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md)
 
-Run `alias resyn2a` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias resyn2a` to inspect this sequence.
 
 ## Quick start
 

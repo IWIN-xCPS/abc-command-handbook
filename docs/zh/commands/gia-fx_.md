@@ -10,7 +10,7 @@
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md)
 
-用 `alias &fx_` 查看它依次执行哪些命令。
+在手册根目录启动 ABC。先输入 `source abc.rc` 加载脚本，再用 `alias &fx_` 查看它依次执行哪些命令。
 
 ## 快速上手
 

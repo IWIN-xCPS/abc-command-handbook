@@ -10,6 +10,8 @@ If the design contains deep AND chains and possibly repeated small functions, tr
 
 ## Quick start
 
+Start ABC in the handbook root and enter `source abc.rc` to load the example scripts.
+
 ```abc
 alias resyn
 read examples/pilot.blif

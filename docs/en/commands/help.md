@@ -40,15 +40,15 @@ help [-a] [-d] [-h]
 | Flag | Effect | Reported default |
 | --- | --- | --- |
 | `-a` | toggle printing hidden commands | no |
-| `-d` | print usage details to all commands | no |
+| `-d` | Run each listed command with `-h`. This can change the current design | no |
 | `-h` | print the command usage | — |
 
 ## Pitfalls
 
-For a reproducible session, start with `abc -s` and explicitly load a trusted `abc.rc`.
+Use `help` or `help -a` to list commands. `help -d` runs each command with `-h`. For example, [`&if -h`](gia-if.md) starts mapping when the GIA workspace contains a circuit. Save your design first.
 
 ## Source and further reading
 
-[Registration](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L104) · [`CmdCommandHelp`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L650)
+[Registration](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L104) · [`CmdCommandHelp`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L650) · [`CmdCommandPrint`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmdUtils.c#L599)
 
 [`alias`](alias.md) · [`source`](source.md) · [Glossary](../glossary.md)

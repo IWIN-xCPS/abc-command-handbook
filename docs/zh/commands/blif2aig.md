@@ -10,7 +10,7 @@
 
 别名与简写 · `fix_blif`
 
-用 `alias blif2aig` 查看它依次执行哪些命令。
+在手册根目录启动 ABC。先输入 `source abc.rc` 加载脚本，再用 `alias blif2aig` 查看它依次执行哪些命令。
 
 ## 快速上手
 

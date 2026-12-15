@@ -8,7 +8,7 @@ Sample subgraphs across hashing, balancing, compression and mapping stages. Star
 
 Before running the example · [`rec_start3`](rec_start3.md) → [`read`](read.md)
 
-Run `alias recadd3` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias recadd3` to inspect this sequence.
 
 ## Quick start
 

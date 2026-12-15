@@ -40,15 +40,15 @@ help [-a] [-d] [-h]
 | 参数 | 作用 | 帮助默认值 |
 | --- | --- | --- |
 | `-a` | 切换显示隐藏命令 | 否 |
-| `-d` | 打印全部命令的用法详情 | 否 |
+| `-d` | 依次执行各命令的 `-h`，可能改变当前设计 | 否 |
 | `-h` | 显示命令用法 | — |
 
 ## 易错点
 
-排查脚本差异时，从 `abc -s` 启动，再显式加载可信的 `abc.rc`。
+查命令列表时用 `help` 或 `help -a`。`help -d` 会逐条执行 `命令 -h`。例如，GIA 工作区已有电路时，[`&if -h`](gia-if.md) 会启动映射。请先保存设计。
 
 ## 源码与延伸阅读
 
-[注册位置](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L104) · [`CmdCommandHelp`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L650)
+[注册位置](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L104) · [`CmdCommandHelp`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmd.c#L650) · [`CmdCommandPrint`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/cmd/cmdUtils.c#L599)
 
 [`alias`](alias.md) · [`source`](source.md) · [术语表](../glossary.md)

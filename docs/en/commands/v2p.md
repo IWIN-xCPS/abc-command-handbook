@@ -6,7 +6,7 @@ Convert an existing variable-timeframe abstraction to gate-level form, write `1.
 
 ## When to use
 
-Run `alias v2p` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias v2p` to inspect this sequence.
 
 ## Quick start
 

@@ -10,6 +10,8 @@ When you see a shortcut such as `rwz` in a script, use `alias rwz` to see what i
 
 ## Quick start
 
+Start ABC in the handbook root and enter `source abc.rc` to load the aliases used below.
+
 ```abc
 alias resyn2
 ```
@@ -38,7 +40,7 @@ alias [-h] [command [string]]
 
 ## Pitfalls
 
-For a reproducible session, start with `abc -s` and explicitly load a trusted `abc.rc`.
+Querying an undefined alias produces no output. Enter `alias` to list the aliases in the current session.
 
 ## Source and further reading
 

@@ -8,7 +8,7 @@ Regroup the AIG into multi-input nodes, convert to SOP, extract common factors a
 
 Before running the example · [`read`](read.md)
 
-Run `alias share` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias share` to inspect this sequence.
 
 ## Quick start
 

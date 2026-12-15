@@ -10,7 +10,7 @@ Before running the example · [`read`](read.md)
 
 Aliases and shortcuts · `fix_blif`
 
-Run `alias blif2aig` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias blif2aig` to inspect this sequence.
 
 ## Quick start
 

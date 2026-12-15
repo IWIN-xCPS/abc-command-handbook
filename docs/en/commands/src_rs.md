@@ -8,7 +8,7 @@ Hash first and try resubstitution with 6, 9 and 12 cut leaves, allowing two new 
 
 Before running the example · [`read`](read.md)
 
-Run `alias src_rs` to see the commands in this script.
+Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias src_rs` to inspect this sequence.
 
 ## Quick start
 

@@ -12,6 +12,18 @@ class ReplayChecks(unittest.TestCase):
     def setUpClass(cls):
         cls.records=json.loads((ROOT/'data/evidence/reference.json').read_bytes())
 
+    def test_alias_setup_and_help_effects(self):
+        from reference import index
+        for lang in ('en','zh'):
+            folder=ROOT/'docs'/lang/'commands'
+            for name,row in index.items():
+                if row['kind']=='script' or name in {'alias','unalias'}:
+                    text=(folder/(row['id']+'.md')).read_text(encoding='utf8')
+                    self.assertIn('`source abc.rc`',text.split('```',1)[0],(lang,name))
+            help_page=(folder/'help.md').read_text(encoding='utf8')
+            for term in ('`help -d`','`&if -h`','cmdUtils.c#L599'):
+                self.assertIn(term,help_page)
+
     def test_filter(self):
         for names in ([],['unknown_name'],['bdd','unknown_name'],['read_lib']):
             with self.assertRaises(ValueError):

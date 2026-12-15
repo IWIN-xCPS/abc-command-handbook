@@ -10,6 +10,8 @@ Compare `compress2` with [`resyn2`](resyn2.md) when AIG size matters and extra d
 
 ## Quick start
 
+Start ABC in the handbook root and enter `source abc.rc` to load the example scripts.
+
 ```abc
 read examples/pilot.blif
 strash

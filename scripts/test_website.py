@@ -1,4 +1,5 @@
 """Check the project subpath with a loopback-only server and browser."""
+from base64 import b64decode
 import csv
 import re
 import sys
@@ -26,9 +27,12 @@ class Files(SimpleHTTPRequestHandler):
         pass
 
 @lru_cache(maxsize=None)
-def valid_link(url):
-    f=(ROOT/'commands'/urlsplit(url).path).resolve()
-    return f.is_relative_to(ROOT) and f.is_file()
+def valid_link(folder,url):
+    link=urlsplit(url)
+    f=(folder/unquote(link.path)).resolve()
+    if link.scheme or link.netloc or not f.is_relative_to(ROOT) or not f.is_file():
+        return False
+    return not link.fragment or f'id="{link.fragment}"' in f.read_text(encoding='utf8')
 
 
 def check_files():
@@ -37,6 +41,9 @@ def check_files():
     paths=list((ROOT/'commands').glob('*.html'))
     assert len(paths)==len(names)==827
     home=(ROOT/'index.html').read_text(encoding='utf8')
+    for url in re.findall(r'(?:href|src)="([^"]+)"',home):
+        if not url.startswith('https://'):
+            assert valid_link(ROOT,url),url
     for page in paths:
         body=page.read_text(encoding='utf8')
         assert f'commands/{page.name}"' in home,page
@@ -44,7 +51,7 @@ def check_files():
         assert body.count('<h2>')==6 and '<meta name="description"' in body,page
         for url in re.findall(r'(?:href|src)="([^"]+)"',body):
             if url.startswith('https://'):continue
-            assert valid_link(url),(page,url)
+            assert valid_link(page.parent,url),(page,url)
     sitemap=ROOT/'sitemap.xml'
     if sitemap.exists():
         urls={x.text for x in ElementTree.parse(sitemap).iterfind('.//{*}loc')}
@@ -53,6 +60,22 @@ def check_files():
             address=re.search(r'rel="canonical" href="([^"]+)"',path.read_text(encoding='utf8'))[1]
             assert address in urls,path
     print('Verified 827 static command pages, metadata and local resources.',flush=True)
+
+def static_reader(browser):
+    p=browser.new_page(offline=True,java_script_enabled=False,viewport={'width':360,'height':765})
+    p.set_default_timeout(5000)
+    p.goto((ROOT/'commands/gia-if.html').as_uri())
+    assert p.locator('article h1').inner_text()=='&if'
+    assert not p.locator('#hamb').is_visible() and not p.locator('#search').is_visible()
+    assert all(p.locator('header a').all_text_contents())
+    p.locator('article a[href$="#glossary"]').first.click()
+    assert p.locator('#glossary:target h2').is_visible()
+    p.locator('#topIndex').click()
+    assert p.locator('#index:target').is_visible()
+    p.locator('.command-list a[href$="/rewrite.html"]').click()
+    assert p.locator('article h1').inner_text()=='rewrite'
+    p.close()
+    print('Static command navigation and glossary passed with JavaScript disabled.')
 
 def browse(browser):
     ctx=browser.new_context(service_workers='block',viewport={'width':1340,'height':960})
@@ -75,6 +98,7 @@ def browse(browser):
     at('home')
     assert not errors,errors
     assert p.locator('#lang').inner_text()=='中文'
+    assert b64decode(p.evaluate('D.archive'))==(ROOT/'examples.zip').read_bytes()
     assert p.evaluate("match('reduce logic depth')[0].id==='balance' && match('等价验证')[0].id==='cec'")
     p.keyboard.press('/')
     box=p.locator('#query')
@@ -157,7 +181,9 @@ if __name__=='__main__':
         try:
             with sync_playwright() as engine:
                 browser=engine.chromium.launch()
-                try:browse(browser)
+                try:
+                    static_reader(browser)
+                    browse(browser)
                 finally:browser.close()
         finally:
             server.shutdown()
