@@ -98,4 +98,4 @@ print_status
 - [传播、冲突分析和回退](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/sat/bsat/satSolver.c#L1847-L1939) · `satSolver.c`
 - [写出组合模型](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/io/io.c#L3428-L3447) · `io.c`
 
-- [An Extensible SAT-solver](https://minisat.se/downloads/MiniSat.pdf) 介绍 MiniSat 的传播、决策和冲突学习，适合对照求解循环阅读。
+- [An Extensible SAT-solver](https://link.springer.com/chapter/10.1007/978-3-540-24605-3_37) 介绍 MiniSat 的传播、决策和冲突学习，适合对照求解循环阅读。

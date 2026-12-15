@@ -40,6 +40,8 @@ There are 100 examples with result checks for 50 core commands and 544 recorded 
 
 ## Distribution
 
-The release excludes draft bodies, Git metadata, ABC binaries and the upstream `i10.aig` design. The packager checks common local-path, contact and secret patterns. Historical paths and hashes support migration checks. Serve only `site/index.html`.
+The release excludes draft bodies, Git metadata, ABC binaries and the upstream `i10.aig` design. The packager checks common local-path, contact and secret patterns. Historical paths and hashes support migration checks.
 
-Pages deployment is opt-in. Review visibility, select GitHub Actions as the Pages source, set `HANDBOOK_PAGES` to `enabled` and manually dispatch `Publish handbook` from `main`. The automatic checks only build and test the handbook.
+The offline reader from `scripts/preview.py` is a self-contained HTML file. For the website built by `scripts/website.py`, publish the entire output directory, including the command pages, scripts, styles, diagrams and downloads.
+
+With a public repository, GitHub Actions as the Pages source and `HANDBOOK_PAGES` set to `enabled`, each push to `main` triggers [Publish handbook](../.github/workflows/pages.yml). It deploys the site after the checks pass. You can also run it manually on `main`. See [website preview and deployment](../CONTRIBUTING.md#website-preview-and-deployment).

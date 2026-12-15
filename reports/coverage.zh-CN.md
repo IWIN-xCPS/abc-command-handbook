@@ -40,6 +40,8 @@
 
 ## 发布
 
-发布脚本只选取手册、示例、证据、构建脚本和随附声明。打包时拒绝常见用户目录、邮箱和令牌模式。归档不含旧稿正文、版本库、ABC 可执行文件或上游设计 `i10.aig`。历史路径与哈希供迁移核对。站点只需 `site/index.html`。
+发布脚本只选取手册、示例、证据、构建脚本和随附声明。打包时拒绝常见用户目录、邮箱和令牌模式。归档不含旧稿正文、版本库、ABC 可执行文件或上游设计 `i10.aig`。历史路径与哈希供迁移核对。
 
-GitHub Pages 工作流默认不会部署。仓库设置中选择 GitHub Actions，设置变量 `HANDBOOK_PAGES` 为 `enabled`，再从 `main` 手动运行 `Publish handbook` 才可部署。启用前需先核对仓库和站点可见性。
+`scripts/preview.py` 生成的离线手册可以单独分发。使用 `scripts/website.py` 构建网站时，请发布完整输出目录，包括命令页、脚本、样式、图解和下载文件。
+
+当仓库公开、Pages 来源设为 GitHub Actions 且仓库变量 `HANDBOOK_PAGES` 为 `enabled` 时，推送到 `main` 会触发 [Publish handbook](../.github/workflows/pages.yml)，检查通过后自动部署。也可从 `main` 手动触发。详见[网站预览与发布](../CONTRIBUTING.zh-CN.md#网站预览与发布)。

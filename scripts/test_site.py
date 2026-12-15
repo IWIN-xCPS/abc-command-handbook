@@ -47,6 +47,23 @@ def check(browser):
     p.go_back()
     p.wait_for_selector('#iq')
     assert p.locator('#iq').input_value()=='counterexample'
+    for phrase,expected in [('fpga mapping','if'),('map to luts','if'),('fpga 映射','if'),('read verilog','read_verilog')]:
+        go('home')
+        p.locator('#query').fill(phrase)
+        p.locator('#query').press('Enter')
+        p.wait_for_selector('#iq')
+        assert not p.locator('article .unresolved').count()
+        assert p.locator('#results tbody tr td:first-child a').first.get_attribute('href')=='#'+expected
+        p.locator('#iq').press('Enter')
+        assert p.evaluate('linkKey(document.activeElement)')==expected
+        go('rewrite')
+        p.locator('#search').fill(phrase)
+        p.locator('#search').press('Enter')
+        p.wait_for_selector('#iq')
+        assert p.locator('#iq').input_value()==phrase
+        p.locator('#resetIndex').click()
+        assert p.locator('#search').input_value()=='' and p.locator('#results tbody tr').count()==827
+    assert p.evaluate("searchIntent('fpga -h').missing==='fpga' && searchIntent('map -a').target==='map'")
     go('home')
     p.locator('#query').fill('&if -K 4')
     p.locator('#query').press('Enter')

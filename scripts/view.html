@@ -38,6 +38,8 @@ article .snippet pre.script{background:#122d46;color:#f3f9ff;margin:0;padding:14
 .run-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:12px 0}
 .run-links button{padding:7px 12px;border-radius:6px;background:#1b58b9;color:white;font-weight:600}
 .run-links button:hover{background:#103d85}
+.example-links{font-size:14px}
+@media(min-width:1111px){article:has(.sample) .example-links{display:none}}
 .extra-file{padding:7px 12px;border-left:3px solid #bb8b2b}
 .local-run{min-width:0;margin:12px 0}
 .local-run p.tiny{font-size:13px;line-height:1.6}
@@ -191,7 +193,7 @@ function go(k){
  const url=new URL(keys.has(k)?'commands/'+k+'.html':k==='home'?'':'#'+encodeURI(k),siteRoot);
  if(location.href!==url.href)history.pushState(null,'',url);
  render();
- art.focus({preventScroll:true})
+ if(!art.contains(document.activeElement))art.focus({preventScroll:true})
 }
 function linkKey(a){return a.dataset.guide||a.hash.slice(1)}
 const canonical=document.querySelector('link[rel="canonical"]');
@@ -221,12 +223,23 @@ function connectSite(){
 }
 const unavailable=new Map(D.aliases.filter(a=>a.unresolved).map(a=>[a.name,a.unresolved]));
 const missingNames=new Set([...D.unresolved.map(r=>r.declared),...[...unavailable.values()].flatMap(v=>v.split(' '))].filter(n=>!resolve.has(n)));
-function missingQuery(input){
- const name=queryTokens(input)[0];
- return unavailable.has(name)||missingNames.has(name)?name:''
+const searchTasks=[
+  [/^(?:reduce (?:logic )?depth|shorten (?:a )?path|降低深度|减少层数|缩短路径)$/i,['balance','rewrite']],
+  [/^(?:reduce (?:gate count|area)|减少节点|减小面积|优化面积)$/i,['rewrite','refactor','resyn2']],
+  [/^(?:(?:check )?equivalence(?: checking)?|compare (?:two )?circuits|等价性?检查|等价验证)$/i,['cec','gia-cec','miter']],
+  [/^(?:(?:find (?:a )?)?counterexample|寻找反例|反例)$/i,['sat','miter','cec','pdr']],
+  [/^(?:fpga mapping|lut mapping|map to luts|查找表映射|fpga 映射)$/i,['if','gia-if','gia-ps']],
+  [/^(?:read verilog|读取 ?verilog)$/i,['read_verilog','read']]
+ ];
+// Classify the whole phrase before treating its first word as an ABC command.
+function searchIntent(input){
+ const parts=queryTokens(input),v=parts.join(' '),name=parts[0];
+ const preferred=searchTasks.find(([pattern])=>pattern.test(v))?.[1]||[];
+ const missing=!preferred.length&&(unavailable.has(name)||missingNames.has(name))?name:'';
+ return {parts,v,preferred,missing,target:preferred.length?null:resolve.get(name)}
 }
 function unresolvedNotice(input){
- const name=missingQuery(input),missing=unavailable.get(name);
+ const name=searchIntent(input).missing,missing=unavailable.get(name);
  if(!name)return '';
  if(!missing)return '<p class="unresolved"><code>'+esc(name)+'</code>'+t(' 在此构建中没有注册。',' is not registered in this build. ')+'<a href="#audit">'+t('查看覆盖说明','See coverage')+'</a></p>';
  return '<p class="unresolved"><code>'+esc(name)+'</code>'+t(' 依赖本版缺少的命令 ',' requires commands missing from this build ')+
@@ -237,18 +250,8 @@ function queryTokens(input){
  return input.trim().replace(/^abc(?:\s+\d+)?\s*>\s*/i,'').toLowerCase().split(/[\s;]+/).filter(Boolean)
 }
 function match(q){
- const parts=queryTokens(q),v=parts.join(' ');
+ const {parts,v,target,preferred}=searchIntent(q);
  if(!v)return D.order.map(k=>keys.get(k));
- const target=resolve.get(parts[0]);
- const tasks=[
-  [/^(?:reduce (?:logic )?depth|shorten (?:a )?path|降低深度|减少层数|缩短路径)$/i,['balance','rewrite']],
-  [/^(?:reduce (?:gate count|area)|减少节点|减小面积|优化面积)$/i,['rewrite','refactor','resyn2']],
-  [/^(?:(?:check )?equivalence(?: checking)?|compare (?:two )?circuits|等价性?检查|等价验证)$/i,['cec','gia-cec','miter']],
-  [/^(?:(?:find (?:a )?)?counterexample|寻找反例|反例)$/i,['sat','miter','cec','pdr']],
-  [/^(?:fpga(?: mapping)?|lut mapping|map to luts|查找表映射|fpga 映射)$/i,['if','gia-if','gia-ps']],
-  [/^(?:read verilog|读取 ?verilog)$/i,['read_verilog','read']]
- ];
- const preferred=tasks.find(([pattern])=>pattern.test(v))?.[1]||[];
  function score(r){
   if(r.id===target)return 0;
   if(preferred.includes(r.id))return 1+preferred.indexOf(r.id)/10;
@@ -375,14 +378,14 @@ function indexPage(){
   $('#n').textContent=rows.length+' / 827';
   $('#results').innerHTML=unresolvedNotice(q)+(rows.length?`<table><thead><tr><th>${t('命令与别名','Command')}</th><th>${t('适用场景','When to use')}</th><th>${t('分类','Group')}</th><th>${t('示例状态','Examples')}</th></tr></thead><tbody>`+rows.map(r=>`<tr><td><a href="#${r.id}"><code>${esc(r.name)}</code></a><small>${esc(r.other_names)}</small></td><td>${first(D.docs[r.id][viewLang()])}</td><td>${esc(r.group)}</td><td>${badge(r)}</td></tr>`).join('')+'</tbody></table>':t('没有匹配项。试试去掉筛选，或查看','No match. Clear filters or check ')+'<a href="#audit">'+t('未解析的别名','unresolved aliases')+'</a>');
  }
- $('#resetIndex').onclick=()=>openIndex('');
+ $('#resetIndex').onclick=()=>{search.value='';search.oninput();openIndex('')};
  $('#iq').onkeydown=e=>{
   if(e.isComposing||e.keyCode===229)return;
   const link=$('#results tbody tr td:first-child a');
   if(e.key==='ArrowDown'&&link){e.preventDefault();link.focus()}
   if(e.key!=='Enter'||!q.trim())return;
   e.preventDefault();
-  const missing=missingQuery(q),target=resolve.get(queryTokens(q)[0]);
+  const {missing,target}=searchIntent(q);
   if(missing)go(missing);
   else if(link&&(linkKey(link)===target||!$('#results tbody tr:nth-child(2)')))link.click();
   else link?.focus()
@@ -437,6 +440,9 @@ function scriptCard(source,title='ABC'){
 }
 function addExamples(container){
  container.querySelectorAll('pre code.language-abc').forEach(c=>c.parentElement.replaceWith(scriptCard(c.textContent)))
+}
+function exampleLinks(){
+ return `<div class="run-links example-links"><button type="button" onclick="archive()">↓ examples.zip</button><a href="#start">${t('如何运行示例','Run the examples')}</a></div>`
 }
 function experimentCard(run){
  const box=document.createElement('div');
@@ -502,6 +508,7 @@ function focusSection(heading){
 }
 function commandLayout(){
  const headings=art.querySelectorAll('h2');
+ if(art.querySelector('.sample'))headings[1].insertAdjacentHTML('afterend',exampleLinks());
  if(!art.querySelector('.jumps')){
   const jumps=document.createElement('div');
   jumps.className='compactJumps';
@@ -558,10 +565,18 @@ function render(target){
  if(key==='home')homePage();
  else if(key==='index')indexPage();
  else if(key==='lab'){art.innerHTML=D.labGuide[viewLang()];addExamples(art);explore(key,art.querySelector('h2'));moreLab()}
- else if(key==='glossary'||key==='paths'){art.innerHTML=D[key][viewLang()];addExamples(art)}
+ else if(key==='glossary'||key==='paths'){
+  art.innerHTML=D[key][viewLang()];
+  addExamples(art);
+  if(key==='paths'){
+   art.querySelector('h2').insertAdjacentHTML('beforebegin',exampleLinks());
+   // Course shortcuts land below the introduction and its download link.
+   if(h.startsWith('paths/'))art.querySelectorAll('.snippet')[Number(h.slice(6))-1]?.insertAdjacentHTML('afterend',exampleLinks())
+  }
+ }
  else if(key==='audit'){
   audit();
-  if(missingQuery(h))art.querySelector('h1').insertAdjacentHTML('afterend',unresolvedNotice(h))
+  if(searchIntent(h).missing)art.querySelector('h1').insertAdjacentHTML('afterend',unresolvedNotice(h))
  }
  else if(key==='versions')versions();
  else if(key==='start')start();
@@ -647,9 +662,9 @@ document.addEventListener('keydown',e=>{
  if(!nav.contains(e.target))return;
  if(e.target===search&&e.key==='Enter'){
   e.preventDefault();
-  const v=search.value.trim().toLowerCase(),token=queryTokens(v)[0];
+  const {v,missing,target}=searchIntent(search.value);
   const links=nav.querySelectorAll('#list a');
-  const k=missingQuery(v)||resolve.get(token)||(links.length===1&&linkKey(links[0]));
+  const k=missing||target||(links.length===1&&linkKey(links[0]));
   if(v&&k){drawer(false);search.blur();go(k)}else openIndex(search.value);
   return
  }

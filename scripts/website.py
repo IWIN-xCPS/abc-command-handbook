@@ -33,6 +33,8 @@ def index_body(d, summary, links):
     for anchor,section in [('paths','paths'),('lab','labGuide'),('glossary','glossary')]:
         # These guides have their own h1 in the single-file reader.
         content=re.sub(r'(</?h)([1-5])>',lambda m:m[1]+str(int(m[2])+1)+'>',d[section]['en'])
+        if anchor=='paths':
+            content=content.replace('</h2>','</h2><p><a href="examples.zip">Download examples.zip</a> · <a href="#start">Run the examples</a></p>',1)
         parts.append(f'<section id="{anchor}">{content}</section>')
     return ''.join(parts)
 
@@ -88,6 +90,8 @@ def build_site(dest, base_url=None):
         name=doc['name']
         links.append(f'<li><a href="#{key}">{escape(name)}</a></li>')
         body=doc['en']
+        if 'class="language-abc"' in body:
+            body=body.replace('<h2>Quick start</h2>', '<h2>Quick start</h2><p><a href="../examples.zip">Download examples.zip</a> · <a href="#start">Run the examples</a></p>',1)
         summary=unescape(re.sub('<[^>]+>','',body.split('<p>',1)[1].split('</p>',1)[0]))
         def image(m):
             svg=load('docs/en/figures/'+m[1]+'.svg')

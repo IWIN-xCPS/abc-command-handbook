@@ -19,7 +19,9 @@ Use the `id` in [`catalog.csv`](data/catalog.csv) for filenames. Core entries ha
 | Expected results | `data/reference/outcomes.csv`, `scripts/reference_runs.py` |
 | Illustrations and comparisons | `scripts/illustrations.py`, `scripts/comparisons.py`, `scripts/tutorial_pages.py` |
 | Paths, glossary and experiment notes | `docs/{zh,en}/paths.md`, `glossary.md`, `experiments.md` |
-| Reader | `scripts/preview.py`, `scripts/view.html`, `scripts/depth.*`, `scripts/tutorial.*` |
+| Homepage and reader | `scripts/home.js`, `scripts/home.css`, `scripts/view.html`, `scripts/depth.*`, `scripts/tutorial.*` |
+| Offline and multi-page builds | `scripts/preview.py`, `scripts/website.py` |
+| Browser checks | `scripts/test_site.py`, `scripts/test_website.py` |
 
 Each TSV row stores name, topic, recipe, Chinese lead and English lead. Prefix a conditional recipe with `!` or use `-` for a restricted entry. Other recipes need a matching record. The notes files use tilde-separated name, Chinese and English fields. Regenerate reference pages with `python scripts/reference.py`.
 

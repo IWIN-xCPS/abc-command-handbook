@@ -19,7 +19,9 @@
 | 示例验收条件 | `data/reference/outcomes.csv`, `scripts/reference_runs.py` |
 | 图解与实验表 | `scripts/illustrations.py`, `scripts/comparisons.py`, `scripts/tutorial_pages.py` |
 | 学习路线、术语和实验说明 | `docs/{zh,en}/paths.md`, `glossary.md`, `experiments.md` |
-| 离线站点 | `scripts/preview.py`, `scripts/view.html`, `scripts/depth.*`, `scripts/tutorial.*` |
+| 首页与阅读器 | `scripts/home.js`、`scripts/home.css`、`scripts/view.html`、`scripts/depth.*`、`scripts/tutorial.*` |
+| 离线版与多页网站 | `scripts/preview.py`、`scripts/website.py` |
+| 浏览器测试 | `scripts/test_site.py`、`scripts/test_website.py` |
 
 `*.tsv` 的 5 列依次为名称、主题、示例、中英文摘要。`!` 表示未实测的条件示例，`-` 表示该版不提供可执行示例。其他示例必须在 `data/evidence/reference.json` 有记录。短式代码由 `scripts/reference_runs.py` 展开。原理说明每行依次为名称、中文和英文，用波浪号分隔。修改后运行 `python scripts/reference.py`。
 

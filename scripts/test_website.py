@@ -135,6 +135,17 @@ def browse(browser):
     p.locator('.course').nth(1).click()
     at('paths')
     assert 'FPGA' in p.evaluate('document.activeElement.textContent')
+    assert p.evaluate("document.activeElement===document.querySelectorAll('article h2')[5]")
+    p.keyboard.press('Tab')
+    assert p.evaluate("document.activeElement===document.querySelectorAll('article .snippet-copy')[5]")
+    desktop=p.viewport_size
+    p.set_viewport_size({'width':365,'height':800})
+    tools=p.locator('article .snippet + .example-links')
+    assert tools.locator('a').get_attribute('href').endswith('#start')
+    with p.expect_download() as download:
+        tools.locator('button').click()
+    assert download.value.path().read_bytes()==(ROOT/'examples.zip').read_bytes()
+    p.set_viewport_size(desktop)
     p.locator('.brand').click()
     p.locator('#theme').click()
     p.locator('#lang').click()

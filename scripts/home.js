@@ -58,7 +58,7 @@ function homeSearch(){
  function update(){
   const value=box.value.trim();
   if(!value){close();return}
-  const rows=match(value),missing=missingQuery(value);
+  const rows=match(value),missing=searchIntent(value).missing;
   const more=t('在索引中查看全部结果','See all results in the index');
   const text=t('没有匹配项。试试更短的关键词。','No match. Try a shorter keyword.');
   results.innerHTML=missing?unresolvedNotice(value):rows.slice(0,5).map(r=>{
@@ -84,7 +84,7 @@ function homeSearch(){
  $('#lookup').onsubmit=e=>{
   e.preventDefault();
   if(active>=0&&!results.hidden){options[active].click();return}
-  const value=box.value.trim(),k=missingQuery(value)||resolve.get(queryTokens(value)[0]);
+  const value=box.value.trim(),{missing,target}=searchIntent(value),k=missing||target;
   if(k)go(k);else openIndex(value)
  };
  $('.lookup').onfocusout=e=>{if(!$('.lookup')?.contains(e.relatedTarget))close()};

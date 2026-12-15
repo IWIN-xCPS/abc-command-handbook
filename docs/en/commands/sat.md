@@ -98,4 +98,4 @@ If simplification leaves the answer open, `sat_solver_solve` starts the search. 
 - [Propagation, conflict analysis and backtracking](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/sat/bsat/satSolver.c#L1847-L1939) · `satSolver.c`
 - [Writing the combinational model](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/io/io.c#L3428-L3447) · `io.c`
 
-- [An Extensible SAT-solver](https://minisat.se/downloads/MiniSat.pdf) explains MiniSat’s propagation, decisions and clause learning. Read it alongside the search loop.
+- [An Extensible SAT-solver](https://link.springer.com/chapter/10.1007/978-3-540-24605-3_37) explains MiniSat’s propagation, decisions and clause learning. Read it alongside the search loop.
