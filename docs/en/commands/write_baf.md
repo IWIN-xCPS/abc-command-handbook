@@ -4,7 +4,7 @@
 
 Write a BAF network. The help mentions BLIF, but the handler selects IO_FILE_BAF.
 
-![Current network → Select IO_FILE_BAF → Binary BAF file](../figures/write_baf.svg)
+![Start with the pilot graph → Write binary BAF → Read back for comparison · Check the reloaded AND count against the original 20. Matching counts alone cannot establish functional equivalence.](../figures/write_baf.svg)
 
 ## When to use
 

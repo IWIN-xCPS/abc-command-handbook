@@ -4,7 +4,7 @@
 
 Construct nodes from truth tables. Hexadecimal 8 has bits 1000 and encodes a two-input AND.
 
-![Hex digit 8 → Truth bits 1000 → Two-input AND](../figures/read_truth.svg)
+![Hex digit 8 → Bits from index 3 to 0 → Two-input AND · The rightmost bit corresponds to input 00. Only index 3, input 11, has a one.](../figures/read_truth.svg)
 
 ## When to use
 

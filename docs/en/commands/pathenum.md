@@ -4,7 +4,7 @@
 
 Enumerate self-avoiding paths on a square grid.
 
-![Square grid → Never revisit a vertex → Count self-avoiding paths](../figures/pathenum.svg)
+![Square grid → Never revisit a vertex → Count self-avoiding paths · Follow the highlighted walk from corner to corner. It visits no vertex twice. The count includes shorter legal walks too.](../figures/pathenum.svg)
 
 ## When to use
 

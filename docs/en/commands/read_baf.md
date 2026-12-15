@@ -4,7 +4,7 @@
 
 Restore a network from ABC's binary AIG format. Use the AIGER reader for AIGER files.
 
-![Binary BAF file → Decode ABC AIG format → Restored network](../figures/read_baf.svg)
+![Read a binary BAF → Restore its AND graph → Check the pilot round trip · The sample returns with 10 inputs, 3 outputs and depth 7. Use the reader corresponding to the exact binary format.](../figures/read_baf.svg)
 
 ## When to use
 

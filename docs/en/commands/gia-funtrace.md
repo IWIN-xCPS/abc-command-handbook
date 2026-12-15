@@ -4,7 +4,7 @@
 
 Locate local functions matching a hexadecimal truth table or import a target function set from an AIG file.
 
-![Target truth table → Compare local functions → Locate matching cones](../figures/gia-funtrace.svg)
+![Target truth table → Compare local functions → Locate matching cones · Only the 111 row is high for a three-input AND. Matching may also allow input or output polarity changes.](../figures/gia-funtrace.svg)
 
 ## When to use
 

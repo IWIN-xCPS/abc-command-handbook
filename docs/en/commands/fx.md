@@ -4,7 +4,7 @@
 
 Find recurring divisors in sums of products and extract new shared nodes to reduce literal count.
 
-![abc, abd, abe → Extract x = ab → xc, xd, xe](../figures/fx.svg)
+![abc, abd, abe → Extract x = ab → xc, xd, xe · The three original products use nine literals. Defining x costs two and the three shorter products cost six more, for a total of eight.](../figures/fx.svg)
 
 ## When to use
 

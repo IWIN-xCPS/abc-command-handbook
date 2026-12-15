@@ -4,7 +4,7 @@
 
 Test canonical or semi-canonical NPN forms. Cofactor one-counts offer a quick screening alternative to exhaustive enumeration.
 
-![Truth tables → Group by NPN forms → Count function classes](../figures/testnpn.svg)
+![Truth tables → Group by NPN forms → Count function classes · Permuting or inverting inputs and optionally inverting the output can map several truth tables to one representative.](../figures/testnpn.svg)
 
 ## When to use
 

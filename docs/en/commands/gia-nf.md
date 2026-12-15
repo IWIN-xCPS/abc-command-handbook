@@ -4,7 +4,7 @@
 
 Map GIA combinational logic into a loaded standard-cell library and record the selected gates and pin connections on the graph.
 
-![GIA and cell library → Match cuts to cells → Bind gates and pins · With teaching.genlib, pilot.blif maps to 15 cells. After &put, print_stats reports area 21.50 and delay 4.90.](../figures/gia-nf.svg)
+![Which matches disappear when the cut gets smaller? In teaching.genlib, AND3 can cover all three inputs at once. A two-leaf limit rules it out. The panels show one cone. The pilot example below counts the entire design.](../figures/gia-nf.svg)
 
 ## When to use
 

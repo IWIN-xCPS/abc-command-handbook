@@ -4,7 +4,7 @@
 
 Report fanin and fanout distributions to identify wide nodes or widely shared signals.
 
-![Network nodes → Count incoming/outgoing arcs → Fanin and fanout histograms](../figures/print_fanio.svg)
+![ab has 2 inputs and 3 users → Nodes per fanin count → Nodes per fanout count · Read each bar as a node count. In pilot, 13 nodes have two fanins and only one node has three fanouts.](../figures/print_fanio.svg)
 
 ## When to use
 

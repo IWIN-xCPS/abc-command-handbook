@@ -4,7 +4,7 @@
 
 Replay a trace against a graph to check which output it triggers. The default checks the GIA and `-a` selects the regular AIG.
 
-![Current counterexample → Replay on the selected graph → Check output and frame](../figures/testcex.svg)
+![Replay the stored inputs → Reconstruct the state trace → Check the reported failure · On bug.blif, replay reaches bad = 1 at frame 2. A successful replay verifies this witness without ruling out shorter ones.](../figures/testcex.svg)
 
 ## When to use
 

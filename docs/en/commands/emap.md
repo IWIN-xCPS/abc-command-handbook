@@ -4,7 +4,7 @@
 
 Structurally map a hashed AIG with GENLIB, considering suitable multi-output gates when available.
 
-![Hashed AIG → Match GENLIB structures → Single or multi-output cells](../figures/emap.svg)
+![Find AIG structures → Match library gates → EMAP result on pilot · Compared with amap, one more cell saves one area unit. Both results have delay 4.90 even though emap has one more level.](../figures/emap.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Keep levels nearest the inputs of a combinational AIG for isolated analysis. The extracted network replaces the current one.
 
-![Combinational AIG → Cut above input layers → Input-side network](../figures/bottommost.svg)
+![Start from the inputs → Keep the first two levels → Lower slice of pilot · The retained logic still has all 10 inputs. Four cut signals become outputs, so this slice exposes a different interface.](../figures/bottommost.svg)
 
 ## When to use
 

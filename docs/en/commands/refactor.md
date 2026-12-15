@@ -4,7 +4,7 @@
 
 Derive a fresh factored expression from a local truth table and try to implement the same function with fewer AND nodes.
 
-![(a∧b) ∨ (a∧c) → Factor out a → a ∧ (b∨c) · In isolation the AIG needs two ANDs instead of three. Shared branches may have to stay for other outputs.](../figures/refactor.svg)
+![What does factoring out a save? Each ∧ costs one AND. The ∨ also costs one AND through inverted edges. The saving assumes both old products can be removed.](../figures/refactor.svg)
 
 ## When to use
 

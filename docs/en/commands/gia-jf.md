@@ -4,7 +4,7 @@
 
 Use JF cut mapping for LUTs with up to eight inputs. It favors area by default and rejects barrier buffers.
 
-![LUT size up to 8 → Score cuts with JF → Area-oriented cover](../figures/gia-jf.svg)
+![LUT size up to 8 → Score cuts with JF → Area-oriented cover · The maximum LUT width is four here, while the realized average is 3.14 inputs per LUT.](../figures/gia-jf.svg)
 
 ## When to use
 

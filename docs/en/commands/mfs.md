@@ -4,7 +4,7 @@
 
 Simplify nodes using assignments hidden by downstream logic in a local window. Window size and conflict limits control effort.
 
-![y = x∧en → If en = 0 then y = 0 → x is unobservable here](../figures/mfs.svg)
+![A node x feeds y = x·en → en = 0 hides x → en = 1 exposes x · If this is the only path from x to an output, changing x when en = 0 cannot change the observable result. This extra freedom can simplify x.](../figures/mfs.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Inspect maximum fanout-free cones to estimate how much logic removing a root could release.
 
-![Root node → Stop at shared logic → Removable fanin cone](../figures/print_mffc.svg)
+![Start at n14 → Stop at primary inputs → One node in the cone · The first AND of pilot has only primary inputs upstream. Its cone contains the gate itself. A larger cone must stop at any node still needed elsewhere.](../figures/print_mffc.svg)
 
 ## When to use
 

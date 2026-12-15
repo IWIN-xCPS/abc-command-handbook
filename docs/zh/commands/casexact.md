@@ -4,7 +4,7 @@
 
 精确搜索单轨 LUT 级联，每级只向后传递一个结果。
 
-![首级 LUT 使用 a,b,c → 传递单个信号 r → 次级 LUT 使用 r,d,e](../figures/casexact.svg)
+![首级 LUT 使用 a,b,c → 传递单个信号 r → 次级 LUT 使用 r,d,e · 第二级 LUT 有一个输入用于接收 r，因此两个三输入 LUT 可覆盖五个外部信号。](../figures/casexact.svg)
 
 ## 何时用
 

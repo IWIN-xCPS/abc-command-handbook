@@ -4,7 +4,7 @@
 
 Count word-level ports, registers and operators. Use &ps after bit blasting to inspect two-input ANDs.
 
-![Word-level design → Count word objects → Ports, registers, operators](../figures/word-ps.svg)
+![Read and.v with %read → Inspect the word-level design → Read port and state counts · Inputs a and b drive one output y. FF = 0 confirms that this example has no flip-flops.](../figures/word-ps.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 在积之和表达式中找出多处重复的除子，抽成新节点以减少文字总数。
 
-![abc、abd、abe → 提取公因式 x = ab → xc、xd、xe](../figures/fx.svg)
+![abc、abd、abe → 提取公因式 x = ab → xc、xd、xe · 原来三项共用九个文字。定义 x 用两个，三个短乘积项再用六个，总共八个。](../figures/fx.svg)
 
 ## 何时用
 

@@ -4,7 +4,7 @@
 
 Quantify a selected variable. Existential quantification ORs its two cofactors and universal quantification ANDs them.
 
-![Function f(x,y) → Find f(0,y) and f(1,y) → ∃x uses OR, ∀x uses AND](../figures/qvar.svg)
+![Start with a ∧ b → Compute both cofactors → Eliminate a by OR or AND · The example existentially quantifies a. At least one choice of a works exactly when b is 1, leaving a direct wire to b.](../figures/qvar.svg)
 
 ## When to use
 

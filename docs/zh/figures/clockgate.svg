@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>下一状态等于当前状态 → 此次更新没有影响 → 可考虑阻断时钟</title>
-<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 221" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>比较 D 和 Q → 相等时保持 Q → 需要更新时放行时钟 · 当 D = Q 时，时钟沿只会写回相同的值，可以屏蔽这次更新。D 改变后，在允许更新的时钟沿采样新值。</title>
+<rect x="1" y="1" width="700" height="219" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <g transform="translate(39 37)"><path d="M12 40h8V20h89L132 40 109 60H20V40M132 40h22" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="30" y="8" width="66" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="63" y="24" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">Q</text><rect x="30" y="48" width="66" height="24" rx="5" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="63" y="64" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">D</text><circle cx="132" cy="40" r="13" fill="#215ac0"/><text x="132" y="45" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">=</text></g>
-<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">下一状态等于当前状态</text>
+<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">比较 D 和 Q</text>
 <path d="M229 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="248" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="268" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">02</text>
 <path d="M286 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(269 37)"><path d="M15 40H149" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="44" y="12" width="76" height="56" rx="5" fill="#ffffff" stroke="#215ac0" stroke-width="1.6"/><path d="M44 54l8 6 -8 6" fill="none" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="60" y="44" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">D</text><text x="104" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">Q</text></g>
-<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">此次更新没有影响</text>
+<g transform="translate(269 37)"><path d="M8 22H32V8H55V22H82V8H105V22H154" fill="none" stroke="#215ac0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M8 43H154" fill="none" stroke="#007566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="82" y="69" font-size="15" font-weight="600" fill="#007566" text-anchor="middle">D = Q</text></g>
+<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">相等时保持 Q</text>
 <path d="M459 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="478" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><path d="M14 13v56h138M47 8v60M86 8v60M125 8v60" fill="none" stroke="#c6d7e8" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 31h33V13h39v18h39V13h27" fill="none" stroke="#215ac0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 62h72V44h39v18h27" fill="none" stroke="#007566" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
-<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">可考虑阻断时钟</text>
+<g transform="translate(499 37)"><path d="M8 28H64V10H154" fill="none" stroke="#215ac0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M8 68H106V50H154" fill="none" stroke="#007566" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text x="33" y="17" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">D</text><text x="33" y="58" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">Q</text><path d="M106 6V74" fill="none" stroke="#ad4c18" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">需要更新时放行时钟</text>
+<text x="351" y="171" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">当 D = Q 时，时钟沿只会写回相同的值，可以屏蔽这次更新。D 改变后，在允许更新的时钟</text>
+<text x="351" y="190" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">沿采样新值。</text>
 </svg>

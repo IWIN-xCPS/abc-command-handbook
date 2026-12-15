@@ -1,60 +1,60 @@
 gia-acec	proof	Two arithmetic cones|Match adder trees|Check paired outputs	两个算术逻辑锥|匹配加法树|验证对应输出	-	-
 gia-acec2	proof	Bit-aligned circuits|Check arithmetic regions|Compare remaining logic	按位对齐的电路|检查算术区域|比较剩余逻辑	-	-
-gia-add1hot	logic	Registers or inputs|Encode one-hot condition|Extra constraint outputs	寄存器或主输入|编码独热条件|追加约束输出	-	-
-gia-addflop	time	Combinational graph|Add a register with D = 0|Sequential test case	组合图|增设 D 恒为零的寄存器|时序测试用例	-	-
+gia-add1hot	logic	Registers or inputs|Encode one-hot condition|Extra constraint outputs	寄存器或主输入|编码独热条件|追加约束输出	For two signals, reject 11 with AND and 00 with NOR. A legal assignment drives both constraint outputs low.	两个信号的与门排除 11，或非门排除 00。合法赋值让两个约束输出都为零。
+gia-addflop	time	Combinational graph|Add a register with D = 0|Sequential test case	组合图|增设 D 恒为零的寄存器|时序测试用例	The extra state bit is tied low. Existing paths to the outputs do not gain a clock cycle.	新增状态位固定为零，原输出路径不会多出一个周期。
 gia-adv_sim_gen	cycle	Candidate node pairs|Seek distinguishing inputs|Refine candidate classes	候选节点对|寻找可区分的输入|细分仿真等价类	-	-
 gia-andcare	logic	Output y and care set C|Intended mask y ∧ C|Verify mask wiring	输出 y 与关心集 C|预期掩码 y ∧ C|核对掩码的连线	This revision reads the second fanin of the care output. Check the result before using it.	此版本读取关心集输出的第二个扇入，使用前请验证掩码。
-gia-anorm	logic	Arithmetic GIA|Identify adder trees|Normalize matching regions	算术电路 GIA|识别加法树|规范化匹配区域	-	-
-gia-append	file	GIA and AIGER file|Keep inputs separate|Combine output lists	当前图与 AIGER 文件|默认各用各的输入|合并输出列表	-	-
-gia-atree	inspect	Output bits|Trace sums and carries|Adder tree structure	输出各位|回溯和位与进位|加法树结构	-	-
-gia-atree2	inspect	Arithmetic network|Group by bit weight|XOR and adder counts	算术网络|按位权分组|异或门与加法器数量	-	-
+gia-anorm	logic	Arithmetic GIA|Identify adder trees|Normalize matching regions	算术电路 GIA|识别加法树|规范化匹配区域	The adder has eight weight ranks. Normalizing it saves 16 ANDs at the same depth in this run.	加法器有八个位权层次。本例归一化后少用 16 个与节点，深度不变。
+gia-append	file	GIA and AIGER file|Keep inputs separate|Combine output lists	当前图与 AIGER 文件|默认各用各的输入|合并输出列表	Each AND has its own inputs. Both outputs remain available separately. A miter would compare them.	两个与门各有独立输入，两个输出各自保留。若要比较两者还需构建 miter。
+gia-atree	inspect	Output bits|Trace sums and carries|Adder tree structure	输出各位|回溯和位与进位|加法树结构	In a full adder the sum keeps the current bit weight. The carry contributes twice that weight.	全加器的和保持当前位权，进位的位权是它的两倍。
+gia-atree2	inspect	Arithmetic network|Group by bit weight|XOR and adder counts	算术网络|按位权分组|异或门与加法器数量	All 72 ANDs in this adder are covered by eight recognized full adders.	本例识别出 8 个全加器，覆盖了全部 72 个与节点。
 gia-b	logic	7 levels · 20 ANDs|Rebalance AND trees|5 levels · 20 ANDs	7 层 · 20 个与门|重新平衡与树|5 层 · 20 个与门	On pilot.blif, &ps -x shows two fewer levels. The delay-only run with -d reaches the same depth.	在 pilot.blif 上，&ps -x 显示深度减少两层。仅优化延迟的 -d 模式也达到 5 层。
 gia-back_reach	time	Bad states|Cofactor transition logic|Predecessor states	坏状态|对转移逻辑求余因子|前驱状态	-	-
-gia-bcore	proof	Output O at frame F|Prove assertion impossible|UNSAT core if proved	第 F 帧的输出 O|检查能否置为 1|不可满足时提取核	-	-
-gia-bidec	logic	Mapped LUT function|Split into two functions|Recombine local logic	已映射的 LUT 函数|拆成两个子函数|重组局部逻辑	-	-
+gia-bcore	proof	Output O at frame F|Prove assertion impossible|UNSAT core if proved	第 F 帧的输出 O|检查能否置为 1|不可满足时提取核	For clauses x, ¬x and c, the first two already contradict each other. A core need not include c.	子句 x、¬x 和 c 中，前两个已经矛盾。不可满足核无需包含 c。
+gia-bidec	logic	Mapped LUT function|Split into two functions|Recombine local logic	已映射的 LUT 函数|拆成两个子函数|重组局部逻辑	For f = ab ∨ cd, two independent products feed an OR. Remap the result before counting LUTs.	以 f = ab ∨ cd 为例，两个独立乘积送入或门。要统计 LUT，请先重新映射。
 gia-blut	logic	Target LUT capacity|Reshape logic levels|Remap to measure depth	目标 LUT 输入容量|重排逻辑层级|重新映射并测量深度	-	-
-gia-bmc	time	Initial state|Unroll up to frame bound|Look for a failing trace	初始状态|按给定上限展开时帧|寻找失败轨迹	-	-
+gia-bmc	time	Frame 0 · reset|Frame 1 · capture en|Frame 2 · bad rises	第 0 帧，初态|第 1 帧，采样 en|第 2 帧，错误输出为 1	The register updates are Q′ = en and R′ = Q. Two high inputs assert bad = Q ∧ R in frame 2 of bug.blif.	在 bug.blif 中，Q′ = en，R′ = Q。连续两拍输入 1，第 2 帧就会触发 bad = Q ∧ R。
 gia-bmc3	time	Frame 0|Extend CaDiCaL incrementally|Check each new frame	第 0 帧|增量扩展 CaDiCaL 实例|逐帧检查	-	-
-gia-bmci	time	Initial state classes|Explore bounded traces|Inspect failure candidates	初始状态分类|探索有限帧内的轨迹|检查候选失败轨迹	-	-
-gia-bmcs	time	Sequential graph|Solve successive frames|Identify failing outputs	时序图|逐帧求解|定位失败输出	-	-
+gia-bmci	time	Initial state classes|Explore bounded traces|Inspect failure candidates	初始状态分类|探索有限帧内的轨迹|检查候选失败轨迹	X leaves a bit unknown. Without the initialization array the checker exits before simulation.	X 表示未知位。缺少初始分类数组时，检查器会在仿真前返回。
+gia-bmcs	time	Sequential graph|Solve successive frames|Identify failing outputs	时序图|逐帧求解|定位失败输出	Here one output is resolved because a failing trace was found, not because safety was proved.	本例唯一的输出已判定，原因是找到了失败轨迹，安全性已被否定。
 gia-bmiter	logic	Spec and implementation|Pair boundary signals|Boundary miter	规格与实现|配对边界信号|边界比较电路	-	-
 gia-brecover	proof	Spec boundary buffers|SAT sweep implementation|Locate matching boundaries	规格中的边界缓冲器|对实现做 SAT 扫描|恢复匹配边界	-	-
 gia-bsfind	cycle	Multi-output function|Refine sets by simulation|Bound variables for a LUT	多输出函数|通过仿真细化变量集|适合放入 LUT 的绑定变量	-	-
 gia-catbtor	file	BTOR text|Parse node references|Inspect expressions	BTOR 文本|解析节点引用|查看表达式	-	-
 gia-cec	proof	Match ports by position|Search for unequal outputs|Verdict or counterexample	按位置配对端口|寻找输出不等的输入|判定结果或反例	For AND and OR, inputs (1, 0) give outputs 0 and 1. One mismatching assignment disproves equivalence.	对与门和或门，输入 (1, 0) 得到 0 和 1。找到这一组输入即可否定等价性。
 gia-cexinfo	inspect	Saved counterexample|Trace on the same GIA|Inspect failing behavior	已保存的反例|在原 GIA 上追踪|查看失败行为	-	-
-gia-cfraig	proof	Constraint outputs = 0|SAT sweep legal inputs|Merge proven equivalents	约束输出均为零|在合法输入下做 SAT 扫描|合并已证等价的节点	-	-
+gia-cfraig	proof	Constraint outputs = 0|SAT sweep legal inputs|Merge proven equivalents	约束输出均为零|在合法输入下做 SAT 扫描|合并已证等价的节点	Under a one-hot assumption no pair can be high together. A reduction using that fact may fail on unrestricted inputs.	在独热假设下，任意两个信号不可能同时为 1。去掉约束后，依赖此事实的化简可能不再成立。
 gia-cfs	skip			This build parses pattern options but runs no analysis.	本版本仅解析模式选项，未执行分析。
-gia-chainbmc	cycle	Unresolved outputs|Run bounded searches|Track outputs with no witness	尚未判定的输出|执行有界搜索|保留尚无反例的输出	-	-
-gia-choice	logic	Alternative structures|Prove matching functions|Choices for mapping	备选结构|证明函数相同|保留供映射选择的实现	-	-
-gia-cof	logic	f(x, y)|Fix x = 0|Cofactor f(0, y)	函数 f(x, y)|固定 x = 0|余因子 f(0, y)	-	-
-gia-cofs	logic	Selected variables|Enumerate assignments|Family of cofactors	选定一组变量|枚举赋值|一组余因子	-	-
-gia-compare	inspect	Two AIG files|Match graph structure|Structural differences	两个 AIG 文件|匹配图结构|查看结构差异	-	-
-gia-compress3rs	cycle	Current GIA|Rewrite over several passes|Compare size and depth	当前 GIA|多轮重写|对照节点数与深度	-	-
-gia-cone	logic	Output range|Trace fanins backwards|Cone with supporting inputs	选定输出区间|沿扇入反向追踪|保留所依赖输入的逻辑锥	-	-
-gia-cuts	logic	Node fanins|Bound the number of leaves|Retain limited cuts per node	节点扇入|限制每个割的叶数|限制每个节点保留的割数	-	-
+gia-chainbmc	cycle	Unresolved outputs|Run bounded searches|Track outputs with no witness	尚未判定的输出|执行有界搜索|保留尚无反例的输出	One output can have multiple witnesses. Count failing outputs separately from collected traces.	一个输出可能有多条反例轨迹，应分开统计失败输出数和反例数。
+gia-choice	logic	Alternative structures|Prove matching functions|Choices for mapping	备选结构|证明函数相同|保留供映射选择的实现	Equal functions can have different topologies. Keep alternatives so a later mapper can choose a cheaper cover.	相同函数可以有不同拓扑。保留多种结构，映射时才能选择代价更低的覆盖。
+gia-cof	logic	Start with a ∧ b|Fix a = 1 with -V 0 -C 1|Only b remains	从 a ∧ b 开始|-V 0 -C 1 固定 a 为 1|只剩下 b	The example fixes input 0, named a, to 1. In a ∧ b this leaves only b. Fixing a to 0 instead forces zero.	示例把编号 0 的输入 a 固定为 1，因此 a ∧ b 只剩 b。若将 a 固定为 0，结果就恒为 0。
+gia-cofs	logic	Selected variables|Enumerate assignments|Family of cofactors	选定一组变量|枚举赋值|一组余因子	Each output contributes two cofactors for one selected variable. Three outputs therefore become six.	对一个选定变量，每个输出生成两个余因子，因此三个输出变为六个。
+gia-compare	inspect	Two AIG files|Match graph structure|Structural differences	两个 AIG 文件|匹配图结构|查看结构差异	This example reads the same file twice. Renaming a signal and changing the topology are different tests.	本例两次读取同一文件，两边均无独有节点。信号改名与拓扑改变需区分。
+gia-compress3rs	cycle	Current GIA|Rewrite over several passes|Compare size and depth	当前 GIA|多轮重写|对照节点数与深度	On pilot, &compress2rs also gives 19 ANDs but one more level. Comparing area alone misses the difference.	pilot 上的 &compress2rs 也得到 19 个与节点，但多一层逻辑。只比面积看不出区别。
+gia-cone	logic	Output range|Trace fanins backwards|Cone with supporting inputs	选定输出区间|沿扇入反向追踪|保留所依赖输入的逻辑锥	Selecting match and mux drops parity. Input k disappears because it only feeds parity.	保留 match 和 mux 后，parity 被移除。输入 k 只服务于 parity，因此也被移除。
+gia-cuts	logic	Root r with children u,v|Cut with two leaves|Cut with four leaves	根 r 的子节点为 u 和 v|两个叶子的割|四个叶子的割	Each path to r crosses either cut. The green leaves are {u,v} or {a,b,c,d}. K bounds leaves and C bounds retained cuts per node.	到达 r 的每条路径都经过割。绿色叶集分别为 {u,v} 和 {a,b,c,d}。K 限制叶数，C 限制每个节点保留的割数。
 gia-cycle	time	Initial state|Simulate N cycles|Reached state becomes start	原初始状态|仿真 N 个周期|用到达状态作为新起点	-	-
 gia-dc2	cycle	7 levels · 20 ANDs|Balance, rewrite, refactor|4 levels · 20 ANDs	7 层 · 20 个与门|平衡、重写与重构|4 层 · 20 个与门	On pilot.blif, &ps -x also shows the mean output depth falling from 5.33 to 3.67.	对 pilot.blif，&ps -x 还显示平均输出深度从 5.33 降到 3.67。
-gia-dc3	cycle	Plain AND graph|Coordinate area reductions|Measure remaining ANDs	普通与反图|多轮协同优化面积|统计剩余与门	-	-
-gia-dch2	logic	Synthesis snapshots|Match equivalent nodes|Selectable implementations	综合快照|匹配等价节点|可供选择的实现	-	-
+gia-dc3	cycle	Plain AND graph|Coordinate area reductions|Measure remaining ANDs	普通与反图|多轮协同优化面积|统计剩余与门	On pilot the first pair counts ANDs. The second counts levels. A gain in one does not guarantee a gain in the other.	在 pilot 上，第一行是与节点数，第二行是层数。两项指标可能朝不同方向变化。
+gia-dch2	logic	Synthesis snapshots|Match equivalent nodes|Selectable implementations	综合快照|匹配等价节点|可供选择的实现	The 22 ANDs include alternate structures. Only a later mapping tells which structures will actually be implemented.	22 个与节点包含备选结构。映射后才能判断实际采用了哪些结构。
 gia-decla	logic	Adder logic|Remove carry lookahead|Inspect the adder tree	加法逻辑|去除超前进位结构|检查加法树	-	-
 gia-decpla	file	PLA with .type fr|Decompose on and off sets|Check the decomposition	含 .type fr 的 PLA|分解开集与关集|校验分解结果	-	-
 gia-deepsyn	cycle	Starting graph|Explore synthesis sequences|Track best size so far	初始逻辑图|探索不同综合序列|记录当前最小规模	-	-
-gia-demiter	logic	Single miter output|Split top-level OR|Separate mismatch terms	单个比较输出|拆分顶层或门|分离差异项	-	-
+gia-demiter	logic	Single miter output|Split top-level OR|Separate mismatch terms	单个比较输出|拆分顶层或门|分离差异项	A visible OR at the root lets ABC expose the terms separately. A 1 on either term raises the original output.	根部能识别出或运算时，可以把两项分别引出。任一项为 1，原输出就为 1。
 gia-dfs	logic	Existing node IDs|Depth-first traversal|Renumbered graph	原节点编号|深度优先遍历|重新编号的图	-	-
 gia-dg	logic	Multi-output logic|Branch on input values|Decision graph	多输出逻辑|按输入取值分支|决策图	-	-
 gia-dg2	logic	Up to 16 inputs|Learn decision structure|Multi-output circuit	至多 16 个输入|学习决策结构|多输出电路	-	-
-gia-divide	file	Layered GIA|Cut at one logic level|Two AIG files	分层 GIA|沿一个逻辑层切分|两个 AIG 文件	-	-
+gia-divide	file	Layered GIA|Cut at one logic level|Two AIG files	分层 GIA|沿一个逻辑层切分|两个 AIG 文件	The ten signals crossing level 3 become the interface between files. Preserve their order when reconnecting them.	第 3 层的十条边界信号成为两个文件之间的接口，重新连接时要保持顺序。
 gia-drf	logic	Local AND cone|Factor and reuse results|Depth-limited replacement	局部与门锥|因式分解并复用结果|受深度限制的替换	-	-
-gia-drw	logic	One cut per node|Try a local rewrite|Check node savings	每个节点取一个割|尝试局部重写|检查节省的节点数	-	-
+gia-drw	logic	One cut per node|Try a local rewrite|Check node savings	每个节点取一个割|尝试局部重写|检查节省的节点数	The identity illustrates a candidate. In the recorded run 25 cut states were explored and zero rewrites were applied.	图中等式表示一种可能的改写。实测探索了 25 个割状态，实际执行了 0 次改写。
 gia-drwsat	logic	First rewrite|Refactor local logic|Rewrite again before SAT	首次重写|重构局部逻辑|求解前再次重写	-	-
-gia-dsd	logic	Function support|Split disjoint input sets|Independent subfunctions	函数支撑集|划分互不相交的输入集|相互独立的子函数	-	-
+gia-dsd	logic	Two products joined by OR|Separate variable sets|Compute each independently	两个乘积项相或|分成两个不交的变量集|各自独立计算	Neither product uses an input from the other. Replacing c by a breaks this particular disjoint split.	两项乘积没有共用输入。将 c 换为 a 后，这种不相交划分不再成立。
 gia-dsdb	logic	Target LUT size|Decompose disjoint supports|Rebalance logic for LUTs	目标 LUT 大小|按不相交支撑分解|面向 LUT 重新平衡逻辑	-	-
 gia-dsdinfo	inspect	Single-output cone|Select one input|Inspect support relations	单输出逻辑锥|选定一个输入|查看支撑集关系	-	-
-gia-edge	logic	Mapped LUT network|Assign dedicated links|Evaluate path delay	已映射 LUT 网络|分配专用连接|评估路径延迟	-	-
+gia-edge	logic	Mapped LUT network|Assign dedicated links|Evaluate path delay	已映射 LUT 网络|分配专用连接|评估路径延迟	A delay target of 2 admits a wiring solution here. At 1 the same instance becomes unsatisfiable.	本例在延迟上限 2 时能找到接线方案，收紧到 1 就无解。
 gia-embed	logic	Node connectivity|Embed graph in space|Estimate nearby locations	节点连接关系|将图嵌入高维空间|估计相邻布局位置	-	-
-gia-enable	time	New data D and state Q|Enable selects D or Q|Load data or hold state	新数据 D 与状态 Q|使能信号选择 D 或 Q|更新数据或保持状态	-	-
-gia-equiv	inspect	Simulated signals|Group matching bit patterns|Candidates awaiting proof	仿真信号|按相同位模式分组|等待证明的等价候选	-	-
+gia-enable	time	New data D and state Q|Enable selects D or Q|Load data or hold state	新数据 D 与状态 Q|使能信号选择 D 或 Q|更新数据或保持状态	The mux feeds the register. EN = 0 recirculates Q, while EN = 1 loads D at the next clock edge.	选择器驱动寄存器。EN 为 0 时反馈当前 Q，为 1 时在下一个时钟沿载入 D。
+gia-equiv	inspect	Simulate three nodes|Group matching signatures|Prove remaining candidates	仿真三个节点|按相同签名分组|剩余候选还需证明	A differing bit rules w out. Equal sample words make u and v candidates, but a proof is still needed.	某一位不同即可排除 w。u 和 v 的样本相同，只能列为候选，还需证明。
 gia-equiv2	cycle	Sequential candidates|Check bounded traces|Prune disproved pairs	时序等价候选|检查有限帧轨迹|剔除已否定的节点对	-	-
 gia-equiv3	cycle	Candidate signal pairs|Simulate rare states|Drop pairs that diverge	候选信号对|仿真稀有状态|排除响应不同的信号对	-	-
 gia-equiv_filter	proof	Speculative reductions|Apply counterexamples|Remove disproved relations	推测归约关系|应用反例|删除被否定的关系	-	-
@@ -62,61 +62,61 @@ gia-equiv_mark	proof	Miter from &srm -s|Read available verdicts|Mark equivalence
 gia-era	time	Initial states|Enumerate successors|Test for bad outputs	初始状态集|枚举后继状态|检查坏输出	-	-
 gia-eslim	cycle	Local subcircuit|Encode exact synthesis|Seek a smaller AIG with SAT	局部子电路|编码精确综合问题|用 SAT 搜索更小的与反图	-	-
 gia-eslim2	cycle	Depth budget|Search local replacements|Compare feasible areas	深度预算|搜索局部替代结构|比较可行方案的面积	-	-
-gia-esop	logic	Boolean function|Form product terms|XOR the terms	布尔函数|构建乘积项|将各项异或	-	-
-gia-exmap	logic	Hex truth table|SAT search for a cover|Inspect candidate mapping	十六进制真值表|用 SAT 搜索覆盖|检查候选映射	-	-
+gia-esop	logic	Repeated product terms|Two copies cancel|The remaining term	重复的乘积项|两项异或相消|仅剩一项	XOR cancels a repeated product. Ordinary OR would keep one copy of ab.	异或使重复的乘积项相消。若换成普通或运算，仍会保留一项 ab。
+gia-exmap	logic	Decode hex 6|Target XOR|Search at N = 3	解码十六进制 6|目标为异或|按三个节点搜索	The middle two rows of the truth table are 1, so the target is XOR. The search asks for three nodes and needs an external solver.	真值表中间两行输出 1，目标函数是异或。示例搜索三节点实现，需要外部求解器。
 gia-exorcism	file	ESOP cubes|Combine compatible cubes|Write reduced expression	异或积之和的立方项|合并相容的项|写出简化后的表达式	-	-
-gia-extract	logic	Repeated XOR terms|Extract shared expression|Reuse across outputs	重复的异或项|提取公共表达式|在不同输出间复用	-	-
-gia-fadds	logic	Sum and carry logic|Find full-adder chains|Preserve chains as boxes	和位与进位逻辑|识别全加器链|封装为白盒	-	-
+gia-extract	logic	Two XOR expressions|Compute u = a ⊕ b|Reuse u in both outputs	两个异或表达式|计算 u = a ⊕ b|两个输出都复用 u	Compute u = a ⊕ b once and reuse it. The adder example saves four ANDs at depth 18.	只计算一次 u = a ⊕ b，两个输出复用它。加法器示例节省四个与节点，深度保持 18。
+gia-fadds	logic	Sum and carry logic|Find full-adder chains|Preserve chains as boxes	和位与进位逻辑|识别全加器链|封装为白盒	Select -n for natural chains or -a to construct them. With both off the sample retains 72 ANDs.	用 -n 检测现有链，或用 -a 构造链。两者均关闭时，示例保留 72 个与节点。
 gia-false	proof	Long paths|Test path sensitization|Try to remove false paths	长路径|检查路径能否被激活|尝试消除假路径	-	-
 gia-fftest	proof	Fault model|Compare faulty and good runs|Find distinguishing vectors	故障模型|比较正常与故障行为|寻找区分向量	-	-
-gia-filter	logic	Equivalence classes|Check partition membership|Filtered classes	等价类|检查分区归属|保留符合条件的关系	-	-
-gia-flow	cycle	Logic synthesis|Map into LUTs|Feed costs into next pass	逻辑综合|映射为 LUT|按代价调整下一轮	-	-
-gia-flow2	cycle	Sum of products|Optionally balance terms|Measure mapped LUT depth	积之和|可选平衡各项|测量映射后的 LUT 深度	-	-
-gia-flow3	cycle	Synthesis and mapping|Optimize with mfs2|Reassess LUT cover	综合与映射|默认启用 mfs2 优化|重新评估 LUT 覆盖	-	-
+gia-filter	logic	Two candidate classes|Keep only registers|Or keep register classes	两个候选类|只保留寄存器成员|或保留含寄存器的整个类	Q₁ and Q₂ are registers. With -f only registers survive. With -g a class with a register survives intact.	Q₁ 和 Q₂ 是寄存器。-f 只保留寄存器成员，-g 则保留包含寄存器的整个类。
+gia-flow	cycle	Logic synthesis|Map into LUTs|Check both depths	逻辑综合|映射到 LUT|核对两种深度	The two depths on pilot count different units. Several AND levels can fit into a single LUT.	pilot 的两种深度采用不同计量单位。一个 LUT 可以覆盖多层与节点。
+gia-flow2	cycle	Sum of products|Optionally balance terms|Measure mapped LUT depth	积之和|可选平衡各项|测量映射后的 LUT 深度	Here 24 incoming edges across 7 LUTs give an average of 3.43 used pins per LUT.	7 个 LUT 合计接入 24 条边，平均每个 LUT 使用约 3.43 个引脚。
+gia-flow3	cycle	Synthesis and mapping|Optimize with mfs2|Reassess LUT cover	综合与映射|默认启用 mfs2 优化|重新评估 LUT 覆盖	Compared with &flow, the internal AND count drops from 25 to 22. The LUT count and LUT depth remain unchanged.	相比 &flow，内部与节点从 25 减为 22，但 LUT 数和 LUT 深度不变。
 gia-force	cycle	Initial linear order|Reorder with FORCE|Compare connection spans	初始线性顺序|用 FORCE 迭代重排|比较连接跨度	-	-
-gia-fraig	proof	Simulation signatures|Prove node equality by SAT|Merge verified pairs	仿真签名|用 SAT 证明节点等价|合并已证等价的节点	-	-
-gia-frames	time	Initial register values|Link consecutive frames|Combinational expansion	寄存器初始值|连接相邻时帧|展开成组合电路	-	-
-gia-funabs	logic	Selected inputs|Classify cofactors|Abstract each class	选定部分输入|按余因子分类|抽象各类	-	-
-gia-funtrace	inspect	Target truth table|Compare local functions|Locate matching cones	目标真值表|比较局部函数|定位匹配的逻辑锥	-	-
-gia-fx	logic	Mapped LUT functions|Extract common factors|Reuse shared terms	已映射的 LUT 函数|提取公因子|复用公共项	-	-
+gia-fraig	proof	Compare signatures|Can u and v differ?|Merge only after proof	比较仿真签名|u 与 v 能否不同|证明后才合并	A SAT query can disprove equality with one witness. In the sample simulation alone separates every pair, so no SAT call is needed.	找出一个满足赋值就能否定相等。本例仅仿真就已分开所有候选对，因此没有调用 SAT。
+gia-frames	time	Initial register values|Link consecutive frames|Combinational expansion	寄存器初始值|连接相邻时帧|展开成组合电路	Each state input in the next frame takes the preceding frame’s register input. The example exposes one input and one output per frame.	下一帧的状态由上一帧寄存器输入决定。示例每帧引出一个输入和一个输出。
+gia-funabs	logic	Selected inputs|Classify cofactors|Abstract each class	选定部分输入|按余因子分类|抽象各类	The first two variables give four assignments but only two distinct residual functions.	前两个变量有四种赋值，却只留下两种不同的余函数。
+gia-funtrace	inspect	Target truth table|Compare local functions|Locate matching cones	目标真值表|比较局部函数|定位匹配的逻辑锥	Only the 111 row is high for a three-input AND. Matching may also allow input or output polarity changes.	三输入与门只有 111 这一行输出为 1。匹配时还可考虑输入或输出极性变化。
+gia-fx	logic	Two product terms|Extract the divisor ab|Reuse u in both products	两个乘积项|提取公共因子 ab|两项都复用 u	Extracting u = ab avoids computing the same product twice. Both consumers still need their own final operation.	提取 u = ab 可避免重复计算同一项。两个使用者仍需各自完成最后一步运算。
 gia-gen	skip			The registered entry does not generate a LUT network.	已注册的入口未生成 LUT 网络。
 gia-gen_hie	file	AIGER modules|Connect stages by port|Hierarchical Verilog	AIGER 模块|按端口逐级连接|分层 Verilog	-	-
-gia-genadder	logic	Operand width n|Add two n-bit operands|Adder circuit	操作数位宽 n|两个 n 位操作数相加|加法器电路	-	-
+gia-genadder	logic	Operand width n|Add two n-bit operands|Adder circuit	操作数位宽 n|两个 n 位操作数相加|加法器电路	Two 8-bit operands supply 16 inputs. Without carry ports, only the low eight bits of the sum remain.	两个八位操作数共占 16 个输入。不引出进位时，输出只保留和的低八位。
 gia-gencex	file	Miter outputs|Search for output = 1|Write witness assignments	比较电路的输出|寻找输出为 1 的输入|写出反例赋值	-	-
-gia-gencomp	logic	Operands a and b|Compare their magnitudes|1 exactly when a > b	操作数 a 与 b|比较数值大小|仅当 a > b 时输出 1	-	-
+gia-gencomp	logic	Four-bit operands|Unsigned comparison|Signed comparison	四位操作数|按无符号数比较|按有符号数比较	Reading 1111 as unsigned gives 15. As a signed four-bit value it is −1, reversing the comparison with 0.	无符号的 1111 是 15。按四位有符号数解释则是 −1，与零比较的结果随之反转。
 gia-genlutcas	logic	Target function|Model a LUT cascade|Miter for synthesis	目标函数|构造 LUT 级联模型|供综合使用的比较电路	-	-
-gia-genmux	logic	Control bits|Build selection stages|Multiplexer tree	控制位|构造多级选择逻辑|多路器树	-	-
+gia-genmux	logic	Three selection stages|Two groups of four|One result from eight	三级选择|分成两个四路组|从八路中选出一路	Each choice bit halves the remaining candidates. Three bits select one of eight data inputs.	一个选择位让候选数减半。三个选择位即可从八路数据中选出一路。
 gia-genneuron	logic	Hex weights and bias|Encode weighted sum|Single neuron circuit	十六进制权重与偏置|编码加权和|单个神经元电路	-	-
-gia-genprefix	logic	Adder bit positions|Search prefix structures|Shallow carry logic	加法器各位|搜索前缀结构|浅层进位逻辑	-	-
+gia-genprefix	logic	Adder bit positions|Search prefix structures|Shallow carry logic	加法器各位|搜索前缀结构|浅层进位逻辑	The extra carry bit preserves the full sum of two unsigned eight-bit values.	额外的进位位保留两个八位无符号数相加的完整结果。
 gia-genqbf	proof	One transition frame|One LUT for an invariant|QBF miter for induction	一帧状态转移|用一个 LUT 描述不变式|归纳检查的 QBF 比较电路	-	-
-gia-genrel	file	Window boundary nodes|Enumerate feasible values|Write a Boolean relation	窗口边界节点|枚举可行赋值|写出布尔关系	-	-
+gia-genrel	file	Window boundary nodes|Enumerate feasible values|Write a Boolean relation	窗口边界节点|枚举可行赋值|写出布尔关系	For the selected two-input AND, only one of the four possible input pairs can produce 1.	所选二输入与门的四种输入组合中，只有一种会输出 1。
 gia-gensorter	logic	Unordered inputs|Compare and swap in pairs|Sorted outputs	无序输入|成对比较并交换|有序输出	-	-
 gia-get	logic	ABC · 14 logic nodes|Convert to ANDs and edges|GIA · 20 ANDs	普通工作区 · 14 个节点|转成与门和带极性的边|GIA · 20 个与门	On pilot.blif, print_stats still sees the original network. Use &ps to inspect the newly populated GIA.	以 pilot.blif 为例，print_stats 仍显示原网络。用 &ps 查看刚转换得到的 GIA。
-gia-glucose	proof	DIMACS CNF or GIA|Run Glucose|Inspect SAT status	DIMACS CNF 或 GIA|调用 Glucose|查看可满足性状态	-	-
+gia-glucose	proof	DIMACS CNF or GIA|Run Glucose|Inspect SAT status	DIMACS CNF 或 GIA|调用 Glucose|查看可满足性状态	In tiny.cnf the unit clause fixes x₂. The second clause then forces x₁ high too.	在 tiny.cnf 中，单子句固定 x₂，另一个子句随之要求 x₁ 也为 1。
 gia-glucose2	proof	Clauses or current graph|Second Glucose interface|Read solver verdict	子句或当前逻辑图|调用第二套 Glucose 接口|查看求解结论	-	-
 gia-gprove	proof	Property outputs|Group by property|Verify one group at a time	性质输出|按性质分组|逐组验证	A group with a counterexample can cause this build to exit unexpectedly.	此版本遇到含反例的组时可能异常退出。
 gia-homoqbf	logic	LUT count and width|Encode candidate functions|QBF miter for solving	LUT 数量与宽度|编码候选函数|供求解的 QBF 比较电路	-	-
 gia-icec	proof	Two candidate inverses|Compose their mappings|Check for identity	两个互逆候选电路|复合两者的映射|检查是否为恒等映射	-	-
 gia-icheck	proof	Bounded transition frames|Select next-state functions|Check the induction step	有限帧转移关系|筛选下一状态函数|检查归纳步骤	-	-
-gia-if2	logic	GIA nodes|Rank priority cuts|Recover LUT area	GIA 节点|排序并筛选优先割|回收 LUT 面积	-	-
+gia-if2	logic	GIA nodes|Rank priority cuts|Recover LUT area	GIA 节点|排序并筛选优先割|回收 LUT 面积	Multiply each LUT count by its used pins. The example has 2 + 6 + 16 = 24 edges.	每种 LUT 的数量乘以实际使用的引脚数，再相加得到 2 + 6 + 16 = 24 条边。
 gia-if2old	skip			The legacy mapper can abort before completing a LUT cover.	此旧映射器可能在完成 LUT 覆盖前异常退出。
-gia-if3	logic	Delay target|Resynthesize LUT candidates|Recover area within delay	延迟目标|重新综合 LUT 候选|在延迟约束内回收面积	-	-
+gia-if3	logic	Delay target|Resynthesize LUT candidates|Recover area within delay	延迟目标|重新综合 LUT 候选|在延迟约束内回收面积	The mapped design has two LUT levels despite five AND levels. Compare the Mapping row when targeting an FPGA.	虽然底层有五层与节点，映射后只有两层 LUT。比较 FPGA 深度应看 Mapping 行。
 gia-if4	logic	Shared control and adders|Consider specialized covers|Inspect LUT count	共享控制与加法逻辑|考虑专用覆盖方案|查看 LUT 数量	-	-
-gia-iff	logic	Mapped GIA and LUT library|Try structured LUTs|Evaluate packing choices	映射后的图与 LUT 库|尝试结构化 LUT|评估打包选择	-	-
+gia-iff	logic	Mapped GIA and LUT library|Try structured LUTs|Evaluate packing choices	映射后的图与 LUT 库|尝试结构化 LUT|评估打包选择	One pin of the second LUT receives the first LUT’s output. At most seven distinct external inputs fit in this pair.	第二个 LUT 的一个引脚接收第一个 LUT 的输出，因此至多容纳七个不同的外部输入。
 gia-iiff	skip			This experimental mapping entry has no usable mapping result.	此实验映射入口没有可用的映射结果。
-gia-init1	time	Register starts at 1|Invert D and Q polarities|Equivalent zero start	寄存器初始值为 1|同时翻转 D 和 Q 的极性|等效的零初态	-	-
+gia-init1	time	Register starts at 1|Invert D and Q polarities|Equivalent zero start	寄存器初始值为 1|同时翻转 D 和 Q 的极性|等效的零初态	Store ¬Q instead of Q. Complementing both the register input and the readout preserves the logical trace.	改为存储 ¬Q，同时反相写入值和读出值，保持原有逻辑轨迹。
 gia-inse	time	All-zero starting state|Classify register starts|Replace stored classes	全零初始状态|对寄存器初态分类|替换已保存的分类	-	-
 gia-int	proof	Single safety property|Approximate reachable states|Check proof or witness	单个安全性质|用插值近似可达状态集|检查证明或反例	-	-
 gia-int2	proof	Interpolation queries|Reuse incremental solving|Check invariant with -c	插值查询|复用增量求解过程|用 -c 检查不变式	-	-
 gia-iso	logic	Sequential output cones|Group isomorphic cones|Keep one per group	时序输出锥|按同构关系分组|每组保留一个代表	-	-
-gia-isonpn	logic	Output functions|Permute and negate inputs|Group up to output negation	输出函数|置换输入并调整极性|允许输出取反后分组	-	-
+gia-isonpn	logic	Output functions|Permute and negate inputs|Group up to output negation	输出函数|置换输入并调整极性|允许输出取反后分组	Negating both inputs and the output changes AND into OR. This is equivalence under phase changes only.	反相两个输入和输出后，与变成或。两者是在允许极性变换时才等价。
 gia-isost	logic	Combinational output cones|Hash matching structures|Remove duplicate cones	组合输出锥|按结构哈希匹配|删除重复逻辑锥	-	-
-gia-itpsimp	logic	Fanout-free cone|Find unobservable changes|Simplify local logic	无扇出锥|寻找不可观察的变化|简化局部逻辑	-	-
+gia-itpsimp	logic	Fanout-free cone|Find unobservable changes|Simplify local logic	无扇出锥|寻找不可观察的变化|简化局部逻辑	If x reaches an output only through x ∧ y, changing x cannot affect that output when y = 0.	若 x 只能通过 x ∧ y 影响输出，则 y 为 0 时改变 x 不会影响该输出。
 gia-iwls21test	inspect	IWLS 2021 samples|Simulate classifier|Compare predicted labels	IWLS 2021 样本|仿真分类电路|对照预测标签	-	-
-gia-jf	logic	LUT size up to 8|Score cuts with JF|Area-oriented cover	LUT 输入数至多为 8|用 JF 评估割|优先优化面积的覆盖	-	-
-gia-kf	logic	Fixed cut budget|Vary KF width up to 16|Compare LUT cover depth	固定割数量预算|改变 KF 宽度，上限 16|比较 LUT 覆盖深度	-	-
+gia-jf	logic	LUT size up to 8|Score cuts with JF|Area-oriented cover	LUT 输入数至多为 8|用 JF 评估割|优先优化面积的覆盖	The maximum LUT width is four here, while the realized average is 3.14 inputs per LUT.	本例 LUT 最多容纳四个输入，实际每个 LUT 平均使用 3.14 个输入。
+gia-kf	logic	Fixed cut budget|Vary KF width up to 16|Compare LUT cover depth	固定割数量预算|改变 KF 宽度，上限 16|比较 LUT 覆盖深度	At K = 4 the two mappings tie on size and depth but KF uses two more connections.	K 为 4 时两种覆盖规模和深度相同，但 KF 多用两条连线。
 gia-kind	proof	Zero initial state|Check first k steps|Attempt induction	全零初态|检查前 k 步|尝试归纳证明	-	-
-gia-lcorr	time	Registers on legal traces|Prove state correspondence|Reduce the state vector	合法轨迹上的寄存器|证明状态对应关系|缩减状态向量	-	-
+gia-lcorr	time	Registers on legal traces|Prove state correspondence|Reduce the state vector	合法轨迹上的寄存器|证明状态对应关系|缩减状态向量	Matching reset values start the induction. Preservation for every input keeps both bits equal on every cycle.	复位值相等是归纳起点。若每个输入都能保持相等，两位就会在每一拍都相等。
 gia-lf	cycle	Candidate LUT cuts|Estimate shared area|Reprice by reference count	候选 LUT 割|估算共享面积|按引用次数重估代价	-	-
 gia-lms	logic	Local alternatives|Target shorter paths|Recover area via sharing	局部备选结构|尝试缩短路径|利用共享回收面积	-	-
 gia-lms2	cycle	Critical roots|Evaluate weighted cuts|Track depth and node growth	关键路径根节点|评估加权割|跟踪深度和节点增长	-	-
@@ -128,16 +128,16 @@ gia-lnetsim	file	Input vector file|Simulate current GIA|Output vector file	输�
 gia-load	flow	Best graph from &save|Copy graph and mapping|Reusable working copy	由 &save 保存的最佳图|复制图及映射|可重复恢复的工作副本	-	-
 gia-load2	flow	Snapshot from &save2|Move into current GIA|Second slot now empty	由 &save2 保存的快照|移入当前 GIA|第二个槽随即清空	-	-
 gia-loadaig	flow	Snapshot from &saveaig|Copy stored AIG|Overwrite current GIA	由 &saveaig 保存的快照|复制已保存的与反图|覆盖当前 GIA	-	-
-gia-lutabsorb	logic	Shared LUT|Check each merged fanout|Absorb if all fit	共享 LUT|检查每个下游合并结果|全部装得下才吸收	-	-
+gia-lutabsorb	logic	Shared LUT|Check each merged fanout|Absorb if all fit	共享 LUT|检查每个下游合并结果|全部装得下才吸收	Count b once. This consumer fits a four-input LUT after expansion. The other consumers must fit too.	b 只计一次。展开后这个使用者能装入四输入 LUT，其他使用者也要分别满足限制。
 gia-maxi	time	Saved initial classes|Extend across frames|Updated register classes	已保存的初态分类|跨多个时帧扩展|更新寄存器分类	-	-
 gia-mesh	proof	Single-output AIG|Constrain grid and time|Check feasibility by SAT	单输出与反图|约束网格与时间|用 SAT 检查可行性	-	-
-gia-mf	cycle	MF priority cuts|Estimate area flow|Refine local exact area	MF 优先割|估算面积流|按局部精确面积细化	-	-
-gia-mfs	logic	Mapped LUT inputs|Exploit local don't-cares|Drop or replace inputs	已映射 LUT 的输入|利用局部无关项|删除或替换输入	-	-
-gia-mfs2	cycle	Initial LUT mapping|Optimize and remap by SAT|Save LUTs within depth bound	初始 LUT 映射|用 SAT 优化并重新映射|在深度限制下减少用量	-	-
+gia-mf	cycle	MF priority cuts|Estimate area flow|Refine local exact area	MF 优先割|估算面积流|按局部精确面积细化	Area flow assigns half the cost to each of two consumers. Exact recovery checks which references actually disappear.	面积流估计把代价均分给两个使用者。精确恢复时还需检查哪些引用真正消失。
+gia-mfs	logic	Four LUT inputs|Compare x = 0 and x = 1|Remove the redundant pin	LUT 有四个输入|对照 x 为 0 和 1 时的函数|移除冗余输入引脚	If both cofactors agree wherever the output matters, changing x cannot affect the result. The LUT stays, but it needs one fewer wire.	若在所有需要关心输出的情况下，固定 x 为 0 和 1 所得的函数都相同，就可以去掉 x 这条线。LUT 本身仍然保留。
+gia-mfs2	cycle	Initial LUT mapping|Optimize and remap by SAT|Save LUTs within depth bound	初始 LUT 映射|用 SAT 优化并重新映射|在深度限制下减少用量	The sample still has seven LUTs at depth three. A search for a smaller cover need not succeed.	样例仍然是七个 LUT、三层逻辑。尝试缩小覆盖未必能获得收益。
 gia-mfs3	logic	Local observation window|Reuse circuit SAT solver|Resubstitute LUT inputs	局部可观察窗口|复用电路 SAT 求解器|替换 LUT 输入	-	-
-gia-miter	logic	GIA and AIGER design|XOR corresponding outputs|Miter for a later proof	GIA 与 AIGER 电路|对应输出异或|待验证的比较电路	-	-
+gia-miter	logic	Compare two copies|XOR cancels equal signals|One constant output	比较两个副本|相同信号异或相消|一个常量输出	The sample compares the design with its own export. Equal functions cancel at XOR, leaving a constant-zero output.	样例与自身导出文件比较。相同函数异或相消，剩下一个恒零输出。
 gia-miter2	file	Initialization file|Set up two design copies|Compare with a miter	初值文件|建立两份设计副本|构建比较电路	-	-
-gia-mlgen	file	Random input samples|Simulate combinational GIA|Training and validation sets	随机输入样本|仿真组合 GIA|训练集与验证集	-	-
+gia-mlgen	file	Random input samples|Simulate combinational GIA|Training and validation sets	随机输入样本|仿真组合 GIA|训练集与验证集	The three output files separate training, validation and test samples.	三个输出文件分别存放训练、验证和测试样本。
 gia-mltest	inspect	Labeled samples|Compare first output|Errors and accuracy	已标注的样本|对照第一个输出|错误数与准确率	-	-
 gia-move_names	file	Ordinary ABC port names|Match ports by position|GIA port names	普通网络的端口名|按位置匹配端口|复制到 GIA 端口	-	-
 gia-mprove	proof	Sequential properties|Schedule proof engines|Status per output	时序性质|调度多个证明引擎|分输出记录状态	-	-
@@ -145,15 +145,15 @@ gia-mulbox	file	Unmapped AIG|Box multipliers and registers|Write unit-delay libr
 gia-mulfind	inspect	AIG nodes|Enumerate cuts per node|Identify multiplier patterns	与反图节点|逐节点枚举割|识别乘法器结构	-	-
 gia-mulfind3	skip			This placeholder runs no search, even with -v.	此占位入口即使使用 -v 也不会执行搜索。
 gia-mulmatch	logic	A then B, low bits first|Build unsigned A × B|Replace graph with reference	先 A 后 B，低位在前|构造无符号 A × B|用参考电路替换当前图	-	-
-gia-muxdec	logic	7 to 26 inputs|Form six-variable cofactors|Select through a mux tree	7 至 26 个输入|构建六变量余因子|通过多路选择树选取	-	-
+gia-muxdec	logic	7 to 26 inputs|Form six-variable cofactors|Select through a mux tree	7 至 26 个输入|构建六变量余因子|通过多路选择树选取	Each assignment of four select bits leaves a function of six variables. A mux selects among at most 16 such functions.	四个选择位的每种赋值留下一个六变量函数。选择器至多在 16 个这样的函数中选择。
 gia-muxpos	logic	Internal mux signals|Expose on new outputs|Keep signals observable	内部多路选择信号|增加主输出引出信号|使信号保持可观察	-	-
 gia-muxprep	logic	Decoders and mux chains|Reshape within AIG depth|Prepare mapping candidates	译码器与选择链|在原深度内调整结构|准备映射候选	-	-
 gia-muxstr	logic	Shared control inputs|Group related cofactors|Recode if simpler	共享控制输入|按余因子分组|更简单时重编码	-	-
 gia-nf	logic	GIA and cell library|Match cuts to cells|Bind gates and pins	GIA 与标准单元库|将割匹配到单元|绑定门和引脚	With teaching.genlib, pilot.blif maps to 15 cells. After &put, print_stats reports area 21.50 and delay 4.90.	用 teaching.genlib 映射 pilot.blif 得到 15 个单元。执行 &put 后，print_stats 显示面积 21.50、延迟 4.90。
 gia-nf2	logic	Available library cells|Preprocess ties with -t|Match candidate pin patterns	库中的可用单元|用 -t 预处理绑脚|匹配候选引脚接法	-	-
-gia-nf3	logic	Cell mapping|Try two cells with -R 2|Recover area structurally	标准单元映射|用 -R 2 尝试双单元分解|按结构回收面积	-	-
+gia-nf3	logic	Cell mapping|Try two cells with -R 2|Recover area structurally	标准单元映射|用 -R 2 尝试双单元分解|按结构回收面积	Relative to &nf2 on this library, delay drops but area rises. Area recovery is a local objective.	与同库的 &nf2 相比，本例延迟下降而面积上升。面积恢复是局部目标。
 gia-nf4	logic	Single-output cells|Try repeated pins at K ≥ 5|Match wider cuts	单输出标准单元|K ≥ 5 时尝试重复接线|匹配更宽的割	-	-
-gia-odc	logic	Force node to 0 and 1|Compare affected outputs|1 means no visible change	将节点分别置 0 和 1|比较受影响的输出|1 表示变化不可观察	-	-
+gia-odc	logic	Force node to 0 and 1|NOR the output differences|1 means no visible change	分别强制节点为 0 和 1|对输出差值取或非|1 表示变化不可见	Each d is an output XOR difference. ODC = 1 only if every difference is zero. A directly visible node has ODC = 0.	每个 d 是一个输出的异或差值。所有差值都为零时 ODC 才为 1。直接连接输出的节点其 ODC 恒为 0。
 gia-of	logic	Unmapped GIA|Select max or mean depth|Optimize LUT cover	未映射的 GIA|选择最大或平均深度目标|优化 LUT 覆盖	-	-
 gia-pack	logic	LUTs of up to 6 inputs|Pack into bounded blocks|Time direct and routed links	至多六输入的 LUT|按块容量分组|区分直连与布线延迟	-	-
 gia-permute	logic	Combinational interface|Shuffle ports with a seed|Vary order and polarity	组合电路接口|按种子打乱端口|改变顺序与极性	-	-
@@ -165,15 +165,15 @@ gia-popart	logic	Pivot signals|Partition primary outputs|Extract largest with -m
 gia-posplit	logic	Property support|Fix selected variables|Separate property cases	性质支撑集|固定选定变量|拆分为不同条件下的性质	-	-
 gia-poxsim	time	Unknown X values|Propagate across frames|Find affected outputs	未知值 X|跨时帧传播|定位受影响的输出	-	-
 gia-print_path	inspect	Sequential endpoints|Group by start and end|Longest paths by type	时序路径端点|按起点和终点分类|各类最长路径	-	-
-gia-print_truth	inspect	Up to 6 inputs|Evaluate output functions|Hex truth tables	至多 6 个输入|计算各输出函数|十六进制真值表	-	-
+gia-print_truth	inspect	Up to 6 inputs|Evaluate output functions|Hex truth tables	至多 6 个输入|计算各输出函数|十六进制真值表	Input 11 sets bit 3. Writing the highest bit first gives 1000₂, or hexadecimal 8.	输入 11 对应第 3 位。按高位在前书写得到二进制 1000，即十六进制 8。
 gia-prodadd	file	Operand widths|Split multiplication|Partial products and tree	两个操作数的位宽|拆分乘法的两个阶段|部分积与加法树各存一份	-	-
 gia-profile	inspect	AIG logic|Classify gate structures|Pattern frequencies	与反图逻辑|对门结构分类|统计结构出现频次	-	-
 gia-ps	inspect	pilot.blif after &get -n|Inspect with &ps -x|20 ANDs · 7 levels	导入 pilot.blif|用 &ps -x 查看|20 个与门 · 7 层	In lev = 7 (5.33), 7 is the maximum depth and 5.33 is the mean across outputs.	lev = 7 (5.33) 中，7 表示最大深度，5.33 表示各输出深度的平均值。
 gia-psig	inspect	Register input logic|Recognize control patterns|Enable, set and reset	寄存器输入逻辑|识别控制模式|使能、置位与复位	-	-
 gia-put	logic	Balanced GIA from &b|Rebuild the ABC network|Inspect with print_stats	由 &b 平衡后的 GIA|重建普通 ABC 网络|用 print_stats 查看	With &get -n before &b, pilot.blif retains the output names match, mux and parity after &put.	在 &b 前用 &get -n 保存名称，&put 后 pilot.blif 的输出仍为 match、mux 和 parity。
 gia-putontop	file	Ordered AIG files|Wire outputs to next inputs|One stacked graph	排好顺序的 AIG 文件|输出连接下一级输入|合成一张串接图	-	-
-gia-qbf	proof	First P inputs as parameters|Test all other inputs|Seek ∃p ∀x f(p,x) = 1	前 P 个输入作为参数|覆盖其余输入的所有赋值|求使输出恒为 1 的参数	-	-
-gia-qvar	logic	Keep parameters p|Cofactor f(p,x) over x|OR for ∃, AND for ∀	保留参数 p|对 x 求余因子|求或表示存在，求与表示全称	-	-
+gia-qbf	proof	Require p ∧ x = 1|Test x = 0|No universal choice of p	要求 p ∧ x 为 1|测试 x 为 0|没有通用的 p	The assignment x = 0 makes the output zero for both parameter values. Neither choice of p works for every x.	x 为 0 时，无论 p 如何取值，输出都为 0。因此找不到对所有 x 都有效的 p。
+gia-qvar	logic	Keep parameter p|Fix x each way|Combine the cofactors	保留参数 p|分别固定 x 的两种取值|合并余因子	OR the two cofactors for existential quantification. AND them for universal quantification.	对两个余因子取或得到存在量化结果，取与得到全称量化结果。
 gia-randsyn	cycle	Fixed seed|Vary synthesis structure|Compare under one mapper	指定随机种子|改变综合结构|用同一映射器比较结果	-	-
 gia-reachm	time	Dependency matrix|Compute BDD successors|Check for bad states	依赖矩阵|用 BDD 求后继状态|检查能否到达坏状态	-	-
 gia-reachn	cycle	Transition BDDs|Schedule quantification|Limit intermediate size	转移关系 BDD|非线性调度量化顺序|控制中间结果规模	-	-
@@ -185,32 +185,32 @@ gia-read_cblif	file	CBLIF hierarchy|Collapse module boundaries|Single AND-invert
 gia-read_stg	file	State-transition graph|Use K active bits per state|Sequential AIG	状态转移图|每个状态用 K 个有效位|时序与反图	-	-
 gia-read_ver	file	Structural Verilog|Flatten module instances|Build GIA logic	结构化 Verilog|展开模块实例|构建 GIA 逻辑	-	-
 gia-reduce	logic	Trusted equivalence classes|Choose representatives|Merge redundant nodes	可信的等价类|选择代表节点|合并冗余节点	-	-
-gia-regio	time	Input registers|Original internal logic|Output registers	输入端寄存器|保留原有内部逻辑|输出端寄存器	-	-
+gia-regio	time	Input registers|Original internal logic|Output registers	输入端寄存器|保留原有内部逻辑|输出端寄存器	Registering ten inputs and three outputs requires thirteen state bits. The internal 20 ANDs remain.	十个输入和三个输出各加一级寄存器，共需十三个状态位。内部的 20 个与节点保留。
 gia-reshape	skip			Both reshape paths are stubs that return no graph.	两条重整路径均为空实现，不返回新图。
 gia-resim	time	Saved counterexample|Replay on signal classes|Split diverging candidates	已保存的反例|对候选信号类重新仿真|按分歧细分候选类	-	-
-gia-resub	logic	Local target cone|Find reusable signals|Replace within node budget	局部目标逻辑锥|寻找可复用的信号|在节点预算内替换	-	-
+gia-resub	logic	Target uses a product|Reuse nearby u = ab|Drive XOR with u	目标含有乘积项|复用附近的 u = ab|用 u 驱动异或门	If u = ab already exists, a candidate needs just one XOR with c. Check the cost in the actual graph representation.	若 u = ab 已存在，候选式只需与 c 再异或一次。实际代价要按图的表示形式计算。
 gia-resyn3	cycle	Level information|Balance and rewrite|Refactor within depth bound	逻辑层级信息|平衡并重写|在深度限制内重构	-	-
 gia-resyn3rs	cycle	Synthesis passes|Substitute existing signals|Compare ANDs and depth	多轮综合|用已有信号替换局部逻辑|对照与门数和深度	-	-
 gia-retime	time	Registers before logic|Move forward across logic|New stage boundaries	逻辑前的寄存器|向前移动并穿过逻辑|新的流水级边界	-	-
 gia-reveng	inspect	GIA and AIGER design|Compare simulation traces|Likely signal matches	当前图与 AIGER 电路|对照仿真轨迹|可能对应的信号	-	-
 gia-rewire	cycle	AIG connections|Rewire local logic|Extract shared terms	与反图连线|改接局部逻辑|提取共享项	-	-
 gia-rewire2	cycle	Candidate rewiring|Evaluate each change|Stop after stalled rounds	候选改接方案|评估每次改动|连续无改善时停止	-	-
-gia-rex2gia	time	Regular expression|Encode symbol transitions|Sequential AIG automaton	正则表达式|编码符号驱动的状态转移|时序与反图自动机	-	-
+gia-rex2gia	time	Regular expression|Encode symbol transitions|Sequential AIG automaton	正则表达式|编码符号驱动的状态转移|时序与反图自动机	The first transition consumes a and the next consumes b. The expression ab requires both, in order.	第一次转移消耗 a，第二次消耗 b。匹配表达式 ab 需要依次读到这两个字符。
 gia-rexwalk	time	Automaton state|Follow symbol transitions|Inspect sampled walks	自动机状态|沿符号转移|查看采样的游走路径	-	-
 gia-rpm	proof	Values reachable at a cut|Check range equivalence|Seek fewer parameters	割上的可达取值|检查取值范围等价性|尝试减少参数	-	-
 gia-rrr	cycle	Search partitions|Remove redundant logic|Reuse existing signals	划分搜索任务|消除冗余逻辑|重代入已有信号	-	-
 gia-rrr2	cycle	Single SAT worker|Test removals and reuse|Check both area and depth	单线程 SAT 求解|测试删除与信号复用|同时检查面积和深度	-	-
-gia-sat	proof	Combinational outputs|Can output i reach 1?|SAT status per output	组合逻辑输出|输出 i 能否为 1|逐输出查看可满足性	-	-
+gia-sat	proof	Two-input AND|Set both inputs high|Witness found	二输入与门|两输入都置 1|找到满足赋值	The two-input AND reaches 1 only on 11. This single witness is sufficient for a satisfiable verdict.	二输入与门只有在输入 11 时才能输出 1。这一个见证足以判定可满足。
 gia-satclp	skip			The collapse path can abort before producing a result.	逻辑折叠路径可能在产生结果前异常退出。
-gia-satenum	cycle	Combinational miter|Find a satisfying input|Enumerate further witnesses	组合比较电路|寻找可满足赋值|继续枚举其他反例	-	-
-gia-satfx	cycle	Multiple functions|Choose factors with SAT|Extract shared logic	多个逻辑函数|用 SAT 选择因子|提取共享逻辑	-	-
+gia-satenum	cycle	Require a ∧ b = 1|Only assignment 11 works|Block 11 and try again	要求 a ∧ b 为 1|只有 11 满足|排除 11 后再求解	Block 11 with ¬a ∨ ¬b. The AND can no longer be true, so enumeration ends after one assignment.	用 ¬a ∨ ¬b 排除 11 后，与门不可能再为 1，因此只枚举到一个满足赋值。
+gia-satfx	cycle	Multiple functions|Choose factors with SAT|Extract shared logic	多个逻辑函数|用 SAT 选择因子|提取共享逻辑	A new divisor costs logic. Reusing it must save more than it costs for a net reduction.	引入新因子需要逻辑资源。复用节省的资源必须超过这一代价，才能获得净收益。
 gia-satlut	logic	Window of mapped LUTs|Search new cover by SAT|Compare LUT count and depth	已映射 LUT 的局部窗口|用 SAT 搜索新覆盖|比较 LUT 数和深度	-	-
 gia-satsyn	skip			This build produces no replacement circuit.	此版本无法产生替代电路。
 gia-sattest	inspect	Pending constraints|Load clauses on demand|Observe solver inputs	待加载的约束|按需加载子句|观察求解器收到的约束	-	-
 gia-save	flow	Current LUT mapping|Compare against the best|Update if preferred	当前 LUT 映射|与会话最优记录比较|满足条件时更新记录	-	-
 gia-save2	flow	Current LUT cover|Check the second record|Update if preferred	当前 LUT 覆盖|与第二槽的记录比较|择优更新第二槽	-	-
 gia-saveaig	flow	Current AIG|Copy into session memory|Restore with &loadaig	当前与反图|复制到会话内存|用 &loadaig 恢复	-	-
-gia-scl	logic	Sequential graph|Prune unused structures|Recount registers	时序图|裁剪无用结构|重新统计寄存器	-	-
+gia-scl	logic	Sequential graph|Prune unused structures|Recount registers	时序图|裁剪无用结构|重新统计寄存器	Both registers contribute to bad in this sample. Neither disappears during the backward traversal.	样例中的两个寄存器都影响 bad 输出，反向遍历后两者均被保留。
 gia-scmap	logic	Candidate cell covers|Weigh buffering and sizing|Choose a shared cover	候选单元覆盖|考虑缓冲与尺寸调整|选择共享覆盖	-	-
 gia-scorr	time	Equal initial assumptions|Check signals by induction|Merge proven matches	相同初态假设|用归纳法检查信号|合并已证对应的节点	-	-
 gia-scorr2	proof	Sequential signal pairs|Select correspondence engine|Inspect verified pairs	时序信号对|选择对应引擎|检查已证对应的信号对	-	-
@@ -224,9 +224,9 @@ gia-shrink	logic	Current mapping boundaries|Shrink enclosed logic|Compare at fix
 gia-sif	logic	GIA and device limits|Map using SIF|Compare against &if	GIA 与器件约束|采用 SIF 映射|与 &if 对照	-	-
 gia-sim	time	Random input sequences|Simulate consecutive frames|Watch miter outputs	随机输入序列|仿真连续时帧|观察比较电路输出	-	-
 gia-sim2	inspect	Two AIGER designs|Apply identical patterns|Look for unequal responses	两份 AIGER 电路|施加相同仿真向量|寻找响应差异	-	-
-gia-sim3	cycle	Sampled register states|Prioritize rare combinations|Explore new trajectories	采样的寄存器状态|优先选择稀有组合|探索新轨迹	-	-
+gia-sim3	cycle	Favor rare states|Reach QR = 10|Expose bad in frame 2	偏向罕见状态|到达 QR = 10|第 2 帧触发 bad	Rare-state simulation finds the failing frame on bug.blif. Two successive high inputs reproduce it.	罕见状态仿真在 bug.blif 中发现失败帧。连续两拍输入 1 即可复现。
 gia-sim4	time	Zero starting state|Simulate rare states|Bounded search from there	全零起点|仿真稀有状态|从到达状态做有界搜索	-	-
-gia-sim_gen	flow	64 input assignments|Pack one bit from each|One word per input	64 组输入赋值|每组取同一输入的一位|每个输入打包成一个字	-	-
+gia-sim_gen	flow	64 input assignments|Pack one bit from each|One word per input	64 组输入赋值|每组取同一输入的一位|每个输入打包成一个字	The first three sample columns show three assignments. Bit i from every input word forms assignment i.	图中只展示三组赋值。每个输入字的同一位 i 拼成第 i 组输入。
 gia-sim_print	inspect	Stored simulation vectors|Profile patterns|Read vector statistics	已保存的仿真向量|分析向量分布|查看向量统计	-	-
 gia-sim_read	file	Vector file|Match input count and order|Stored simulation patterns	向量文件|核对输入数量与顺序|保存为仿真向量	-	-
 gia-sim_write	file	Input or output samples|Optionally transpose matrix|Write vector file	输入或输出样本|按需转置矩阵|写入向量文件	-	-
@@ -243,7 +243,7 @@ gia-sprove2	file	Design and strategy trace|Replay &sprove decisions|Check reprod
 gia-sresub	proof	Proposed signal reuse|Test observable differences|Check by induction	候选信号复用方案|测试可观察差异|通过归纳法验证	-	-
 gia-srm	file	Candidate correspondences|Build speculative model|Write gsrm.aig by default	候选对应关系|构建推测归约模型|默认写出 gsrm.aig	-	-
 gia-srm2	logic	Two graph partitions|Keep cross-partition pairs|Reduced comparison model	图的两个分区|保留跨分区对应关系|归约后的比较模型	-	-
-gia-st	logic	Matching fanin signals|Hash including polarities|One shared AND node	相同的扇入信号|将极性纳入哈希|共享一个与门节点	-	-
+gia-st	logic	Matching fanin signals|Hash including polarities|One shared AND node	相同的扇入信号|将极性纳入哈希|共享一个与门节点	Ordering fanins makes ab and ba share a key. The complemented edge in a ∧ ¬b requires a different key.	对输入排序后，ab 与 ba 的键相同。a ∧ ¬b 带有反相边，必须使用不同的键。
 gia-status	inspect	Current miter|Inspect output statuses|Locate unresolved targets	当前比较电路|查看各输出状态|定位未决目标	-	-
 gia-stochsyn	cycle	Local graph partitions|Run a trusted script|Compare area and levels	局部图分区|运行可信综合脚本|比较面积和层级	-	-
 gia-store	inspect	Alternative AIGs|Store distinct structures|Read session store counts	不同版本的与反图|保存互异结构|查看会话存储统计	-	-
@@ -251,13 +251,13 @@ gia-str_eco	proof	Current implementation|Patch via SAT sweeping|Verify with a mi
 gia-struct	inspect	Current LUT cover|Examine local decompositions|Identify structures in use	现有 LUT 覆盖|检查局部分解|识别所用结构	-	-
 gia-super_prove	proof	Verification target|Simplify and abstract|Apply proof engines	验证目标|化简与抽象|调用证明引擎	-	-
 gia-sweep	proof	GIA with or without boxes|SAT sweep candidate pairs|Merge proven equivalents	可含盒子的 GIA|对候选对做 SAT 扫描|合并已证等价的节点	-	-
-gia-symfun	logic	Input bit vector|Count the ones|Output depends on count	输入位向量|统计值为 1 的位数|按计数决定输出	-	-
+gia-symfun	logic	Permute three bits|Both have two ones|Majority returns 1	重排三个输入位|两组都有两个 1|多数函数输出 1	A three-input majority depends only on the number of high bits. Moving either 1 does not change the result.	三输入多数函数只看 1 的个数。交换各位的位置不改变结果。
 gia-syn2	logic	Baseline AIG depth|Set delay relaxation|Synthesize within depth bound	基准与反图深度|设定延迟放宽比例|在预算内综合	-	-
-gia-syn3	logic	Same starting AIG|Use third synthesis engine|Compare AND count and depth	相同的初始与反图|采用第三套综合方法|对照与门数与深度	-	-
-gia-syn4	logic	Fourth synthesis engine|Map at fixed K|Compare with &syn3	第四套综合引擎|固定 K 进行映射|与 &syn3 比较	-	-
+gia-syn3	logic	Same starting AIG|Use third synthesis engine|Compare AND count and depth	相同的初始与反图|采用第三套综合方法|对照与门数与深度	This pilot run shortens the graph by two levels without changing the AND count.	本次处理 pilot 后，图的深度减少两层，与节点数保持不变。
+gia-syn4	logic	Fourth synthesis engine|Compare with &syn3|Trade area for depth	第四种综合引擎|与 &syn3 比较|用面积换深度	Compared with &syn3 on pilot, one extra AND saves one level. Choose according to the depth budget.	相比 pilot 上的 &syn3，多用一个与节点换来少一层逻辑。可按深度预算取舍。
 gia-synch2	logic	Alternative synthesis runs|Gather structural choices|Offer new cut boundaries	多种综合结果|收集结构选择|提供新的割边界	-	-
 gia-test	file	Second AIGER design|Read reference graph|Update GIA output phases	第二份 AIGER 电路|读取参考图|更新 GIA 输出相位	-	-
-gia-times	logic	One design|Create N parallel copies|Recount ports and nodes	单份设计|建立 N 个并行副本|重新统计端口与节点	-	-
+gia-times	logic	One design|Create N parallel copies|Recount ports and nodes	单份设计|建立 N 个并行副本|重新统计端口与节点	Two copies have independent inputs. Duplicating the AND doubles its count but keeps the depth at one.	两份电路的输入相互独立。复制与门使数量翻倍，但深度仍为一。
 gia-topand	logic	Combinational miter|Decompose top-level AND|Inspect smaller terms	组合比较电路|分解顶层与结构|检查较小的分项	-	-
 gia-trace	skip			The current trace entry emits neither a path report nor a file.	当前路径跟踪入口不产生路径报告或文件。
 gia-transduction	skip			The current backend returns no transformed graph.	当前后端不返回变换后的图。
@@ -265,10 +265,10 @@ gia-transtoch	skip			This search relies on an unavailable transformation and can
 gia-transtoch2	cycle	Combinational graph|Try randomized rewiring|Repeat in one thread	组合图|随机尝试等价改接|在单线程内反复搜索	-	-
 gia-trim	logic	Original ports|Drop unused inputs|Trim selected constant outputs	原始端口|删除无扇出的输入|裁剪选定的常量输出	-	-
 gia-ttopt	logic	Grouped output functions|Restrict to valid inputs|Optimize small truth tables	分组输出函数|限制有效输入条件|优化小型真值表	-	-
-gia-uif	proof	Two instances of one box|Compare input vectors|Same inputs ⇒ same outputs	同一黑盒的两个实例|比较两组输入|输入相同时约束输出相同	-	-
-gia-unate	inspect	Raise one input from 0 to 1|Hold all other inputs fixed|Can the output fall?	一个输入从 0 变到 1|固定其余输入|检查输出能否下降	-	-
+gia-uif	proof	Two instances of one box|Compare input vectors|Same inputs ⇒ same outputs	同一黑盒的两个实例|比较两组输入|输入相同时约束输出相同	Calls to the same deterministic function must agree on equal arguments. Different arguments may still give equal results.	同一个确定性函数在相同参数下必须返回相同值。不同参数仍可能得到相同结果。
+gia-unate	inspect	Raise one input from 0 to 1|Hold all other inputs fixed|Can the output fall?	一个输入从 0 变到 1|固定其余输入|检查输出能否下降	Hold y fixed and raise x. The AND never falls for either value of y, so it is positive unate in x.	固定 y，再把 x 从 0 提到 1。无论 y 取何值，与门输出都不会下降，因此对 x 正单调。
 gia-undo	flow	Previous GIA|Apply a graph transformation|Undo in GIA only	原 GIA|执行一次图变换|仅撤回 GIA 的变换	-	-
-gia-unmap	logic	Mapped graph|Remove mapping and packing|Keep the underlying GIA	已映射的逻辑图|移除映射与打包信息|保留底层 GIA	-	-
+gia-unmap	logic	Mapped graph|Remove mapping and packing|Keep the underlying GIA	已映射的逻辑图|移除映射与打包信息|保留底层 GIA	Only the mapping metadata disappears. The underlying AND graph still determines the next mapping input.	删除的是映射数据。底层与图仍然保留，可作为下一次映射的输入。
 gia-unpipe	time	Pipeline stages|Try removing stage registers|Inspect combinational logic	流水级|尝试移除级间寄存器|检查组合逻辑	-	-
 gia-verify	proof	Current GIA and reference|Align interfaces and boxes|Check combinational behavior	当前 GIA 与参考设计|对齐接口与盒子|检查组合行为	-	-
 gia-window	logic	Selected node IDs|Set local window boundaries|Extract neighborhood	选定的节点编号|确定局部窗口边界|提取邻域	-	-

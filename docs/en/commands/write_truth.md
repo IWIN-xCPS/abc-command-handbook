@@ -4,7 +4,7 @@
 
 Write output truth tables to a file. Each extra input doubles the number of rows in a complete table.
 
-![n inputs → Enumerate 2ⁿ assignments → Output truth tables](../figures/write_truth.svg)
+![Two independent inputs → Four output values → Pack by assignment index · In the example, AND yields 0, 0, 0, 1 in ascending index order. With bit 0 on the right the truth word reads 1000.](../figures/write_truth.svg)
 
 ## When to use
 

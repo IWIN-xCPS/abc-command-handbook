@@ -4,7 +4,7 @@
 
 Organize mapped LUTs into cascades using logic and direct-connection delays. Existing nodes must fit the chosen capacity.
 
-![Mapped LUTs → Price direct connections → Form LUT cascades](../figures/lutcas.svg)
+![Mapped LUTs → Price direct connections → Form LUT cascades · A direct LUT link can reduce modeled delay even if the number of logic levels stays fixed.](../figures/lutcas.svg)
 
 ## When to use
 

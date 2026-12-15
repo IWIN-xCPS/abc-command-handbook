@@ -4,7 +4,7 @@
 
 Copy the stored counterexample into the active slot to revisit an earlier trace.
 
-![Saved witness → Copy to active slot → Stored trace still available](../figures/cexload.svg)
+![Saved failure at t = 2 → Copy into the current slot → Replay with testcex · The saved copy survives the load. Replay assumes compatible registers and input order.](../figures/cexload.svg)
 
 ## When to use
 

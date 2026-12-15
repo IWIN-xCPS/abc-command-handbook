@@ -4,7 +4,7 @@
 
 Define a symmetric function by input Hamming weight.
 
-![Three inputs → Weights 0,1,2,3 → 1110 describes NAND](../figures/symfun.svg)
+![Three inputs → Weights 0,1,2,3 → 1110 describes NAND · A symmetric function depends only on the count of ones. For NAND the output first falls to zero at weight 3.](../figures/symfun.svg)
 
 ## When to use
 

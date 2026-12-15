@@ -4,7 +4,7 @@
 
 Save the latest solver status as a log. Export the design and witness separately when both are needed.
 
-![Latest solver status → Record result → Log for read_status](../figures/write_status.svg)
+![Ask for a satisfying input → The solver finds 11 → Record the SAT result · Write the result before another query replaces it. The log stores solver information separately from the circuit file.](../figures/write_status.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Search for a shallow prefix adder.
 
-![Adder bit positions → Search prefix structures → Shallow carry logic](../figures/gia-genprefix.svg)
+![Adder bit positions → Search prefix structures → Shallow carry logic · The extra carry bit preserves the full sum of two unsigned eight-bit values.](../figures/gia-genprefix.svg)
 
 ## When to use
 

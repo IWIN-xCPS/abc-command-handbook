@@ -4,7 +4,7 @@
 
 Trace delays through a LUT network to locate critical paths. Keep the unit-delay or LUT-library model consistent across mappings.
 
-![LUT delay model → Propagate arrival times → Trace critical paths](../figures/trace.svg)
+![Two arrivals at 2 and 5 → Add one unit per pin → The later path sets 6 · At a LUT, take the maximum of input arrival plus pin delay. This local example shows why the later input controls timing.](../figures/trace.svg)
 
 ## When to use
 

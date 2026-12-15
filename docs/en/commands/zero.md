@@ -4,7 +4,7 @@
 
 Adjust register polarity for zero initialization before using solvers that require an all-zero starting state.
 
-![q starts at 1 → Store ¬q starting at 0 → Invert both read and update](../figures/zero.svg)
+![Original q starts at 1 → Store z = ¬q instead → Invert both sides of z · At reset z is 0, so reading ¬z gives the original 1. Loading ¬D at each edge preserves the same visible state sequence.](../figures/zero.svg)
 
 ## When to use
 

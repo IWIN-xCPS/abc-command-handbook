@@ -4,7 +4,7 @@
 
 Count shared nodes in transitive fanin cones of combinational outputs. Optimizing cones independently may duplicate that logic.
 
-![Output cones → Intersect fanin sets → Shared node counts](../figures/print_sharing.svg)
+![Number the three outputs → Find the shared node ab → Shared nodes per pair · Both match and mux reuse a ∧ b. The parity output shares inputs with them but no internal AND node.](../figures/print_sharing.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Find signals that the circuit already computes nearby. Reuse one directly or combine them with a few new AND nodes to replace the target logic.
 
-![(a∧b) ∨ (a∧c) → Reuse nearby t = b∨c → Build just a∧t · If t already exists, one new AND completes the expression. Savings depend on which old nodes can be removed.](../figures/resub.svg)
+![Which existing signal t can replace part of the circuit? Try y = a ∧ t. One mismatch rejects a divisor. A replacement must agree for every relevant input.](../figures/resub.svg)
 
 ## When to use
 

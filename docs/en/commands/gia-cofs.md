@@ -4,7 +4,7 @@
 
 Generate cofactors over selected variables. With the decomposition order known, `-u` recombines them using multiplexers.
 
-![Selected variables → Enumerate assignments → Family of cofactors](../figures/gia-cofs.svg)
+![Selected variables → Enumerate assignments → Family of cofactors · Each output contributes two cofactors for one selected variable. Three outputs therefore become six.](../figures/gia-cofs.svg)
 
 ## When to use
 

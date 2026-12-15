@@ -4,7 +4,7 @@
 
 Group combinational outputs by depth, locate the deepest output or inspect the logic cone of one node.
 
-![Output depths 7, 5, 4 → Count depths ≤ 5 → 2 of 3 outputs · On the strashed pilot circuit, 66.7% is cumulative. One output ends at level 4 and another at level 5.](../figures/print_level.svg)
+![Does 66.7% mean two outputs end at level 5? After strash on pilot, the percentage adds up all outputs at or below the given level. The -o listing follows the original port order.](../figures/print_level.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Build global output BDDs and collapse the network. Bound live BDD nodes to control memory on functions with large support.
 
-![Multilevel network → Build global BDDs → One function per output](../figures/collapse.svg)
+![Two cases of a multiplexer → Select between a and b → One BDD rooted at s · The root tests s and the leaves here denote the remaining functions. A multi-level circuit can become one node per output even when its decision diagram is large.](../figures/collapse.svg)
 
 ## When to use
 

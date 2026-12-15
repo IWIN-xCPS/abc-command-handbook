@@ -4,7 +4,7 @@
 
 Combine simulation and SAT to identify equivalent combinational nodes in the GIA. A larger conflict budget allows more work on difficult comparisons.
 
-![Simulation signatures → Prove node equality by SAT → Merge verified pairs](../figures/gia-fraig.svg)
+![Compare signatures → Can u and v differ? → Merge only after proof · A SAT query can disprove equality with one witness. In the sample simulation alone separates every pair, so no SAT call is needed.](../figures/gia-fraig.svg)
 
 ## When to use
 

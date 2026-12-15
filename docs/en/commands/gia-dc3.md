@@ -4,7 +4,7 @@
 
 Coordinate area optimization passes on a plain GIA. Convert graphs with choices, explicit XOR or MUX nodes, or barrier buffers first.
 
-![Plain AND graph → Coordinate area reductions → Measure remaining ANDs](../figures/gia-dc3.svg)
+![Plain AND graph → Coordinate area reductions → Measure remaining ANDs · On pilot the first pair counts ANDs. The second counts levels. A gain in one does not guarantee a gain in the other.](../figures/gia-dc3.svg)
 
 ## When to use
 

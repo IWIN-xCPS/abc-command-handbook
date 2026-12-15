@@ -7,6 +7,8 @@ import re
 import unicodedata
 import xml.etree.ElementTree as ET
 from sources import ROOT, records
+from lessons import worked
+from timelines import scripts, strip, selected
 from sketches import vocabulary, path, box, text, arrow, BLUE, INK, TEAL, WHITE
 
 KINDS = {'logic', 'file', 'time', 'flow', 'inspect', 'cycle', 'proof'}
@@ -57,6 +59,14 @@ def library():
         cases[key] = [[a, b], [ea, eb], [za, zb]]
     assert cases.keys()=={k for k,v in pages.items() if v['examples']=='2'}-existing
     assert cases.keys() <= diagrams.keys()
+    for key, flow in scripts(pages).items():
+        diagrams[key]['flow'] = flow
+        diagrams[key]['flowMark'] = selected(flow)
+    for key, case in cases.items():
+        base = worked(key, False)
+        if base:
+            diagrams[key]['comparison'] = [base, worked(key, True)]
+            diagrams[key]['options'] = case[0]
     used = {icon for row in artwork.values() for icon in row}
     assert charts.keys()==cases.keys()
     assert all(left != right for left, right in charts.values())
@@ -92,12 +102,48 @@ def wrap(s, width):
 
 
 def caption(row, i):
+    if 'comparison' in row:
+        question, note, *_ = row['comparison'][i]
+        return question+' '+note
     return ' → '.join(row['labels'][i]) + (' · '+row['notes'][i] if row['notes'][i] else '')
+
+
+def paired(row, i):
+    question, note, left, right = row['comparison'][i]
+    titles = wrap(question, 36)
+    notes = wrap(note, 41)
+    start = 20 + len(titles)*24
+    height = start + 224 + len(notes)*20
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 {height}" '
+           f'font-family="{FONT}" role="img">', '<title>'+escape(caption(row,i))+'</title>',
+           box(1,1,700,height-2,'#d5e3f0','#f7faff',14)]
+    for j, line in enumerate(titles):
+        svg.append(text(351,29+j*24,line,INK,17,700))
+    for x, label, chart in zip((180,522),row['options'],(left,right)):
+        svg += [box(x-164,start,328,198,'#dce6f2',WHITE,9),
+                text(x,start+24,label,BLUE,16,700),
+                f'<g transform="translate({x-155} {start+33})">'+chart+'</g>']
+    for j, line in enumerate(notes):
+        svg.append(text(351,start+222+j*20,line,INK,14,500))
+    return '\n'.join(svg+['</svg>', ''])
 
 
 def vector(key, i):
     data = library()
     row = data['pages'][key]
+    if 'comparison' in row:
+        return paired(row,i)
+    if 'flow' in row:
+        chart, size = strip(row['flow'],i)
+        notes = wrap(row['notes'][i] or caption(row,i), 41)
+        h = 63 + size + 20*len(notes)
+        name = ('脚本顺序' if i else 'Script order')+'  ·  abc.rc'
+        head = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 {h}" font-family="{FONT}" role="img">'
+        return '\n'.join([head, '<title>'+escape(caption(row,i))+'</title>',
+                         box(1,1,700,h-2,'#d5e3f0',WHITE,14),text(351,28,name,INK,16),
+                         '<g transform="translate(8 40)">'+chart+'</g>',
+                         *(text(351,60+size+j*20,line,INK,14,500) for j,line in enumerate(notes)),
+                         '</svg>',''])
     lines = [wrap(l, 12.6) for l in row['labels'][i]]
     notes = wrap(row['notes'][i], 43)
     bottom = 124 + max(map(len, lines))*21

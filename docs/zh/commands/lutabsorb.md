@@ -4,7 +4,7 @@
 
 只有合并后的所有用户都能放入目标 LUT 时，才把多扇出 LUT 吸收到各个用户中。
 
-![x = a∧b，f(x,c,d,e) → 展开为 a,b,c,d,e → 五个输入超过 K = 4](../figures/lutabsorb.svg)
+![x = a∧b，f(x,c,d,e) → 展开为 a,b,c,d,e → 五个输入超过 K = 4 · 去掉 x 会同时暴露 a 和 b。若不能进一步化简，剩下的 LUT 就会多需要一个输入。](../figures/lutabsorb.svg)
 
 ## 何时用
 

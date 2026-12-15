@@ -4,7 +4,7 @@
 
 Group signals with matching simulation responses as potential equivalents. Prove candidates before merging them.
 
-![Simulated signals → Group matching bit patterns → Candidates awaiting proof](../figures/gia-equiv.svg)
+![Simulate three nodes → Group matching signatures → Prove remaining candidates · A differing bit rules w out. Equal sample words make u and v candidates, but a proof is still needed.](../figures/gia-equiv.svg)
 
 ## When to use
 

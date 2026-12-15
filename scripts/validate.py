@@ -226,7 +226,7 @@ def verify(src):
         d=data(k+'.json')
         assert len(d['runs'])==len(set((r['design'],r['case']) for r in d['runs']))==total
     print('Per language',dict(counts))
-    for args in (['check_core.py'],['test_reference.py'],['comparisons.py'],['tutorial_pages.py','--check']):
+    for args in (['test_diagrams.py'],['check_core.py'],['test_reference.py'],['comparisons.py'],['tutorial_pages.py','--check']):
         subprocess.run([sys.executable,'-X','utf8',*args],cwd=ROOT/'scripts',check=True)
 
 if __name__=='__main__':

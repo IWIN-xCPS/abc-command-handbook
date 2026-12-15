@@ -4,7 +4,7 @@
 
 Build threshold logic from input weights followed by a threshold. Set the arithmetic width with `-W`.
 
-![Input weights → Form a weighted sum → Compare with threshold](../figures/gentf.svg)
+![Three unit weights → Count the high inputs → Compare with threshold 2 · With inputs 101, two unit weights contribute. The sum reaches 2 and the majority function outputs 1.](../figures/gentf.svg)
 
 ## When to use
 

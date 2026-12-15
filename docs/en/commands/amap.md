@@ -4,7 +4,7 @@
 
 Select cells with AMAP, favoring area by default. Adjust the area-delay tradeoff and control XOR and mux matching independently.
 
-![AIG cuts → Weigh area against delay → AMAP cell cover](../figures/amap.svg)
+![Enumerate candidate cuts → Compare matching cells → AMAP result on pilot · Area adds the costs of chosen cells. The 14-cell result costs 22.00, while emap uses 15 cells for 21.00 on the same library.](../figures/amap.svg)
 
 ## When to use
 

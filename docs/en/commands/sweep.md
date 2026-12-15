@@ -4,7 +4,7 @@
 
 Clean dangling logic, propagate constants and bypass removable buffers and inverters in a logic network.
 
-![x = a∧0 → Propagate x = 0 → y = b∨x becomes b · Once y can use b directly, x can disappear if it has no remaining users. Sweep applies these simplifications across the logic network.](../figures/sweep.svg)
+![How far does a single zero propagate? The first AND forces t low. Replacing t by 0 turns the OR into a wire from b to the final AND.](../figures/sweep.svg)
 
 ## When to use
 

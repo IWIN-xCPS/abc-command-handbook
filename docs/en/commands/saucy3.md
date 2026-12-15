@@ -4,7 +4,7 @@
 
 Analyze functional symmetry to find interchangeable inputs. Restrict analysis to one output if needed.
 
-![f = a∧b → Swap a and b → b∧a = f](../figures/saucy3.svg)
+![f = a∧b → Swap a and b → b∧a = f · Swapping a and b leaves every row of the AND truth table unchanged. The permutation is a symmetry of the function.](../figures/saucy3.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Simulate a combinational GIA on random inputs to generate training and validation samples. Fix the seed to compare predictions across circuit revisions.
 
-![Random input samples → Simulate combinational GIA → Training and validation sets](../figures/gia-mlgen.svg)
+![Random input samples → Simulate combinational GIA → Training and validation sets · The three output files separate training, validation and test samples.](../figures/gia-mlgen.svg)
 
 ## When to use
 

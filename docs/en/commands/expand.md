@@ -4,7 +4,7 @@
 
 Expand cubes in a single-level SOP without entering the off-set. Omitting the file uses the current function’s complement as the off-set.
 
-![SOP cube → Drop literals if safe → Larger cube avoids off-set](../figures/expand.svg)
+![AND is true only at 11 → Try dropping b → Reject the added point 10 · The larger cube 1– includes 10, where AND must be 0. Dropping a fails at 01, so both literals must stay.](../figures/expand.svg)
 
 ## When to use
 

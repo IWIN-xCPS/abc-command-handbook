@@ -4,7 +4,7 @@
 
 Run integrated synthesis and mapping with `mfs2` enabled by default. Load a LUT library with `read_lut` before selecting library mode.
 
-![Synthesis and mapping → Optimize with mfs2 → Reassess LUT cover](../figures/gia-flow3.svg)
+![Synthesis and mapping → Optimize with mfs2 → Reassess LUT cover · Compared with &flow, the internal AND count drops from 25 to 22. The LUT count and LUT depth remain unchanged.](../figures/gia-flow3.svg)
 
 ## When to use
 

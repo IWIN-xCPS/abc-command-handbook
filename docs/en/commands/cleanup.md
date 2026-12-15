@@ -4,7 +4,7 @@
 
 On logic networks `cleanup` removes dangling logic. On structurally hashed AIGs it removes unused inputs and zero outputs by default and rebuilds port names.
 
-![Network type → Logic or hashed AIG? → Prune nodes or ports · On a logic network, remove nodes with no path to an output. On a hashed AIG, the defaults also target unused inputs and constant-zero outputs.](../figures/cleanup.svg)
+![An unused internal AND → Trace back from outputs → Keep the live branch · The drawing shows a logic network. The lower AND drives no output. On hashed AIGs, cleanup can instead remove unused inputs and constant-zero outputs.](../figures/cleanup.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Express outputs as XORs of product terms to inspect parity-oriented logic.
 
-![Boolean function → Form product terms → XOR the terms](../figures/gia-esop.svg)
+![Repeated product terms → Two copies cancel → The remaining term · XOR cancels a repeated product. Ordinary OR would keep one copy of ab.](../figures/gia-esop.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Evaluate LUT clusters or cascades from existing node boundaries. Maximum fanin must fit the library and wire delay must stay below its pin-plus-wire delays.
 
-![LUTs + wire delays → Evaluate clusters → Identify critical outputs](../figures/ifif.svg)
+![LUTs + wire delays → Evaluate clusters → Identify critical outputs · Outputs at or above 90% of the maximum delay contribute to the critical-output count.](../figures/ifif.svg)
 
 ## When to use
 

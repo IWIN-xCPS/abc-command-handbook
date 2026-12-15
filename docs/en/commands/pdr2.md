@@ -4,7 +4,7 @@
 
 Check sequential safety with an alternative property-directed reachability engine. Start with a time limit before tuning induction and generalization.
 
-![Candidate bad state → Block and generalize → Proof, trace or undecided](../figures/pdr2.svg)
+![Bad state q = r = 1 → No transition reaches it → Candidate invariant ¬q ∨ ¬r · For safe.blif the clause holds at reset and after every transition. PDR searches for such blocking clauses. The drawing gives a hand proof.](../figures/pdr2.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Retain combinationally equivalent alternatives as choices for a mapper that can exploit them.
 
-![Alternative structures → Prove matching functions → Choices for mapping](../figures/gia-choice.svg)
+![Alternative structures → Prove matching functions → Choices for mapping · Equal functions can have different topologies. Keep alternatives so a later mapper can choose a cheaper cover.](../figures/gia-choice.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Extract cones for a range of outputs, keeping their structural input support by default. Use the smaller graph to inspect those outputs.
 
-![Output range → Trace fanins backwards → Cone with supporting inputs](../figures/gia-cone.svg)
+![Output range → Trace fanins backwards → Cone with supporting inputs · Selecting match and mux drops parity. Input k disappears because it only feeds parity.](../figures/gia-cone.svg)
 
 ## When to use
 

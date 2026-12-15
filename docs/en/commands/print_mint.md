@@ -4,7 +4,7 @@
 
 Count satisfying assignments of each local BDD node function. Collapse first to examine complete output functions.
 
-![Local BDD → Count assignments to 1 → Minterms per node](../figures/print_mint.svg)
+![Node 14 of pilot → Enumerate local inputs → Count rows with output 1 · The AND node depends on two inputs. Of four possible assignments only 11 contributes a minterm.](../figures/print_mint.svg)
 
 ## When to use
 

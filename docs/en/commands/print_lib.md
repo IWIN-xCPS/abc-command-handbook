@@ -4,7 +4,7 @@
 
 Inspect cell classes in the current Liberty library. Use `-i` to list only single-input classes when checking inverter and buffer drive options.
 
-![Liberty cells → Group by function → Drive choices per class](../figures/print_lib.svg)
+![Read a Liberty library → Group equivalent variants → Compare three cost fields · Compare area A, leakage L and delay D within the same function class. Keep the slew and gain settings fixed.](../figures/print_lib.svg)
 
 ## When to use
 

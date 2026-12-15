@@ -4,7 +4,7 @@
 
 Factor local truth tables in the current AIG and compare the actual node costs of the old and new implementations.
 
-![Collect removable cone → Factor f and its complement → Compare new AND costs · Factoring ab ∨ ac into a∧(b∨c) saves one AND if both product terms can be removed and no other sharing changes.](../figures/drf.svg)
+![A removable cone for ab + ac → Try a(b + c) → One fewer AND if isolated · Compare removable nodes with the cost of new ones. An old product still used by another output must stay. DAR also considers the complemented function.](../figures/drf.svg)
 
 ## When to use
 

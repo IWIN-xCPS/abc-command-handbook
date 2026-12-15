@@ -4,7 +4,7 @@
 
 Load a witness against the current design, using write_cex -a to produce the expected format. Omitting -a fails on this example.
 
-![Witness from write_cex -a → Match current design → Loaded counterexample](../figures/read_cex.svg)
+![Load a saved trace → Replay register updates → Confirm the failing frame · A witness assigns initial state bits and primary inputs over time. Preserve input and register order when replaying bug.blif.](../figures/read_cex.svg)
 
 ## When to use
 

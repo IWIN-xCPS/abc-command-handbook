@@ -4,7 +4,7 @@
 
 Build a circuit from the register map. Omitted state bits can become free inputs, allowing additional behaviors.
 
-![Two state bits → Keep register 1 only → One bit + one free input](../figures/gia-abs_derive.svg)
+![Two state bits → Keep register 1 only → One bit + one free input · When register 0 becomes a free input the abstract graph admits more behaviors. An abstract counterexample may be spurious.](../figures/gia-abs_derive.svg)
 
 ## When to use
 

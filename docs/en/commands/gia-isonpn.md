@@ -4,7 +4,7 @@
 
 Group combinational outputs by functional isomorphism under input negation, permutation and output negation. Polarity can differ within a class.
 
-![Output functions → Permute and negate inputs → Group up to output negation](../figures/gia-isonpn.svg)
+![Output functions → Permute and negate inputs → Group up to output negation · Negating both inputs and the output changes AND into OR. This is equivalence under phase changes only.](../figures/gia-isonpn.svg)
 
 ## When to use
 

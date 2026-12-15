@@ -4,7 +4,7 @@
 
 Derive clock gating where register updates are unobservable at outputs. An optional care network restricts the analysis.
 
-![Next state equals current → Update has no effect → Clock may be gated](../figures/clockgate.svg)
+![Compare D with Q → If equal, hold Q → Allow updates when needed · A clock edge with D = Q would rewrite the same bit. Gating can suppress that edge. When D differs, a later enabled edge captures the new value.](../figures/clockgate.svg)
 
 ## When to use
 

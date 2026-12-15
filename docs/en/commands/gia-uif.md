@@ -4,7 +4,7 @@
 
 Add uninterpreted-function constraints to a hierarchical graph so identical inputs to the same black box produce consistent outputs.
 
-![Two instances of one box → Compare input vectors → Same inputs ⇒ same outputs](../figures/gia-uif.svg)
+![Two instances of one box → Compare input vectors → Same inputs ⇒ same outputs · Calls to the same deterministic function must agree on equal arguments. Different arguments may still give equal results.](../figures/gia-uif.svg)
 
 ## When to use
 

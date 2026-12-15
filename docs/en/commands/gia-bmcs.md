@@ -4,7 +4,7 @@
 
 Search sequential frames for failing outputs. Limit conflicts or parallel solvers, with at most four solvers in this build.
 
-![Sequential graph → Solve successive frames → Identify failing outputs](../figures/gia-bmcs.svg)
+![Sequential graph → Solve successive frames → Identify failing outputs · Here one output is resolved because a failing trace was found, not because safety was proved.](../figures/gia-bmcs.svg)
 
 ## When to use
 

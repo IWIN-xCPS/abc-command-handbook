@@ -4,7 +4,7 @@
 
 Save the initial graph, the result of `resyn` and the subsequent `resyn2` result, then combine equivalent structures as mapping choices.
 
-![Store initial AIG → Store resyn then resyn2 → Merge three snapshots](../figures/choice.svg)
+![Store initial AIG → Store resyn then resyn2 → Merge three snapshots · Three snapshots can yield more than three alternatives. On pilot, five individual nodes have choices after merging.](../figures/choice.svg)
 
 ## When to use
 

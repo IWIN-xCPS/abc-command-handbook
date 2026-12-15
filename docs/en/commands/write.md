@@ -4,7 +4,7 @@
 
 Choose a writer by filename extension. Use a dedicated command when format-specific options matter.
 
-![Current network → Dispatch by suffix → File in selected format](../figures/write.svg)
+![Prepare an AIG → Inspect the suffix → Write case.aig as AIGER · The suffix selects the writer. Use read_aiger and print_stats to inspect the exported graph independently.](../figures/write.svg)
 
 ## When to use
 

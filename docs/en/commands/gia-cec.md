@@ -4,7 +4,7 @@
 
 Check combinational equivalence in ABC9 by matching interfaces positionally.
 
-![Match ports by position → Search for unequal outputs → Verdict or counterexample · For AND and OR, inputs (1, 0) give outputs 0 and 1. One mismatching assignment disproves equivalence.](../figures/gia-cec.svg)
+![Which input makes the miter high? The AND and OR see the same inputs. XOR (⊕) flags a difference. A single 1 disproves equivalence.](../figures/gia-cec.svg)
 
 ## When to use
 

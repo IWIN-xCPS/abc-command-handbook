@@ -4,7 +4,7 @@
 
 Hash first and try resubstitution with 6, 9 and 12 cut leaves, allowing two new nodes per replacement and relaxing level bounds.
 
-![Structurally hash → Try cuts of 6, 9, 12 leaves → Allow up to two new nodes](../figures/src_rs.svg)
+![Search cuts up to 6 leaves → Raise the limit to 9 → Then allow 12 leaves · Each pass allows up to two new nodes. The dots show the upper bound on cut inputs.](../figures/src_rs.svg)
 
 ## When to use
 

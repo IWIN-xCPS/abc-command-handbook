@@ -4,7 +4,7 @@
 
 Specify a multiplexer tree by control count or grouping string.
 
-![Control bits → Build selection stages → Multiplexer tree](../figures/gia-genmux.svg)
+![Three selection stages → Two groups of four → One result from eight · Each choice bit halves the remaining candidates. Three bits select one of eight data inputs.](../figures/gia-genmux.svg)
 
 ## When to use
 

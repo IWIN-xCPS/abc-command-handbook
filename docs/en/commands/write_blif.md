@@ -4,7 +4,7 @@
 
 Export the current network as BLIF text for inspection, reloading or another logic tool.
 
-![Balanced network → Encode nodes as BLIF → balanced.blif · Compare pilot.blif with balanced.blif using cec. Their logic depths differ but all three outputs agree.](../figures/write_blif.svg)
+![Parity on c, d and k → Write rows under .names → Read back the BLIF network · In the LUT example, the four patterns 001, 010, 100 and 111 have odd parity. Each gets a row with output 1.](../figures/write_blif.svg)
 
 ## When to use
 

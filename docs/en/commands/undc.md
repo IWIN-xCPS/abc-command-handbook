@@ -4,7 +4,7 @@
 
 Represent unspecified register initial values with free inputs so verification can choose them explicitly.
 
-![Two unknown initial bits → Two free inputs at reset → Share one control register](../figures/undc.svg)
+![Two unknown initial bits → Two free inputs at reset → Share one control register · Each free input chooses one unknown bit at startup. The shared control switches both paths back to normal updates afterward.](../figures/undc.svg)
 
 ## When to use
 

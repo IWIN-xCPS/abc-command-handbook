@@ -4,7 +4,7 @@
 
 Enumerate cuts with bounded leaf count in an AIG to see which cones can fit into one LUT.
 
-![AIG node → Enumerate leaf sets → At most K leaves per cut · A four-input LUT can cover a cone with four leaf signals, even when the cone contains more than four internal gates.](../figures/cut.svg)
+![AND tree rooted at r → Cut at u and v → Cut at a, b, c and d · For u = ab, v = cd and r = uv, both green leaf sets determine r. A limit of K = 2 admits only the two-leaf choice shown.](../figures/cut.svg)
 
 ## When to use
 

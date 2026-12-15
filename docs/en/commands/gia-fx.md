@@ -4,7 +4,7 @@
 
 Use classical fast extraction to find common factors in a LUT-mapped GIA. Run `&if` first if mapping is absent.
 
-![Mapped LUT functions → Extract common factors → Reuse shared terms](../figures/gia-fx.svg)
+![Two product terms → Extract the divisor ab → Reuse u in both products · Extracting u = ab avoids computing the same product twice. Both consumers still need their own final operation.](../figures/gia-fx.svg)
 
 ## When to use
 

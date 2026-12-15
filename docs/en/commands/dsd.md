@@ -4,7 +4,7 @@
 
 Split outputs into subfunctions on disjoint input groups. Local mode requires a logic network with BDD functions.
 
-![f = (a∧b) ∨ (c∧d) → Disjoint sets {a,b}, {c,d} → OR the two subfunctions](../figures/dsd.svg)
+![f = (a∧b) ∨ (c∧d) → Disjoint sets {a,b}, {c,d} → OR the two subfunctions · The two subfunctions share no variables. Their separate input sets are the reason the OR decomposition is disjoint.](../figures/dsd.svg)
 
 ## When to use
 

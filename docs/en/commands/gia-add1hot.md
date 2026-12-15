@@ -4,7 +4,7 @@
 
 Append one-hot constraints as outputs. They apply to registers in sequential circuits and primary inputs in combinational ones.
 
-![Registers or inputs → Encode one-hot condition → Extra constraint outputs](../figures/gia-add1hot.svg)
+![Registers or inputs → Encode one-hot condition → Extra constraint outputs · For two signals, reject 11 with AND and 00 with NOR. A legal assignment drives both constraint outputs low.](../figures/gia-add1hot.svg)
 
 ## When to use
 

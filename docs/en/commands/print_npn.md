@@ -4,7 +4,7 @@
 
 Enumerate the NPN class of a hexadecimal truth table under permutations and input or output complementation.
 
-![Hex truth table → Permute and invert → NPN class members](../figures/print_npn.svg)
+![Two-input AND → Enumerate NPN choices → Eight distinct functions · Four input phases, two orders and two output phases give 16 choices. Swapping AND inputs duplicates each result.](../figures/print_npn.svg)
 
 ## When to use
 

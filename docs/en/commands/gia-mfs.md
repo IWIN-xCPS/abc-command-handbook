@@ -4,7 +4,7 @@
 
 Use local don’t-cares to remove LUT inputs or replace dependencies in an existing cover. Check for LUT mapping with `&ps` first.
 
-![Mapped LUT inputs → Exploit local don't-cares → Drop or replace inputs](../figures/gia-mfs.svg)
+![Four LUT inputs → Compare x = 0 and x = 1 → Remove the redundant pin · If both cofactors agree wherever the output matters, changing x cannot affect the result. The LUT stays, but it needs one fewer wire.](../figures/gia-mfs.svg)
 
 ## When to use
 

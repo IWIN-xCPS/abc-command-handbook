@@ -4,7 +4,7 @@
 
 Sweep with SAT under the allowed inputs. The final outputs encode constraints that hold when zero.
 
-![Constraint outputs = 0 → SAT sweep legal inputs → Merge proven equivalents](../figures/gia-cfraig.svg)
+![Constraint outputs = 0 → SAT sweep legal inputs → Merge proven equivalents · Under a one-hot assumption no pair can be high together. A reduction using that fact may fail on unrestricted inputs.](../figures/gia-cfraig.svg)
 
 ## When to use
 

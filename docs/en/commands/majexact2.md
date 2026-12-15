@@ -4,7 +4,7 @@
 
 Search for positive three-input majority networks for monotone functions.
 
-![Hex table E8 → Search monotone networks → One MAJ gate suffices](../figures/majexact2.svg)
+![Hex table E8 → Search monotone networks → One MAJ gate suffices · E8 has four high bits for input words 011, 101, 110 and 111. Exactly those four words contain at least two ones.](../figures/majexact2.svg)
 
 ## When to use
 

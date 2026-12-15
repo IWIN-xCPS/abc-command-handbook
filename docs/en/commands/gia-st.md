@@ -4,7 +4,7 @@
 
 Rehash the GIA to share nodes with identical inputs and polarities. Select how to handle explicit multiplexers.
 
-![Matching fanin signals → Hash including polarities → One shared AND node](../figures/gia-st.svg)
+![Matching fanin signals → Hash including polarities → One shared AND node · Ordering fanins makes ab and ba share a key. The complemented edge in a ∧ ¬b requires a different key.](../figures/gia-st.svg)
 
 ## When to use
 

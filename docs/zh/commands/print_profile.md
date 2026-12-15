@@ -4,7 +4,7 @@
 
 打印当前 GENLIB 库中使用计数大于零的门。普通映射的实例清单请看 `print_gates`。
 
-![GENLIB 使用记录 → 筛选大于零的计数 → 有使用记录的门](../figures/print_profile.svg)
+![已记录的门计数 → 显示正计数条目 → 比较三个单元的次数 · 计数来自 teaching.profile，其中 NOR2 记录了 4 次使用。单独读取另一份电路不会更新这份统计。](../figures/print_profile.svg)
 
 ## 何时用
 

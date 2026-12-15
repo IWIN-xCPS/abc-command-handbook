@@ -4,7 +4,7 @@
 
 Trace adder trees back from outputs. Extra observation outputs can expose arithmetic structure in the resulting graph.
 
-![Output bits → Trace sums and carries → Adder tree structure](../figures/gia-atree.svg)
+![Output bits → Trace sums and carries → Adder tree structure · In a full adder the sum keeps the current bit weight. The carry contributes twice that weight.](../figures/gia-atree.svg)
 
 ## When to use
 

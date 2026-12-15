@@ -4,7 +4,7 @@
 
 Extract bad-state logic from selected frames of the current counterexample and install a new network for analysis.
 
-![Current trace → Select frames -F through -G → Extract bad-state network](../figures/cexcut.svg)
+![Failure trace in bug.blif → Select frames 0 through 2 → Derive bad-state logic · The interval includes both endpoints. The result is a network describing bad states, so inspect its logic with print_stats.](../figures/cexcut.svg)
 
 ## When to use
 

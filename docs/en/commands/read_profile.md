@@ -4,7 +4,7 @@
 
 Load gate usage into the current GENLIB library for profile-aware mapping. Match the library’s gate names to the profile first.
 
-![Gate usage records → Match GENLIB names → Updated library counts](../figures/read_profile.svg)
+![teaching.profile → Match names in GENLIB → Check a few updated counts · The second field is the count. Repeating a gate name replaces its previous count, so two rows for NOR2 do not add together.](../figures/read_profile.svg)
 
 ## When to use
 

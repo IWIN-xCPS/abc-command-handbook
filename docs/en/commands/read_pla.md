@@ -4,7 +4,7 @@
 
 Turn a PLA cover into logic.
 
-![PLA rows → Combine product terms → Logic functions](../figures/read_pla.svg)
+![logic.pla rows → Collect each output column → Two Boolean functions · The first pair of bits is the input pattern. For input 10, output 01 sets only the OR function.](../figures/read_pla.svg)
 
 ## When to use
 

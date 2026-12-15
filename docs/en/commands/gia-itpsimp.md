@@ -4,7 +4,7 @@
 
 Simplify a plain AIG using conditions under which changes inside a fanout-free cone are unobservable. Remove extensions such as choices first.
 
-![Fanout-free cone → Find unobservable changes → Simplify local logic](../figures/gia-itpsimp.svg)
+![Fanout-free cone → Find unobservable changes → Simplify local logic · If x reaches an output only through x ∧ y, changing x cannot affect that output when y = 0.](../figures/gia-itpsimp.svg)
 
 ## When to use
 

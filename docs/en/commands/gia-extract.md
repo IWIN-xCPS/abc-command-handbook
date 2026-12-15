@@ -4,7 +4,7 @@
 
 Extract reusable subexpressions from XOR-rich combinational logic to avoid repeated computation.
 
-![Repeated XOR terms → Extract shared expression → Reuse across outputs](../figures/gia-extract.svg)
+![Two XOR expressions → Compute u = a ⊕ b → Reuse u in both outputs · Compute u = a ⊕ b once and reuse it. The adder example saves four ANDs at depth 18.](../figures/gia-extract.svg)
 
 ## When to use
 

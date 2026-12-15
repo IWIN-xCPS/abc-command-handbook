@@ -4,7 +4,7 @@
 
 Extract an UNSAT core for one output at one bounded frame. Both indices start at zero and a satisfiable instance has no such core.
 
-![Output O at frame F → Prove assertion impossible → UNSAT core if proved](../figures/gia-bcore.svg)
+![Output O at frame F → Prove assertion impossible → UNSAT core if proved · For clauses x, ¬x and c, the first two already contradict each other. A core need not include c.](../figures/gia-bcore.svg)
 
 ## When to use
 

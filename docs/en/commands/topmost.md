@@ -4,7 +4,7 @@
 
 Keep levels nearest the combinational AIG outputs and expose the cut boundary as new inputs.
 
-![Combinational AIG → Cut below output layers → New inputs on cut boundary](../figures/topmost.svg)
+![Start from the outputs → Keep the last two levels → Upper slice of pilot · The three original outputs remain. Signals arriving from the removed logic become inputs to the slice.](../figures/topmost.svg)
 
 ## When to use
 

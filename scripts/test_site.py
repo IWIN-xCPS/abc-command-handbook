@@ -130,15 +130,25 @@ def check(browser):
             const spec=D.diagrams.pages[k], diagram=art.querySelector('.walkthrough');
             if(!!spec!==!!diagram)fail('diagram presence');
             if(spec){
-              if(diagram.querySelectorAll('li svg').length!==3 ||
+              if(spec.flow){
+                const cmds=[...diagram.querySelectorAll('li code')].map(el=>el.textContent);
+                const alias=D.aliases.find(a=>a.name===r.name);
+                if(cmds.join('; ')!==alias.expansion)fail('script order');
+              }else if(spec.comparison){
+                const [title,note]=spec.comparison[+zh];
+                if(diagram.querySelector('strong').textContent!==title ||
+                    diagram.querySelector('figcaption').textContent!==note ||
+                    diagram.querySelectorAll('button svg').length!==2)fail('paired diagrams');
+              }else if(diagram.querySelectorAll('li svg').length!==3 ||
                   [...diagram.querySelectorAll('li b')].some((b,i)=>b.textContent!==spec.labels[+zh][i]))fail('diagram labels');
               if(core.has(k)){
                 const buttons=diagram.querySelectorAll('button');
                 if(buttons.length!==2)fail('missing case selectors');
-                const chart=diagram.querySelector('.casePanel svg');
-                const firstChart=chart.innerHTML;
+                const current=()=>diagram.querySelector(spec.comparison?'button[aria-pressed=true] svg':'.casePanel svg');
+                const firstChart=current().innerHTML;
                 for(const i of [1,0]){
                   buttons[i].click();
+                  const chart=current();
                   if(!chart.childElementCount || (chart.innerHTML===firstChart)!==(i===0))fail('case drawing');
                   if(buttons[i].getAttribute('aria-pressed')!=='true'||
                     diagram.querySelector('p').textContent!==D.diagrams.cases[k][1+Number(zh)][i])fail('case');

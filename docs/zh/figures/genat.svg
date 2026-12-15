@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>各列位数 → 构造加法树 → 写出并读回 out.blif</title>
-<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 221" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>按权重分配输入位 → 计算可能的最大和 → 选用四位输出 · genat 3 2 1 的六个输入权重为 1、1、1、2、2、4，最大和为 11，超过三位能表示的上限 7。</title>
+<rect x="1" y="1" width="700" height="219" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(39 37)"><path d="M14 69H151" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="56" width="14" height="12" rx="3" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><rect x="42" y="38" width="14" height="30" rx="3" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><rect x="64" y="21" width="14" height="47" rx="3" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><rect x="86" y="10" width="14" height="58" rx="3" fill="#007566" stroke="#007566" stroke-width="1.6"/><rect x="108" y="32" width="14" height="36" rx="3" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><rect x="130" y="49" width="14" height="19" rx="3" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/></g>
-<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">各列位数</text>
+<g transform="translate(39 37)"><rect x="41" y="4" width="82" height="72" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="20" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">3×1</text><text x="82" y="44" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">2×2</text><rect x="41" y="52" width="82" height="24" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="68" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">1×4</text></g>
+<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">按权重分配输入位</text>
 <path d="M229 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="248" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="268" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">02</text>
 <path d="M286 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(269 37)"><text x="19" y="30" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">A</text><text x="19" y="60" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">B</text><path d="M32 25H64M32 55H64M100 40H131" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="61" y="16" width="42" height="48" rx="8" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="46" font-size="17" font-weight="600" fill="#007566" text-anchor="middle">+</text><text x="144" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">S</text></g>
-<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">构造加法树</text>
+<g transform="translate(269 37)"><rect x="38" y="27" width="89" height="26" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><rect x="38" y="27" width="89" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">3+4+4=11</text></g>
+<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">计算可能的最大和</text>
 <path d="M459 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="478" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><path d="M36 6h79l14 14v54h-93z" fill="#ffffff" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M115 6v14h14" fill="#e4efff" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="31" y="27" width="103" height="23" rx="4" fill="#215ac0" stroke="#215ac0" stroke-width="1.6"/><text x="82" y="43" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">out.blif</text><path d="M46 58h73M46 65h59" fill="none" stroke="#567692" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></g>
-<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">写出并读回 out.blif</text>
+<g transform="translate(499 37)"><rect x="41" y="14" width="82" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">1011</text><rect x="41" y="40" width="82" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="57" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">4 bits</text></g>
+<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">选用四位输出</text>
+<text x="351" y="171" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">genat 3 2 1 的六个输入权重为 1、1、1、2、2、4，最大和为 11，超过三位能表示的上限</text>
+<text x="351" y="190" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">7。</text>
 </svg>

@@ -4,7 +4,7 @@
 
 Export the current network as Verilog expressions, mapped cells or LUT instances of a chosen width.
 
-![Current network → Select Verilog encoding → Expressions, cells or LUTs · After if -K 4, use write_verilog -K 4 to emit four-input LUT instances. The writer leaves the current network in place.](../figures/write_verilog.svg)
+![Which bit drives the LUT output? In the exported LUT, assign out = TT(in) treats the input as an address. Bit 0 is the rightmost bit of the hexadecimal constant.](../figures/write_verilog.svg)
 
 ## When to use
 

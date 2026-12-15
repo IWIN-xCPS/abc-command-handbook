@@ -4,7 +4,7 @@
 
 Export a two-level product cover. Collapse a multilevel network first and inspect the resulting size.
 
-![Two-level network → List product terms → PLA cover table](../figures/write_pla.svg)
+![Start with a ∧ b → List the single on-set cube → Write the two-level cover · The first two bits in 11 1 select the inputs. The final bit sets the output for that pattern.](../figures/write_pla.svg)
 
 ## When to use
 

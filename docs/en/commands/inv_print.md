@@ -4,7 +4,7 @@
 
 Print the stored inductive invariant to relate its clauses to register conditions.
 
-![Stored invariant → Display clauses → Register conditions](../figures/inv_print.svg)
+![Example clause → Make both literals false → Identify an excluded state · A state violates a clause only if every literal is false. Here the clause excludes q₀q₁ = 01.](../figures/inv_print.svg)
 
 ## When to use
 

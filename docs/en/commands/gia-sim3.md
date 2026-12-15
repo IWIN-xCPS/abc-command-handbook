@@ -4,7 +4,7 @@
 
 Use rarity-guided sequential simulation to explore register combinations that ordinary random vectors seldom reach.
 
-![Sampled register states → Prioritize rare combinations → Explore new trajectories](../figures/gia-sim3.svg)
+![Favor rare states → Reach QR = 10 → Expose bad in frame 2 · Rare-state simulation finds the failing frame on bug.blif. Two successive high inputs reproduce it.](../figures/gia-sim3.svg)
 
 ## When to use
 

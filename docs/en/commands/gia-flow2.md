@@ -4,7 +4,7 @@
 
 Optionally balance sums of products during synthesis and inspect mapped depth at the chosen LUT size.
 
-![Sum of products → Optionally balance terms → Measure mapped LUT depth](../figures/gia-flow2.svg)
+![Sum of products → Optionally balance terms → Measure mapped LUT depth · Here 24 incoming edges across 7 LUTs give an average of 3.43 used pins per LUT.](../figures/gia-flow2.svg)
 
 ## When to use
 

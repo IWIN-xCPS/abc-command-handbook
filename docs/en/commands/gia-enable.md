@@ -4,7 +4,7 @@
 
 Model enables by adding a register feedback selection path that holds state. Removal mode targets existing enable structures.
 
-![New data D and state Q → Enable selects D or Q → Load data or hold state](../figures/gia-enable.svg)
+![New data D and state Q → Enable selects D or Q → Load data or hold state · The mux feeds the register. EN = 0 recirculates Q, while EN = 1 loads D at the next clock edge.](../figures/gia-enable.svg)
 
 ## When to use
 

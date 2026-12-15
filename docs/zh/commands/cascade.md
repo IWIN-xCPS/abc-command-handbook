@@ -4,7 +4,7 @@
 
 尝试用一串相连的查找表实现输出函数。
 
-![输出 BDD → 尝试构造 LUT 链 → 返回原 AIG 的副本](../figures/cascade.svg)
+![输出 BDD → 尝试构造 LUT 链 → 返回原 AIG 的副本 · 后端尝试级联分解，返回的却是原 AIG 的副本。继续使用前应核对返回网络。](../figures/cascade.svg)
 
 ## 何时用
 

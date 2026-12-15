@@ -4,7 +4,7 @@
 
 Remove a constant output by zero-based index. The default tests for constant 0 and `-z` selects constant 1.
 
-![Output at index i → Check for 0 (or 1 with -z) → Remove matching output](../figures/removepo.svg)
+![Three pilot outputs → Tie output 0 low → Delete it and renumber · After removal, mux moves from index 1 to 0. An index saved before this operation may now refer to a different function.](../figures/removepo.svg)
 
 ## When to use
 

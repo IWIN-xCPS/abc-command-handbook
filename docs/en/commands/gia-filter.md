@@ -4,7 +4,7 @@
 
 Filter existing equivalence classes by partition membership.
 
-![Equivalence classes → Check partition membership → Filtered classes](../figures/gia-filter.svg)
+![Two candidate classes → Keep only registers → Or keep register classes · Q₁ and Q₂ are registers. With -f only registers survive. With -g a class with a register survives intact.](../figures/gia-filter.svg)
 
 ## When to use
 

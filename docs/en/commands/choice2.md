@@ -4,7 +4,7 @@
 
 Capture the input, balanced graph and successive resynthesis results to offer the mapper more equivalent structures.
 
-![Capture initial and balanced → Add resynthesis snapshots → Merge five snapshots](../figures/choice2.svg)
+![Capture initial and balanced → Add resynthesis snapshots → Merge five snapshots · Adding a snapshot after balancing and another resyn2 result gives five total. A mapper can choose among equivalent local structures.](../figures/choice2.svg)
 
 ## When to use
 

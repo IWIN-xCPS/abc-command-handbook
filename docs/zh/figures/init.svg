@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>两个锁存器 → 依序设置 -S 01 → q₀ = 0，q₁ = 1</title>
-<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 202" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>两个锁存器 → 依序设置 -S 01 → q₀ = 0，q₁ = 1 · 最左字符对应网络顺序中的第一个锁存器。复用初值串前先核对寄存器顺序。</title>
+<rect x="1" y="1" width="700" height="200" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -18,4 +18,5 @@
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <g transform="translate(499 37)"><rect x="41" y="14" width="82" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">q = 0</text><text x="82" y="57" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">r = 1</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">q₀ = 0，q₁ = 1</text>
+<text x="351" y="171" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">最左字符对应网络顺序中的第一个锁存器。复用初值串前先核对寄存器顺序。</text>
 </svg>

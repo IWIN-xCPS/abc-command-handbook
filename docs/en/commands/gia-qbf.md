@@ -4,7 +4,7 @@
 
 Find parameter values that force one combinational output high for every assignment of the remaining inputs. The first P primary inputs are parameters.
 
-![First P inputs as parameters → Test all other inputs → Seek ∃p ∀x f(p,x) = 1](../figures/gia-qbf.svg)
+![Require p ∧ x = 1 → Test x = 0 → No universal choice of p · The assignment x = 0 makes the output zero for both parameter values. Neither choice of p works for every x.](../figures/gia-qbf.svg)
 
 ## When to use
 

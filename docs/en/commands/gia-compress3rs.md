@@ -4,7 +4,7 @@
 
 Compress the GIA by repeated rewriting with depth growth allowed. Compare both AND count and maximum level.
 
-![Current GIA → Rewrite over several passes → Compare size and depth](../figures/gia-compress3rs.svg)
+![Current GIA → Rewrite over several passes → Compare size and depth · On pilot, &compress2rs also gives 19 ANDs but one more level. Comparing area alone misses the difference.](../figures/gia-compress3rs.svg)
 
 ## When to use
 

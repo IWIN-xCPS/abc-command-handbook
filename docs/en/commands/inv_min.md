@@ -4,7 +4,7 @@
 
 Try removing redundant clauses or literals from an invariant.
 
-![Invariant → Drop a clause or literal → Check reduced candidate](../figures/inv_min.svg)
+![Example invariant → Remove c or remove b → Check induction again · Removing clause c admits more states. Removing literal b from the first clause admits fewer. Either change can invalidate the proof.](../figures/inv_min.svg)
 
 ## When to use
 

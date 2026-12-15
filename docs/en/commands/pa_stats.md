@@ -4,7 +4,7 @@
 
 Report estimated half-perimeter wirelength and density overflow to assess wiring and crowding after restructuring.
 
-![Placed network → Check wires and crowding → HPWL and density overflow](../figures/pa_stats.svg)
+![Pins on one net → Measure its bounding box → Add width and height · A net spanning 5 units horizontally and 3 vertically contributes 8 to HPWL. This is a wirelength estimate before routing.](../figures/pa_stats.svg)
 
 ## When to use
 

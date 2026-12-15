@@ -4,7 +4,7 @@
 
 Absorb a shared LUT into its fanouts only when every resulting function fits the target LUT size.
 
-![x = a∧b, f(x,c,d,e) → Expand to a,b,c,d,e → Five inputs exceed K = 4](../figures/lutabsorb.svg)
+![x = a∧b, f(x,c,d,e) → Expand to a,b,c,d,e → Five inputs exceed K = 4 · Eliminating the node x would expose both a and b. Without simplification the remaining LUT would need one more input than it has.](../figures/lutabsorb.svg)
 
 ## When to use
 

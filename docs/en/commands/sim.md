@@ -4,7 +4,7 @@
 
 Simulate random inputs for several cycles to expose a bad output quickly. A clean run still needs a formal proof.
 
-![Random input patterns → Simulate multiple frames → Look for a bad output](../figures/sim.svg)
+![One possible random prefix → States reached in bug.blif → Check bad at each frame · Two consecutive high inputs are enough to find this bug. Missing such a pattern in a finite simulation cannot establish safety.](../figures/sim.svg)
 
 ## When to use
 

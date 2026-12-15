@@ -4,7 +4,7 @@
 
 Find repeated terms in multi-input XOR or AND logic so several branches can share one computation.
 
-![Repeated AND or XOR terms → Compute once → Reuse across branches](../figures/extract.svg)
+![Repeated AND or XOR terms → Compute once → Reuse across branches · Reusing a·b removes a duplicate computation. The adder example saves four ANDs at the same depth of 18.](../figures/extract.svg)
 
 ## When to use
 

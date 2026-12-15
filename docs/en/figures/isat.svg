@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>Miter output m → Ivy tests m = 1 → UNSAT proves m ≡ 0</title>
-<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 221" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>Miter output m → Ivy tests m = 1 → UNSAT proves m ≡ 0 · The miter asks whether any paired output can differ. Only UNSAT rules out every possible mismatch.</title>
+<rect x="1" y="1" width="700" height="219" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -16,6 +16,8 @@
 <rect x="478" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><rect x="51" y="22" width="62" height="36" rx="8" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="45" font-size="17" font-weight="600" fill="#007566" text-anchor="middle">m≡0</text></g>
+<g transform="translate(499 37)"><rect x="41" y="4" width="82" height="72" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="20" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">m = 1</text><text x="82" y="44" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">UNSAT</text><rect x="41" y="52" width="82" height="24" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="68" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">m ≡ 0</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">UNSAT proves m ≡ 0</text>
+<text x="351" y="171" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">The miter asks whether any paired output can differ. Only UNSAT rules out</text>
+<text x="351" y="190" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">every possible mismatch.</text>
 </svg>

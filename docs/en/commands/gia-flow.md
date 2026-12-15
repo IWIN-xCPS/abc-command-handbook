@@ -4,7 +4,7 @@
 
 Interleave synthesis with LUT mapping. Optionally target average delay and include `mfs2`.
 
-![Logic synthesis → Map into LUTs → Feed costs into next pass](../figures/gia-flow.svg)
+![Logic synthesis → Map into LUTs → Check both depths · The two depths on pilot count different units. Several AND levels can fit into a single LUT.](../figures/gia-flow.svg)
 
 ## When to use
 

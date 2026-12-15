@@ -4,7 +4,7 @@
 
 Use a configuration string to constrain joint synthesis of truth tables with equal input counts and explore sharing across outputs.
 
-![Tables E8 and 96 → Search for shared logic → Adder carry and sum](../figures/netexact.svg)
+![Tables E8 and 96 → Search for shared logic → Adder carry and sum · C is the majority bit and S is parity. Synthesis can reuse internal nodes across these two outputs.](../figures/netexact.svg)
 
 ## When to use
 

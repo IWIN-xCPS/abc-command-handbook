@@ -4,7 +4,7 @@
 
 Use simulation to propose equivalent nodes in a structurally hashed AIG, then use SAT to prove which signals can merge.
 
-![Equal simulation patterns → SAT searches for a mismatch → Split on a witness · With a = 0, a∧(b∨c) and a∧b agree. Input 101 separates them. Merging requires proof that no such difference exists.](../figures/ifraig.svg)
+![How does one counterexample split a candidate class? With a = 0 all three functions are 0. Here a = 1. Juxtaposition means AND. Only ab differs from u = a∧(b∨c).](../figures/ifraig.svg)
 
 ## When to use
 

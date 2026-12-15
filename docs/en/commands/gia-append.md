@@ -4,7 +4,7 @@
 
 Append another AIGER design with separate inputs and outputs by default. Check port correspondence before sharing inputs.
 
-![GIA and AIGER file → Keep inputs separate → Combine output lists](../figures/gia-append.svg)
+![GIA and AIGER file → Keep inputs separate → Combine output lists · Each AND has its own inputs. Both outputs remain available separately. A miter would compare them.](../figures/gia-append.svg)
 
 ## When to use
 

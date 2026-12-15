@@ -4,7 +4,7 @@
 
 Save an implementation for later merging. Store before and after optimization so `fraig_restore` can use both structures.
 
-![Current implementation → Check interface → Snapshot for fraig_restore](../figures/fraig_store.svg)
+![Current implementation → Check interface → Snapshot for fraig_restore · ABC compares later snapshots with the first interface. A saved copy keeps its structure while subsequent passes change the current graph.](../figures/fraig_store.svg)
 
 ## When to use
 

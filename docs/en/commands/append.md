@@ -4,7 +4,7 @@
 
 Append combinational logic to the current AIG, reusing named inputs and adding outputs so both sets of functions can be observed.
 
-![Two combinational designs → Share inputs by name → Both sets of outputs](../figures/append.svg)
+![pilot has three outputs → Reuse a, b and their AND → Add one observable output · The appended design computes a ∧ b. The current graph already contains that node, so only the output count increases.](../figures/append.svg)
 
 ## When to use
 

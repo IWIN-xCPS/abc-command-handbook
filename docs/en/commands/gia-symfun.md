@@ -4,7 +4,7 @@
 
 Construct symmetric functions based on input population count.
 
-![Input bit vector → Count the ones → Output depends on count](../figures/gia-symfun.svg)
+![Permute three bits → Both have two ones → Majority returns 1 · A three-input majority depends only on the number of high bits. Moving either 1 does not change the result.](../figures/gia-symfun.svg)
 
 ## When to use
 

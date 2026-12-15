@@ -4,7 +4,7 @@
 
 Read a BLIF text netlist into the regular workspace as logic nodes or directly as an AIG.
 
-![pilot.blif → Read local truth tables → 14 nodes, 19 cubes · With -a, the same logic uses 20 two-input ANDs. Both representations have seven levels.](../figures/read_blif.svg)
+![Which data pin does a BLIF cube select? The first bit selects a branch. A dash lets that input take either value. Each row shown makes mux high.](../figures/read_blif.svg)
 
 ## When to use
 

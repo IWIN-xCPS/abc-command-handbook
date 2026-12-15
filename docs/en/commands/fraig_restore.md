@@ -4,7 +4,7 @@
 
 Combine stored AIG snapshots and use functional equivalence to recover alternative structures as choices in the current network.
 
-![AIG snapshots → Merge equivalent signals → AIG with choices](../figures/fraig_restore.svg)
+![AIG snapshots → Merge equivalent signals → AIG with choices · Snapshots before and after balancing can implement the same function with different trees. The merged graph retains such choices for mapping.](../figures/fraig_restore.svg)
 
 ## When to use
 

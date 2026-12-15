@@ -4,7 +4,7 @@
 
 Check the inductive step of k-induction. Establish the initial cycles separately to prove safety from reset.
 
-![Assume k safe cycles → Check the next cycle → Base case still needed](../figures/ind.svg)
+![Base case at reset → Derive both next-state bits → Their product stays zero · For safe.blif, one next-state bit requires en and the other requires its complement. They cannot both be 1, so one induction step suffices for this argument.](../figures/ind.svg)
 
 ## When to use
 

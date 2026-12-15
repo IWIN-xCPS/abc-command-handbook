@@ -4,7 +4,7 @@
 
 Recognize full-adder chains and represent them as white boxes so later passes can preserve carry structure.
 
-![Sum and carry logic → Find full-adder chains → Preserve chains as boxes](../figures/gia-fadds.svg)
+![Sum and carry logic → Find full-adder chains → Preserve chains as boxes · Select -n for natural chains or -a to construct them. With both off the sample retains 72 ANDs.](../figures/gia-fadds.svg)
 
 ## When to use
 

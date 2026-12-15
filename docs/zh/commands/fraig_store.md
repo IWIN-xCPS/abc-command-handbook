@@ -4,7 +4,7 @@
 
 保存当前实现供稍后合并。优化前后各保存一次，再用 `fraig_restore` 同时利用两种结构。
 
-![当前实现 → 检查接口 → 快照供 fraig_restore 使用](../figures/fraig_store.svg)
+![当前实现 → 检查接口 → 快照供 fraig_restore 使用 · 后续快照要与第一份快照核对接口。保存后的副本不随当前网络的变换而改变。](../figures/fraig_store.svg)
 
 ## 何时用
 

@@ -4,7 +4,7 @@
 
 Build a circuit whose output flags a difference between two designs, ready for a solver to find a distinguishing input.
 
-![Shared inputs a=1, b=0 → AND = 0, OR = 1 → XOR = 1, mismatch · For implication mode (-i), a violation needs AND = 1 and OR = 0. No input pair can produce that result.](../figures/miter.svg)
+![Which input makes the miter high? The AND and OR see the same inputs. XOR (⊕) flags a difference. A single 1 disproves equivalence.](../figures/miter.svg)
 
 ## When to use
 

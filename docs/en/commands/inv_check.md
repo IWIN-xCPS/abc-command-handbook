@@ -4,7 +4,7 @@
 
 Check the stored invariant for inductiveness against the design in the GIA workspace.
 
-![Invariant + GIA → Check state transitions → Inductive or violated](../figures/inv_check.svg)
+![Cover all initial states → Close under every transition → Exclude bad states · I denotes the candidate invariant and T the transition relation. Passing only the initial-state check leaves later cycles unverified.](../figures/inv_check.svg)
 
 ## When to use
 

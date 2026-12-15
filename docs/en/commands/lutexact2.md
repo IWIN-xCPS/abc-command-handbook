@@ -4,7 +4,7 @@
 
 Synthesize a general LUT topology exactly.
 
-![Target function → Search by LUT count → UNKNOWN leaves a gap](../figures/lutexact2.svg)
+![Target function → Search by LUT count → UNKNOWN leaves a gap · An implementation with three LUTs only gives an upper bound if the two-LUT query timed out.](../figures/lutexact2.svg)
 
 ## When to use
 

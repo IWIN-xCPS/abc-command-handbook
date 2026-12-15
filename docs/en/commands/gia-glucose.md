@@ -4,7 +4,7 @@
 
 Solve DIMACS CNF with Glucose or use the current GIA when no file is given.
 
-![DIMACS CNF or GIA → Run Glucose → Inspect SAT status](../figures/gia-glucose.svg)
+![DIMACS CNF or GIA → Run Glucose → Inspect SAT status · In tiny.cnf the unit clause fixes x₂. The second clause then forces x₁ high too.](../figures/gia-glucose.svg)
 
 ## When to use
 

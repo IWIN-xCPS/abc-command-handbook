@@ -4,7 +4,7 @@
 
 Generate hexadecimal truth tables in batches.
 
-![Six variables → 64 bits per truth table → 16 hex digits per function](../figures/testrand.svg)
+![Six variables → 64 bits per truth table → 16 hex digits per function · Six independent inputs give 64 assignments. Packing four output bits per hex digit takes 16 digits.](../figures/testrand.svg)
 
 ## When to use
 

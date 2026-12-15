@@ -4,7 +4,7 @@
 
 Collapse logic by disjoint-support decomposition, separating subfunctions that depend on disjoint input sets.
 
-![Function support → Split disjoint input sets → Independent subfunctions](../figures/gia-dsd.svg)
+![Two products joined by OR → Separate variable sets → Compute each independently · Neither product uses an input from the other. Replacing c by a breaks this particular disjoint split.](../figures/gia-dsd.svg)
 
 ## When to use
 

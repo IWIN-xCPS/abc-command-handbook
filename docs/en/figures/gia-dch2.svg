@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 182" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>Synthesis snapshots → Match equivalent nodes → Selectable implementations</title>
-<rect x="1" y="1" width="700" height="180" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 242" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>Synthesis snapshots → Match equivalent nodes → Selectable implementations · The 22 ANDs include alternate structures. Only a later mapping tells which structures will actually be implemented.</title>
+<rect x="1" y="1" width="700" height="240" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -20,4 +20,6 @@
 <g transform="translate(499 37)"><path d="M16 40H25V20H118M25 40V60H118" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="60" y="8" width="44" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="82" y="24" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">f₁</text><rect x="60" y="48" width="44" height="24" rx="5" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="64" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">f₂</text><text x="82" y="45" font-size="14" font-weight="600" fill="#193959" text-anchor="middle">≡</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Selectable</text>
 <text x="581" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">implementations</text>
+<text x="351" y="192" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">The 22 ANDs include alternate structures. Only a later mapping tells which</text>
+<text x="351" y="211" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">structures will actually be implemented.</text>
 </svg>

@@ -156,16 +156,20 @@ def scenes():
         'compare': pair('f(x)', 'g(x)', '?'),
         'and': gate(), 'xor': gate('⊕'), 'or': gate('≥1'), 'not': (text(17, 44, 'x') + path('M30 40H130') + path('M56 16L102 40L56 64Z', BLUE, MIST)
                 + dot(108, 40, BLUE, 6) + dot(108, 40, WHITE, 4) + text(144, 44, '¬x')),
-        'mux': (path('M18 25H60M18 55H60M106 40H146M82 8V15')
+        'mux': (path('M18 25H60M18 55H60M106 40H146M82 3V15')
                 + path('M60 7L106 22V58L60 73Z', TEAL, MINT)
                 + text(80, 44, 'MUX', TEAL, 12)),
-        'sop': table('11– 1', '0–1 1'), 'truth': bits('0011', (2, 3), 23) + bits('0101', (1, 3), 56),
+        'sop': table('11– 1', '0–1 1'), 'truth': table('x → 0 0 1 1', 'y → 0 1 0 1', 'f → f₀ f₁ f₂ f₃', active=2),
         'cover': table('1 – 0 –', '0 1 1 –', '– 0 1 1'),
         'cube': bits('1–0–', (0, 2)), 'bits': bits('1010', (0, 2)),
         'lut': tile('LUT', 4), 'cell': tile('CELL'), 'nand': gate('&', 'a', 'b', 'y', True),
         'lib': bank('LIB'), 'store': bank('ABC'), 'saved': bank('AIG'),
-        'bdd': (circuit([(82, 13), (43, 40), (121, 40), (61, 68), (103, 68)],
-                        '01 02 13 14 23 24', 'xyy01', (4,))),
+        'bdd': (path('M25 40L82 16 139 40M25 40L82 65')
+                + dot(25,40,BLUE,11) + text(25,44,'x',WHITE)
+                + dot(82,16,BLUE,11) + text(82,20,'y',WHITE)
+                + cell(82,65,'0',26) + cell(139,40,'1',26,TEAL,MINT)
+                + path('M82 27V53') + text(44,18,'1') + text(44,70,'0')
+                + text(95,45,'0') + text(119,17,'1')),
         'dsd': circuit(tree, links, '    &⊕∨', (4, 5)),
         'groups': (box(10, 9, 65, 62, BLUE, MIST, 14) + box(89, 9, 65, 62, TEAL, MINT, 14)
                    + ''.join(dot(x, y, c, 5) for x, y, c in [(25, 24, BLUE), (39, 54, BLUE),
@@ -178,8 +182,8 @@ def scenes():
         'counter': bits('0110', (1, 2), 21) + bits('0111', (3,), 57),
         'cnf': table('a ∨ ¬b', 'b ∨ c', '¬a ∨ c'),
         'sat': table('SAT', 'UNSAT', '?', active=-1),
-        'witness': table('x = 01', 'bad = 1', active=1),
-        'proof': table('F ⇒ P', 'F ⇒ F′'), 'check': table('0', '1', '?', active=-1),
+        'witness': table('x = cex', 'bad(x) = 1', active=1),
+        'proof': table('Init ⇒ F', 'F ∧ T ⇒ F′', 'F ⇒ P', active=1), 'check': table('0', '1', '?', active=-1),
         'cycle': path('M37 41a45 32 0 1 1 12 21l-1 11m1 -11 11 2', TEAL, width=2.6) +
                  text(82, 45, 'i + 1', TEAL, 15),
         'bars': columns([12, 30, 47, 58, 36, 19], 3),
@@ -205,8 +209,8 @@ def scenes():
         'pack': (box(14, 11, 136, 58, TEAL, MINT) + bits('10110', (0, 2, 3))),
         'split': path('M16 40H81V15H137M81 40V65H137') + dot(16,40) + dot(81,40) +
                  dot(137,15,TEAL,7) + dot(137,65,TEAL,7),
-        'join': path('M16 15H81V65H16M81 40H137') + dot(16,15) + dot(16,65) +
-                dot(81,40) + dot(137,40,TEAL,7),
+        'join': path('M16 15H49V31H65M16 65H49V49H65M99 40H137') + dot(16,15) + dot(16,65) +
+                cell(82,40,'ƒ',34,TEAL,MINT) + dot(137,40,TEAL,5),
         'seq': trio('Q', 'ƒ', 'Q′'), 'stages': trio('1', '2', '3'),
     }
 
@@ -237,12 +241,18 @@ def vocabulary(keys):
     from sketches_cases import alternatives, factor
 
     artwork = scenes()
-    for batch in (algorithms(), interfaces(), gia()):
+    from examples_alg import extras as algorithm_examples
+    from examples_io import extras as interface_examples
+    from examples_gia import extras as gia_examples
+    for batch in (algorithms(), interfaces(), gia(), algorithm_examples(), interface_examples(), gia_examples()):
         assert not artwork.keys() & batch.keys()
         artwork.update(batch)
     cases = alternatives(artwork)
     artwork.update({
         'factored': factor(True), 'expanded': factor(False),
+        'weighted': table('w = 1, 1, 1','x = 1, 0, 1', active=1),
+        'weighted-sum': table('1 + 0 + 1','Σ = 2', active=1),
+        'enough': table('2 ≥ 2','y = 1', active=1),
         'output-phase': table('a, b → y', 'a, b → ¬y', active=1),
         'stage-left': trio('f', 'Q', 'g'),
         'stage-right': trio('f', 'g', 'Q'),

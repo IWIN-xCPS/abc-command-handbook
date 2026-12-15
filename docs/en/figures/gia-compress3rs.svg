@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 182" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>Current GIA → Rewrite over several passes → Compare size and depth</title>
-<rect x="1" y="1" width="700" height="180" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 242" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>Current GIA → Rewrite over several passes → Compare size and depth · On pilot, &amp;compress2rs also gives 19 ANDs but one more level. Comparing area alone misses the difference.</title>
+<rect x="1" y="1" width="700" height="240" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -17,7 +17,9 @@
 <rect x="478" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><rect x="33" y="14" width="98" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">i/o   lat</text><rect x="33" y="40" width="98" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="57" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">and   lev</text></g>
+<g transform="translate(499 37)"><rect x="41" y="14" width="82" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">and=19</text><rect x="41" y="40" width="82" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="57" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">lev=4</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Compare size and</text>
 <text x="581" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">depth</text>
+<text x="351" y="192" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">On pilot, &amp;compress2rs also gives 19 ANDs but one more level. Comparing</text>
+<text x="351" y="211" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">area alone misses the difference.</text>
 </svg>

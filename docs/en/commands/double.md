@@ -4,7 +4,7 @@
 
 Place two parallel copies of an SOP circuit in one network for experiments requiring duplicate logic.
 
-![SOP network → Duplicate in parallel → Two copies in one network](../figures/double.svg)
+![One copy of pilot → Give each copy its own ports → Two parallel copies · Unlike append with shared inputs, double duplicates the ports too. Both copies have seven levels, so the depth stays seven.](../figures/double.svg)
 
 ## When to use
 

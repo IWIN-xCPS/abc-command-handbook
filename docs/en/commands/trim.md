@@ -4,7 +4,7 @@
 
 Remove constant outputs and unused inputs. Port counts and indices can change after trimming.
 
-![Network ports → Drop constants and idle pins → Smaller port list](../figures/trim.svg)
+![Start with ten inputs → Make match constant → Trim redundant ports · In this example trim removes the constant output. All ten inputs still feed mux or parity, so the input count stays at ten.](../figures/trim.svg)
 
 ## When to use
 

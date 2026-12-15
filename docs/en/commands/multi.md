@@ -4,7 +4,7 @@
 
 Group neighboring two-input ANDs into larger logic nodes. Inspect SOPs or remap the resulting logic network.
 
-![(a∧b)∧c → Group adjacent ANDs → One 3-input AND](../figures/multi.svg)
+![Two AND levels → Substitute x into y → One three-input AND · The intermediate signal x can disappear if no other node uses it. The new node has a larger fanin.](../figures/multi.svg)
 
 ## When to use
 

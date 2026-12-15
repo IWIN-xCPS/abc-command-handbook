@@ -4,7 +4,7 @@
 
 Search with SAT for an implementation of a hexadecimal truth table with up to six variables.
 
-![Hex truth table → SAT search for a cover → Inspect candidate mapping](../figures/gia-exmap.svg)
+![Decode hex 6 → Target XOR → Search at N = 3 · The middle two rows of the truth table are 1, so the target is XOR. The search asks for three nodes and needs an external solver.](../figures/gia-exmap.svg)
 
 ## When to use
 

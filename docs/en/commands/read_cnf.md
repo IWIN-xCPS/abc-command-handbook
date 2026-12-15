@@ -4,7 +4,7 @@
 
 Build a logic network from a CNF file. Invoke a solver separately for satisfiability.
 
-![DIMACS clauses → Build ORs and conjunction → Logic network](../figures/read_cnf.svg)
+![Two clauses in tiny.cnf → OR within each clause → AND the clauses · Variables 1 and 2 denote a and b. The second clause forces b = 1, so (a ∨ ¬b) ∧ b simplifies to a ∧ b. Zero ends a clause.](../figures/read_cnf.svg)
 
 ## When to use
 

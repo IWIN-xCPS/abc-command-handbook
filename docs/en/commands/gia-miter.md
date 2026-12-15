@@ -4,7 +4,7 @@
 
 Build a difference circuit by comparing corresponding outputs of the GIA and another AIGER design. A separate proof determines whether a difference can reach one.
 
-![GIA and AIGER design → XOR corresponding outputs → Miter for a later proof](../figures/gia-miter.svg)
+![Compare two copies → XOR cancels equal signals → One constant output · The sample compares the design with its own export. Equal functions cancel at XOR, leaving a constant-zero output.](../figures/gia-miter.svg)
 
 ## When to use
 

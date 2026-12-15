@@ -4,7 +4,7 @@
 
 Use one cut per node for a fast rewrite. Check node savings with the default level constraint enabled.
 
-![One cut per node → Try a local rewrite → Check node savings](../figures/gia-drw.svg)
+![One cut per node → Try a local rewrite → Check node savings · The identity illustrates a candidate. In the recorded run 25 cut states were explored and zero rewrites were applied.](../figures/gia-drw.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Evaluate equivalent rewrites of four-input cuts on a placed AIG and use geometry when selecting local implementations.
 
-![Placed 4-input cut → Compare equivalent shapes → Geometry-aware rewrite](../figures/pa_rw.svg)
+![Four-input cut → Score using placement → Compare pilot HPWL · Both pa_rw and pa_rf leave 20 nodes. A different arrangement changes the bounding boxes of their nets.](../figures/pa_rw.svg)
 
 ## When to use
 

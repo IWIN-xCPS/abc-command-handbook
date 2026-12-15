@@ -4,7 +4,7 @@
 
 Unroll consecutive frames into combinational logic. Register initialization controls the states allowed in the first frame.
 
-![Initial register values → Link consecutive frames → Combinational expansion](../figures/gia-frames.svg)
+![Initial register values → Link consecutive frames → Combinational expansion · Each state input in the next frame takes the preceding frame’s register input. The example exposes one input and one output per frame.](../figures/gia-frames.svg)
 
 ## When to use
 

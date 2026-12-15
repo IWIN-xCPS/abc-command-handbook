@@ -4,7 +4,7 @@
 
 Keep the first P inputs as parameters and cofactor the rest. OR the cofactors for existential quantification or AND them for universal quantification.
 
-![Keep parameters p → Cofactor f(p,x) over x → OR for ∃, AND for ∀](../figures/gia-qvar.svg)
+![Keep parameter p → Fix x each way → Combine the cofactors · OR the two cofactors for existential quantification. AND them for universal quantification.](../figures/gia-qvar.svg)
 
 ## When to use
 

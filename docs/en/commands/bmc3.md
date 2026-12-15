@@ -4,7 +4,7 @@
 
 Unroll dynamically and solve by frame, with support for tracking counterexamples across outputs. Fold separate constraints into the property first.
 
-![Unroll dynamically → Solve by output and frame → Optionally keep each trace](../figures/bmc3.svg)
+![Candidate inputs in bug.blif → Query bad in each frame → Output 0 fails at frame 2 · Each SAT query asks whether some input history can assert an output. A witness gives the input sequence to replay.](../figures/bmc3.svg)
 
 ## When to use
 

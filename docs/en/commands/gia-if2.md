@@ -4,7 +4,7 @@
 
 Map priority cuts directly on the GIA and recover LUT area. With structural choices, the defaults retain four nontrivial cuts and remove irrelevant variables.
 
-![GIA nodes → Rank priority cuts → Recover LUT area](../figures/gia-if2.svg)
+![GIA nodes → Rank priority cuts → Recover LUT area · Multiply each LUT count by its used pins. The example has 2 + 6 + 16 = 24 edges.](../figures/gia-if2.svg)
 
 ## When to use
 

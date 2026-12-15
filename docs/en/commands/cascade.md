@@ -4,7 +4,7 @@
 
 Try to implement the output function as a chain of lookup tables.
 
-![Output BDD → Try chained LUTs → Return a copy of the AIG](../figures/cascade.svg)
+![Output BDD → Try chained LUTs → Return a copy of the AIG · The backend tries a cascade decomposition but returns a copy of the original AIG. Compare the returned network before using it.](../figures/cascade.svg)
 
 ## When to use
 

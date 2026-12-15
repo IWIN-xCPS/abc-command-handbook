@@ -4,7 +4,7 @@
 
 Read truth tables, remove variables on which each function is independent and group results by support size.
 
-![Fix x to 0 and 1 → Equal cofactors? → Drop x if equal](../figures/testsupp.svg)
+![Fix x to 0 and 1 → Equal cofactors? → Drop x if equal · If both cofactors agree on every other input, flipping x never changes the result. The function can drop x.](../figures/testsupp.svg)
 
 ## When to use
 

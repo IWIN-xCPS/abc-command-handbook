@@ -4,7 +4,7 @@
 
 Inspect the inputs supporting each combinational output. Distinguish reachability in the graph from functional dependence.
 
-![Output function → Check input dependence → Supporting input set](../figures/print_supp.svg)
+![Start at each output → Trace paths to inputs → Count distinct inputs · Structural support counts each reachable input once. Even though ab feeds both branches of mux, a and b each count only once.](../figures/print_supp.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Gate outputs with a startup delay chain to hold them low for the first frames. The help’s “true” conflicts with the implemented gating.
 
-![-F 2 starts at 00 → Shift in 1 twice → Outputs open at frame 2](../figures/blockpo.svg)
+![Shift in a 1 each cycle → Enable bits 00 → 10 → 11 → Pass outputs from frame 2 · With -F 2, the extra register pair masks frames 0 and 1. The final bit enables the original outputs.](../figures/blockpo.svg)
 
 ## When to use
 

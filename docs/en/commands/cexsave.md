@@ -4,7 +4,7 @@
 
 Copy the current sequential counterexample to a separate slot for later loading or merging.
 
-![Current witness → Copy to saved slot → Overwrite previous copy](../figures/cexsave.svg)
+![Current failure at t = 2 → Copy the witness → Replace the saved trace · The two high en inputs are part of the witness. Another cexsave overwrites this single saved copy.](../figures/cexsave.svg)
 
 ## When to use
 

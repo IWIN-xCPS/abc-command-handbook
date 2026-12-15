@@ -4,7 +4,7 @@
 
 Generate small supergates using only two-input ANDs and inverters to study depth and input-width limits.
 
-![AND2 and inverters → Bound width and depth → Small supergates](../figures/super2.svg)
+![Three inputs, two levels → Compare tried and computed → Read the limits in the name · At level 2, Tried is 496 and Computed is 63. A trial need not yield a new result.](../figures/super2.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Consolidate frame-specific gate selections into a fixed gate map for flows requiring one structure.
 
-![Frame-specific selections → Consolidate selected gates → One shared gate map](../figures/gia-vta_gla.svg)
+![Frame-specific selections → Consolidate selected gates → One shared gate map · A gate needed in just one frame now appears in the shared set. This can increase the logic retained in other frames.](../figures/gia-vta_gla.svg)
 
 ## When to use
 

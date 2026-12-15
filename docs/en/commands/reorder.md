@@ -4,7 +4,7 @@
 
 Reorder local BDD variables by sifting to try to reduce decision-diagram size.
 
-![Local BDD order → Sift variables → Compare BDD sizes](../figures/reorder.svg)
+![Start from local BDDs → Try another variable order → Check the size on pilot · Changing the decision order can change BDD size without changing a function. On this design the total stays at 29.](../figures/reorder.svg)
 
 ## When to use
 

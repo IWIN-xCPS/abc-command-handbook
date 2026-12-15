@@ -4,7 +4,7 @@
 
 用 Glucose 求解 DIMACS CNF，省略文件时处理当前 GIA。
 
-![DIMACS CNF 或 GIA → 调用 Glucose → 查看可满足性状态](../figures/gia-glucose.svg)
+![DIMACS CNF 或 GIA → 调用 Glucose → 查看可满足性状态 · 在 tiny.cnf 中，单子句固定 x₂，另一个子句随之要求 x₁ 也为 1。](../figures/gia-glucose.svg)
 
 ## 何时用
 

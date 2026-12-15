@@ -4,7 +4,7 @@
 
 Write the solver's counterexample to a file to reproduce the first output mismatch.
 
-![Solver counterexample → Write input values → Witness for replay](../figures/write_cex.svg)
+![Ask SAT to make AND true → Both inputs must be 1 → Save the witness · The saved values witness one satisfying assignment. They must be interpreted using the same input ordering as the solved graph.](../figures/write_cex.svg)
 
 ## When to use
 

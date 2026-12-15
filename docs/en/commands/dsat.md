@@ -4,7 +4,7 @@
 
 Find a satisfying input for a single-output combinational AIG. For a difference circuit the model distinguishes the implementations.
 
-![Target a∧b = 1 → SAT selects input 11 → Simulate to verify witness](../figures/dsat.svg)
+![Target a∧b = 1 → SAT selects input 11 → Simulate to verify witness · Check a satisfying assignment by evaluating the circuit. For a two-input AND, only 11 makes the target high.](../figures/dsat.svg)
 
 ## When to use
 

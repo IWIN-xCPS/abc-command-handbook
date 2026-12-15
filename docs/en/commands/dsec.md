@@ -4,7 +4,7 @@
 
 Check whether two registered designs, starting in their respective initial states, produce matching outputs cycle by cycle for the same inputs.
 
-![Shared input sequence → Track reachable state pairs → Look for an output mismatch · The designs may encode states differently. One reachable disagreement disproves equivalence even if every earlier output matched.](../figures/dsec.svg)
+![When do two machines disagree? Each box shows qr. Both registers start at 0. A prime marks the next state. Drive en high on both edges and check bad = q ∧ r at each frame.](../figures/dsec.svg)
 
 ## When to use
 

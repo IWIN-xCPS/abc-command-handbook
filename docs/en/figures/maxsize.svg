@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 182" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>Mapped gates → Find largest in each class → Maximum drive sizes</title>
-<rect x="1" y="1" width="700" height="180" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 242" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>A mapped gate → Compare example areas → Select the largest variant · For three cells implementing the same function with areas 1, 2 and 4, maxsize selects 4. A larger input load can slow the preceding stage.</title>
+<rect x="1" y="1" width="700" height="240" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <g transform="translate(39 37)"><path d="M8 40H156" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="54" y="22" width="56" height="36" rx="5" fill="#ffffff" stroke="#215ac0" stroke-width="1.6"/><text x="82" y="44" font-size="15" font-weight="600" fill="#215ac0" text-anchor="middle">ƒ</text></g>
-<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Mapped gates</text>
+<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">A mapped gate</text>
 <path d="M229 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="248" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="268" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">02</text>
 <path d="M286 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(269 37)"><rect x="9" y="28" width="44" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="31" y="44" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">S</text><rect x="60" y="28" width="44" height="24" rx="5" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">M</text><rect x="111" y="28" width="44" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="133" y="44" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">L</text></g>
-<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Find largest in each</text>
-<text x="351" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">class</text>
+<g transform="translate(269 37)"><text x="30" y="18" font-size="12" font-weight="600" fill="#193959" text-anchor="middle">S</text><rect x="59" y="8" width="17.5" height="12" rx="2" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="146" y="18" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">1</text><text x="30" y="43" font-size="12" font-weight="600" fill="#193959" text-anchor="middle">M</text><rect x="59" y="33" width="35.0" height="12" rx="2" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="146" y="43" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">2</text><text x="30" y="68" font-size="12" font-weight="600" fill="#193959" text-anchor="middle">L</text><rect x="59" y="58" width="70.0" height="12" rx="2" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="146" y="68" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">4</text></g>
+<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Compare example</text>
+<text x="351" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">areas</text>
 <path d="M459 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="478" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <g transform="translate(499 37)"><path d="M8 40H156" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="40" y="12" width="84" height="56" rx="5" fill="#ffffff" stroke="#007566" stroke-width="1.6"/><text x="82" y="44" font-size="15" font-weight="600" fill="#007566" text-anchor="middle">ƒ</text></g>
-<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Maximum drive sizes</text>
+<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Select the largest</text>
+<text x="581" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">variant</text>
+<text x="351" y="192" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">For three cells implementing the same function with areas 1, 2 and 4,</text>
+<text x="351" y="211" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">maxsize selects 4. A larger input load can slow the preceding stage.</text>
 </svg>

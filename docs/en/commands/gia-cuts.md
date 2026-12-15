@@ -4,7 +4,7 @@
 
 Enumerate small cuts per node with separate limits on leaves and cuts retained. Local truth tables can be computed alongside them.
 
-![Node fanins → Bound the number of leaves → Retain limited cuts per node](../figures/gia-cuts.svg)
+![Root r with children u,v → Cut with two leaves → Cut with four leaves · Each path to r crosses either cut. The green leaves are {u,v} or {a,b,c,d}. K bounds leaves and C bounds retained cuts per node.](../figures/gia-cuts.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Generate an adder tree from bit counts per column, write `out.blif` and load it as the current network.
 
-![Bit counts per column → Build an adder tree → Write and reload out.blif](../figures/genat.svg)
+![Input bits by weight → Add the maximum weights → Choose four output bits · For genat 3 2 1, the six inputs have weights 1, 1, 1, 2, 2 and 4. Their largest sum is 11, beyond the three-bit limit of 7.](../figures/genat.svg)
 
 ## When to use
 

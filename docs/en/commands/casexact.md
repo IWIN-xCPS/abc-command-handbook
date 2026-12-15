@@ -4,7 +4,7 @@
 
 Search for a single-rail LUT cascade in which each stage passes one result forward.
 
-![First LUT uses a,b,c → Pass one signal r → Next LUT uses r,d,e](../figures/casexact.svg)
+![First LUT uses a,b,c → Pass one signal r → Next LUT uses r,d,e · One input of the second LUT carries r. The two three-input LUTs can therefore cover five external signals.](../figures/casexact.svg)
 
 ## When to use
 

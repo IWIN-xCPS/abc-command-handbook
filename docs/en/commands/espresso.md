@@ -4,7 +4,7 @@
 
 Minimize two-level logic with Espresso on a PLA file. Inspect the resulting cover for merged input patterns.
 
-![PLA cover → Minimize with Espresso → Reduced two-level cover](../figures/espresso.svg)
+![Original PLA → Merge adjacent OR patterns → Minimized cover · The OR output is high whenever either input is 1. A dash leaves the other input free. The AND output still needs 11.](../figures/espresso.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Fix an input to a constant and inspect the function on the remaining variables. Input numbering starts at zero.
 
-![f(x, y) → Fix x = 0 → Cofactor f(0, y)](../figures/gia-cof.svg)
+![Start with a ∧ b → Fix a = 1 with -V 0 -C 1 → Only b remains · The example fixes input 0, named a, to 1. In a ∧ b this leaves only b. Fixing a to 0 instead forces zero.](../figures/gia-cof.svg)
 
 ## When to use
 

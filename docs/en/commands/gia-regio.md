@@ -4,7 +4,7 @@
 
 Register both primary inputs and outputs by default while retaining internal structure. Account for the added cycles during verification.
 
-![Input registers → Original internal logic → Output registers](../figures/gia-regio.svg)
+![Input registers → Original internal logic → Output registers · Registering ten inputs and three outputs requires thirteen state bits. The internal 20 ANDs remain.](../figures/gia-regio.svg)
 
 ## When to use
 

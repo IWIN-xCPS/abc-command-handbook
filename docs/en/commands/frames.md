@@ -4,7 +4,7 @@
 
 Unroll multiple register transitions into combinational logic. Use `-i` to fix the initial state for post-reset analysis.
 
-![State at cycle 0 → Connect successive frames → Unrolled combinational logic](../figures/frames.svg)
+![Copy the transition logic → Start at zero with -i → Read three frame outputs · Each frame gets a fresh en. In frame 2, q holds en₁ and r holds en₀, so bad first becomes possible after two updates.](../figures/frames.svg)
 
 ## When to use
 

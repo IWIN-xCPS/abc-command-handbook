@@ -4,7 +4,7 @@
 
 Assign dedicated edges in a LUT network and assess delay. Recovering edges from packing requires packing data.
 
-![Mapped LUT network → Assign dedicated links → Evaluate path delay](../figures/gia-edge.svg)
+![Mapped LUT network → Assign dedicated links → Evaluate path delay · A delay target of 2 admits a wiring solution here. At 1 the same instance becomes unsatisfiable.](../figures/gia-edge.svg)
 
 ## When to use
 

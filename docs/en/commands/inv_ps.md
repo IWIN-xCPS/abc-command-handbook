@@ -4,7 +4,7 @@
 
 Summarize the invariant size and compare clause and literal counts before and after inv_min.
 
-![Invariant → Count clauses and literals → Size before/after inv_min](../figures/inv_ps.svg)
+![Example invariant → Separate its two clauses → Count literal occurrences · The first clause contains two literals and the second one. Compare both counts when evaluating inv_min.](../figures/inv_ps.svg)
 
 ## When to use
 

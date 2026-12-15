@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>初始 LUT 映射 → 用 SAT 优化并重新映射 → 在深度限制下减少用量</title>
-<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 202" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>初始 LUT 映射 → 用 SAT 优化并重新映射 → 在深度限制下减少用量 · 样例仍然是七个 LUT、三层逻辑。尝试缩小覆盖未必能获得收益。</title>
+<rect x="1" y="1" width="700" height="200" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -16,6 +16,7 @@
 <rect x="478" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><rect x="11" y="28" width="44" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="33" y="44" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">LUT</text><rect x="60" y="28" width="44" height="24" rx="5" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">LUT</text><rect x="109" y="28" width="44" height="24" rx="5" fill="#ffebd7" stroke="#ad4c18" stroke-width="1.6"/><path d="M123 32l16 16m0 -16l-16 16" fill="none" stroke="#ad4c18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(499 37)"><rect x="41" y="14" width="82" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">7 LUT</text><rect x="41" y="40" width="82" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="57" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">lev=3</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">在深度限制下减少用量</text>
+<text x="351" y="171" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">样例仍然是七个 LUT、三层逻辑。尝试缩小覆盖未必能获得收益。</text>
 </svg>

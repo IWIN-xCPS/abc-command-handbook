@@ -4,7 +4,7 @@
 
 Separate mismatch terms in a single-output miter by looking for a top-level OR. Success depends on the structure still present.
 
-![Single miter output → Split top-level OR → Separate mismatch terms](../figures/gia-demiter.svg)
+![Single miter output → Split top-level OR → Separate mismatch terms · A visible OR at the root lets ABC expose the terms separately. A 1 on either term raises the original output.](../figures/gia-demiter.svg)
 
 ## When to use
 

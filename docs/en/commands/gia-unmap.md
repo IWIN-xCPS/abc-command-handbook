@@ -4,7 +4,7 @@
 
 Clear mapping and packing information to remap the underlying graph. The -c switch takes a separate cell-to-LUT conversion path.
 
-![Mapped graph → Remove mapping and packing → Keep the underlying GIA](../figures/gia-unmap.svg)
+![Mapped graph → Remove mapping and packing → Keep the underlying GIA · Only the mapping metadata disappears. The underlying AND graph still determines the next mapping input.](../figures/gia-unmap.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Inspect statistics of the attached external don't-care network to understand which inputs a comparison may exclude.
 
-![Current network → Inspect external DCs → Size of attached network](../figures/print_exdc.svg)
+![Design a ∧ b → External mask a ∨ b → Report the mask network · The reported two products describe the OR mask. The original AND has only one product.](../figures/print_exdc.svg)
 
 ## When to use
 

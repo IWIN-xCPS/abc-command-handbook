@@ -4,7 +4,7 @@
 
 给定 LUT 数量和宽度，搜索能实现目标真值表的网络。
 
-![四输入与真值表 8000 → 首级 LUT₁ = a∧b∧c → 次级 LUT₂ = LUT₁∧d](../figures/lutexact.svg)
+![四输入与真值表 8000 → 首级 LUT₁ = a∧b∧c → 次级 LUT₂ = LUT₁∧d · 一个三输入 LUT 无法同时观察四个独立输入。第二级 LUT 将 r 和剩余的 d 合并。](../figures/lutexact.svg)
 
 ## 何时用
 

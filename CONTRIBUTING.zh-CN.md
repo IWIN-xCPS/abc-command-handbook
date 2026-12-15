@@ -29,7 +29,9 @@
 
 修改 `data/visual-*.tsv` 时，每行用制表符分隔命令 ID、图解类型、英文步骤、中文步骤、英文图注、中文图注。三步之间用 `|` 分隔，无图注时填 `-`。没有合适图解的条目标为 `skip`，留空两列步骤，写明两种语言的理由。
 
-在 `data/diagram-art.tsv` 里为每个步骤选一个 `scripts/sketches*.py` 中的图元。核心命令的两个示例放在 `data/diagram-cases.tsv`，对应的图形在 `scripts/sketches_cases.py`。用 `python scripts/diagrams.py --write` 更新两种语言的 SVG 和手册引用，再检查桌面、窄屏和深色主题下的效果。修改数值前请核对对应示例的输出。
+制作三步图解时，在 `data/diagram-art.tsv` 里为每步选用 `scripts/sketches*.py` 或 `scripts/examples_*.py` 中的图元。成对示例放在 `data/diagram-cases.tsv`，并排对照图见 `scripts/lessons.py`，其他成对图形见 `scripts/sketches_cases.py`。`scripts/timelines.py` 中的步骤要与 `abc.rc` 的别名展开顺序一致。运行 `python scripts/test_diagrams.py` 核对示例和脚本顺序。
+
+用 `python scripts/diagrams.py --write` 更新两种语言的 SVG 和手册引用，再检查桌面、窄屏和深色主题下的效果。修改数值前请核对对应示例的输出。
 
 11 个交互实验使用独立的图解与对照表。要更新这部分，先核对实验数据，再按对应生成器运行 `python scripts/illustrations.py` 和 `python scripts/comparisons.py --write`，或 `python scripts/tutorial_pages.py`。修改学习路线后，逐节从新会话重放，确认两种语言的代码、输入路径和结果一致。
 

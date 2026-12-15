@@ -4,7 +4,7 @@
 
 Convert a strashed AIG into a logic network with sum-of-products node functions for commands requiring SOP input.
 
-![Strashed AIG → Convert node functions → SOP logic network](../figures/logic.svg)
+![Start with the pilot AIG → Convert each binary AND → Count incoming edges · Each of 20 nodes has two incoming edges. The resulting network therefore reports 40 edges, even where several gates share a signal.](../figures/logic.svg)
 
 ## When to use
 

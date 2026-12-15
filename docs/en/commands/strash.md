@@ -4,7 +4,7 @@
 
 Convert the combinational logic of the current network into an AND-inverter graph (AIG). AND gates with the same inputs and edge polarities share one node.
 
-![a∧b and b∧a → Hash ordered fanin pairs → One shared AND node · The key includes edge polarity. Both orders share one node, but a∧¬b needs a different key.](../figures/strash.svg)
+![When can two outputs share an AND? ABC orders the two inputs before lookup. A dot joins wires. The open circle inverts b, so that pair has a different key.](../figures/strash.svg)
 
 ## When to use
 

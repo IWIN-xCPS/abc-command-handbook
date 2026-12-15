@@ -4,7 +4,7 @@
 
 Split a single-output combinational miter along its top AND structure. The output must have an uncomplemented AND driver.
 
-![Miter with positive AND root → Split top conjunction → Separate targets](../figures/topand.svg)
+![A positive AND root → Expose both fanins → Two separate outputs · To satisfy the original target, a single assignment must make both outputs high. Solving each output separately can choose incompatible inputs.](../figures/topand.svg)
 
 ## When to use
 

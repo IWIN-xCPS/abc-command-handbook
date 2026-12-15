@@ -4,7 +4,7 @@
 
 Capture potential loops using extra input and shadow registers, converting liveness violations into safety targets.
 
-![Save a candidate loop start → Watch for a state revisit → Encode violation as safety](../figures/l2s.svg)
+![Save a candidate state → Follow the state sequence → Return to the saved state · A repeated state can close a loop. The safety monitor must also check the liveness and fairness conditions on that loop. A repeat alone proves no violation.](../figures/l2s.svg)
 
 ## When to use
 

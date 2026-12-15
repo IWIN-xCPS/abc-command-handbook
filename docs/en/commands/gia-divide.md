@@ -4,7 +4,7 @@
 
 Split at a logic level and write two AIG files. The backend asserts exactly two parts. A zero level selects the midpoint automatically.
 
-![Layered GIA → Cut at one logic level → Two AIG files](../figures/gia-divide.svg)
+![Layered GIA → Cut at one logic level → Two AIG files · The ten signals crossing level 3 become the interface between files. Preserve their order when reconnecting them.](../figures/gia-divide.svg)
 
 ## When to use
 

@@ -102,8 +102,8 @@ def extras():
         'fault': parallel('ƒ(x)', 'ƒ(x)|a=0'),
         'fewer': (cell(33,40,'LUT',44) + cell(82,40,'LUT',44,TEAL,MINT)
                   + box(109,28,44,24,AMBER,WARN) + xmark(131,40)),
-        'fewerpins': (path('M22 12H80M22 39H80M22 66H80M132 40H154')
-                      + box(80,7,52,65,TEAL,MINT) + text(106,45,'ƒ',TEAL,18) + xmark(38,39)),
+        'fewerpins': (path('M22 16H80M22 32H80M22 48H80M22 64H80M132 40H154')
+                      + box(80,7,52,65,TEAL,MINT) + text(106,45,'ƒ',TEAL,18) + xmark(38,32)),
         'fixed': table('x = 0    y = a', 'x = 1    y = a',active=-1),
         'gia20': table('GIA', 'and = 20',active=1),
         'grid': grid(),

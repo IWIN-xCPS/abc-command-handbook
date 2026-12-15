@@ -4,7 +4,7 @@
 
 Enumerate feasible assignments for specified window input and output node IDs and write the Boolean relation for local synthesis.
 
-![Window boundary nodes → Enumerate feasible values → Write a Boolean relation](../figures/gia-genrel.svg)
+![Window boundary nodes → Enumerate feasible values → Write a Boolean relation · For the selected two-input AND, only one of the four possible input pairs can produce 1.](../figures/gia-genrel.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Rebuild and replace ABC’s current network from the GIA so ordinary commands see the result of `&` operations.
 
-![Balanced GIA from &b → Rebuild the ABC network → Inspect with print_stats · With &get -n before &b, pilot.blif retains the output names match, mux and parity after &put.](../figures/gia-put.svg)
+![What does &put bring back? Two separate pilot runs start from the same AIG. &b leaves an AND graph. &if supplies a LUT cover that &put can rebuild as logic nodes.](../figures/gia-put.svg)
 
 ## When to use
 

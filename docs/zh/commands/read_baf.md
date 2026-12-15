@@ -4,7 +4,7 @@
 
 从 ABC 的 BAF 二进制表示恢复网络。与 AIGER 交换时应改用对应的读写器。
 
-![二进制 BAF 文件 → 解码 ABC 的 AIG 格式 → 恢复网络](../figures/read_baf.svg)
+![读取二进制 BAF → 还原与反相图 → 检查 pilot 往返结果 · 读回的示例有 10 个输入、3 个输出，深度为 7。不同的二进制格式要选用各自的读取器。](../figures/read_baf.svg)
 
 ## 何时用
 

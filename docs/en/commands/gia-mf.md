@@ -4,7 +4,7 @@
 
 Find a LUT cover with MF priority cuts. Vary area-flow and local exact-area rounds independently to study the cost of shared logic.
 
-![MF priority cuts → Estimate area flow → Refine local exact area](../figures/gia-mf.svg)
+![MF priority cuts → Estimate area flow → Refine local exact area · Area flow assigns half the cost to each of two consumers. Exact recovery checks which references actually disappear.](../figures/gia-mf.svg)
 
 ## When to use
 

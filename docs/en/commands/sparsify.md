@@ -4,7 +4,7 @@
 
 Sample on-set and off-set minterms of a combinational BDD network with up to 16 inputs. Collapse the example first because direct `bdd` conversion of the multilevel example caused this build to exit abnormally.
 
-![Global BDD → Sample true and false rows → Partial on/off sets](../figures/sparsify.svg)
+![Global BDD → Sample true and false rows → Partial on/off sets · The selected on-set and off-set rows constrain the new function. Rows left out of both sets remain unspecified.](../figures/sparsify.svg)
 
 ## When to use
 

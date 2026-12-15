@@ -4,7 +4,7 @@
 
 Explore structured LUT implementations starting from a mapped GIA. The experiment requires a current LUT library. Packing four-input LUTs needs a library with a maximum size of seven or ten.
 
-![Mapped GIA and LUT library → Try structured LUTs → Evaluate packing choices](../figures/gia-iff.svg)
+![Mapped GIA and LUT library → Try structured LUTs → Evaluate packing choices · One pin of the second LUT receives the first LUT’s output. At most seven distinct external inputs fit in this pair.](../figures/gia-iff.svg)
 
 ## When to use
 

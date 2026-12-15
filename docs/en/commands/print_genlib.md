@@ -4,7 +4,7 @@
 
 List gates in the active GENLIB library to check functions and costs before mapping. Use `-s` for a compact listing.
 
-![Active GENLIB → List available gates → Functions and costs](../figures/print_genlib.svg)
+![Teaching library → Read function and area → Read pin timing · The two-input AND costs 1.50 area units. The wildcard pin specifies 1.0 delay for both rising and falling transitions in this library.](../figures/print_genlib.svg)
 
 ## When to use
 

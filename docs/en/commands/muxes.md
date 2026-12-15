@@ -4,7 +4,7 @@
 
 Implement local BDD decision branches as multiplexers to study how a decision diagram maps to hardware.
 
-![BDD branches low and high → Use variable as select → Mux of low and high](../figures/muxes.svg)
+![Decision node a → Read low and high branches → Choose with a multiplexer · For a ∧ b, connect 0 to the low data input and b to the high input. Signal a becomes the selector.](../figures/muxes.svg)
 
 ## When to use
 

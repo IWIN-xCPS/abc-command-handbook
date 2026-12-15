@@ -4,7 +4,7 @@
 
 Run UFAR verification with uninterpreted functions on a loaded word-level design. An empty workspace returns before option parsing.
 
-![Word operations → Uninterpreted functions → UFAR verification](../figures/word-ufar.svg)
+![Start from a multiplier → Abstract it as z = f(x,y) → Require equal results · The abstract function preserves equal results on equal arguments. A candidate counterexample may still violate the actual multiplication rule.](../figures/word-ufar.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Build a new graph with Gia_ManAigSyn3. Compare its AND count and depth with &syn2 from identical starting logic.
 
-![Same starting AIG → Use third synthesis engine → Compare AND count and depth](../figures/gia-syn3.svg)
+![Same starting AIG → Use third synthesis engine → Compare AND count and depth · This pilot run shortens the graph by two levels without changing the AND count.](../figures/gia-syn3.svg)
 
 ## When to use
 

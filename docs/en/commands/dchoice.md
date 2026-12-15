@@ -4,7 +4,7 @@
 
 Compute structural choices by partitioned solving. Limit levels and SAT conflicts before using a choice-aware mapper.
 
-![Partitioned AIG → Check equivalence by SAT → Choices for mapping](../figures/dchoice.svg)
+![Partitioned AIG → Check equivalence by SAT → Choices for mapping · Equivalent structures can expose different cuts. Retaining both lets a later mapping pass decide which one to use.](../figures/dchoice.svg)
 
 ## When to use
 

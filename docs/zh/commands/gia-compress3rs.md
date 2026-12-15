@@ -4,7 +4,7 @@
 
 用多轮重写压缩 GIA，允许逻辑变深。对照运行前后的 AND 数与最大层级。
 
-![当前 GIA → 多轮重写 → 对照节点数与深度](../figures/gia-compress3rs.svg)
+![当前 GIA → 多轮重写 → 对照节点数与深度 · pilot 上的 &compress2rs 也得到 19 个与节点，但多一层逻辑。只比面积看不出区别。](../figures/gia-compress3rs.svg)
 
 ## 何时用
 

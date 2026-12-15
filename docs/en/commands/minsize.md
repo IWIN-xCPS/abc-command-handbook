@@ -4,7 +4,7 @@
 
 Set every mapped gate to the smallest size in its class to establish a common sizing baseline before checking critical paths.
 
-![Mapped gates → Find smallest in each class → Minimum sizing baseline](../figures/minsize.svg)
+![A mapped gate → Compare example areas → Select the smallest variant · For equivalent cells with areas 1, 2 and 4, minsize selects 1. Use stime to check the timing impact before accepting the smaller design.](../figures/minsize.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Execute ABC commands from a text file. Echo lines with -x to locate the last command reached in a long flow.
 
-![Script file → Execute lines in order → Trace progress with -x](../figures/source.svg)
+![Open abc.rc → Execute its alias definitions → Query rw in this session · Each line runs in the current interpreter. After the file ends, rw still expands to rewrite.](../figures/source.svg)
 
 ## When to use
 

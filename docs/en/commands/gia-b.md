@@ -4,7 +4,7 @@
 
 Rebalance logic trees in the GIA to reduce depth and look for shared subexpressions by default.
 
-![7 levels · 20 ANDs → Rebalance AND trees → 5 levels · 20 ANDs · On pilot.blif, &ps -x shows two fewer levels. The delay-only run with -d reaches the same depth.](../figures/gia-b.svg)
+![How can three ANDs take only two levels? The inputs arrive together. On the right, a∧b and c∧d can start at the same time. This grouping preserves the four-input AND.](../figures/gia-b.svg)
 
 ## When to use
 

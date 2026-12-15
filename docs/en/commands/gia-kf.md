@@ -4,7 +4,7 @@
 
 Evaluate LUTs up to sixteen inputs wide with KF. Hold the cut budget fixed when comparing cover depth across widths.
 
-![Fixed cut budget → Vary KF width up to 16 → Compare LUT cover depth](../figures/gia-kf.svg)
+![Fixed cut budget → Vary KF width up to 16 → Compare LUT cover depth · At K = 4 the two mappings tie on size and depth but KF uses two more connections.](../figures/gia-kf.svg)
 
 ## When to use
 

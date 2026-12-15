@@ -4,7 +4,7 @@
 
 Normalize recognized adder trees before arithmetic comparison. If recognition fails, the resulting graph is a copy of the input.
 
-![Arithmetic GIA → Identify adder trees → Normalize matching regions](../figures/gia-anorm.svg)
+![Arithmetic GIA → Identify adder trees → Normalize matching regions · The adder has eight weight ranks. Normalizing it saves 16 ANDs at the same depth in this run.](../figures/gia-anorm.svg)
 
 ## When to use
 

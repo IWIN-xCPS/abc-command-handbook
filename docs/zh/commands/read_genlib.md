@@ -4,7 +4,7 @@
 
 加载 GENLIB 文件中的门函数、面积和引脚延迟，供标准单元映射使用。
 
-![teaching.genlib → 解析函数与引脚 → 11 个门可供映射 · 载入该库后，对 pilot 电路依次执行 strash 和 map，得到面积 20.00、延迟 4.90。](../figures/read_genlib.svg)
+![教学单元库 → 解析 GATE 和 PIN 记录 → 三个输入共用引脚模型 · AND3 的面积是 2。PIN * 只用一条记录描述三个输入。教学库共载入 11 个门。](../figures/read_genlib.svg)
 
 ## 何时用
 

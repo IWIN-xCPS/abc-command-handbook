@@ -4,7 +4,7 @@
 
 把内部节点函数代入扇出节点以减少逻辑层次。控制代入后的支撑规模可限制局部函数膨胀。
 
-![x = a∧b，y = x∧c → 把 x 代入 y → y = a∧b∧c](../figures/eliminate.svg)
+![x = a∧b，y = x∧c → 把 x 代入 y → y = a∧b∧c · 若没有其他节点需要 x，代入后可以删除这个中间信号。新函数直接依赖三个输入。](../figures/eliminate.svg)
 
 ## 何时用
 

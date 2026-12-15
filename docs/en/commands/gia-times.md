@@ -4,7 +4,7 @@
 
 Replicate a design into parallel instances. Compare port and node counts as the copy count grows.
 
-![One design → Create N parallel copies → Recount ports and nodes](../figures/gia-times.svg)
+![One design → Create N parallel copies → Recount ports and nodes · Two copies have independent inputs. Duplicating the AND doubles its count but keeps the depth at one.](../figures/gia-times.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Inspect latches and their initial states. Compare the state boundary before and after sequential transformations.
 
-![Sequential network → Inspect state elements → Counts and initial states](../figures/print_latch.svg)
+![Two registers in bug.blif → Initial state qr = 00 → Read initial-state counts · Init0 counts registers initialized to zero. InitDC counts registers whose initial value is unspecified.](../figures/print_latch.svg)
 
 ## When to use
 

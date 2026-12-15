@@ -4,7 +4,7 @@
 
 Inspect the current status of miter outputs. Solve any differences that structural simplification leaves unresolved.
 
-![Miter outputs → Check simplified values → Known or unresolved](../figures/print_miter.svg)
+![One possible target → Still unresolved → Try a satisfying input · The question mark counts an unresolved output. The AND is true at 11, but finding that witness is a separate solver task.](../figures/print_miter.svg)
 
 ## When to use
 

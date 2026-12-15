@@ -29,7 +29,9 @@ Each command row in the reference TSVs stores name, topic, recipe, Chinese lead 
 
 Each row in `data/visual-*.tsv` has six tab-separated fields for the command ID, diagram type, English steps, Chinese steps and the two captions in the same order. Separate three steps with `|`. Use `-` for empty captions. For a text-only entry, set the type to `skip`, leave both step fields empty and explain the omission in both languages.
 
-Choose three drawings from `scripts/sketches*.py` in `data/diagram-art.tsv`. Paired examples live in `data/diagram-cases.tsv` with matching drawings in `scripts/sketches_cases.py`. Run `python scripts/diagrams.py --write` to refresh the SVGs and Markdown in both languages. Review the wide, narrow and dark layouts. Check any measured values against the corresponding output.
+For a three-step diagram, choose drawings from `scripts/sketches*.py` or `scripts/examples_*.py` in `data/diagram-art.tsv`. Paired examples live in `data/diagram-cases.tsv`. See `scripts/lessons.py` for side-by-side comparisons and `scripts/sketches_cases.py` for the other paired drawings. Keep the timelines in `scripts/timelines.py` in sync with the alias order in `abc.rc`. Run `python scripts/test_diagrams.py` to check the examples and script order.
+
+Run `python scripts/diagrams.py --write` to refresh the SVGs and Markdown in both languages. Review the wide, narrow and dark layouts. Check any measured values against the corresponding output.
 
 The 11 interactive experiments have separate figures and comparison tables. After reviewing the evidence, refresh the relevant set with `python scripts/illustrations.py` and `python scripts/comparisons.py --write`, or with `python scripts/tutorial_pages.py`. For learning paths, replay each section in a fresh session and compare the code, input paths and results between languages.
 

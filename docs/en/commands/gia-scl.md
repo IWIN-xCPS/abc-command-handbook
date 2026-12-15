@@ -4,7 +4,7 @@
 
 Perform structural sequential cleanup. Inspect register counts and output cones to see which logic remains.
 
-![Sequential graph → Prune unused structures → Recount registers](../figures/gia-scl.svg)
+![Sequential graph → Prune unused structures → Recount registers · Both registers contribute to bad in this sample. Neither disappears during the backward traversal.](../figures/gia-scl.svg)
 
 ## When to use
 

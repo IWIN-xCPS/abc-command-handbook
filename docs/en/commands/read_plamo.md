@@ -4,7 +4,7 @@
 
 Read a multi-output PLA with input products shared across output columns.
 
-![Multi-output PLA → Share input products → Multiple output functions](../figures/read_plamo.svg)
+![Three input cubes → One row drives both outputs → Four output literals · Count the ones in the two output columns. Cube 11 contributes two, while 10 and 01 contribute one each.](../figures/read_plamo.svg)
 
 ## When to use
 

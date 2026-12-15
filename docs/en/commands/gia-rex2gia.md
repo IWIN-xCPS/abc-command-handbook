@@ -4,7 +4,7 @@
 
 Compile a regular expression into a sequential AIG whose input symbols drive automaton transitions.
 
-![Regular expression → Encode symbol transitions → Sequential AIG automaton](../figures/gia-rex2gia.svg)
+![Regular expression → Encode symbol transitions → Sequential AIG automaton · The first transition consumes a and the next consumes b. The expression ab requires both, in order.](../figures/gia-rex2gia.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 执行默认启用 `mfs2` 的综合映射流程。选择使用 LUT 库时须先用 `read_lut` 载入。
 
-![综合与映射 → 默认启用 mfs2 优化 → 重新评估 LUT 覆盖](../figures/gia-flow3.svg)
+![综合与映射 → 默认启用 mfs2 优化 → 重新评估 LUT 覆盖 · 相比 &flow，内部与节点从 25 减为 22，但 LUT 数和 LUT 深度不变。](../figures/gia-flow3.svg)
 
 ## 何时用
 

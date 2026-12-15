@@ -4,7 +4,7 @@
 
 Convert local node functions to binary decision diagrams for subsequent variable-based analysis.
 
-![Local function → Branch on each variable → Binary decision diagram](../figures/bdd.svg)
+![Example local AND → Fix a to 0 or 1 → Only test b when a = 1 · Follow the edge labeled by the variable value. At a = 0 the function is already zero. At a = 1 it equals b.](../figures/bdd.svg)
 
 ## When to use
 

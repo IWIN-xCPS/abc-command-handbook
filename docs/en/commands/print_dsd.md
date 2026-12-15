@@ -4,7 +4,7 @@
 
 Inspect disjoint-support decomposition of a single-output function. Start with a small function before trying recursive cofactoring.
 
-![f = (a ∧ b) ⊕ c → Separate disjoint inputs → XOR of (a ∧ b) and c](../figures/print_dsd.svg)
+![Truth table 8 → Split independent variables → Read the AND decomposition · In the printed formula (b*a), each child depends on a different input. Disjoint support means that no variable occurs in both children.](../figures/print_dsd.svg)
 
 ## When to use
 

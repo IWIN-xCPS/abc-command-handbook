@@ -4,7 +4,7 @@
 
 将 ABC 当前网络转换到 `&` 命令使用的 GIA 工作区，替换其中原有的图。
 
-![普通工作区 · 14 个节点 → 转成与门和带极性的边 → GIA · 20 个与门 · 以 pilot.blif 为例，print_stats 仍显示原网络。用 &ps 查看刚转换得到的 GIA。](../figures/gia-get.svg)
+![&get 替换了原来的网络吗？ 两份报告都取自同一次 &get 之后的 pilot。原网络保留 SOP 节点，GIA 副本则采用二输入与节点和反相边。](../figures/gia-get.svg)
 
 ## 何时用
 

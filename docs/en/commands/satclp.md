@@ -4,7 +4,7 @@
 
 Use SAT to collapse multilevel logic into sums of products. Bound cover size and conflicts to control expansion cost.
 
-![Multilevel functions → Find covers with SAT → SOP for each output](../figures/satclp.svg)
+![Start with a multilevel AIG → Find cubes for each output → One logic level on pilot · For example, 11– covers a·b regardless of c. The separate pilot run ends with nine cubes across three output functions.](../figures/satclp.svg)
 
 ## When to use
 

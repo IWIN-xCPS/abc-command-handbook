@@ -4,7 +4,7 @@
 
 Trace a critical path in a standard-cell network. Map with a library first, then optionally constrain the output and input names. The example has no complete timing constraints. Its large negative slack is a sentinel.
 
-![Mapped endpoint → Follow critical fanins → Gate delays along path](../figures/print_delay.svg)
+![Trace from input b → Read cumulative arrivals → Arrival at match · On pilot, one AND2 contributes 1.0 and three AND3 stages contribute 1.3 each. The final arrival is 1.0 + 3 × 1.3 = 4.9.](../figures/print_delay.svg)
 
 ## When to use
 

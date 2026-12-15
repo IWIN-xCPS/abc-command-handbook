@@ -4,7 +4,7 @@
 
 Restructure functions into six-variable cofactors and mux trees. The command accepts 7 to 26 combinational inputs and truth-table cost grows quickly with width.
 
-![7 to 26 inputs → Form six-variable cofactors → Select through a mux tree](../figures/gia-muxdec.svg)
+![7 to 26 inputs → Form six-variable cofactors → Select through a mux tree · Each assignment of four select bits leaves a function of six variables. A mux selects among at most 16 such functions.](../figures/gia-muxdec.svg)
 
 ## When to use
 

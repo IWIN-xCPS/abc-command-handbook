@@ -4,7 +4,7 @@
 
 Inspect recorded AIG subgraph statistics to see whether new samples have expanded the active LMS library.
 
-![Recorded LMS library → 29 subgraphs in the example → 23 function classes](../figures/rec_ps3.svg)
+![Recorded LMS library → 29 subgraphs in the example → 23 function classes · The 29 subgraphs occupy 23 function classes. At least one function therefore has multiple implementations.](../figures/rec_ps3.svg)
 
 ## When to use
 

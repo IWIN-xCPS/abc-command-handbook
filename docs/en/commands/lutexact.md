@@ -4,7 +4,7 @@
 
 Search for a LUT network implementing a truth table under fixed size and width.
 
-![AND4 table 8000 → LUT₁ = a∧b∧c → LUT₂ = LUT₁∧d](../figures/lutexact.svg)
+![AND4 table 8000 → LUT₁ = a∧b∧c → LUT₂ = LUT₁∧d · A single three-input LUT cannot see all four independent inputs. The second LUT combines r with the remaining input d.](../figures/lutexact.svg)
 
 ## When to use
 

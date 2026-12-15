@@ -4,7 +4,7 @@
 
 Hash first, then rewrite, balance, rewrite and refactor with relaxed level constraints to prepare a compact graph for SAT.
 
-![Hash and rewrite → Balance and rewrite again → Refactor before solving](../figures/rwsat.svg)
+![Hash and rewrite → Balance and rewrite again → Refactor before solving · The alias ends with refactoring. Run sat separately on the optimized comparison circuit to obtain a verdict.](../figures/rwsat.svg)
 
 ## When to use
 

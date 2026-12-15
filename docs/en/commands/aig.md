@@ -4,7 +4,7 @@
 
 Convert each node’s local function to an AIG while keeping node boundaries. Use `strash` for network-wide structural hashing.
 
-![Logic nodes → Convert each function → Separate local AIGs](../figures/aig.svg)
+![Start with SOP nodes → Keep 14 node boundaries → Count two-input ANDs · In pilot, nd counts network nodes and aig counts ANDs inside their local functions. Use strash to share structures across node boundaries.](../figures/aig.svg)
 
 ## When to use
 

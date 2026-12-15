@@ -4,7 +4,7 @@
 
 Supply hexadecimal truth tables to search by SAT from a small gate count.
 
-![Hex table 8 → SAT with one gate → y = a∧b](../figures/exact.svg)
+![Hex 8 selects only input 11 → Match all four rows → One AND fits · Each truth-table bit constrains the same candidate circuit. The bit for input 00 is on the right.](../figures/exact.svg)
 
 ## When to use
 

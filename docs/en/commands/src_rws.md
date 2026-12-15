@@ -4,7 +4,7 @@
 
 Alternate rewriting and resubstitution while increasing the cut bound from 6 to 12. Compare with `src_rw` to assess the added resubstitution passes.
 
-![Rewrite then resubstitute → Grow cut limit from 6 to 12 → Compare with src_rw](../figures/src_rws.svg)
+![Rewrite, resubstitute at 6 → Zero-gain rewrite, then 9 → Repeat with limit 12 · rwz allows changes with no immediate saving. Each resubstitution sees the graph left by the preceding rewrite.](../figures/src_rws.svg)
 
 ## When to use
 

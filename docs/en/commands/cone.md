@@ -4,7 +4,7 @@
 
 Keep the logic needed to drive a selected signal. Extract an output’s fanin cone to isolate its behavior.
 
-![Selected signal → Trace all upstream logic → Transitive fanin cone](../figures/cone.svg)
+![Choose output match → Trace its eight inputs → Keep only this output cone · The path to match uses a through h. Removing the mux and parity cones drops k and sel because neither feeds match.](../figures/cone.svg)
 
 ## When to use
 

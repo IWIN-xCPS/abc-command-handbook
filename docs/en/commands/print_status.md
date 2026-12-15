@@ -4,7 +4,7 @@
 
 Check the last verification result and see whether a counterexample was found.
 
-![Last solver run → Inspect saved status → Verdict and witness status](../figures/print_status.svg)
+![A counterexample exists → Track qr for two clocks → Output 0 fires in frame 2 · For bug.blif, two high samples of en make both registers high. Frame 0 is the initial state. Po identifies the failing output.](../figures/print_status.svg)
 
 ## When to use
 

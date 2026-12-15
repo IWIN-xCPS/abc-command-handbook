@@ -4,7 +4,7 @@
 
 Search backward for a single-rail LUT cascade without SAT.
 
-![Four-input AND → r₀ = x₃∧x₂ → r₁ = x₁∧x₀∧r₀](../figures/lutcasdec2.svg)
+![Four-input AND → r₀ = x₃∧x₂ → r₁ = x₁∧x₀∧r₀ · The intermediate result occupies one input of the second LUT. Two remaining inputs complete the four-input AND.](../figures/lutcasdec2.svg)
 
 ## When to use
 

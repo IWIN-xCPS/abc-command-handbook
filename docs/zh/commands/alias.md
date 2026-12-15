@@ -4,7 +4,7 @@
 
 列出、查询或定义命令别名。先查看 resyn2 的展开式，再判断脚本里实际运行了哪些优化。
 
-![alias resyn2 → 查找别名定义 → 展开后的优化步骤](../figures/alias.svg)
+![查询脚本名 → 展开其中的简写 → 依次读出十步操作 · alias resyn2 只打印定义，直接输入 resyn2 才会执行。rwz 中的 z 允许不减少节点的重写。](../figures/alias.svg)
 
 ## 何时用
 

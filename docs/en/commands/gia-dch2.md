@@ -4,7 +4,7 @@
 
 Build structural choices from fast synthesis snapshots. Two snapshots use optimized graphs and a third includes the input.
 
-![Synthesis snapshots → Match equivalent nodes → Selectable implementations](../figures/gia-dch2.svg)
+![Synthesis snapshots → Match equivalent nodes → Selectable implementations · The 22 ANDs include alternate structures. Only a later mapping tells which structures will actually be implemented.](../figures/gia-dch2.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Check whether outputs are unate in each input. A variable that can both raise and lower an output under different conditions is binate.
 
-![A single input rises → Check output directions → Unate or binate](../figures/print_unate.svg)
+![Raise a from 0 to 1 → Hold b fixed in each trial → Both inputs are positive unate · Raising a never lowers the output. Swapping a and b gives the same argument for b.](../figures/print_unate.svg)
 
 ## When to use
 

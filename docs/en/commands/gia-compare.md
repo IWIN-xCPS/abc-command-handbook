@@ -4,7 +4,7 @@
 
 Compare the structure of two AIG files. Use the default report to locate structural differences and enable functional comparison separately.
 
-![Two AIG files → Match graph structure → Structural differences](../figures/gia-compare.svg)
+![Two AIG files → Match graph structure → Structural differences · This example reads the same file twice. Renaming a signal and changing the topology are different tests.](../figures/gia-compare.svg)
 
 ## When to use
 

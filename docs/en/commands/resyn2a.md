@@ -4,7 +4,7 @@
 
 Alternate balancing and rewriting across eight passes, allowing zero gain later. Compare with `resyn2` to assess refactoring.
 
-![Four balances → Interleave four rewrites → Later rewrites allow ties](../figures/resyn2a.svg)
+![Four balances → Interleave four rewrites → Later rewrites allow ties · At steps 5 and 7, rwz permits replacements that save no nodes. The following balance pass can then exploit a new grouping.](../figures/resyn2a.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Rewrite local structures in a structurally hashed AIG with DAR, or select resubstitution with a nonzero `-K`.
 
-![Cut truth table → Look up NPN alternatives → Score saved ANDs · If removing the old root frees three ANDs and the replacement reuses two of its three ANDs, only one new node is needed. The gain is two.](../figures/drw.svg)
+![How does reuse change the cost of a rewrite? Replace (a∧b)∧(c∧d). Assume all three old ANDs can go. Blue gates cost a new node. Green gates already exist elsewhere.](../figures/drw.svg)
 
 ## When to use
 

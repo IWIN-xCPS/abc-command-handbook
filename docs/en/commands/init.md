@@ -4,7 +4,7 @@
 
 Reset latch initialization uniformly or with a bit string whose length matches the latch count.
 
-![Two latches → Apply -S 01 in latch order → q₀ = 0 and q₁ = 1](../figures/init.svg)
+![Two latches → Apply -S 01 in latch order → q₀ = 0 and q₁ = 1 · The leftmost character initializes the first latch in the network order. Check register order before reusing a string.](../figures/init.svg)
 
 ## When to use
 

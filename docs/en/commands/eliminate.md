@@ -4,7 +4,7 @@
 
 Substitute internal functions into fanouts to remove intermediate logic. Bound the resulting support to control local growth.
 
-![x = a∧b, y = x∧c → Substitute x in y → y = a∧b∧c](../figures/eliminate.svg)
+![x = a∧b, y = x∧c → Substitute x in y → y = a∧b∧c · Substituting x into y removes the intermediate signal when no other node needs it. The replacement depends on three inputs.](../figures/eliminate.svg)
 
 ## When to use
 

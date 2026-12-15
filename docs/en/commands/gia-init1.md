@@ -4,7 +4,7 @@
 
 Complement both sides of registers initialized to one. Use `&read -s` on an ordinary AIGER file with nonzero initialization to preserve the initial-value vector.
 
-![Register starts at 1 → Invert D and Q polarities → Equivalent zero start](../figures/gia-init1.svg)
+![Register starts at 1 → Invert D and Q polarities → Equivalent zero start · Store ¬Q instead of Q. Complementing both the register input and the readout preserves the logical trace.](../figures/gia-init1.svg)
 
 ## When to use
 

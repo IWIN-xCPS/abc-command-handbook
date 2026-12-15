@@ -4,7 +4,7 @@
 
 Export a satisfiability query for the current circuit as DIMACS CNF for an external SAT solver.
 
-![Two-input AND → Encode SAT query → gate.cnf · The header p cnf 5 5 gives the highest variable index and the clause count. The five clauses contain nine literals in total.](../figures/write_cnf.svg)
+![Can this input satisfy the asserted AND? The first three clauses encode y = a ∧ b. A unit clause requires y = 1. The separate constant clause −5 is omitted here.](../figures/write_cnf.svg)
 
 ## When to use
 

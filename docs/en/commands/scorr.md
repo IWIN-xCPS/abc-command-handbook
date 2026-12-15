@@ -4,7 +4,7 @@
 
 Use multi-step induction to validate sequential equivalences and merge internal signals that agree on reachable states.
 
-![Candidate signal pairs → Induct across several frames → Merge proven equivalents](../figures/scorr.svg)
+![Two next-state functions → Their product is zero → Remove the unused cone · In safe.blif, bad starts at 0. Opposite requirements on en keep it at 0, so the sole output can become constant.](../figures/scorr.svg)
 
 ## When to use
 

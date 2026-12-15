@@ -4,7 +4,7 @@
 
 Generate a circuit testing `a > b` at a chosen width.
 
-![Operands a and b → Compare their magnitudes → 1 exactly when a › b](../figures/gia-gencomp.svg)
+![Four-bit operands → Unsigned comparison → Signed comparison · Reading 1111 as unsigned gives 15. As a signed four-bit value it is −1, reversing the comparison with 0.](../figures/gia-gencomp.svg)
 
 ## When to use
 

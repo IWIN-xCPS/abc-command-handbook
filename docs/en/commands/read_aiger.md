@@ -4,7 +4,7 @@
 
 Load an AND-inverter graph, its interface and registers from binary AIGER into the regular workspace.
 
-![named.aig → Restore ports and ANDs → 20 ANDs in 7 levels · The pilot circuit keeps its 10 inputs and 3 outputs. Use cec to check that the functions survived the round trip.](../figures/read_aiger.svg)
+![AIGER header → Read the five counts → Check variable numbering · The header of named.aig gives 10 inputs, 0 latches and 20 ANDs. The 3 outputs refer to existing signals, so M is 30.](../figures/read_aiger.svg)
 
 ## When to use
 

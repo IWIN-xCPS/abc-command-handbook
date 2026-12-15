@@ -4,7 +4,7 @@
 
 Print positive gate counts from the active GENLIB profile. See `print_gates` for the actual mapped instance histogram.
 
-![GENLIB profile → Filter counts above zero → Gates with recorded usage](../figures/print_profile.svg)
+![Recorded gate counts → Show positive entries → Compare selected counts · These counts come from teaching.profile. NOR2 has four recorded uses. Loading a different circuit alone does not update the profile.](../figures/print_profile.svg)
 
 ## When to use
 

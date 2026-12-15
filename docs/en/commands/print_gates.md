@@ -4,7 +4,7 @@
 
 Count gate types and instances. On a mapped design inspect which cells are used most often.
 
-![Mapped instances → Group by gate type → Count per cell type](../figures/print_gates.svg)
+![14 logic nodes in pilot → Group by function → Share of AND nodes · This run precedes mapping. Nine ANDs, two ORs and three other functions account for the entire network.](../figures/print_gates.svg)
 
 ## When to use
 

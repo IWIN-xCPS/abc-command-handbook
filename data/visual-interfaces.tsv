@@ -2,48 +2,48 @@ abcrc	file	Locate abc.rc|Execute commands again|Updated session settings	查找 
 addflop	time	Combinational AIG|Add a dummy register|Sequential test case	组合 AIG|补一个占位寄存器|时序测试用例	-	-
 addpi	logic	No primary inputs|Add dummy input|One primary input	无主输入|补一个占位输入|一个主输入	-	-
 agr	cycle	Placed combinational AIG|Move and restructure|Estimate wirelength	已布局组合 AIG|移动节点并重组|估算线长	-	-
-aig	logic	Logic nodes|Convert each function|Separate local AIGs	逻辑节点|逐个转换节点函数|各自独立的局部 AIG	-	-
-alias	inspect	alias resyn2|Look up stored definition|Expanded sequence of passes	alias resyn2|查找别名定义|展开后的优化步骤	-	-
-amap	logic	AIG cuts|Weigh area against delay|AMAP cell cover	AIG 割|权衡面积与延迟|AMAP 单元覆盖	-	-
+aig	logic	Start with SOP nodes|Keep 14 node boundaries|Count two-input ANDs	从 SOP 节点出发|保留 14 个节点边界|统计二输入与节点	In pilot, nd counts network nodes and aig counts ANDs inside their local functions. Use strash to share structures across node boundaries.	pilot 中 nd 统计网络节点，aig 统计节点内部函数的与节点。若要跨节点共享结构，请用 strash。
+alias	inspect	Query the script name|Decode its shortcuts|Read ten passes in order	查询脚本名|展开其中的简写|依次读出十步操作	Querying alias resyn2 prints its definition. Running resyn2 executes it. The z in rwz permits a rewrite that saves no nodes.	alias resyn2 只打印定义，直接输入 resyn2 才会执行。rwz 中的 z 允许不减少节点的重写。
+amap	logic	Enumerate candidate cuts|Compare matching cells|AMAP result on pilot	枚举候选割|比较能匹配的单元|pilot 的 AMAP 结果	Area adds the costs of chosen cells. The 14-cell result costs 22.00, while emap uses 15 cells for 21.00 on the same library.	总面积是所选单元的面积之和。同一教学库下，amap 的 14 个单元总面积为 22.00，emap 的 15 个单元反而只需 21.00。
 andpos	logic	Outputs p and q|Conjoin targets|p ∧ q	输出 p 和 q|要求两个目标同时成立|p ∧ q	-	-
-append	logic	Two combinational designs|Share inputs by name|Both sets of outputs	两个组合设计|按名称共享输入|并列保留两组输出	-	-
+append	logic	pilot has three outputs|Reuse a, b and their AND|Add one observable output	pilot 原有三个输出|复用 a、b 和它们的与门|增加一个可观察输出	The appended design computes a ∧ b. The current graph already contains that node, so only the output count increases.	追加电路计算 a ∧ b，当前图中已有这个节点，因此只有输出数量增加。
 attach	logic	Fixed SOP nodes|Match each function|One gate per matched node	边界固定的 SOP 节点|逐个匹配函数|每个匹配节点绑定一个门	-	-
 autotuner	cycle	Designs and settings|Assign trials to workers|Compare configurations	设计与参数组合|分配并行试验|比较各组配置	-	-
-backup	flow	Current network|Copy to backup slot|Previous backup replaced	当前网络|复制到备份槽|替换旧备份	-	-
+backup	flow	Save the original pilot|Balance the working copy|Restore the saved graph	保存原始 pilot|平衡工作网络|恢复保存的图	The AND count is 20 before and after balancing. The depth returning from 4 to 7 reveals that restore recovered the earlier structure.	平衡前后都有 20 个与节点。深度从 4 回到 7，说明 restore 恢复了原有结构。
 bb2wb	logic	Black box|Model with AND logic|Visible test implementation	黑盒|用与逻辑建模|可见的测试实现	-	-
-bdd	logic	Local function|Branch on each variable|Binary decision diagram	局部函数|按变量取值分支|二元决策图	-	-
+bdd	logic	Example local AND|Fix a to 0 or 1|Only test b when a = 1	以局部与函数为例|分别把 a 固定为 0 和 1|仅在 a = 1 时再测试 b	Follow the edge labeled by the variable value. At a = 0 the function is already zero. At a = 1 it equals b.	按照变量取值沿标有 0 或 1 的边前进。a = 0 时结果已确定为 0，a = 1 时结果等于 b。
 bidec	logic	Local AIG function|Seek subfunctions g and h|Combine g and h	局部 AIG 函数|寻找子函数 g 和 h|组合 g 与 h	-	-
-bottommost	logic	Combinational AIG|Cut above input layers|Input-side network	组合 AIG|在输入侧若干层之上切开|保留靠近输入的网络	-	-
+bottommost	logic	Start from the inputs|Keep the first two levels|Lower slice of pilot	从输入端出发|保留前两层|pilot 的输入侧切片	The retained logic still has all 10 inputs. Four cut signals become outputs, so this slice exposes a different interface.	保留的逻辑仍有 10 个输入。4 个边界信号成为输出，因此切片的接口与原电路不同。
 buffer	logic	High fanout driver|Check Liberty loads|Sized buffer tree	高扇出驱动门|核对 Liberty 负载|调好尺寸的缓冲树	-	-
 capo	file	Network|Prepare placement files|External Capo placer	网络|准备布局文件|外部 Capo 布局器	-	-
 care_set	file	Care condition file|Align input signals|Region to preserve	关心条件文件|对齐输入信号|必须保持功能的区域	-	-
 cof	logic	f(x,y) = x ∧ y|Fix x = 1|f(1,y) = y	f(x,y) = x ∧ y|固定 x = 1|f(1,y) = y	-	-
-comb	time	Sequential circuit|Cut at registers|State in, next state out	时序电路|在寄存器处切开|现态作输入、次态作输出	-	-
-cone	logic	Selected signal|Trace all upstream logic|Transitive fanin cone	选定信号|回溯全部上游逻辑|传递扇入锥	-	-
+comb	time	Two registers in bug.blif|Expose both ends of each|One combinational step	bug.blif 中的两个寄存器|暴露每个寄存器的两端|得到单步组合逻辑	Inputs become en, q, r. Outputs become bad and the two next-state values. A caller must connect successive steps.	输入变为 en、q、r，输出包括 bad 和两个下一状态值。若要模拟多拍，需由调用方把相邻两步接起来。
+cone	logic	Choose output match|Trace its eight inputs|Keep only this output cone	选择输出 match|追溯到八个输入|仅保留此输出的逻辑锥	The path to match uses a through h. Removing the mux and parity cones drops k and sel because neither feeds match.	match 的路径只用到 a 至 h。去掉 mux 和 parity 的逻辑锥后，不影响 match 的 k 和 sel 也随之消失。
 cover	logic	AND-inverter graph|Find local products|SOP or XOR of products	与反图|提取局部乘积项|积之和或异或积之和	-	-
 cubes	logic	SOP ab + cd|Build ab and cd nodes|Feed one OR node	与或式 ab + cd|分别建立 ab 和 cd 节点|送入同一个或节点	-	-
-cut	logic	AIG node|Enumerate leaf sets|At most K leaves per cut	AIG 节点|枚举割的叶节点集合|每个割至多 K 个叶节点	A four-input LUT can cover a cone with four leaf signals, even when the cone contains more than four internal gates.	只要边界有四个叶信号，即使锥内有超过四个门，一个四输入 LUT 也能实现锥根函数。
+cut	logic	AND tree rooted at r|Cut at u and v|Cut at a, b, c and d	以 r 为根的与树|在 u 和 v 处切割|在 a、b、c、d 处切割	For u = ab, v = cd and r = uv, both green leaf sets determine r. A limit of K = 2 admits only the two-leaf choice shown.	设 u = ab、v = cd、r = uv。两组绿色叶节点都足以确定 r。若 K = 2，图中两种选择仅有二叶割满足限制。
 demiter	logic	Sequential miter|Separate compared logic|Two sides if recoverable	时序差异电路|拆分参与比较的逻辑|成功时得到两路电路	-	-
 dframes	time	Initial state with -i|Unroll with prefix frames|Simplified frame logic	用 -i 采用电路初态|带前缀帧展开|化简后的帧逻辑	-	-
-dnsize	time	Path with spare slack|Try smaller cells|Recheck slack with stime	有时序余量的路径|尝试较小的单元|用 stime 复核余量	-	-
-double	logic	SOP network|Duplicate in parallel|Two copies in one network	SOP 网络|并行复制|一个网络内含两个副本	-	-
+dnsize	time	Example slack on one path|Smaller cell adds 8 ps|12 ps of local margin left	以一条路径的裕量为例|更小的单元增加 8 ps|局部仍有 12 ps 裕量	This example holds other delays fixed. A smaller input capacitance also changes the load on the previous stage. Recompute timing.	本例先假设其他延迟不变。变小的输入电容也会改变上一级负载，最后要重新计算时序。
+double	logic	One copy of pilot|Give each copy its own ports|Two parallel copies	一份 pilot|分别保留两份电路的端口|两份电路并行	Unlike append with shared inputs, double duplicates the ports too. Both copies have seven levels, so the depth stays seven.	与共享输入的 append 不同，double 连端口也复制。两份电路都是七层，因此并行后的深度仍为七层。
 dropsat	proof	Per-output witnesses|Tie refuted targets low|Clean up remaining logic	各输出的反例|将已被反驳的目标置零|清理剩余逻辑	-	-
 dump_genlib	file	SCL timing tables|Apply slew and gain|Simplified GENLIB file	SCL 时序表|按转换时间与增益建模|简化的 GENLIB 文件	-	-
 echo	skip			Print a single line of text.	仅打印一行文本。
-emap	logic	Hashed AIG|Match GENLIB structures|Single or multi-output cells	结构哈希 AIG|匹配 GENLIB 结构|单输出或多输出单元	-	-
+emap	logic	Find AIG structures|Match library gates|EMAP result on pilot	找出 AIG 结构|匹配库中的门|pilot 的 EMAP 结果	Compared with amap, one more cell saves one area unit. Both results have delay 4.90 even though emap has one more level.	与 amap 相比，多用一个单元却省下一个面积单位。尽管 emap 多一层，两者的延迟都是 4.90。
 empty	flow	Stored networks|Clear session networks|No current design	已保存的网络|清空会话中的网络|无当前设计	-	-
-espresso	logic	PLA cover|Minimize with Espresso|Reduced two-level cover	PLA 覆盖表|用 Espresso 化简|精简的两级覆盖	-	-
+espresso	logic	Original PLA|Merge adjacent OR patterns|Minimized cover	原始 PLA|合并或函数的相邻模式|化简后的覆盖表	The OR output is high whenever either input is 1. A dash leaves the other input free. The AND output still needs 11.	或函数只需任一输入为 1，短横线表示另一输入可自由取值。与函数仍要求输入为 11。
 exdc_free	flow	Design with EXDC|Detach external mask|Full input space	带外部无关项的设计|移除外部掩码|恢复完整输入空间	-	-
 exdc_get	flow	Attached EXDC|Extract mask as logic|Mask is current network	附属无关项网络|提取掩码逻辑|掩码成为当前网络	-	-
 exdc_set	file	External mask file|Attach to current design|Excluded input patterns	外部掩码文件|附加到当前设计|标记忽略的输入组合	-	-
-expand	logic	SOP cube|Drop literals if safe|Larger cube avoids off-set	SOP 乘积项|在允许时删去文字|扩大覆盖且避开零集	-	-
+expand	logic	AND is true only at 11|Try dropping b|Reject the added point 10	与函数仅在 11 时为真|尝试去掉 b|新增的 10 不合法	The larger cube 1– includes 10, where AND must be 0. Dropping a fails at 01, so both literals must stay.	扩大后的立方 1– 会包含原本必须输出 0 的 10。去掉 a 则会误收 01，所以两个文字都要保留。
 ext_seq_dcs	time	Sequential AIG|Find unreachable states|External don’t-cares	时序 AIG|找出不可达状态|外部无关项	-	-
-frames	time	State at cycle 0|Connect successive frames|Unrolled combinational logic	第 0 拍状态|串接相邻时间帧|展开后的组合逻辑	-	-
+frames	time	Copy the transition logic|Start at zero with -i|Read three frame outputs	复制状态转移逻辑|用 -i 从零初态开始|读出三帧的输出	Each frame gets a fresh en. In frame 2, q holds en₁ and r holds en₀, so bad first becomes possible after two updates.	每一帧有独立的 en。到第 2 帧 q 保存 en₁，r 保存 en₀，因此更新两次后 bad 才可能为 1。
 gen	logic	Width and circuit type|Build regular structure|Adder, multiplier or sorter	位宽与电路类型|生成规则结构|加法器、乘法器或排序器	-	-
-genat	logic	Bit counts per column|Build an adder tree|Write and reload out.blif	各列位数|构造加法树|写出并读回 out.blif	-	-
+genat	logic	Input bits by weight|Add the maximum weights|Choose four output bits	按权重分配输入位|计算可能的最大和|选用四位输出	For genat 3 2 1, the six inputs have weights 1, 1, 1, 2, 2 and 4. Their largest sum is 11, beyond the three-bit limit of 7.	genat 3 2 1 的六个输入权重为 1、1、1、2、2、4，最大和为 11，超过三位能表示的上限 7。
 genfsm	file	State and port counts|Generate random transitions|KISS state machine	状态数与端口数|随机生成状态转移|KISS 状态机文件	-	-
-genpop	logic	10 input bits|Count ones in LUT stages|11 possible counts (0–10)	10 位输入|用级联 LUT 统计 1 的个数|11 种计数结果（0 至 10）	-	-
-gentf	logic	Input weights|Form a weighted sum|Compare with threshold	输入权值|计算加权和|与阈值比较	-	-
+genpop	logic	Ten input bits|Count the five ones|Encode the count in binary	十个输入位|统计其中的五个 1|将计数编码为二进制	The value can range from 0 to 10. Four output bits suffice for all eleven results, even though this pattern gives only 5.	输入中 1 的个数可以从 0 到 10。覆盖全部十一种结果只需四个输出位，图中这组输入的结果为 5。
+gentf	logic	Three unit weights|Count the high inputs|Compare with threshold 2	三个权值均为 1|统计输入中 1 的个数|与阈值 2 比较	With inputs 101, two unit weights contribute. The sum reaches 2 and the majority function outputs 1.	输入 101 有两位为 1，对应的权值相加正好达到阈值 2，因此多数函数输出 1。
 gia-read_gig	file	GIG design|Decode graph|GIA workspace	GIG 设计|解析电路图|GIA 工作区	-	-
 gia-read_mm	file	Mapped file|Convert cell network|GIA workspace	映射文件|转换单元网络|GIA 工作区	-	-
 gia-solver	file	Current GIA|Write temporary AIGER|Append path to solver call	当前 GIA|写出临时 AIGER|把路径放在求解器参数末尾	-	-
@@ -55,25 +55,25 @@ gia-write_truth	file	GIA outputs|Evaluate each function|Ordered truth tables	GIA
 help	skip			Command list with built-in categories.	仅按类别列出命令。
 history	skip			Plain command history listing.	直接列出命令历史。
 inter	logic	On-set and off-set|Separate the two sets|Interpolant function	一集与零集|覆盖一集且避开零集|插值函数	-	-
-inv_check	proof	Invariant + GIA|Check state transitions|Inductive or violated	不变式与 GIA|检查状态转移|归纳成立或被违反	-	-
+inv_check	proof	Cover all initial states|Close under every transition|Exclude bad states	包含所有初态|每次转移后仍然成立|排除所有坏状态	I denotes the candidate invariant and T the transition relation. Passing only the initial-state check leaves later cycles unverified.	I 是候选不变式，T 是状态转移关系。仅通过初态检查仍不能保证后续周期安全。
 inv_get	flow	PDR invariant|Convert clauses to logic|Ordinary network	PDR 不变式|子句转为逻辑|普通网络	-	-
-inv_min	cycle	Invariant|Drop a clause or literal|Check reduced candidate	不变式|尝试删子句或文字|核验精简后的候选	-	-
-inv_print	inspect	Stored invariant|Display clauses|Register conditions	已保存的不变式|列出子句|寄存器条件	-	-
-inv_ps	inspect	Invariant|Count clauses and literals|Size before/after inv_min	不变式|统计子句与文字|比较精简前后规模	-	-
+inv_min	cycle	Example invariant|Remove c or remove b|Check induction again	候选不变式示例|去掉 c 或去掉 b|重新检查归纳性	Removing clause c admits more states. Removing literal b from the first clause admits fewer. Either change can invalidate the proof.	删除子句 c 会扩大状态集合，删除第一个子句中的文字 b 则缩小集合。两种修改都可能使证明失效。
+inv_print	inspect	Example clause|Make both literals false|Identify an excluded state	以一个子句为例|让两个文字均为假|找出被排除的状态	A state violates a clause only if every literal is false. Here the clause excludes q₀q₁ = 01.	仅当每个文字都为假时，状态才违反该子句。这里被排除的状态是 q₀q₁ = 01。
+inv_ps	inspect	Example invariant|Separate its two clauses|Count literal occurrences	不变式示例|分离两个子句|统计文字的出现次数	The first clause contains two literals and the second one. Compare both counts when evaluating inv_min.	第一个子句含两个文字，第二个含一个。评价 inv_min 时要同时比较子句数和文字数。
 inv_put	flow	Ordinary network|Interpret logic as clauses|Candidate invariant	普通网络|将逻辑解释为子句|候选不变式	-	-
-leak2area	flow	Area + leakage|Apply separate weights|New library area cost	面积与漏电|分别加权求和|新的库面积代价	-	-
+leak2area	flow	Area and leakage|Use -A 1 and -B 0.1|New area cost	原面积和漏电功耗|使用 -A 1 和 -B 0.1|得到新的面积代价	The area field now includes a leakage penalty. Applying the same command again uses 2.5 as its starting cost.	面积字段现在包含漏电惩罚项。若再次执行同一命令，会从新代价 2.5 开始计算。
 load	flow	Best candidate from save|Retrieve mapped network|Current mapped design	save 保留的最佳候选|取回映射网络|当前映射设计	-	-
 load_plugin	flow	External plugin|Query command names|Register under one group	外部插件|查询命令名称|注册到指定分组	-	-
-logic	logic	Strashed AIG|Convert node functions|SOP logic network	结构哈希 AIG|转换节点函数|SOP 逻辑网络	-	-
+logic	logic	Start with the pilot AIG|Convert each binary AND|Count incoming edges	从 pilot 的 AIG 开始|逐个转换二输入与节点|统计输入边	Each of 20 nodes has two incoming edges. The resulting network therefore reports 40 edges, even where several gates share a signal.	20 个节点各有两条输入边，因此报告 40 条边。即使多个门共享同一信号，连到各门的边也要分别统计。
 ls	skip			Directory listing only.	仅列出目录内容。
-maxsize	logic	Mapped gates|Find largest in each class|Maximum drive sizes	已映射的门|按类别挑最大规格|统一升至最大驱动档	-	-
+maxsize	logic	A mapped gate|Compare example areas|Select the largest variant	已映射的门|比较示例面积|选择最大面积版本	For three cells implementing the same function with areas 1, 2 and 4, maxsize selects 4. A larger input load can slow the preceding stage.	若三个同功能单元的面积分别是 1、2 和 4，maxsize 选择面积 4 的版本。更大的输入负载可能拖慢上一级。
 minisat	skip			Handler returns 1 before solving.	处理函数直接返回 1，未求解。
 minisimp	skip			Disabled before file parsing.	读取文件前已停用。
-minsize	logic	Mapped gates|Find smallest in each class|Minimum sizing baseline	已映射的门|按类别挑最小规格|建立最小尺寸基准	-	-
+minsize	logic	A mapped gate|Compare example areas|Select the smallest variant	已映射的门|比较示例面积|选择最小面积版本	For equivalent cells with areas 1, 2 and 4, minsize selects 1. Use stime to check the timing impact before accepting the smaller design.	若等价单元的面积分别是 1、2 和 4，minsize 选择面积 1 的版本。采用新电路前要用 stime 检查时序影响。
 miter	proof	Shared inputs a=1, b=0|AND = 0, OR = 1|XOR = 1, mismatch	共享输入 a=1、b=0|与门输出 0、或门输出 1|异或得 1，存在差异	For implication mode (-i), a violation needs AND = 1 and OR = 0. No input pair can produce that result.	用 -i 检查蕴含关系时，只有与门输出 1 且或门输出 0 才算违反。不存在这样的输入对。
 miter2	proof	BLIF internal nodes|Match names from file|Specialized miter	BLIF 内部节点|匹配文件中的节点名|专用差异电路	-	-
 move_names	flow	Reference port names|Pair interfaces in order|Renamed ports and latches	参考网络的端口名|按顺序配对接口|移植端口和锁存器名称	-	-
-muxes	logic	BDD branches low and high|Use variable as select|Mux of low and high	BDD 的低、高分支|将变量作为选择信号|多路器选择对应分支	-	-
+muxes	logic	Decision node a|Read low and high branches|Choose with a multiplexer	决策节点 a|读出低分支和高分支|用多路选择器选择	For a ∧ b, connect 0 to the low data input and b to the high input. Signal a becomes the selector.	对于 a ∧ b，低分支接常量 0，高分支接 b，用 a 作为选择信号。
 mvsis	file	Current network|Exchange BLIF with MVSIS|Reload processed network	当前网络|通过 BLIF 与 MVSIS 交换|读回处理后的网络	-	-
 node	logic	Selected node|Cut at direct fanins|Isolated local function	指定节点|在直接扇入处切开|独立的局部函数	-	-
 nodedup	logic	High fanout node|Replicate its logic|Spread loads across copies	高扇出节点|复制节点逻辑|各副本分摊负载	-	-
@@ -85,8 +85,8 @@ outdec	logic	First AIG output|Find prime implicants|Terms of 1 or 2 literals	AIG
 pa_place	flow	AIG or cell network|Place nodes|Positions for pa_rw	AIG 或单元网络|安排节点位置|供 pa_rw 使用的布局	-	-
 pa_rf	logic	Placed logic cone|Refactor using positions|New local decomposition	已布局逻辑锥|结合位置重构|新的局部分解	-	-
 pa_rs	logic	8-input cut|Reuse nearby signals|At most two new nodes	八输入割|结合位置复用信号|最多新增两个节点	-	-
-pa_rw	logic	Placed 4-input cut|Compare equivalent shapes|Geometry-aware rewrite	已布局的四输入割|比较等价结构|按几何信息选择改写	-	-
-pa_stats	inspect	Placed network|Check wires and crowding|HPWL and density overflow	已布局网络|评估连线与拥挤|半周长线长与密度溢出	-	-
+pa_rw	logic	Four-input cut|Score using placement|Compare pilot HPWL	四输入割|结合位置评分|比较 pilot 的线长估计	Both pa_rw and pa_rf leave 20 nodes. A different arrangement changes the bounding boxes of their nets.	pa_rw 和 pa_rf 都留下 20 个节点，不同布局却会改变各条网的外接矩形。
+pa_stats	inspect	Pins on one net|Measure its bounding box|Add width and height	同一条网上的引脚|测量最小外接矩形|宽度与高度相加	A net spanning 5 units horizontally and 3 vertically contributes 8 to HPWL. This is a wirelength estimate before routing.	一条网横跨 5 个单位、纵跨 3 个单位，对 HPWL 的贡献为 8。这是实际布线前的线长估计。
 pa_strash	logic	Placed cells|Hash AND nodes|Inherit cell centers	已布局单元|对与节点做结构哈希|继承单元中心坐标	-	-
 phase_map	logic	Mapped logic|Try complementary gates|Compare mapped area	已映射逻辑|尝试互补极性的门|比较映射面积	-	-
 power	time	Warm-up frames|Measure switching|Liberty power estimate	前缀帧预热|统计开关活动|用 Liberty 估算功耗	-	-
@@ -94,71 +94,71 @@ print_auto	inspect	f = a ⊕ b|Flip both input bits|¬a ⊕ ¬b = f	f = a ⊕ b|
 print_buf	inspect	High fanout net|Trace buffer stages|Load distribution	高扇出信号|追踪各级缓冲器|各级负载分布	-	-
 print_cone	time	Output at frame k|Trace across registers|Earlier state dependencies	第 k 帧输出|跨寄存器回溯|依赖的早期状态	-	-
 print_constr	inspect	Constraint manager|Read active settings|Timing constraints	约束管理器|读取当前设置|时序约束清单	-	-
-print_delay	time	Mapped endpoint|Follow critical fanins|Gate delays along path	映射后的路径终点|追溯关键扇入|路径上各门的延迟	-	-
-print_dsd	inspect	f = (a ∧ b) ⊕ c|Separate disjoint inputs|XOR of (a ∧ b) and c	f = (a ∧ b) ⊕ c|分开不相交的输入组|(a ∧ b) 与 c 异或	-	-
-print_exdc	inspect	Current network|Inspect external DCs|Size of attached network	当前网络|检查外部无关条件|附属网络规模	-	-
+print_delay	time	Trace from input b|Read cumulative arrivals|Arrival at match	从输入 b 出发|读取累计到达时间|到达输出 match	On pilot, one AND2 contributes 1.0 and three AND3 stages contribute 1.3 each. The final arrival is 1.0 + 3 × 1.3 = 4.9.	pilot 中一个 AND2 贡献 1.0，三级 AND3 各贡献 1.3，最终到达时间为 1.0 + 3 × 1.3 = 4.9。
+print_dsd	inspect	Truth table 8|Split independent variables|Read the AND decomposition	真值表 8|拆分独立变量|读出与分解	In the printed formula (b*a), each child depends on a different input. Disjoint support means that no variable occurs in both children.	输出式 (b*a) 的两个子函数各自只依赖一个输入。支撑集不相交意味着没有变量同时出现在两个子函数中。
+print_exdc	inspect	Design a ∧ b|External mask a ∨ b|Report the mask network	原电路 a ∧ b|外部掩码 a ∨ b|报告掩码网络	The reported two products describe the OR mask. The original AND has only one product.	报告的两个乘积项描述的是或函数掩码，原电路中的与函数只有一个乘积项。
 print_factor	inspect	ab + ac|Factor out a|a(b + c)	ab + ac|提取公因子 a|a(b + c)	-	-
-print_fanio	inspect	Network nodes|Count incoming/outgoing arcs|Fanin and fanout histograms	网络节点|统计入边和出边|扇入与扇出分布	-	-
-print_gates	inspect	Mapped instances|Group by gate type|Count per cell type	已映射实例|按门类型分组|每类单元的数量	-	-
-print_genlib	inspect	Active GENLIB|List available gates|Functions and costs	当前 GENLIB 库|列出可用门|逻辑函数与代价	-	-
+print_fanio	inspect	ab has 2 inputs and 3 users|Nodes per fanin count|Nodes per fanout count	ab 有两个输入和三个用户|按扇入数统计节点个数|按扇出数统计节点个数	Read each bar as a node count. In pilot, 13 nodes have two fanins and only one node has three fanouts.	条形长度表示节点个数。pilot 有 13 个节点的扇入数为 2，只有一个节点的扇出数为 3。
+print_gates	inspect	14 logic nodes in pilot|Group by function|Share of AND nodes	pilot 的 14 个逻辑节点|按逻辑功能分组|与节点占比	This run precedes mapping. Nine ANDs, two ORs and three other functions account for the entire network.	这个例子尚未执行映射。9 个与、2 个或及 3 个其他函数恰好覆盖全部逻辑节点。
+print_genlib	inspect	Teaching library|Read function and area|Read pin timing	教学库|读取函数和面积|读取引脚时序	The two-input AND costs 1.50 area units. The wildcard pin specifies 1.0 delay for both rising and falling transitions in this library.	教学库中的二输入与门面积为 1.50。通配引脚给出的上升和下降延迟均为 1.0。
 print_gs	inspect	Mapped gates|Look up Liberty sizes|Drive strength distribution	已映射的门|查询 Liberty 规格|驱动档位分布	-	-
 print_io	inspect	Inputs a and b|Node ab|Consumers abc, x, y	输入 a 和 b|节点 ab|下游 abc、x、y	On pilot.blif, print_io ab lists three consumers despite the Fanouts (2) heading. Count the names in this example.	在 pilot.blif 中，print_io ab 虽显示 Fanouts (2)，却列出了三个下游节点。本例以名称列表为准。
-print_kmap	inspect	Truth table|Order by Gray code|Adjacent Karnaugh cells	真值表|按格雷码排列|卡诺图中相邻的格子	-	-
-print_latch	inspect	Sequential network|Inspect state elements|Counts and initial states	时序网络|检查存储元件|数量与初始状态	-	-
+print_kmap	inspect	Truth word 1000|Rows b, columns a|Only a = b = 1 is high	真值字 1000|行对应 b，列对应 a|仅 a = b = 1 时为真	In this two-variable map the sole 1 has no adjacent 1 to group with. Both input literals are essential.	这张二变量卡诺图中唯一的 1 没有相邻的 1 可合并，两个输入文字都不能消去。
+print_latch	inspect	Two registers in bug.blif|Initial state qr = 00|Read initial-state counts	bug.blif 中的两个寄存器|初态 qr = 00|读取各类初值的数量	Init0 counts registers initialized to zero. InitDC counts registers whose initial value is unspecified.	Init0 统计初值为零的寄存器，InitDC 统计没有指定初值的寄存器。
 print_level	inspect	Output depths 7, 5, 4|Count depths ≤ 5|2 of 3 outputs	输出深度 7、5、4|统计深度不超过 5 的输出|3 个输出中有 2 个	On the strashed pilot circuit, 66.7% is cumulative. One output ends at level 4 and another at level 5.	对 pilot 电路执行 strash 后，66.7% 是累计占比。第 4 层和第 5 层各有一个输出。
-print_lib	inspect	Liberty cells|Group by function|Drive choices per class	Liberty 单元|按逻辑功能分类|每类可用的驱动规格	-	-
-print_mffc	inspect	Root node|Stop at shared logic|Removable fanin cone	根节点|遇到外部共享处停止|可释放的扇入锥	-	-
-print_mint	inspect	Local BDD|Count assignments to 1|Minterms per node	局部 BDD|统计输出为 1 的赋值|各节点的最小项数	-	-
-print_miter	inspect	Miter outputs|Check simplified values|Known or unresolved	差异电路输出|检查化简后的值|已确定或仍需求解	-	-
-print_npn	inspect	Hex truth table|Permute and invert|NPN class members	十六进制真值表|置换输入并调整极性|NPN 等价类成员	-	-
-print_profile	inspect	GENLIB profile|Filter counts above zero|Gates with recorded usage	GENLIB 使用记录|筛选大于零的计数|有使用记录的门	-	-
-print_sharing	inspect	Output cones|Intersect fanin sets|Shared node counts	多个输出锥|对扇入集合求交|共享节点数量	-	-
+print_lib	inspect	Read a Liberty library|Group equivalent variants|Compare three cost fields	读入 Liberty 库|归并同功能的各个版本|比较三项代价	Compare area A, leakage L and delay D within the same function class. Keep the slew and gain settings fixed.	在同一功能类别中比较面积 A、漏电功耗 L 和延迟 D。比较时要固定转换时间和增益设置。
+print_mffc	inspect	Start at n14|Stop at primary inputs|One node in the cone	从 n14 开始|遇到主输入就停止|锥中只有一个节点	The first AND of pilot has only primary inputs upstream. Its cone contains the gate itself. A larger cone must stop at any node still needed elsewhere.	pilot 的第一个与门上游只有主输入，因此它的锥只含自身。对更大的锥，遇到外部仍需使用的节点就要停止回溯。
+print_mint	inspect	Node 14 of pilot|Enumerate local inputs|Count rows with output 1	pilot 的 14 号节点|枚举局部输入|统计输出为 1 的行数	The AND node depends on two inputs. Of four possible assignments only 11 contributes a minterm.	与节点依赖两个输入。四种可能的赋值中，只有 11 贡献一个最小项。
+print_miter	inspect	One possible target|Still unresolved|Try a satisfying input	一个待检查目标|当前尚未判定|尝试一个满足赋值	The question mark counts an unresolved output. The AND is true at 11, but finding that witness is a separate solver task.	问号列统计未决输出。与门在 11 下为真，寻找这个见证则需要另行调用求解器。
+print_npn	inspect	Two-input AND|Enumerate NPN choices|Eight distinct functions	二输入与函数|枚举 NPN 变换|八个不同函数	Four input phases, two orders and two output phases give 16 choices. Swapping AND inputs duplicates each result.	四种输入极性、两种排列和两种输出极性共 16 种选择。交换与门输入会使每个结果重复一次。
+print_profile	inspect	Recorded gate counts|Show positive entries|Compare selected counts	已记录的门计数|显示正计数条目|比较三个单元的次数	These counts come from teaching.profile. NOR2 has four recorded uses. Loading a different circuit alone does not update the profile.	计数来自 teaching.profile，其中 NOR2 记录了 4 次使用。单独读取另一份电路不会更新这份统计。
+print_sharing	inspect	Number the three outputs|Find the shared node ab|Shared nodes per pair	给三个输出编号|找出共享节点 ab|按输出对统计共享节点数	Both match and mux reuse a ∧ b. The parity output shares inputs with them but no internal AND node.	match 和 mux 都复用了 a ∧ b。parity 与它们共享部分输入，但不共享内部与节点。
 print_stats	inspect	SOP or AIG|Count by representation|nd or and, plus lev	SOP 或 AIG|按表示方式计数|nd 或 and 以及 lev	On pilot.blif, strash converts 14 SOP nodes to 20 two-input ANDs. The depth stays at seven levels.	对 pilot.blif 执行 strash 后，14 个 SOP 节点转为 20 个二输入与节点。深度仍为 7 层。
-print_status	inspect	Last solver run|Inspect saved status|Verdict and witness status	最近一次求解|查看保存的状态|结论与反例状态	-	-
-print_supp	inspect	Output function|Check input dependence|Supporting input set	输出函数|检查输入依赖|支撑变量集合	-	-
+print_status	inspect	A counterexample exists|Track qr for two clocks|Output 0 fires in frame 2	存在反例|跟踪两拍内的 qr|第 2 帧触发输出 0	For bug.blif, two high samples of en make both registers high. Frame 0 is the initial state. Po identifies the failing output.	bug.blif 中 en 连续两拍为 1 后，两个寄存器都为 1。第 0 帧是初态，Po 表示触发错误的输出编号。
+print_supp	inspect	Start at each output|Trace paths to inputs|Count distinct inputs	从各输出出发|沿路径追溯到输入|统计不同输入的数量	Structural support counts each reachable input once. Even though ab feeds both branches of mux, a and b each count only once.	结构支撑集对每个可达输入只计一次。虽然 mux 的两个分支都用了 ab，a 和 b 仍各计一次。
 print_symm	inspect	f(a,b) = a ∧ b|Exchange a and b|f(b,a) = f(a,b)	f(a,b) = a ∧ b|交换 a 和 b|f(b,a) = f(a,b)	-	-
-print_unate	inspect	A single input rises|Check output directions|Unate or binate	单个输入从 0 变为 1|比较各条件下的输出变化|单调或非单调	-	-
-print_xcut	inspect	Visited logic|Count signals still needed|Crosscut size	已遍历逻辑|统计后续仍需保留的信号|截面规模	-	-
+print_unate	inspect	Raise a from 0 to 1|Hold b fixed in each trial|Both inputs are positive unate	把 a 从 0 改成 1|每次固定 b 再比较|两个输入都正单调	Raising a never lowers the output. Swapping a and b gives the same argument for b.	增大 a 不会使输出降低。交换两个输入，同样可以证明 b 正单调。
+print_xcut	inspect	Process logic in order|Keep signals with future uses|Peak live count in pilot	按顺序处理逻辑|保留后续仍要用的信号|pilot 中的存活峰值	A signal stays live until its last consumer is visited. The peak depends on traversal order, even for the same circuit.	直到最后一个使用者被访问，信号才不再存活。即使电路相同，改变遍历顺序也可能改变峰值。
 putontop	logic	Current outputs|Connect to file inputs|Cascaded network	当前网络的输出|接到文件中网络的输入|级联网络	-	-
 qreach	cycle	Transition relation|Iterate forward images|Unreachable states	状态转移关系|反复求前向像|不可达状态	-	-
 qrel	time	Current state and inputs|Quantify out inputs|Relation R(state, next)	现态与主输入|量化消去主输入|现态与次态的转移关系	-	-
 quit	skip			Exits the interpreter.	只退出解释器。
-qvar	logic	Function f(x,y)|Find f(0,y) and f(1,y)|∃x uses OR, ∀x uses AND	函数 f(x,y)|求 f(0,y) 和 f(1,y)|存在取或，全称取与	-	-
+qvar	logic	Start with a ∧ b|Compute both cofactors|Eliminate a by OR or AND	从 a ∧ b 开始|计算两个余因子|用或运算或与运算消去 a	The example existentially quantifies a. At least one choice of a works exactly when b is 1, leaving a direct wire to b.	本例对 a 作存在量化。恰在 b 为 1 时可以找到满足条件的 a，因此结果直接连接到 b。
 range	logic	AIG input assignments|Collect possible outputs|One node encoding the range	AIG 输入赋值|收集可实现的输出组合|用一个节点编码值域	-	-
 reach	cycle	Initial states as a BDD|Explore successor states|Check for miter failure	用 BDD 表示初态集合|探索后继状态|检查差异输出能否触发	-	-
 read	file	pilot.blif|Dispatch by suffix|Current network	pilot.blif|按后缀选择读取器|当前网络	In the default workspace, print_stats shows 10 inputs, 3 outputs and no latches. For this BLIF, run strash and then &get to copy it into GIA.	默认读入后，print_stats 显示 10 个输入、3 个输出且无锁存器。要把这个 BLIF 电路复制到 GIA，先执行 strash，再执行 &get。
-read_aiger	file	named.aig|Restore ports and ANDs|20 ANDs in 7 levels	named.aig|还原端口和与节点|20 个与节点、7 层	The pilot circuit keeps its 10 inputs and 3 outputs. Use cec to check that the functions survived the round trip.	样例保留了 10 个输入和 3 个输出。用 cec 检查写出再读回后各输出函数是否保持不变。
-read_baf	file	Binary BAF file|Decode ABC AIG format|Restored network	二进制 BAF 文件|解码 ABC 的 AIG 格式|恢复网络	-	-
+read_aiger	file	AIGER header|Read the five counts|Check variable numbering	AIGER 文件头|读出五个数字|检查变量编号	The header of named.aig gives 10 inputs, 0 latches and 20 ANDs. The 3 outputs refer to existing signals, so M is 30.	named.aig 有 10 个输入、0 个锁存器、20 个与节点。3 个输出引用已有信号，不占新编号，因此 M 为 30。
+read_baf	file	Read a binary BAF|Restore its AND graph|Check the pilot round trip	读取二进制 BAF|还原与反相图|检查 pilot 往返结果	The sample returns with 10 inputs, 3 outputs and depth 7. Use the reader corresponding to the exact binary format.	读回的示例有 10 个输入、3 个输出，深度为 7。不同的二进制格式要选用各自的读取器。
 read_bblif	file	Binary BLIF|Decode logic records|Network for write_bblif	二进制 BLIF|解码逻辑记录|可用 write_bblif 写回	-	-
 read_bench	file	BENCH gate list|Connect gates and latches|Network with named ports	BENCH 门级描述|连接门与锁存器|带端口名的网络	-	-
-read_blif	file	pilot.blif|Read local truth tables|14 nodes, 19 cubes	pilot.blif|读取局部真值表|14 个节点、19 个乘积项	With -a, the same logic uses 20 two-input ANDs. Both representations have seven levels.	加 -a 后，同一逻辑由 20 个二输入与节点表示。两种表示均为 7 层。
+read_blif	file	sel, left, right|Two cubes under .names|Output mux	输入 sel、left、right|.names 下的两行|输出 mux	In 11– the dash frees right. In 0–1 it frees left. The selected data input alone determines the output.	11– 中 right 可任意取值，0–1 中 left 可任意取值。输出由选中的数据输入决定。
 read_blif_mv	file	BLIF-MV variables|Encode value domains|Binary logic network	BLIF-MV 变量|编码多值取值域|二值逻辑网络	-	-
-read_cex	file	Witness from write_cex -a|Match current design|Loaded counterexample	write_cex -a 的见证|匹配当前设计|已载入的反例	-	-
-read_cnf	file	DIMACS clauses|Build ORs and conjunction|Logic network	DIMACS 子句|子句内求或、子句间求与|逻辑网络	-	-
+read_cex	file	Load a saved trace|Replay register updates|Confirm the failing frame	载入已保存的轨迹|重放寄存器更新|核对失败帧	A witness assigns initial state bits and primary inputs over time. Preserve input and register order when replaying bug.blif.	反例指定初始状态和各拍的主输入。重放 bug.blif 时请保持输入与寄存器的排列顺序。
+read_cnf	file	Two clauses in tiny.cnf|OR within each clause|AND the clauses	tiny.cnf 的两个子句|每个子句内部取或|各子句之间取与	Variables 1 and 2 denote a and b. The second clause forces b = 1, so (a ∨ ¬b) ∧ b simplifies to a ∧ b. Zero ends a clause.	变量 1、2 分别表示 a、b。第二个子句要求 b = 1，因此 (a ∨ ¬b) ∧ b 化为 a ∧ b。0 表示子句结束。
 read_constr	file	Timing constraint file|Bind by port name|Constraints on the design	时序约束文件|按端口名绑定|设计上的约束	-	-
 read_eqn	file	Named equations|Resolve signal references|Combinational logic	带名称的方程|解析信号引用|组合逻辑	-	-
 read_fins	file	Fault list|Match signals by name|Store ID and fault type	故障列表|按信号名匹配|保存编号和故障类型	The fault record 1 a SA0 models input a stuck at 0.	第一条记录 1 a SA0 表示输入 a 固定为 0。
 read_formula	logic	DSD expression|* means AND, + means XOR|Expression network	DSD 表达式|* 表示与，+ 表示异或|表达式网络	-	-
-read_genlib	file	teaching.genlib|Parse functions and pins|11 gates available to map	teaching.genlib|解析函数与引脚|11 个门可供映射	With this library, map on the strashed pilot circuit reports area 20.00 and delay 4.90.	载入该库后，对 pilot 电路依次执行 strash 和 map，得到面积 20.00、延迟 4.90。
+read_genlib	file	teaching.genlib|Read GATE and PIN records|Three inputs, one pin model	教学单元库|解析 GATE 和 PIN 记录|三个输入共用引脚模型	AND3 has area 2. PIN * describes all three inputs in a single record. The teaching library loads 11 gates.	AND3 的面积是 2。PIN * 只用一条记录描述三个输入。教学库共载入 11 个门。
 read_init	file	BENCH initial state|Match register names|Updated initial values	BENCH 初态文件|匹配寄存器名称|更新寄存器初值	-	-
 read_json	file	JSON document|Parse objects and strings|Session object store	JSON 文档|解析对象与字符串|会话对象存储区	-	-
 read_jsonc	file	JSONC netlist|Resolve library cells|Logic network	JSONC 网表|查找库单元|逻辑网络	-	-
 read_lib	file	Liberty text|Parse cells and timing|Area and delay models	Liberty 文本|解析单元和时序|面积与延迟模型	-	-
 read_mm	file	Mapped file|Restore ordinary network|Prior solver status cleared	映射文件|恢复普通网络|清除旧求解状态	-	-
-read_pla	file	PLA rows|Combine product terms|Logic functions	PLA 表行|组合乘积项|逻辑函数	-	-
-read_plamo	file	Multi-output PLA|Share input products|Multiple output functions	多输出 PLA|共享输入乘积项|多个输出函数	-	-
-read_profile	file	Gate usage records|Match GENLIB names|Updated library counts	门使用记录|匹配 GENLIB 门名|更新库中使用计数	-	-
+read_pla	file	logic.pla rows|Collect each output column|Two Boolean functions	logic.pla 中的行|逐列收集输出为 1 的行|得到两个布尔函数	The first pair of bits is the input pattern. For input 10, output 01 sets only the OR function.	前两位是输入模式。以 10 为输入时，输出 01 表示只有或函数取值为 1。
+read_plamo	file	Three input cubes|One row drives both outputs|Four output literals	三个输入立方|一行同时驱动两个输出|四个输出文字	Count the ones in the two output columns. Cube 11 contributes two, while 10 and 01 contribute one each.	统计两列输出里 1 的个数。立方 11 贡献两个，10 和 01 各贡献一个。
+read_profile	file	teaching.profile|Match names in GENLIB|Check a few updated counts	读取教学统计文件|在 GENLIB 中匹配名称|核对几个更新后的计数	The second field is the count. Repeating a gate name replaces its previous count, so two rows for NOR2 do not add together.	第二列是次数。若门名重复，后一个数值覆盖前一个，两行 NOR2 的次数不会累加。
 read_rom	file	ROM data|Convert to PLA rows|Loaded logic network	ROM 数据|转换为 PLA 表行|载入逻辑网络	-	-
 read_scl	file	Extracted SCL file|Restore cell data|Reusable mapping model	提取出的 SCL 文件|恢复单元数据|可复用的映射模型	-	-
 read_sf	file	SF description|Translate into PLA|Loaded cover	SF 描述文件|转成 PLA|载入覆盖表	-	-
 read_status	file	Log from write_status|Recover verification data|Session solver status	write_status 日志|恢复验证数据|会话求解状态	-	-
 read_super	file	Supergate library|Link base GENLIB gates|Precomputed matches	超级门库|关联基础 GENLIB 门|预计算的匹配项	-	-
-read_truth	logic	Hex digit 8|Truth bits 1000|Two-input AND	十六进制 8|真值位 1000|二输入与门	-	-
+read_truth	logic	Hex digit 8|Bits from index 3 to 0|Two-input AND	十六进制数 8|从第 3 位读到第 0 位|二输入与门	The rightmost bit corresponds to input 00. Only index 3, input 11, has a one.	最右位对应输入 00。只有编号 3 对应的输入 11 取值为 1。
 read_verilog	file	and.v|Parse assign y = a & b|One AND driving y	and.v|解析 assign y = a & b|一个与门驱动 y	The top module gate2 has two inputs and one output. Compare it with and.blif using cec.	顶层模块 gate2 有两个输入和一个输出。用 cec 将其与 and.blif 比较。
 recall	flow	Saved step number|Look up network history|Restore matching snapshot	已保存的步骤编号|查询网络历史|恢复对应的网络快照	-	-
-removepo	logic	Output at index i|Check for 0 (or 1 with -z)|Remove matching output	第 i 个输出|默认查常零，-z 查常一|匹配时删除该输出	-	-
+removepo	logic	Three pilot outputs|Tie output 0 low|Delete it and renumber	pilot 的三个输出|把 0 号输出置零|删除后重新编号	After removal, mux moves from index 1 to 0. An index saved before this operation may now refer to a different function.	删除后，mux 的编号从 1 变为 0。此前记录的编号现在可能指向另一个函数。
 renamefiles	file	Directory contents|Filter by extension|Renamed files on disk	目录内容|按扩展名筛选|磁盘文件名变更	-	-
-reorder	cycle	Local BDD order|Sift variables|Compare BDD sizes	局部 BDD 变量次序|逐个试移变量|比较 BDD 规模	-	-
+reorder	cycle	Start from local BDDs|Try another variable order|Check the size on pilot	从局部 BDD 开始|尝试其他变量顺序|比较 pilot 的规模	Changing the decision order can change BDD size without changing a function. On this design the total stays at 29.	改变判定顺序可以影响 BDD 大小，同时保持逻辑函数不变。本例的总数仍是 29。
 reset_constr	flow	Active timing constraints|Clear constraint manager|Ready for new constraints	当前时序约束|清空约束管理器|可以载入新约束	-	-
 restore	flow	Saved backup slot|Retrieve saved copy|Restored current network	backup 保存的网络|取回备份副本|恢复为当前网络	-	-
 rewire	logic	Hashed AIG|Reconnect shared terms|Depth bounded with -R 1	结构哈希 AIG|改接并提取共享项|用 -R 1 保持深度上限	-	-
@@ -203,13 +203,13 @@ sn-status	inspect	SN revision + GIA|Check saved boundary|Eligibility for @put	SN
 sn-stitch	logic	Proof graph|Rejoin LOOP cuts|Reject observable cycles	证明图|重接 LOOP 切口|拒绝可观察的环	-	-
 sn-write	file	SN hierarchy|Select format by suffix|Binary SN or Verilog	SN 层次设计|按后缀选择格式|二进制 SN 或 Verilog	-	-
 sop	logic	Local function|Express as product terms|OR of the products	局部函数|找出乘积项|各乘积项求或	-	-
-source	file	Script file|Execute lines in order|Trace progress with -x	脚本文件|逐行顺序执行|用 -x 跟踪执行进度	-	-
+source	file	Open abc.rc|Execute its alias definitions|Query rw in this session	打开 abc.rc|执行其中的别名定义|在当前会话查询 rw	Each line runs in the current interpreter. After the file ends, rw still expands to rewrite.	文件中的每行都由当前解释器执行，执行完毕后 rw 仍会展开为 rewrite。
 splitsop	logic	Large SOP node|Limit products per node|Several smaller nodes	大型 SOP 节点|限制每节点的乘积项数|多个较小节点	-	-
 starter	flow	File of command lines|Limit concurrent jobs|Parallel execution	命令行文件|限制并发任务数|并行执行	-	-
 stime	time	Mapped cells|Propagate Liberty delays|Critical path timing	映射后的单元|按 Liberty 传播延迟|关键路径时序	-	-
 stochmap	cycle	Mapped network|Form random partitions|Run script per partition	映射后的网络|随机划分分区|逐分区运行脚本	-	-
 super	logic	GENLIB cells|Enumerate bounded trees|Supergate library	GENLIB 单元|枚举有界门树|超级门库	-	-
-super2	logic	AND2 and inverters|Bound width and depth|Small supergates	二输入与门和反相器|限制宽度和深度|小型超级门	-	-
+super2	logic	Three inputs, two levels|Compare tried and computed|Read the limits in the name	三个输入、两层逻辑|比较尝试数与计算数|文件名记录了规模限制	At level 2, Tried is 496 and Computed is 63. A trial need not yield a new result.	第 2 层的 Tried 为 496，Computed 为 63。每次尝试不一定产生新结果。
 superc	logic	Hashed AIG|Find equivalent supergates|Choices for mapping	结构哈希 AIG|寻找等价超级门|供映射选择的结构	-	-
 supercl	logic	LUT width 4, cut limit 8|Check candidate levels|Process aborts in this case	LUT 宽度 4、割上限 8|检查候选结构层数|此例会导致进程中止	-	-
 swappos	logic	Outputs 0 and i|Exchange drivers|Target i now drives 0	第 0 和第 i 个输出|交换驱动信号|目标 i 改接第 0 个输出	-	-
@@ -217,10 +217,10 @@ test	skip			Empty developer test entry.	空的开发测试入口。
 testcolor	skip			Terminal color check only.	只检查终端颜色。
 time	inspect	Reset timer|Run selected commands|Read elapse and total	计时器清零|执行指定命令|查看 elapse 和 total	-	-
 timescale	time	Existing timing data|Apply scale factor|Rescaled times	已有时序数据|应用缩放系数|调整后的时间值	-	-
-topand	logic	Miter with positive AND root|Split top conjunction|Separate targets	根为未取反与门的差异电路|拆分顶层合取|各个子目标	-	-
-topmost	logic	Combinational AIG|Cut below output layers|New inputs on cut boundary	组合 AIG|保留靠近输出的层|以割边界为新输入	-	-
+topand	logic	A positive AND root|Expose both fanins|Two separate outputs	同相的与根节点|暴露两个扇入|形成两个独立输出	To satisfy the original target, a single assignment must make both outputs high. Solving each output separately can choose incompatible inputs.	要满足原目标，同一组赋值必须让两个输出同时为 1。分别求解可能得到不相容的输入。
+topmost	logic	Start from the outputs|Keep the last two levels|Upper slice of pilot	从输出端出发|保留最后两层|pilot 的输出侧切片	The three original outputs remain. Signals arriving from the removed logic become inputs to the slice.	保留原来的三个输出。从已删除部分传来的信号成为切片的新输入。
 topo	logic	Network dependencies|Depth-first rebuild|Fanins before users	网络依赖|深度优先遍历重建|扇入排在使用者之前	-	-
-trim	logic	Network ports|Drop constants and idle pins|Smaller port list	网络端口|删常量输出和闲置输入|精简后的端口表	-	-
+trim	logic	Start with ten inputs|Make match constant|Trim redundant ports	从十个输入开始|把 match 设为常量|裁剪冗余端口	In this example trim removes the constant output. All ten inputs still feed mux or parity, so the input count stays at ten.	本例中 trim 删除常量输出。十个输入仍用于 mux 或 parity，因此输入数量不变。
 unalias	skip			Removes named aliases only.	仅删除指定别名。
 unbuffer	logic	Buffered network|Collapse buffer trees|Direct driver connections	带缓冲的网络|折叠缓冲树|驱动门直接连接负载	-	-
 undo	flow	Current design|Roll back one saved step|Written files stay on disk	当前设计|回退一个已存步骤|已写出的文件仍然保留	-	-
@@ -242,26 +242,26 @@ word-memabs2	logic	Explicit memory|Build abstraction|Updated word network	显式
 word-pdra	proof	Property output|Abstract operators|PDR reachability check	性质输出|抽象运算|PDR 可达性检查	-	-
 word-print	inspect	Loaded hierarchy|Group by module|Instance counts	已加载的层次设计|按模块分组|实例数	-	-
 word-profile	inspect	Arithmetic data path|Classify operators|Operator profile	算术数据通路|划分运算类型|运算构成	-	-
-word-ps	inspect	Word-level design|Count word objects|Ports, registers, operators	字级设计|按对象计数|端口、寄存器、运算	-	-
+word-ps	inspect	Read and.v with %read|Inspect the word-level design|Read port and state counts	用 %read 读取 and.v|检查字级电路|读取端口和状态计数	Inputs a and b drive one output y. FF = 0 confirms that this example has no flip-flops.	输入 a 和 b 驱动输出 y。FF = 0 表示示例中没有触发器。
 word-read	file	Verilog, SMT or NDR|Keep operators and widths|Word-level workspace	Verilog、SMT 或 NDR|保留运算与位宽|字级工作区	-	-
 word-retime	time	NDR data path|Try moving registers|New boundary if feasible	NDR 数据通路|尝试移动寄存器|可行时更新边界	-	-
 word-short_names	flow	Original signal names|Assign compact IDs|Shorter exported names	原始信号名|分配短标识|导出时使用短名	-	-
 word-show	inspect	Word operators|Plot dependencies|External graph viewer	字级运算|绘制依赖关系|外部查看器	-	-
 word-test	inspect	Word-level memory|Choose test branch|Analysis or simulation	字级存储器|选择测试分支|分析或模拟	-	-
-word-ufar	proof	Word operations|Uninterpreted functions|UFAR verification	字级运算|用未解释函数抽象|UFAR 验证	-	-
+word-ufar	proof	Start from a multiplier|Abstract it as z = f(x,y)|Require equal results	从乘法器开始|抽象成 z = f(x,y)|相同输入要求相同结果	The abstract function preserves equal results on equal arguments. A candidate counterexample may still violate the actual multiplication rule.	抽象函数保留相同参数得到相同结果的约束。候选反例仍可能违反实际乘法规则。
 word-write	file	Word network|Check filename suffix|.ndr → NDR, else Verilog	字级网络|识别文件后缀|.ndr 写 NDR，其他写 Verilog	-	-
 wrap	file	Text lines|Quote each line|File of C print statements	文本行|逐行转义并加引号|含 C 打印语句的文件	-	-
-write	file	Current network|Dispatch by suffix|File in selected format	当前网络|按后缀选择写出器|目标格式文件	-	-
+write	file	Prepare an AIG|Inspect the suffix|Write case.aig as AIGER	准备 AIG|检查文件后缀|写成 AIGER 文件	The suffix selects the writer. Use read_aiger and print_stats to inspect the exported graph independently.	后缀决定使用哪种写出器。可以用 read_aiger 和 print_stats 单独检查导出的图。
 write_aiger	file	Balanced AIG|Include symbols with -s|optimized.aig	平衡后的 AIG|用 -s 写入符号|optimized.aig	Retaining port names lets cec match input and output signals to the original BLIF by name.	保留端口名后，cec 能按名称与原始 BLIF 对齐输入和输出。
 write_aiger_cex	file	Stored counterexample|Encode witness trace|AIGER witness file	已存反例|编码见证轨迹|AIGER 见证文件	-	-
-write_baf	file	Current network|Select IO_FILE_BAF|Binary BAF file	当前网络|选择 IO_FILE_BAF|二进制 BAF 文件	-	-
+write_baf	file	Start with the pilot graph|Write binary BAF|Read back for comparison	从 pilot 的图开始|写出二进制 BAF|读回后比较	Check the reloaded AND count against the original 20. Matching counts alone cannot establish functional equivalence.	检查读回后的与节点数是否仍为 20。仅凭节点数相同无法证明功能等价。
 write_bblif	file	Logic network|Encode binary records|Binary BLIF file	逻辑网络|编码二进制记录|二进制 BLIF 文件	-	-
 write_bench	file	Logic network|Describe gate connections|BENCH netlist	逻辑网络|描述门级连接|BENCH 网表	-	-
-write_blif	file	Balanced network|Encode nodes as BLIF|balanced.blif	平衡后的网络|以 BLIF 描述节点|balanced.blif	Compare pilot.blif with balanced.blif using cec. Their logic depths differ but all three outputs agree.	用 cec 比较 pilot.blif 与 balanced.blif。两者逻辑层数不同，三个输出的函数都相同。
+write_blif	file	Parity on c, d and k|Write rows under .names|Read back the BLIF network	c、d 和 k 的奇偶函数|在 .names 下写出各行|读回 BLIF 网络	In the LUT example, the four patterns 001, 010, 100 and 111 have odd parity. Each gets a row with output 1.	在 LUT 示例中，001、010、100、111 都有奇数个 1，分别对应一行输出为 1 的记录。
 write_blif_mv	file	Network functions|Encode multivalued logic|BLIF-MV netlist	网络函数|编码多值逻辑|BLIF-MV 网表	-	-
 write_book	file	Placement network|Try Bookshelf export|May abort even for one AND	待布局网络|尝试导出 Bookshelf|单个与门也可能触发中止	-	-
 write_cellnet	file	Netlist|Extract cells and nets|Placement input	网表|提取单元与连线|布局输入文件	-	-
-write_cex	file	Solver counterexample|Write input values|Witness for replay	求解器反例|写入输入取值|可重放的见证	-	-
+write_cex	file	Ask SAT to make AND true|Both inputs must be 1|Save the witness	让 SAT 求解与函数为真|两个输入都须为 1|保存满足见证	The saved values witness one satisfying assignment. They must be interpreted using the same input ordering as the solved graph.	保存的值是一组满足赋值。读回时要使用与求解时一致的输入顺序。
 write_cnf	file	Two-input AND|Encode SAT query|gate.cnf	二输入与门|编码可满足性问题|gate.cnf	The header p cnf 5 5 gives the highest variable index and the clause count. The five clauses contain nine literals in total.	文件头 p cnf 5 5 给出最大变量编号和子句数。5 个子句共含 9 个文字。
 write_constr	file	Active timing constraints|Serialize settings|Reusable .constr file	现有时序约束|写出约束设置|可复用的 .constr 文件	-	-
 write_dot	file	Circuit graph|Write nodes and edges|DOT for Graphviz	电路图|写出节点和边|Graphviz 的 DOT 文件	-	-
@@ -276,12 +276,12 @@ write_jsonc	file	Cell-mapped network|Emit instances and wires|JSONC netlist	映�
 write_lib	file	In-memory Liberty|Serialize retained cells|Liberty text	内存中的 Liberty 库|写出保留的单元信息|Liberty 文本	-	-
 write_mm	file	Mapped ordinary network|Preserve cell structure|File for read_mm	已映射的普通网络|保留单元结构|可用 read_mm 恢复	-	-
 write_ntk	file	Network nodes|List fanins by ID|ABC network dump	网络节点|按编号列出扇入|ABC 网络文本	-	-
-write_pla	file	Two-level network|List product terms|PLA cover table	两级网络|列出乘积项|PLA 覆盖表	-	-
+write_pla	file	Start with a ∧ b|List the single on-set cube|Write the two-level cover	从 a ∧ b 开始|列出唯一的导通立方|写出两级覆盖表	The first two bits in 11 1 select the inputs. The final bit sets the output for that pattern.	记录 11 1 中前两位限定输入，最后一位给出该模式的输出值。
 write_profile	file	Library profile|Keep positive counts|Gate usage file	门库使用记录|保留正计数|门使用统计文件	-	-
 write_scl	file	Parsed Liberty model|Store extracted data|SCL file for read_scl	已解析的 Liberty 模型|保存提取数据|供 read_scl 使用的库文件	-	-
 write_smv	file	Sequential network|Encode state updates|SMV model	时序网络|编码状态更新|SMV 模型	-	-
 write_sorter_cnf	file	Sorter parameters|Generate sorting clauses|CNF test instance	排序网络参数|生成排序约束子句|CNF 测试实例	-	-
-write_status	file	Latest solver status|Record result|Log for read_status	最近求解状态|记录结果|供 read_status 读取的日志	-	-
-write_truth	file	n inputs|Enumerate 2ⁿ assignments|Output truth tables	n 个输入|枚举 2ⁿ 种取值|输出真值表	-	-
+write_status	file	Ask for a satisfying input|The solver finds 11|Record the SAT result	寻找满足赋值|求解器找到 11|记录 SAT 结果	Write the result before another query replaces it. The log stores solver information separately from the circuit file.	下一次查询会替换结果，应在此之前保存。日志单独保存求解信息，与电路文件分开。
+write_truth	file	Two independent inputs|Four output values|Pack by assignment index	两个独立输入|四个输出值|按赋值编号打包	In the example, AND yields 0, 0, 0, 1 in ascending index order. With bit 0 on the right the truth word reads 1000.	示例中与函数按编号递增依次得到 0、0、0、1。第 0 位写在最右端时，真值字为 1000。
 write_verilog	file	Current network|Select Verilog encoding|Expressions, cells or LUTs	当前网络|选择 Verilog 表示|表达式、单元或 LUT	After if -K 4, use write_verilog -K 4 to emit four-input LUT instances. The writer leaves the current network in place.	执行 if -K 4 后，用 write_verilog -K 4 输出四输入 LUT 实例。写出后当前网络保留。
-zeropo	logic	Output at index i|Tie to 0 or use -o for 1|Index i stays in place	第 i 个输出|接常零或用 -o 接常一|保留原输出编号	-	-
+zeropo	logic	Select mux in pilot|Force output 1 to zero|Keep all three ports	选择 pilot 中的 mux|将 1 号输出置零|保留全部三个端口	Setting a constant can remove unused logic. Unlike removepo, zeropo leaves the output indices unchanged.	设为常量后可以清除不再使用的逻辑。与 removepo 不同，zeropo 保留输出编号。

@@ -4,7 +4,7 @@
 
 Select the largest size in each mapped gate class as one endpoint for drive-strength experiments.
 
-![Mapped gates → Find largest in each class → Maximum drive sizes](../figures/maxsize.svg)
+![A mapped gate → Compare example areas → Select the largest variant · For three cells implementing the same function with areas 1, 2 and 4, maxsize selects 4. A larger input load can slow the preceding stage.](../figures/maxsize.svg)
 
 ## When to use
 

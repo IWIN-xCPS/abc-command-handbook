@@ -4,7 +4,7 @@
 
 从 GIA 重建并替换 ABC 的普通当前网络，让后续普通命令使用 `&` 工作区里的结果。
 
-![由 &b 平衡后的 GIA → 重建普通 ABC 网络 → 用 print_stats 查看 · 在 &b 前用 &get -n 保存名称，&put 后 pilot.blif 的输出仍为 match、mux 和 parity。](../figures/gia-put.svg)
+![&put 带回了什么？ 两次运行从同一个 pilot AIG 出发。&b 保留与节点构成的图，&if 提供 LUT 覆盖，&put 可以按覆盖重建逻辑节点。](../figures/gia-put.svg)
 
 ## 何时用
 

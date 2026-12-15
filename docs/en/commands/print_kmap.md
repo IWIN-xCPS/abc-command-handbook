@@ -4,7 +4,7 @@
 
 Display a node's truth table as a Karnaugh map to spot adjacent assignments that can be grouped.
 
-![Truth table → Order by Gray code → Adjacent Karnaugh cells](../figures/print_kmap.svg)
+![Truth word 1000 → Rows b, columns a → Only a = b = 1 is high · In this two-variable map the sole 1 has no adjacent 1 to group with. Both input literals are essential.](../figures/print_kmap.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Recover area structurally after cell mapping. With `-R` at least 2 the search can consider local two-cell decompositions.
 
-![Cell mapping → Try two cells with -R 2 → Recover area structurally](../figures/gia-nf3.svg)
+![Cell mapping → Try two cells with -R 2 → Recover area structurally · Relative to &nf2 on this library, delay drops but area rises. Area recovery is a local objective.](../figures/gia-nf3.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Profile XORs, adders and regions grouped by bit weight. Export JSON to compare recognition across design revisions.
 
-![Arithmetic network → Group by bit weight → XOR and adder counts](../figures/gia-atree2.svg)
+![Arithmetic network → Group by bit weight → XOR and adder counts · All 72 ANDs in this adder are covered by eight recognized full adders.](../figures/gia-atree2.svg)
 
 ## When to use
 

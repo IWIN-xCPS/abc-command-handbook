@@ -4,7 +4,7 @@
 
 Replace cells with smaller equivalents where timing permits. Recheck slack with `stime` after downsizing.
 
-![Path with spare slack → Try smaller cells → Recheck slack with stime](../figures/dnsize.svg)
+![Example slack on one path → Smaller cell adds 8 ps → 12 ps of local margin left · This example holds other delays fixed. A smaller input capacitance also changes the load on the previous stage. Recompute timing.](../figures/dnsize.svg)
 
 ## When to use
 

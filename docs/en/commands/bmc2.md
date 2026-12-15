@@ -4,7 +4,7 @@
 
 Unroll sequential logic on demand to test bad outputs. Check earlier frames separately if starting later with `-S`.
 
-![Start at frame -S → Unroll on demand → Earlier frames need checks](../figures/bmc2.svg)
+![Check three frames → Try en = 1 twice → Frame 2 asserts bad · In bug.blif, q samples en and r samples the previous q. Both first become high in the third frame. A short safe prefix cannot prove safety.](../figures/bmc2.svg)
 
 ## When to use
 

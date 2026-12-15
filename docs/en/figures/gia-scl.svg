@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 182" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
-<title>Sequential graph → Prune unused structures → Recount registers</title>
-<rect x="1" y="1" width="700" height="180" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 242" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>Sequential graph → Prune unused structures → Recount registers · Both registers contribute to bad in this sample. Neither disappears during the backward traversal.</title>
+<rect x="1" y="1" width="700" height="240" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
 <rect x="18" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
 <path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -17,6 +17,8 @@
 <rect x="478" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
 <text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
 <path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(499 37)"><path d="M15 40H149" fill="none" stroke="#567692" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="44" y="12" width="76" height="56" rx="5" fill="#ffffff" stroke="#215ac0" stroke-width="1.6"/><path d="M44 54l8 6 -8 6" fill="none" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="60" y="44" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">D</text><text x="104" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">Q</text></g>
+<g transform="translate(499 37)"><rect x="41" y="27" width="82" height="26" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><rect x="41" y="27" width="82" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="44" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">2 FF</text></g>
 <text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Recount registers</text>
+<text x="351" y="192" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">Both registers contribute to bad in this sample. Neither disappears during</text>
+<text x="351" y="211" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">the backward traversal.</text>
 </svg>

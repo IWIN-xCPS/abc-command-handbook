@@ -4,7 +4,7 @@
 
 Encode logic values on two rails and construct a miter that can detect an unknown X at the outputs.
 
-![Two registers → Encode each on two rails → Four bits to track X](../figures/dualrail.svg)
+![Two registers → Encode each on two rails → Four bits to track X · Two wires encode each original bit so that a simulated value can also be unknown. Two original registers therefore need four encoded bits.](../figures/dualrail.svg)
 
 ## When to use
 

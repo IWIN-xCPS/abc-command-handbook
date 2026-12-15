@@ -4,7 +4,7 @@
 
 Add one register with constant-zero next state to exercise sequential flows on a combinational graph. Existing registers suppress the addition.
 
-![Combinational graph → Add a register with D = 0 → Sequential test case](../figures/gia-addflop.svg)
+![Combinational graph → Add a register with D = 0 → Sequential test case · The extra state bit is tied low. Existing paths to the outputs do not gain a clock cycle.](../figures/gia-addflop.svg)
 
 ## When to use
 

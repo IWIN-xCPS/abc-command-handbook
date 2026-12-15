@@ -4,7 +4,7 @@
 
 Tie an indexed output to constant 0 while retaining its position. Use `-o` for constant 1.
 
-![Output at index i → Tie to 0 or use -o for 1 → Index i stays in place](../figures/zeropo.svg)
+![Select mux in pilot → Force output 1 to zero → Keep all three ports · Setting a constant can remove unused logic. Unlike removepo, zeropo leaves the output indices unchanged.](../figures/zeropo.svg)
 
 ## When to use
 

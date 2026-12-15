@@ -4,7 +4,7 @@
 
 Use SAT to extract factors that multiple functions can share. Separate the number of rounds from the divisors extracted per round.
 
-![Multiple functions → Choose factors with SAT → Extract shared logic](../figures/gia-satfx.svg)
+![Multiple functions → Choose factors with SAT → Extract shared logic · A new divisor costs logic. Reusing it must save more than it costs for a net reduction.](../figures/gia-satfx.svg)
 
 ## When to use
 

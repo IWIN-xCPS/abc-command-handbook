@@ -4,7 +4,7 @@
 
 Build an odd-input majority function from a chosen number of three-input majority gates.
 
-![Three input bits 0,1,1 → MAJ(0,1,1) → Two ones give output 1](../figures/majexact.svg)
+![Inputs 0, 1, 1 → Count two high inputs → MAJ returns 1 · A three-input majority gate returns 1 when at least two inputs are high. Exact synthesis must match this rule across all eight rows.](../figures/majexact.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Simulate a sequential AIG with 0, 1 and unknown X to track uncertainty from inputs or state.
 
-![qr = 00, AND = 0 → qr = X0, AND = 0 → qr = XX, AND = X](../figures/xsim.svg)
+![qr = 00, AND = 0 → qr = X0, AND = 0 → qr = XX, AND = X · X marks an unknown value. At frame 1 the other AND input is still 0, so the output remains known. At frame 2 both inputs are unknown.](../figures/xsim.svg)
 
 ## When to use
 

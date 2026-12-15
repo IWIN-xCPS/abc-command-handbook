@@ -4,7 +4,7 @@
 
 Unroll a bounded number of frames to find an input sequence violating a property. Inspect the stored witness after a hit.
 
-![Initial state → Unroll up to frame bound → Look for a failing trace](../figures/gia-bmc.svg)
+![Frame 0 · reset → Frame 1 · capture en → Frame 2 · bad rises · The register updates are Q′ = en and R′ = Q. Two high inputs assert bad = Q ∧ R in frame 2 of bug.blif.](../figures/gia-bmc.svg)
 
 ## When to use
 

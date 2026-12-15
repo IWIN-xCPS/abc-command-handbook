@@ -4,7 +4,7 @@
 
 Clean redundant registers and unused logic from a sequential AIG. Compare register and node counts before and after.
 
-![Sequential AIG → Prune unused logic → Check register and AND counts](../figures/scleanup.svg)
+![Both registers start at 0 → Next states differ → Both registers survive · In safe.blif, en = 1 takes 00 to 10. Equal initial values alone cannot justify merging q and r.](../figures/scleanup.svg)
 
 ## When to use
 

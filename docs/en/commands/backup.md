@@ -4,7 +4,7 @@
 
 Copy the network to a dedicated backup slot for later `restore`. A new backup overwrites that slot.
 
-![Current network → Copy to backup slot → Previous backup replaced](../figures/backup.svg)
+![Save the original pilot → Balance the working copy → Restore the saved graph · The AND count is 20 before and after balancing. The depth returning from 4 to 7 reveals that restore recovered the earlier structure.](../figures/backup.svg)
 
 ## When to use
 

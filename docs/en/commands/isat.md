@@ -4,7 +4,7 @@
 
 Use Ivy to try proving a miter constantly zero. A conflict budget limits the search for an asserted mismatch.
 
-![Miter output m → Ivy tests m = 1 → UNSAT proves m ≡ 0](../figures/isat.svg)
+![Miter output m → Ivy tests m = 1 → UNSAT proves m ≡ 0 · The miter asks whether any paired output can differ. Only UNSAT rules out every possible mismatch.](../figures/isat.svg)
 
 ## When to use
 

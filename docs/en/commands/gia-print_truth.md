@@ -4,7 +4,7 @@
 
 Display output truth tables in hexadecimal to check small functions by hand. The entire graph must have at most six combinational inputs.
 
-![Up to 6 inputs → Evaluate output functions → Hex truth tables](../figures/gia-print_truth.svg)
+![Up to 6 inputs → Evaluate output functions → Hex truth tables · Input 11 sets bit 3. Writing the highest bit first gives 1000₂, or hexadecimal 8.](../figures/gia-print_truth.svg)
 
 ## When to use
 

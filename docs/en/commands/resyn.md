@@ -4,7 +4,7 @@
 
 Alternate balancing and local rewriting in a six-step `abc.rc` alias for a compact optimization baseline.
 
-![Balance and rewrite → Zero-gain rewrite, balance → Repeat the last pair · Regrouping (a∧b)∧(c∧d) as (a∧c)∧(b∧d) still costs three ANDs in isolation. Another branch can then reuse a∧c.](../figures/resyn.svg)
+![Balance and rewrite → Zero-gain rewrite, balance → Repeat the pair → depth 4 · On pilot the six passes keep 20 ANDs but cut depth from 7 to 4. A zero-gain rewrite may expose a new grouping for the next balance pass.](../figures/resyn.svg)
 
 ## When to use
 

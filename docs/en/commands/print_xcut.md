@@ -4,7 +4,7 @@
 
 Measure the crosscut between visited and pending logic to estimate how many signals a traversal must keep live.
 
-![Visited logic → Count signals still needed → Crosscut size](../figures/print_xcut.svg)
+![Process logic in order → Keep signals with future uses → Peak live count in pilot · A signal stays live until its last consumer is visited. The peak depends on traversal order, even for the same circuit.](../figures/print_xcut.svg)
 
 ## When to use
 

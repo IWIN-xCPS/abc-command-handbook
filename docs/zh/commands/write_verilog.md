@@ -4,7 +4,7 @@
 
 把当前网络导出为 Verilog，可以输出逻辑表达式、映射单元或给定宽度的 LUT 实例。
 
-![当前网络 → 选择 Verilog 表示 → 表达式、单元或 LUT · 执行 if -K 4 后，用 write_verilog -K 4 输出四输入 LUT 实例。写出后当前网络保留。](../figures/write_verilog.svg)
+![LUT 的输出取自哪一位？ 导出的 LUT 用 assign out = TT(in) 将输入作为地址。第 0 位在十六进制常量的最右端。](../figures/write_verilog.svg)
 
 ## 何时用
 

@@ -4,7 +4,7 @@
 
 Generate an adder at a chosen operand width.
 
-![Operand width n → Add two n-bit operands → Adder circuit](../figures/gia-genadder.svg)
+![Operand width n → Add two n-bit operands → Adder circuit · Two 8-bit operands supply 16 inputs. Without carry ports, only the low eight bits of the sum remain.](../figures/gia-genadder.svg)
 
 ## When to use
 

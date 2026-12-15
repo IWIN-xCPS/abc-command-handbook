@@ -4,7 +4,7 @@
 
 Generate packed input patterns for a combinational GIA. A word holds one input's values across 64 assignments.
 
-![64 input assignments → Pack one bit from each → One word per input](../figures/gia-sim_gen.svg)
+![64 input assignments → Pack one bit from each → One word per input · The first three sample columns show three assignments. Bit i from every input word forms assignment i.](../figures/gia-sim_gen.svg)
 
 ## When to use
 

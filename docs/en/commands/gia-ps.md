@@ -4,7 +4,7 @@
 
 Report node count, depth and available mapping information for the current GIA.
 
-![pilot.blif after &get -n → Inspect with &ps -x → 20 ANDs · 7 levels · In lev = 7 (5.33), 7 is the maximum depth and 5.33 is the mean across outputs.](../figures/gia-ps.svg)
+![Why are there two depths after &if -K 4? On pilot, &ps reports the AND graph first. The Mapping line measures the LUTs that cover it. One LUT can span several AND levels.](../figures/gia-ps.svg)
 
 ## When to use
 

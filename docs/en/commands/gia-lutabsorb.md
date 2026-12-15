@@ -4,7 +4,7 @@
 
 Try folding a shared LUT into every consuming LUT. The shared node can disappear only if every merged function fits the target width.
 
-![Shared LUT → Check each merged fanout → Absorb if all fit](../figures/gia-lutabsorb.svg)
+![Shared LUT → Check each merged fanout → Absorb if all fit · Count b once. This consumer fits a four-input LUT after expansion. The other consumers must fit too.](../figures/gia-lutabsorb.svg)
 
 ## When to use
 

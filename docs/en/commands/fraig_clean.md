@@ -4,7 +4,7 @@
 
 Clear the internal snapshots reserved for FRAIG merging. Use this after the stored candidates are no longer needed.
 
-![Stored AIG copies → Clear the FRAIG store → Current network survives](../figures/fraig_clean.svg)
+![Stored AIG copies → Clear the FRAIG store → Current network survives · The stored copies are independent of the current network. Clearing the store cannot undo a change to the live network.](../figures/fraig_clean.svg)
 
 ## When to use
 

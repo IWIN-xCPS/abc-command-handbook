@@ -4,7 +4,7 @@
 
 Convert the current ABC network into the GIA workspace used by `&` commands, replacing the graph there.
 
-![ABC · 14 logic nodes → Convert to ANDs and edges → GIA · 20 ANDs · On pilot.blif, print_stats still sees the original network. Use &ps to inspect the newly populated GIA.](../figures/gia-get.svg)
+![Did &get replace the original network? Both reports describe pilot after one &get. The original network keeps its SOP nodes. The copy in GIA uses two-input ANDs and edge inversions.](../figures/gia-get.svg)
 
 ## When to use
 

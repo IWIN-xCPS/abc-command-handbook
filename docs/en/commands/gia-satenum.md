@@ -4,7 +4,7 @@
 
 Enumerate solutions of a combinational miter. Budget time or conflicts for functions with many satisfying assignments.
 
-![Combinational miter → Find a satisfying input → Enumerate further witnesses](../figures/gia-satenum.svg)
+![Require a ∧ b = 1 → Only assignment 11 works → Block 11 and try again · Block 11 with ¬a ∨ ¬b. The AND can no longer be true, so enumeration ends after one assignment.](../figures/gia-satenum.svg)
 
 ## When to use
 

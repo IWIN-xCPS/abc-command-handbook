@@ -4,7 +4,7 @@
 
 Replace library area costs with a weighted sum of original area and leakage to study leakage tradeoffs with area optimization.
 
-![Area + leakage → Apply separate weights → New library area cost](../figures/leak2area.svg)
+![Area and leakage → Use -A 1 and -B 0.1 → New area cost · The area field now includes a leakage penalty. Applying the same command again uses 2.5 as its starting cost.](../figures/leak2area.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 Insert register stages at every input of a combinational logic network. Account for the added latency when comparing outputs.
 
-![Ten primary inputs → Add one stage to each → Ten registers, one cycle](../figures/pipe.svg)
+![Ten input signals → Register each input once → Q follows D one cycle later · Compare values one cycle apart. The startup sample depends on the new register initialization.](../figures/pipe.svg)
 
 ## When to use
 

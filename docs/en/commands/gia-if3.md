@@ -4,7 +4,7 @@
 
 Recover LUT area under a delay constraint using alternatives that are equivalent by construction and resynthesis targeted at LUTs.
 
-![Delay target → Resynthesize LUT candidates → Recover area within delay](../figures/gia-if3.svg)
+![Delay target → Resynthesize LUT candidates → Recover area within delay · The mapped design has two LUT levels despite five AND levels. Compare the Mapping row when targeting an FPGA.](../figures/gia-if3.svg)
 
 ## When to use
 

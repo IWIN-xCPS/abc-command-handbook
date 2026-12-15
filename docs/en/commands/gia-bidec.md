@@ -4,7 +4,7 @@
 
 Rewrite a LUT-mapped GIA using bi-decomposition. Run `&if` first if mapping data is absent.
 
-![Mapped LUT function → Split into two functions → Recombine local logic](../figures/gia-bidec.svg)
+![Mapped LUT function → Split into two functions → Recombine local logic · For f = ab ∨ cd, two independent products feed an OR. Remap the result before counting LUTs.](../figures/gia-bidec.svg)
 
 ## When to use
 

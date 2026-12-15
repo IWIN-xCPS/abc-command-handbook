@@ -4,7 +4,7 @@
 
 把当前网络写成 BLIF 文本，供后续检查、重新读入或交给其他逻辑工具。
 
-![平衡后的网络 → 以 BLIF 描述节点 → balanced.blif · 用 cec 比较 pilot.blif 与 balanced.blif。两者逻辑层数不同，三个输出的函数都相同。](../figures/write_blif.svg)
+![c、d 和 k 的奇偶函数 → 在 .names 下写出各行 → 读回 BLIF 网络 · 在 LUT 示例中，001、010、100、111 都有奇数个 1，分别对应一行输出为 1 的记录。](../figures/write_blif.svg)
 
 ## 何时用
 

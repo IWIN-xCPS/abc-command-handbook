@@ -4,7 +4,7 @@
 
 Construct a cascade of population-count LUTs to study how stages encode the number of asserted inputs.
 
-![10 input bits → Count ones in LUT stages → 11 possible counts (0–10)](../figures/genpop.svg)
+![Ten input bits → Count the five ones → Encode the count in binary · The value can range from 0 to 10. Four output bits suffice for all eleven results, even though this pattern gives only 5.](../figures/genpop.svg)
 
 ## When to use
 

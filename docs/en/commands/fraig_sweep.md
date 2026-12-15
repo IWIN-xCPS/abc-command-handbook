@@ -4,7 +4,7 @@
 
 Sweep a logic network for functionally equivalent signals. For a hashed input, use an AIG reduction command.
 
-![Logic network → Find equivalent signals → Share common functions](../figures/fraig_sweep.svg)
+![Logic network → Find equivalent signals → Share common functions · A common simulation pattern suggests candidates. Merging requires a functional match. Use -w to inspect the classes.](../figures/fraig_sweep.svg)
 
 ## When to use
 

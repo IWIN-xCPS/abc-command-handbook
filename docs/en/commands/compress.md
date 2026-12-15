@@ -4,7 +4,7 @@
 
 Alternate balancing and rewriting in the six steps of `resyn`, relaxing level requirements with `-l` on every pass.
 
-![Six resyn passes → Relax levels with -l → Allow zero gain with rwz](../figures/compress.svg)
+![Balance and rewrite → Rewrite at zero gain, balance → Repeat the last two steps · All six passes use -l. The two rwz passes can change sharing even when the AND count stays fixed.](../figures/compress.svg)
 
 ## When to use
 

@@ -4,7 +4,7 @@
 
 将网络按 BAF 写出。此版本帮助首句误写为 BLIF，处理函数实际选择 IO_FILE_BAF。
 
-![当前网络 → 选择 IO_FILE_BAF → 二进制 BAF 文件](../figures/write_baf.svg)
+![从 pilot 的图开始 → 写出二进制 BAF → 读回后比较 · 检查读回后的与节点数是否仍为 20。仅凭节点数相同无法证明功能等价。](../figures/write_baf.svg)
 
 ## 何时用
 

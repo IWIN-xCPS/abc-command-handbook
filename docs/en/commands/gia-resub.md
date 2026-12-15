@@ -4,7 +4,7 @@
 
 Run one pass looking for existing signals that can replace local logic. Limit new nodes while preserving levels by default.
 
-![Local target cone → Find reusable signals → Replace within node budget](../figures/gia-resub.svg)
+![Target uses a product → Reuse nearby u = ab → Drive XOR with u · If u = ab already exists, a candidate needs just one XOR with c. Check the cost in the actual graph representation.](../figures/gia-resub.svg)
 
 ## When to use
 

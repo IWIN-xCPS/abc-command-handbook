@@ -4,7 +4,7 @@
 
 对结构哈希 AIG 做基于 GENLIB 的结构映射，库中存在合适的多输出门时也会考虑它们。
 
-![结构哈希 AIG → 匹配 GENLIB 结构 → 单输出或多输出单元](../figures/emap.svg)
+![找出 AIG 结构 → 匹配库中的门 → pilot 的 EMAP 结果 · 与 amap 相比，多用一个单元却省下一个面积单位。尽管 emap 多一层，两者的延迟都是 4.90。](../figures/emap.svg)
 
 ## 何时用
 

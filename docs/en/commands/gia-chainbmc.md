@@ -4,7 +4,7 @@
 
 Chain bounded searches and track which outputs still lack a failing trace. A sequential input is required.
 
-![Unresolved outputs → Run bounded searches → Track outputs with no witness](../figures/gia-chainbmc.svg)
+![Unresolved outputs → Run bounded searches → Track outputs with no witness · One output can have multiple witnesses. Count failing outputs separately from collected traces.](../figures/gia-chainbmc.svg)
 
 ## When to use
 

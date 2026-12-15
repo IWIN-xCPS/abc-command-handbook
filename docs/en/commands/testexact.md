@@ -4,7 +4,7 @@
 
 Run the built-in check on an exact-synthesis solution file to inspect a saved candidate implementation.
 
-![8-2-1.bool → Read target and LUT budget → Check saved implementation](../figures/testexact.svg)
+![8-2-1.bool → Read target and LUT budget → Check saved implementation · The name encodes a truth table of 8, LUT width 2 and one node. Check the saved circuit against all four input rows.](../figures/testexact.svg)
 
 ## When to use
 

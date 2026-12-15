@@ -1,5 +1,5 @@
 absec	proof	Two sequential designs|Unroll the chosen frames|Check bounded equivalence	两个时序设计|展开指定帧数|检查有限帧内的等价性	-	-
-addbuffs	logic	Short path a→y|Add buffer stages|Match longer path	短路径 a→y|逐级插入缓冲器|与长路径对齐	-	-
+addbuffs	logic	One stage versus two|Buffer the shorter branch|Two stages on both paths	短路一层，长路两层|给短路加一级缓冲|两条路径均为两层	The triangle passes the result of f unchanged. It adds a stage without changing y.	三角形表示缓冲器。它透传 f 的输出，只增加一级，不改变 y 的逻辑值。
 addinit	file	Matching .init file|Handle unknown starts|Hash and normalize to zero	同名 .init 文件|处理未知初值|哈希并归一化为零初态	-	-
 aigaug	skip			This experimental transformation can stop ABC before a variant is obtained.	试验变换可能在生成变体之前导致 ABC 退出。
 aigsim	inspect	Two AIGs + input mask|Apply identical patterns|Compare sampled outputs	两个 AIG 与输入掩码|施加相同输入模式|比较采样输出	-	-
@@ -7,28 +7,28 @@ allexact	logic	Three-input AND|First gate computes a∧c|Second combines with b	
 andexact	logic	Hex function 8000|Limit to AND gates with -a|Target a∧b∧c∧d	十六进制函数 8000|-a 限定只用与门|目标 a∧b∧c∧d	-	-
 atmap	logic	Eight bits per rank|Compress weights 1, 2, 4, 8|Max sum 120 needs 7 bits	每个位权列有八个位|压缩位权 1、2、4、8|最大和为 120，需七位	-	-
 blif2aig	flow	Already loaded BLIF|Resolve unknowns and hash|AIG with zero initial state	已经读入的 BLIF 网络|处理未知初值并结构哈希|零初态 AIG	-	-
-blockpo	time	-F 2 starts at 00|Shift in 1 twice|Outputs open at frame 2	-F 2 时初态为 00|连续移入两个一|第 2 帧起放行输出	-	-
+blockpo	time	Shift in a 1 each cycle|Enable bits 00 → 10 → 11|Pass outputs from frame 2	每拍移入一个 1|使能链从 00 经 10 到 11|第 2 帧开始放行输出	With -F 2, the extra register pair masks frames 0 and 1. The final bit enables the original outputs.	使用 -F 2 时，新增的两个寄存器屏蔽第 0、1 帧，最后一位为 1 时放行原输出。
 bm	proof	a∧¬b versus b∧¬a|Swap inputs a and b|Functions now match	比较 a∧¬b 与 b∧¬a|交换输入 a 和 b|置换后函数相同	-	-
 bm2	proof	Compare port counts|Search I/O permutations|Corresponding port pairs	核对两侧端口数|搜索输入输出置换|得到对应的端口对	-	-
 bmc	time	Frame 0 · qr = 00|Frame 1 · qr = 10|Frame 2 · qr = 11	第 0 帧 · qr = 00|第 1 帧 · qr = 10|第 2 帧 · qr = 11	In the example q takes en and r takes the old q. Two high inputs make q∧r true in frame 2. A shorter clean prefix cannot prove safety.	示例中 q 接收 en，r 接收上一拍的 q。连续两拍输入一，第 2 帧的 q∧r 就为一。较短前缀未报错不能证明安全。
-bmc2	time	Start at frame -S|Unroll on demand|Earlier frames need checks	从 -S 指定的帧开始|按需展开逻辑|早期帧仍需单独检查	-	-
-bmc3	time	Unroll dynamically|Solve by output and frame|Optionally keep each trace	动态展开|按输出和时帧求解|可分别保留反例轨迹	-	-
+bmc2	time	Check three frames|Try en = 1 twice|Frame 2 asserts bad	检查三帧|连续两拍令 en 为 1|第 2 帧触发 bad	In bug.blif, q samples en and r samples the previous q. Both first become high in the third frame. A short safe prefix cannot prove safety.	在 bug.blif 中，q 采样 en，r 采样旧的 q。两个寄存器到第三帧才同时为 1。短期未见错误不能证明安全。
+bmc3	time	Candidate inputs in bug.blif|Query bad in each frame|Output 0 fails at frame 2	bug.blif 的候选输入|逐帧查询坏输出|第 2 帧的输出 0 触发	Each SAT query asks whether some input history can assert an output. A witness gives the input sequence to replay.	每次 SAT 查询都在问，是否存在一串输入让某个输出为 1。找到的反例给出了可供重放的输入序列。
 bms_ps	inspect	Exact synthesis manager|Count solver calls|SAT, UNSAT, UNDEF	精确综合记录器|统计求解调用|有解、无解与未决次数	-	-
 bms_start	flow	New or saved records|Set SAT conflict budget|Active optimum network store	新建或载入记录|设定 SAT 冲突预算|启动最优网络记录器	-	-
 bms_stop	file	Active manager|Give a path to save entries|Release manager	正在运行的记录器|指定路径才保存条目|释放记录器	-	-
 bseval	inspect	AND4 table 8000|Fix two variables|Two columns 0, a∧b	四输入与真值表 8000|固定其中两个变量|两类列函数 0 和 a∧b	-	-
-cascade	logic	Output BDD|Try chained LUTs|Return a copy of the AIG	输出 BDD|尝试构造 LUT 链|返回原 AIG 的副本	-	-
-casexact	logic	First LUT uses a,b,c|Pass one signal r|Next LUT uses r,d,e	首级 LUT 使用 a,b,c|传递单个信号 r|次级 LUT 使用 r,d,e	-	-
-cexcut	time	Current trace|Select frames -F through -G|Extract bad-state network	当前反例|选取 -F 至 -G 的帧段|提取坏状态逻辑网络	-	-
-cexload	flow	Saved witness|Copy to active slot|Stored trace still available	已保存的反例|复制到当前槽位|原反例仍可再次载入	-	-
-cexmerge	time	Saved trace with long span|Splice in shorter segment|Update the stored witness	已保存的长反例|拼入较短轨迹段|更新保存槽中的反例	-	-
-cexsave	flow	Current witness|Copy to saved slot|Overwrite previous copy	当前反例|复制到保存槽|覆盖前一份副本	-	-
-choice	logic	Store initial AIG|Store resyn then resyn2|Merge three snapshots	保存初始 AIG|依次保存两轮重综合结果|合并三份快照	-	-
-choice2	logic	Capture initial and balanced|Add resynthesis snapshots|Merge five snapshots	记录初始与平衡后的图|追加重综合快照|合并五份快照	-	-
-cleanup	logic	Network type|Logic or hashed AIG?|Prune nodes or ports	识别网络类型|逻辑网络还是哈希 AIG？|裁剪节点或端口	On a logic network, remove nodes with no path to an output. On a hashed AIG, the defaults also target unused inputs and constant-zero outputs.	对逻辑网络，删除无法到达输出的节点。对哈希 AIG，默认还会删除无用输入和恒零输出。
-clockgate	time	Next state equals current|Update has no effect|Clock may be gated	下一状态等于当前状态|此次更新没有影响|可考虑阻断时钟	-	-
-collapse	logic	Multilevel network|Build global BDDs|One function per output	多层网络|构造全局 BDD|每个输出对应一个函数	-	-
-compress	logic	Six resyn passes|Relax levels with -l|Allow zero gain with rwz	沿用 resyn 六步|每步用 -l 放宽层级限制|用 rwz 允许零收益	-	-
+cascade	logic	Output BDD|Try chained LUTs|Return a copy of the AIG	输出 BDD|尝试构造 LUT 链|返回原 AIG 的副本	The backend tries a cascade decomposition but returns a copy of the original AIG. Compare the returned network before using it.	后端尝试级联分解，返回的却是原 AIG 的副本。继续使用前应核对返回网络。
+casexact	logic	First LUT uses a,b,c|Pass one signal r|Next LUT uses r,d,e	首级 LUT 使用 a,b,c|传递单个信号 r|次级 LUT 使用 r,d,e	One input of the second LUT carries r. The two three-input LUTs can therefore cover five external signals.	第二级 LUT 有一个输入用于接收 r，因此两个三输入 LUT 可覆盖五个外部信号。
+cexcut	time	Failure trace in bug.blif|Select frames 0 through 2|Derive bad-state logic	bug.blif 的失败轨迹|选取第 0 至 2 帧|提取坏状态逻辑	The interval includes both endpoints. The result is a network describing bad states, so inspect its logic with print_stats.	截取区间包含首尾两帧。返回的是描述坏状态的网络，可用 print_stats 检查其规模。
+cexload	flow	Saved failure at t = 2|Copy into the current slot|Replay with testcex	保存的反例在第 2 帧触发|复制到当前槽位|用 testcex 重放	The saved copy survives the load. Replay assumes compatible registers and input order.	载入后保存槽仍保留副本。重放前需确认寄存器和输入次序兼容。
+cexmerge	time	Old segment from s to u|Select frames F to G|Replace by a shorter path	原路径从 s 到 u|选取第 F 至 G 帧|用更短的路径代替	Validate the replacement on the original design. A shorter failing trace must still reproduce the error.	在原始电路上重放验证替换结果。缩短后的失败轨迹仍要能复现错误。
+cexsave	flow	Current failure at t = 2|Copy the witness|Replace the saved trace	当前反例在第 2 帧触发|复制反例|替换保存槽中的轨迹	The two high en inputs are part of the witness. Another cexsave overwrites this single saved copy.	连续两拍的高电平 en 是反例的一部分。再次执行 cexsave 会覆盖唯一的保存副本。
+choice	logic	Store initial AIG|Store resyn then resyn2|Merge three snapshots	保存初始 AIG|依次保存两轮重综合结果|合并三份快照	Three snapshots can yield more than three alternatives. On pilot, five individual nodes have choices after merging.	三份快照可产生超过三个备选。pilot 的合并结果显示 choice = 5，统计对象是图中的节点。
+choice2	logic	Capture initial and balanced|Add resynthesis snapshots|Merge five snapshots	记录初始与平衡后的图|追加重综合快照|合并五份快照	Adding a snapshot after balancing and another resyn2 result gives five total. A mapper can choose among equivalent local structures.	多保存一次平衡结果和一次 resyn2 结果，共得五份快照。映射器可以在局部等价结构间选择。
+cleanup	logic	An unused internal AND|Trace back from outputs|Keep the live branch	下方与节点没有用户|从输出反向追踪|保留可达的上支路	The drawing shows a logic network. The lower AND drives no output. On hashed AIGs, cleanup can instead remove unused inputs and constant-zero outputs.	图中是逻辑网络，下方与节点不影响任何输出。在结构哈希 AIG 上，这条命令还可删除无用输入和恒零输出。
+clockgate	time	Compare D with Q|If equal, hold Q|Allow updates when needed	比较 D 和 Q|相等时保持 Q|需要更新时放行时钟	A clock edge with D = Q would rewrite the same bit. Gating can suppress that edge. When D differs, a later enabled edge captures the new value.	当 D = Q 时，时钟沿只会写回相同的值，可以屏蔽这次更新。D 改变后，在允许更新的时钟沿采样新值。
+collapse	logic	Two cases of a multiplexer|Select between a and b|One BDD rooted at s	多路选择器的两种情况|在 a 和 b 之间选择|构成以 s 为根的决策图	The root tests s and the leaves here denote the remaining functions. A multi-level circuit can become one node per output even when its decision diagram is large.	根节点判断 s，图中分支末端表示剩余的子函数。每个输出可折叠为一个节点，但节点内部的决策图可能很大。
+compress	logic	Balance and rewrite|Rewrite at zero gain, balance|Repeat the last two steps	平衡后重写|允许零收益重写，再平衡|重复最后两步	All six passes use -l. The two rwz passes can change sharing even when the AND count stays fixed.	六步都带 -l。两次 rwz 即使没有立即减少与节点，也能改变共享关系。
 compress2	logic	b → rw → rf|b → rw → rwz|b → rfz → rwz → b	先做 b → rw → rf|再做 b → rw → rwz|最后 b→rfz→rwz→b	Each of these ten passes takes -l to relax level constraints. Compare AND count and depth together to see the tradeoff.	图中每一步都带 -l，放宽层级约束。对照与节点数和深度，才能看出两者的取舍。
 compress2rs	logic	Relax level bounds|Resubstitute at K = 6…12|Allow two new nodes with -N 2	放宽层级约束|以 6 至 12 叶的割重代入|-N 2 允许新增两个节点	-	-
 constr	logic	Three outputs|Tag the last with -N 1|Two targets, one constraint	三个输出|用 -N 1 标记最后一个|两个目标和一个约束	-	-
@@ -39,18 +39,18 @@ cycle	time	Current state|Simulate several cycles|Use final state as reset	当前
 daomap	logic	Flat SOP|Three DAOmap passes|K-input LUT network	扁平与或式|三轮 DAOmap|K 输入 LUT 网络	-	-
 dc2	logic	Rewrite, refactor, balance|Rewrite then RewriteZ|RefactorZ then RewriteZ	重写、因式分解、平衡|重写后允许零收益重写|零收益因式分解与重写	By default seven passes share one evolving graph. Z allows a change that saves no nodes but may expose a useful factor for a later pass.	默认七步作用于同一个持续变化的图。Z 允许零收益变换，有机会为后续步骤暴露可复用的因子。
 dcec	proof	Shared input 10|AND = 0, OR = 1|Witness of inequivalence	两侧输入同为 10|与门输出零，或门输出一|得到不等价反例	-	-
-dchoice	proof	Partitioned AIG|Check equivalence by SAT|Choices for mapping	AIG 分区|SAT 验证等价性|供映射选择的等价结构	-	-
+dchoice	proof	Partitioned AIG|Check equivalence by SAT|Choices for mapping	AIG 分区|SAT 验证等价性|供映射选择的等价结构	Equivalent structures can expose different cuts. Retaining both lets a later mapping pass decide which one to use.	等价结构可以暴露不同的割。保留两种结构，可把选择推迟到技术映射阶段。
 debug	cycle	Logic network|Shrink and retry retiming|Smaller failure case	逻辑网络|缩小后重试重定时|缩小故障复现用例	-	-
-dfraig	logic	AIG nodes|DAR functional reduction|Keep choices with -c	AIG 节点|DAR 功能归约|-c 保留等价备选结构	-	-
+dfraig	logic	AIG nodes|DAR functional reduction|Keep choices with -c	AIG 节点|DAR 功能归约|-c 保留等价备选结构	With -c, a proven match can remain available as an alternative implementation for mapping.	加上 -c 后，已经证明等价的实现还可作为映射时的候选。
 dprove	proof	Sequential miter|Simplify and check|Read final proof status	时序比较电路|化简并尝试验证|查看最终证明状态	-	-
 dress	flow	Reference names|Match signals by function|Rename matched nodes	参考网络中的名称|按功能匹配信号|为匹配节点恢复名称	-	-
 dretime	time	Sequential AIG|Move state boundaries|Recheck initial behavior	时序 AIG|移动寄存器边界|复核初始行为	-	-
-drf	logic	Collect removable cone|Factor f and its complement|Compare new AND costs	收集可删除的逻辑锥|对函数和反函数分别提取因子|比较新增与节点的开销	Factoring ab ∨ ac into a∧(b∨c) saves one AND if both product terms can be removed and no other sharing changes.	把 ab ∨ ac 化为 a∧(b∨c)，若原来的两个乘积项都可删除且其他共享关系不变，就能省下一个与节点。
+drf	logic	A removable cone for ab + ac|Try a(b + c)|One fewer AND if isolated	可删除锥中的 ab + ac|尝试 a(b + c)|独立计算时少一个与节点	Compare removable nodes with the cost of new ones. An old product still used by another output must stay. DAR also considers the complemented function.	删去的节点数要和新增成本比较。乘积项若仍被其他输出使用就必须保留。DAR 也会考察反函数。
 drw	logic	Cut truth table|Look up NPN alternatives|Score saved ANDs	割的局部真值表|查找 NPN 等价实现|计算节省的与节点数	If removing the old root frees three ANDs and the replacement reuses two of its three ANDs, only one new node is needed. The gain is two.	若移除旧根能释放三个与节点，而候选实现的三个与节点中已有两个可复用，只需新增一个，净收益为二。
 drwsat	logic	Hashed miter|DAR rewrites|Ready for a separate SAT run	哈希比较电路|DAR 逻辑重写|另行调用 SAT 求解	-	-
 drwsat2	logic	Hash and optimize with DAR|Merge via ifraig -C 20|Continue DAR passes	哈希后用 DAR 优化|用 ifraig -C 20 合并信号|继续执行 DAR 优化	-	-
-dsat	proof	Target a∧b = 1|SAT selects input 11|Simulate to verify witness	目标 a∧b = 1|SAT 找到输入 11|仿真核验满足赋值	-	-
-dsd	logic	f = (a∧b) ∨ (c∧d)|Disjoint sets {a,b}, {c,d}|OR the two subfunctions	f = (a∧b) ∨ (c∧d)|互不相交的两组输入|对子函数结果取或	-	-
+dsat	proof	Target a∧b = 1|SAT selects input 11|Simulate to verify witness	目标 a∧b = 1|SAT 找到输入 11|仿真核验满足赋值	Check a satisfying assignment by evaluating the circuit. For a two-input AND, only 11 makes the target high.	将满足赋值代回电路核验。二输入与门只有在输入 11 时才输出 1。
+dsd	logic	f = (a∧b) ∨ (c∧d)|Disjoint sets {a,b}, {c,d}|OR the two subfunctions	f = (a∧b) ∨ (c∧d)|互不相交的两组输入|对子函数结果取或	The two subfunctions share no variables. Their separate input sets are the reason the OR decomposition is disjoint.	两个子函数不共享变量。正是两组输入互不相交，才构成不交支撑分解。
 dsd_filter	flow	Stored DSD entries|-m clears match flags|Ready for a new target cell	已存 DSD 条目|-m 清除匹配标记|准备匹配新的目标单元	-	-
 dsd_free	flow	Primary and backup managers|Choose backup with -b|Release selected manager	主、备用两个管理器|-b 选择备用管理器|释放所选管理器	-	-
 dsd_load	file	Open DSD file|Clear selected manager|Restore if format is valid	打开 DSD 文件|清空所选管理器|格式有效才恢复数据	-	-
@@ -59,35 +59,35 @@ dsd_merge	file	Incoming DSD file|Check LUT and variable limits|Combine structure
 dsd_ps	inspect	Stored DSD records|Count prime nodes|Count structures using them	DSD 记录|统计不可再分解的节点|统计包含这些节点的结构	-	-
 dsd_save	file	Active DSD structures|Encode sizes and state|DSD file for later reuse	当前 DSD 结构|编码规模信息与状态|写入可复用的 DSD 文件	-	-
 dsec	proof	Shared input sequence|Track reachable state pairs|Look for an output mismatch	共用输入序列|跟踪成对的状态|寻找输出不一致的时刻	The designs may encode states differently. One reachable disagreement disproves equivalence even if every earlier output matched.	两侧的状态编码可以不同。即使此前每拍输出都相同，只要存在一次可达的输出差异，就足以否定等价。
-dualrail	logic	Two registers|Encode each on two rails|Four bits to track X	两个寄存器|每位改用双轨编码|用四位跟踪未知值 X	-	-
+dualrail	logic	Two registers|Encode each on two rails|Four bits to track X	两个寄存器|每位改用双轨编码|用四位跟踪未知值 X	Two wires encode each original bit so that a simulated value can also be unknown. Two original registers therefore need four encoded bits.	每位用两条轨表示，从而可以编码未知值。两个原寄存器因此需要四个编码位。
 dump_equiv	file	Two BLIF networks|Match internal functions|Equivalence classes on disk	两份 BLIF 网络|匹配内部节点函数|写出跨网络等价类	-	-
 eco	skip			The underlying routine does not read the supplied files.	底层例程并未读取传入的文件。
-eliminate	logic	x = a∧b, y = x∧c|Substitute x in y|y = a∧b∧c	x = a∧b，y = x∧c|把 x 代入 y|y = a∧b∧c	-	-
+eliminate	logic	x = a∧b, y = x∧c|Substitute x in y|y = a∧b∧c	x = a∧b，y = x∧c|把 x 代入 y|y = a∧b∧c	Substituting x into y removes the intermediate signal when no other node needs it. The replacement depends on three inputs.	若没有其他节点需要 x，代入后可以删除这个中间信号。新函数直接依赖三个输入。
 elslim	logic	Small LUT window|Exact SAT synthesis|Compare replacement area	小型 LUT 窗口|SAT 精确综合|比较替换前后面积	-	-
 elslim2	cycle	Depth bound + LUT window|Retry local synthesis|Keep depth within bound	深度上限与 LUT 窗口|反复尝试局部综合|将深度限制在上限内	-	-
 enlarge	time	Original target set|Add bounded predecessors|Expanded reachability target	原始目标状态集|加入有限步内的前驱|扩大可达性检查目标	-	-
-exact	logic	Hex table 8|SAT with one gate|y = a∧b	十六进制真值表 8|用一个门做 SAT 搜索|y = a∧b	-	-
-extract	logic	Repeated AND or XOR terms|Compute once|Reuse across branches	重复的 AND 或 XOR 子式|只计算一次|多条分支共用结果	-	-
+exact	logic	Hex 8 selects only input 11|Match all four rows|One AND fits	十六进制 8 只选中输入 11|匹配全部四行|一个与门即可实现	Each truth-table bit constrains the same candidate circuit. The bit for input 00 is on the right.	真值表每一位都约束同一个候选电路。最右边的一位对应输入 00。
+extract	logic	Repeated AND or XOR terms|Compute once|Reuse across branches	重复的 AND 或 XOR 子式|只计算一次|多条分支共用结果	Reusing a·b removes a duplicate computation. The adder example saves four ANDs at the same depth of 18.	复用 a·b 消除一次重复计算。下方加法器示例共节省四个与节点，深度仍为 18。
 extwin	logic	Sequential AIG|Pick object ID and radius|Extract a local window	时序 AIG|指定对象编号与半径|提取局部窗口	-	-
 faultclasses	inspect	Mapped faults|Compare observable effects|Equivalent fault groups	映射网表中的故障|比较可观测影响|故障等价类	-	-
 fix_aig	flow	AIG back to logic|Resolve unknowns and rehash|All-zero initial state	AIG 转回逻辑网络|处理未知初值并重新哈希|归一化为零初态	-	-
 fold	logic	Three outputs|Fold in one constraint|Two constrained targets	三个输出|折入其中一个约束|剩下两个受约束目标	-	-
 fold2	logic	Sequential AIG|Fold tagged constraints|Property includes conditions	时序 AIG|折入已标记的约束|性质逻辑纳入约束条件	-	-
 fraig	proof	u = (a∧b) ∨ (a∧¬b)|SAT checks u ≠ a|UNSAT allows sharing a	u = (a∧b) ∨ (a∧¬b)|SAT 检查 u ≠ a|无解即可复用 a	Simulation suggests that u and a agree. A proof rules out a difference on every input, even though the nodes look different.	仿真提示 u 与 a 可能相同。即使两者结构不同，证明也能排除所有输入下的差异。
-fraig_clean	flow	Stored AIG copies|Clear the FRAIG store|Current network survives	已保存的 AIG 副本|清空 FRAIG 快照库|当前网络仍可用	-	-
-fraig_restore	logic	AIG snapshots|Merge equivalent signals|AIG with choices	多份 AIG 快照|合并功能等价的信号|带备选结构的 AIG	-	-
-fraig_store	flow	Current implementation|Check interface|Snapshot for fraig_restore	当前实现|检查接口|快照供 fraig_restore 使用	-	-
-fraig_sweep	logic	Logic network|Find equivalent signals|Share common functions	逻辑网络|寻找等价信号|共用相同功能的节点	-	-
+fraig_clean	flow	Stored AIG copies|Clear the FRAIG store|Current network survives	已保存的 AIG 副本|清空 FRAIG 快照库|当前网络仍可用	The stored copies are independent of the current network. Clearing the store cannot undo a change to the live network.	快照与当前网络相互独立。清空快照不能撤销对当前网络的修改。
+fraig_restore	logic	AIG snapshots|Merge equivalent signals|AIG with choices	多份 AIG 快照|合并功能等价的信号|带备选结构的 AIG	Snapshots before and after balancing can implement the same function with different trees. The merged graph retains such choices for mapping.	平衡前后的快照可以用不同的树实现同一函数。合并后保留这些结构供映射选择。
+fraig_store	flow	Current implementation|Check interface|Snapshot for fraig_restore	当前实现|检查接口|快照供 fraig_restore 使用	ABC compares later snapshots with the first interface. A saved copy keeps its structure while subsequent passes change the current graph.	后续快照要与第一份快照核对接口。保存后的副本不随当前网络的变换而改变。
+fraig_sweep	logic	Logic network|Find equivalent signals|Share common functions	逻辑网络|寻找等价信号|共用相同功能的节点	A common simulation pattern suggests candidates. Merging requires a functional match. Use -w to inspect the classes.	相同仿真模式只能提示候选，合并需要函数匹配。可用 -w 查看候选类。
 fraig_trust	logic	Choice-encoded SOP|Trust encoded equivalence|Reconstruct AIG choices	编码备选关系的与或式|采信已编码的等价关系|恢复 AIG 中的备选结构	-	-
 fretime	time	AIG without choices|Optimize using network flow|Seek fewer registers	无备选结构的 AIG|用网络流优化边界|尝试减少寄存器	-	-
 funenum	logic	Input and support limits|Enumerate two-input gates|Coverage by minimum size	输入数和支撑上限|枚举二输入门实现|按最小门数统计覆盖情况	-	-
-fx	logic	abc, abd, abe|Extract x = ab|xc, xd, xe	abc、abd、abe|提取公因式 x = ab|xc、xd、xe	-	-
+fx	logic	abc, abd, abe|Extract x = ab|xc, xd, xe	abc、abd、abe|提取公因式 x = ab|xc、xd、xe	The three original products use nine literals. Defining x costs two and the three shorter products cost six more, for a total of eight.	原来三项共用九个文字。定义 x 用两个，三个短乘积项再用六个，总共八个。
 fx2	logic	SOP cube pairs|Limit pairs with -P|Extract unate divisors	与或式中的立方项对|用 -P 限制项对数|提取单调除子	-	-
 fxch	logic	SOP cubes|Hash recurring terms|Shared divisor nodes	与或式中的立方项|哈希查找重复项|共享除子节点	-	-
 g2p	proof	Existing gate abstraction|Derive and write 2.aig|Run PDR on abstraction	已有门级抽象|导出抽象并写入 2.aig|在抽象电路上运行 PDR	-	-
 gia-abs	proof	Bounded unrolling|Select registers by SAT|Install abstraction with -d	有界展开|用 SAT 选择保留的寄存器|-d 才替换成抽象模型	-	-
 gia-abs_create	logic	Register indices 0,1,…|Mark selected indices|Map for &abs_derive	从零开始的寄存器编号|标记选中的编号|保留表供 &abs_derive 使用	-	-
-gia-abs_derive	logic	Two state bits|Keep register 1 only|One bit + one free input	两个状态位|仅保留编号 1 的寄存器|一个状态位加一个自由输入	-	-
+gia-abs_derive	logic	Two state bits|Keep register 1 only|One bit + one free input	两个状态位|仅保留编号 1 的寄存器|一个状态位加一个自由输入	When register 0 becomes a free input the abstract graph admits more behaviors. An abstract counterexample may be spurious.	寄存器 0 被替换为自由输入后，抽象图允许更多行为，因此抽象反例可能是伪反例。
 gia-abs_refine	proof	Abstract counterexample|Find missing dependencies|Restore selected registers	抽象模型上的反例|定位缺失的依赖关系|恢复选定寄存器	-	-
 gia-compress2rs	flow	&put to regular network|compress2rs with -l passes|&get back to GIA	&put 送到普通网络|compress2rs 放宽层级约束|&get 取回 GIA	-	-
 gia-dc3old	logic	Balance the GIA|Interleave &jf at K = 6, 4|Check ANDs and depth	平衡 GIA|穿插 K 为 6 和 4 的 &jf|检查与节点数和深度	-	-
@@ -100,64 +100,64 @@ gia-gla_derive	logic	Gate abstraction map|Replace omitted logic|GIA with free in
 gia-gla_fla	flow	Gate abstraction|Identify retained state bits|Flop map replaces gate map	门级抽象|识别需保留的状态位|用寄存器表取代门级表	-	-
 gia-gla_refine	proof	Current witness|Select suffix with -F|Refine gate selection	当前反例轨迹|用 -F 选择轨迹后缀|细化保留的门集合	-	-
 gia-gla_shrink	cycle	Existing gate map|Try dropping one object|Check for redundancy	已有门级抽象表|尝试移除一个对象|检查对象是否冗余	-	-
-gia-gla_vta	time	One gate selection|Expand over known frames|One selection per frame	统一的门级保留表|按已知帧数展开|每帧一份保留表	-	-
+gia-gla_vta	time	One gate selection|Expand over known frames|One selection per frame	统一的门级保留表|按已知帧数展开|每帧一份保留表	Each frame initially gets the same gate set. Later refinement can distinguish which gates each frame actually needs.	起初每帧拿到相同的门集合，后续细化可以区分各帧实际需要的门。
 gia-kissat	proof	GIA or DIMACS file|Internal or external Kissat|Read the SAT verdict	GIA 或 DIMACS 文件|分别用内置或外部 Kissat|查看可满足性判定	-	-
 gia-resyn2rs	flow	&put from GIA|resyn2rs with 8 resub passes|&get optimized graph	&put 从 GIA 传出|resyn2rs 穿插八轮重代入|&get 取回优化图	-	-
 gia-sat3	proof	Multiple GIA outputs|-s isolates each cone|Independent SAT3 queries	GIA 的多个输出|-s 逐个提取输出锥|分别提交 SAT3 查询	-	-
 gia-satoko	proof	Multi-output GIA|-i splits the query|Incremental Satoko checks	多输出 GIA|-i 拆分求解目标|Satoko 增量检查	-	-
 gia-sw_	flow	&put as logic|sweep removes redundancies|strash then &get	&put 转回逻辑网络|sweep 清理冗余|strash 后执行 &get	-	-
 gia-vta	time	Unroll the transition logic|Trace frame dependencies|Keep different gates per step	展开状态转移逻辑|追踪各帧的依赖关系|逐帧保留不同的门	-	-
-gia-vta_gla	time	Frame-specific selections|Consolidate selected gates|One shared gate map	逐帧选择的门集|合并各帧所选的门|共用一份门级表	-	-
+gia-vta_gla	time	Frame-specific selections|Consolidate selected gates|One shared gate map	逐帧选择的门集|合并各帧所选的门|共用一份门级表	A gate needed in just one frame now appears in the shared set. This can increase the logic retained in other frames.	只在某一帧需要的门也进入共享集合，因此其他帧保留的逻辑可能增多。
 glitch	inspect	Random input transitions|Simulate extra toggles|Glitch overhead (%)	随机输入翻转|仿真额外翻转次数|毛刺开销百分比	-	-
 icut	time	Register boundaries|Enumerate Ivy cuts|Count trivial cuts separately	寄存器边界|用 Ivy 枚举时序割|单独统计平凡割	-	-
-ifif	inspect	LUTs + wire delays|Evaluate clusters|Identify critical outputs	LUT 与连线延迟|评估 LUT 簇|识别关键输出	-	-
+ifif	inspect	LUTs + wire delays|Evaluate clusters|Identify critical outputs	LUT 与连线延迟|评估 LUT 簇|识别关键输出	Outputs at or above 90% of the maximum delay contribute to the critical-output count.	延迟达到最大值 90% 或更高的输出都计入关键输出数。
 ifraig	proof	Equal simulation patterns|SAT searches for a mismatch|Split on a witness	仿真结果相同|用 SAT 搜索差异|用反例拆分候选类	With a = 0, a∧(b∨c) and a∧b agree. Input 101 separates them. Merging requires proof that no such difference exists.	当 a = 0 时，a∧(b∨c) 与 a∧b 相同。输入 101 能区分二者。只有证明不存在差异才可以合并。
-ind	proof	Assume k safe cycles|Check the next cycle|Base case still needed	假定连续 k 拍安全|检查下一拍|仍需单独验证基础情形	-	-
+ind	proof	Base case at reset|Derive both next-state bits|Their product stays zero	复位时验证基础情形|写出两个次态函数|两个次态位的乘积恒为零	For safe.blif, one next-state bit requires en and the other requires its complement. They cannot both be 1, so one induction step suffices for this argument.	在 safe.blif 中，两个次态位分别要求 en 和它的反值，无法同时为 1。这个例子一步归纳即可说明安全性。
 indcut	proof	Local cut functions|Add helper properties|Exclude spurious states	局部割函数|补充辅助性质|排除伪状态	-	-
-init	time	Two latches|Apply -S 01 in latch order|q₀ = 0 and q₁ = 1	两个锁存器|依序设置 -S 01|q₀ = 0，q₁ = 1	-	-
+init	time	Two latches|Apply -S 01 in latch order|q₀ = 0 and q₁ = 1	两个锁存器|依序设置 -S 01|q₀ = 0，q₁ = 1	The leftmost character initializes the first latch in the network order. Check register order before reusing a string.	最左字符对应网络顺序中的第一个锁存器。复用初值串前先核对寄存器顺序。
 inswin	logic	Modified window|Match center and radius|Splice into host AIG	修改后的窗口|匹配中心和半径|接回原有 AIG	-	-
 int	proof	UNSAT unrolling|Separate prefix from error|Approximate reachable states	不可满足的展开式|用插值式隔开前缀与错误|近似可达状态集	-	-
 iprove	proof	Test a∧b ⇒ a∨b|Seek (a∧b) ∧ ¬(a∨b)|UNSAT proves implication	检验 a∧b ⇒ a∨b|求解 (a∧b) ∧ ¬(a∨b)|无解即证明蕴含成立	-	-
 iresyn	cycle	Hashed AIG|Ivy resynthesis|Compare ANDs and levels	哈希 AIG|Ivy 重综合|比较与节点数和层数	-	-
 irw	logic	Local AIG cone|Ivy rewrite with -z|Allow zero-gain changes	局部 AIG 逻辑锥|运行 Ivy 重写并带 -z|允许零收益替换	-	-
 irws	time	Register-related logic|Ivy sequential rewriting|Check with SEC afterward	寄存器相关逻辑|Ivy 时序重写|随后做时序等价验证	-	-
-isat	proof	Miter output m|Ivy tests m = 1|UNSAT proves m ≡ 0	比较电路输出 m|Ivy 检查 m = 1 是否可满足|无解则 m 恒为零	-	-
+isat	proof	Miter output m|Ivy tests m = 1|UNSAT proves m ≡ 0	比较电路输出 m|Ivy 检查 m = 1 是否可满足|无解则 m 恒为零	The miter asks whether any paired output can differ. Only UNSAT rules out every possible mismatch.	比较电路询问是否存在任一对输出不同的输入。只有无解才能排除所有差异。
 iso	logic	Output cones|Find structural isomorphs|Drop duplicate properties	各输出的影响锥|查找同构结构|删除重复性质	-	-
 istrash	time	Sequential network|Ivy structural hashing|Track latches and ANDs	时序网络|Ivy 结构哈希|检查锁存器数和 AND 数	-	-
 kcs	cycle	Set visit bound k|Check repeated visits|Raise k if needed	设定访问次数上限 k|检查重复访问|必要时增大 k	-	-
-l2s	time	Save a candidate loop start|Watch for a state revisit|Encode violation as safety	记录候选循环起点|监测是否再次到达该状态|把活性违例转为安全目标	-	-
+l2s	time	Save a candidate state|Follow the state sequence|Return to the saved state	保存候选起点|继续跟踪状态|再次回到保存的状态	A repeated state can close a loop. The safety monitor must also check the liveness and fairness conditions on that loop. A repeat alone proves no violation.	状态重复使路径有机会成环。安全监视器还要检查环上的活性和公平性条件，单凭重复不能判定违例。
 l2ssim	flow	Liveness and fairness ports|Transform with simulation|Compare added registers	活性与公平性端口|结合仿真转为安全检查|核对新增寄存器	-	-
 l3s	logic	Multiple liveness targets|Convert to safety checks|Separate failure outputs	多个活性目标|转成安全性检查|保留独立的失败输出	-	-
-lcorr	proof	Initial pair 00|Apply en = 1 to get 10|Reject register merge	寄存器初态 00|施加 en = 1 得到 10|排除这对寄存器的合并	-	-
-logicpush	logic	Neighboring LUT functions|Move local computations|Changed LUT input sets	相邻 LUT 函数|移动局部计算|重新划分 LUT 输入集	-	-
-lutabsorb	logic	x = a∧b, f(x,c,d,e)|Expand to a,b,c,d,e|Five inputs exceed K = 4	x = a∧b，f(x,c,d,e)|展开为 a,b,c,d,e|五个输入超过 K = 4	-	-
-lutcas	time	Mapped LUTs|Price direct connections|Form LUT cascades	已映射的 LUT|估算直连延迟|构造 LUT 级联	-	-
-lutcasdec	logic	Single-output AIG|Budget M stages of K pins|Link LUTs with rails	单输出 AIG|限定 M 级、每级 K 个引脚|通过级间信号连接 LUT	-	-
-lutcasdec2	logic	Four-input AND|r₀ = x₃∧x₂|r₁ = x₁∧x₀∧r₀	四输入与函数|首级 r₀ = x₃∧x₂|次级 r₁ = x₁∧x₀∧r₀	-	-
-lutexact	logic	AND4 table 8000|LUT₁ = a∧b∧c|LUT₂ = LUT₁∧d	四输入与真值表 8000|首级 LUT₁ = a∧b∧c|次级 LUT₂ = LUT₁∧d	-	-
-lutexact2	proof	Target function|Search by LUT count|UNKNOWN leaves a gap	目标函数|按 LUT 数搜索|未决时无法确认最小性	-	-
+lcorr	proof	Initial pair 00|Apply en = 1 to get 10|Reject register merge	寄存器初态 00|施加 en = 1 得到 10|排除这对寄存器的合并	To reject a merge it takes only one reachable state where the two register values disagree.	只要找到一个两寄存器取值不同的可达状态，就可以排除合并。
+logicpush	logic	Neighboring LUT functions|Move local computations|Changed LUT input sets	相邻 LUT 函数|移动局部计算|重新划分 LUT 输入集	Moving a computation can change which inputs a neighboring LUT needs, even when no LUT disappears.	移动计算后，相邻 LUT 所需的输入集合可能改变，即便 LUT 总数没有减少。
+lutabsorb	logic	x = a∧b, f(x,c,d,e)|Expand to a,b,c,d,e|Five inputs exceed K = 4	x = a∧b，f(x,c,d,e)|展开为 a,b,c,d,e|五个输入超过 K = 4	Eliminating the node x would expose both a and b. Without simplification the remaining LUT would need one more input than it has.	去掉 x 会同时暴露 a 和 b。若不能进一步化简，剩下的 LUT 就会多需要一个输入。
+lutcas	time	Mapped LUTs|Price direct connections|Form LUT cascades	已映射的 LUT|估算直连延迟|构造 LUT 级联	A direct LUT link can reduce modeled delay even if the number of logic levels stays fixed.	即使逻辑层数不变，LUT 之间的直连也能降低模型估算的延迟。
+lutcasdec	logic	Single-output AIG|Budget M stages of K pins|Link LUTs with rails	单输出 AIG|限定 M 级、每级 K 个引脚|通过级间信号连接 LUT	With four pins per stage, one incoming rail leaves three pins for fresh inputs at each later stage.	每级有四个引脚时，从第二级起都要用一个引脚接收前级信号，还剩三个可接新输入。
+lutcasdec2	logic	Four-input AND|r₀ = x₃∧x₂|r₁ = x₁∧x₀∧r₀	四输入与函数|首级 r₀ = x₃∧x₂|次级 r₁ = x₁∧x₀∧r₀	The intermediate result occupies one input of the second LUT. Two remaining inputs complete the four-input AND.	中间结果占用第二级 LUT 的一个输入，另两个输入用来完成四输入与运算。
+lutexact	logic	AND4 table 8000|LUT₁ = a∧b∧c|LUT₂ = LUT₁∧d	四输入与真值表 8000|首级 LUT₁ = a∧b∧c|次级 LUT₂ = LUT₁∧d	A single three-input LUT cannot see all four independent inputs. The second LUT combines r with the remaining input d.	一个三输入 LUT 无法同时观察四个独立输入。第二级 LUT 将 r 和剩余的 d 合并。
+lutexact2	proof	Target function|Search by LUT count|UNKNOWN leaves a gap	目标函数|按 LUT 数搜索|未决时无法确认最小性	An implementation with three LUTs only gives an upper bound if the two-LUT query timed out.	若两 LUT 查询超时，那么找到三 LUT 实现只能证明所需数量不超过三个。
 lutmin	logic	Global BDDs|Decompose for K = 4…6|Check LUT count	全局 BDD|按 K = 4…6 分解|核对 LUT 数量	-	-
 lutpack	logic	Local LUT region|Rewrite with -L 0|No extra levels allowed	局部 LUT 区域|用 -L 0 重写|不允许增加层数	-	-
 lutresyn	logic	Removable LUT cone|Resynthesize its function|Compare LUT costs	可删除的 LUT 锥|重综合逻辑锥函数|比较 LUT 开销	-	-
-majexact	logic	Three input bits 0,1,1|MAJ(0,1,1)|Two ones give output 1	三输入取 0,1,1|多数门 MAJ(0,1,1)|两个一使输出为一	-	-
-majexact2	logic	Hex table E8|Search monotone networks|One MAJ gate suffices	十六进制真值表 E8|搜索单调函数网络|一个多数门就够	-	-
+majexact	logic	Inputs 0, 1, 1|Count two high inputs|MAJ returns 1	输入为 0、1、1|两个输入为 1|多数门输出 1	A three-input majority gate returns 1 when at least two inputs are high. Exact synthesis must match this rule across all eight rows.	三输入多数门在至少两个输入为 1 时输出 1。精确综合要同时满足全部八行真值表。
+majexact2	logic	Hex table E8|Search monotone networks|One MAJ gate suffices	十六进制真值表 E8|搜索单调函数网络|一个多数门就够	E8 has four high bits for input words 011, 101, 110 and 111. Exactly those four words contain at least two ones.	E8 的四个置 1 位对应输入 011、101、110、111，恰好是至少有两个 1 的四种组合。
 majgen	logic	Variable limit -N|Enumerate majority networks|Optional function dump	变量数上限 -N|枚举多数门网络|可选导出函数	-	-
 match	inspect	Two sequential designs|Simulate correspondences|Localize changed regions	两个时序设计|用仿真寻找对应关系|定位变化区域	-	-
 merge	inspect	Individual LUTs|Test support and fanout|Candidate LUT pairs	各个 LUT|检查支撑与扇出|可配对的 LUT	-	-
-mfs	logic	y = x∧en|If en = 0 then y = 0|x is unobservable here	y = x∧en|若 en = 0 则 y = 0|此时 y 观察不到 x	-	-
+mfs	logic	A node x feeds y = x·en|en = 0 hides x|en = 1 exposes x	节点 x 驱动 y = x·en|en = 0 时屏蔽 x|en = 1 时可观察 x	If this is the only path from x to an output, changing x when en = 0 cannot change the observable result. This extra freedom can simplify x.	若这是 x 通往输出的唯一路径，则 en = 0 时改变 x 不影响输出。可以利用这部分自由度简化 x。
 mfs2	logic	Limit window by -W and -M|Find don't-cares|Search for a replacement	用 -W 和 -M 限制窗口|推导无关条件|搜索替代实现	-	-
 mfsmap	logic	Cell-mapped network|Exploit don't-cares|Trade area under delay cap	已映射的单元网络|利用无关条件|在延迟限制下优化面积	-	-
-multi	logic	(a∧b)∧c|Group adjacent ANDs|One 3-input AND	两级与门 (a∧b)∧c|合并相邻的与节点|一个三输入与门	-	-
+multi	logic	Two AND levels|Substitute x into y|One three-input AND	两级与逻辑|将 x 代入 y|一个三输入与节点	The intermediate signal x can disappear if no other node uses it. The new node has a larger fanin.	若没有其他节点使用中间信号 x，就可以去掉它。新的节点拥有更多扇入。
 mux_struct	skip			This entry cannot currently restructure multiplexers.	此入口目前不能重组多路选择器。
 nck	flow	Sequential design|Supply k when prompted|Build stabilization signals	时序设计|按提示输入 k|构造稳定性分析信号	-	-
-netexact	logic	Tables E8 and 96|Search for shared logic|Adder carry and sum	真值表 E8 与 96|联合搜索可共享的逻辑|全加器的进位与和	-	-
-onehot	logic	Two binary bits|Allocate one bit per state|Four one-hot registers	两位二进制编码|为每个状态分配一位|四个独热寄存器	-	-
+netexact	logic	Tables E8 and 96|Search for shared logic|Adder carry and sum	真值表 E8 与 96|联合搜索可共享的逻辑|全加器的进位与和	C is the majority bit and S is parity. Synthesis can reuse internal nodes across these two outputs.	C 为多数位，S 为奇偶位。同时综合两个输出可复用内部节点。
+onehot	logic	Two binary bits|Allocate one bit per state|Four one-hot registers	两位二进制编码|为每个状态分配一位|四个独热寄存器	Read the four-bit code from right to left starting at state 0. Binary 01 activates only state bit 1.	从最右端的状态 0 开始编号。二进制 01 只使状态位 1 有效。
 orchestrate	logic	One AIG region|Compare three transforms|Select by local gain	同一片 AIG 区域|比较三种变换|按局部收益选择	-	-
-pathenum	cycle	Square grid|Never revisit a vertex|Count self-avoiding paths	方格图|每个顶点至多访问一次|统计不重复访问顶点的路径	-	-
-pdr2	proof	Candidate bad state|Block and generalize|Proof, trace or undecided	候选坏状态|阻断并泛化|证明、反例或未决	-	-
+pathenum	cycle	Square grid|Never revisit a vertex|Count self-avoiding paths	方格图|每个顶点至多访问一次|统计不重复访问顶点的路径	Follow the highlighted walk from corner to corner. It visits no vertex twice. The count includes shorter legal walks too.	沿高亮路径从一个角走到对角，每个顶点只访问一次。其他较短的合法路径也计入总数。
+pdr2	proof	Bad state q = r = 1|No transition reaches it|Candidate invariant ¬q ∨ ¬r	坏状态 q = r = 1|没有转移可以到达它|候选不变式 ¬q ∨ ¬r	For safe.blif the clause holds at reset and after every transition. PDR searches for such blocking clauses. The drawing gives a hand proof.	对 safe.blif，这条子句在复位时和每次转移后都成立。PDR 会搜索此类阻断子句。这里给出手算证明。
 permute	flow	Original port indices|Shuffle with fixed seed|Same counts, new ordering	原始端口编号|固定种子随机置换|数量不变，顺序改变	-	-
 phase	time	Skip startup prefix|Group periodic phases|Translate trace with -c	跳过启动前缀|按周期相位抽象|-c 换回原时间尺度	-	-
-pipe	time	Ten primary inputs|Add one stage to each|Ten registers, one cycle	十个主输入|每个输入增加一级|十个寄存器，延迟一拍	-	-
+pipe	time	Ten input signals|Register each input once|Q follows D one cycle later	十个输入信号|每路增加一个寄存器|Q 滞后一拍反映 D	Compare values one cycle apart. The startup sample depends on the new register initialization.	比较输出时需错开一个时钟周期。启动时的采样值取决于新增寄存器的初始值。
 pla-gen	logic	Three input variables|Generate three full cubes|Nine input literals	三个输入变量|生成三个完整乘积项|共九个输入文字	-	-
 pla-merge	skip			The distance-one merge routine is inactive.	当前未实现相差一位的乘积项合并。
 pla-ps	inspect	PLA cover|Count product terms|Separate input/output literals	两级逻辑覆盖表|统计乘积项|分别统计输入与输出文字	-	-
@@ -171,19 +171,19 @@ print_lut	inspect	LUT library|Select input width|Area and pin delays	LUT 库|按
 print_tim	inspect	GIA|Attached timing manager|Box copies with -v	GIA|查看附带的时序管理器|-v 显示盒副本信息	-	-
 prove	proof	SAT with a conflict budget|Simplify if undecided|Retry on reduced logic	按冲突预算调用 SAT|未决时尝试化简|在归约后的逻辑上重试	For m = f ⊕ g, a satisfying input exposes a difference. UNSAT proves equality. Reaching a conflict limit alone decides neither case.	若 m = f ⊕ g，满足赋值就能展示差异，无解则证明相等。单独达到冲突上限并不能判定哪一种成立。
 psat	proof	Combinational AIG|Split by partition size|Solve partitioned SAT	组合 AIG|按规模划分子问题|分区求解 SAT	-	-
-qbf	proof	Choose a|Require a∧b for all b|b = 0 defeats every a	选择参数 a|要求任意 b 下 a∧b 成立|b = 0 排除所有 a	-	-
+qbf	proof	Choose a|Require a∧b for all b|b = 0 defeats every a	选择参数 a|要求任意 b 下 a∧b 成立|b = 0 排除所有 a	A parameter choice must work for every input. When b = 0 the output is 0 regardless of a, so no parameter works.	参数必须对所有输入有效。当 b = 0 时，无论怎样选择 a，输出都为 0，因此无解。
 rd_inv	logic	Self-dual f|Invert all inputs|f(¬x) = ¬f(x)	自对偶函数 f|同时反转所有输入|f(¬x) = ¬f(x)	-	-
 read_box	file	Box descriptions|Parse pins and timing arcs|Box library in memory	盒描述文件|解析引脚和时序弧|内存中的盒库	-	-
 read_cell	file	Cell description rows|Parse function and delays|IF cell library	单元描述记录|解析函数与延迟|IF 单元库	-	-
 read_lut	file	LUT library files|Fill successive slots|Inspect with print_lut	LUT 库文件|按顺序装入库槽位|用 print_lut 检查	-	-
-rec_add3	inspect	97 AIG subgraphs|Reject 20, skip 48 isomorphs|29 additions to LMS	尝试 97 个 AIG 子图|筛掉 20 个与 48 个同构项|LMS 库新增 29 个	-	-
+rec_add3	inspect	97 candidate subgraphs|Reject 20, then 48|29 new library entries	97 个候选子图|依次筛掉 20 和 48 个|库中新增 29 项	In this run 20 candidates fail the support-size test and 48 duplicate existing structures up to isomorphism.	本例中 20 个候选未通过支撑大小检查，另有 48 个和已有结构同构。
 rec_collect3	file	Six-input LMS matches|Record function and arrivals|Export samples	六输入 LMS 匹配结果|记录函数与到达时间|导出样本	-	-
 rec_dump3	file	Recorded subgraphs|Normalize implementations|AIGER or truth tables	已记录的子图|规范化实现|输出 AIGER 或真值表	-	-
 rec_embed3	file	Six-input LMS library|Pack subgraph data|C initializer for embedding	六输入 LMS 库|压缩编码子图数据|生成可内嵌的 C 初始化数据	-	-
 rec_filter3	inspect	Late input arrivals|Filter or reuse cached winner|Inspect cache hits with -v	晚到输入|筛选或复用缓存中的优选解|-v 查看缓存命中数	-	-
 rec_gen3	file	Truth tables and arrivals|Deduplicate candidates|New six-input LMS library	真值表与输入到达时间|对候选结构去重|新的六输入 LMS 库	-	-
 rec_merge3	file	Additional AIGER library|Match the input count|Merge into active LMS store	另一份 AIGER 库|核对输入数|并入当前 LMS 库	-	-
-rec_ps3	inspect	Recorded LMS library|29 subgraphs in the example|23 function classes	LMS 记录库|示例含 29 个子图|对应 23 个函数类	-	-
+rec_ps3	inspect	Recorded LMS library|29 subgraphs in the example|23 function classes	LMS 记录库|示例含 29 个子图|对应 23 个函数类	The 29 subgraphs occupy 23 function classes. At least one function therefore has multiple implementations.	29 个子图分入 23 个函数类，因此至少有一个函数有多种实现。
 rec_start3	flow	Choose subgraph input limit|Start or reopen LMS storage|Ready for rec_add3	选择子图输入数上限|新建或重启 LMS 记录器|可用 rec_add3 追加子图	-	-
 rec_stop3	flow	Export with rec_dump3 first|Stop the recorder|Release subgraph storage	先用 rec_dump3 导出|停止记录器|释放子图存储	-	-
 recadd3	flow	Active recorder|Sample six synthesis stages|Accumulate LMS alternatives	已启动的记录器|在六处综合步骤采样|积累 LMS 备选结构	-	-
@@ -194,8 +194,8 @@ resub	logic	(a∧b) ∨ (a∧c)|Reuse nearby t = b∨c|Build just a∧t	目标 (
 resub_check	proof	Instance + proposed solution|Check resubstitution|Accept or reject solution	重代入实例与候选解|核对重代入结果|判定解是否有效	-	-
 resub_core	cycle	Single-output PLA|Search over several rounds|Install solution if found	单输出 PLA|多轮搜索重代入解|若找到解则替换当前网络	-	-
 resub_unate	logic	Reusable input signals|Screen binate divisors|Seek a bounded-size result	可复用的输入信号|筛选双极性除子|搜索规模受限的解	-	-
-resyn	logic	Balance and rewrite|Zero-gain rewrite, balance|Repeat the last pair	平衡后重写|允许零收益重写，再平衡|重复后两步	Regrouping (a∧b)∧(c∧d) as (a∧c)∧(b∧d) still costs three ANDs in isolation. Another branch can then reuse a∧c.	将 (a∧b)∧(c∧d) 改写为 (a∧c)∧(b∧d)，单独看仍需三个与节点，其他分支却有机会复用 a∧c。
-resyn2a	logic	Four balances|Interleave four rewrites|Later rewrites allow ties	四轮平衡|穿插四轮重写|后期重写允许零收益	-	-
+resyn	logic	Balance and rewrite|Zero-gain rewrite, balance|Repeat the pair → depth 4	平衡后重写|零收益重写后平衡|重复后两步，深度变为 4	On pilot the six passes keep 20 ANDs but cut depth from 7 to 4. A zero-gain rewrite may expose a new grouping for the next balance pass.	对 pilot，六步之后仍有 20 个与节点，但深度从 7 降到 4。零收益重写能为下一次平衡暴露新的分组。
+resyn2a	logic	Four balances|Interleave four rewrites|Later rewrites allow ties	四轮平衡|穿插四轮重写|后期重写允许零收益	At steps 5 and 7, rwz permits replacements that save no nodes. The following balance pass can then exploit a new grouping.	第 5 和第 7 步的 rwz 允许替换后节点数不变。紧随其后的平衡操作可能利用新的分组缩短路径。
 resyn2rs	logic	Resubstitute at K = 6, 8|Expand to K = 10, 12|Finish with rwz and balance	按 6、8 叶割重代入|扩大到 10、12 叶割|以 rwz 和平衡收尾	At each cut size the script interleaves two searches with the resyn2 passes. The first allows one new node and the second allows two.	每种割大小都在 resyn2 的步骤间穿插两次搜索。第一次允许新增一个节点，第二次允许新增两个。
 resyn3	logic	Balance and resubstitute|Allow zero gain with rsz|Balance after rsz -K 5	平衡与重代入交替|用 rsz 允许零收益|在 rsz -K 5 后再次平衡	-	-
 retime	time	Register between f and g|Move forward through g|Register after g	寄存器位于 f 和 g 之间|向前跨过逻辑 g|寄存器移到 g 之后	Q marks a register. Moving it across g changes the delay on each side. Match the new initial value to the original behavior.	Q 表示寄存器。跨过 g 后，寄存器两侧的组合延迟重新分配。要为新位置选择保持初始行为的初值。
@@ -204,42 +204,42 @@ runeco2	proof	Implementation vs. spec|Build combinational patch|Verify patched l
 rungen	cycle	Seed and input count|Draw random functions|Apply script to each	随机种子与输入数|生成随机函数|逐个执行脚本	-	-
 runsat	cycle	CNF instance|Randomized solver runs|Compare outcomes	CNF 实例|多轮随机化求解|对照求解结果	-	-
 runscript	cycle	Start + step|Substitute * in script|Run each parameter value	起始值与步长|替换脚本中的星号|逐个参数运行脚本	-	-
-rwsat	logic	Hash and rewrite|Balance and rewrite again|Refactor before solving	结构哈希与重写|平衡后再次重写|在求解前重新提取因子	-	-
-satclp	logic	Multilevel functions|Find covers with SAT|SOP for each output	多层逻辑函数|用 SAT 搜索覆盖|每个输出得到一个与或式	-	-
-satoko	proof	DIMACS clause 2 0|x₂ must be true|1 -2 0 then forces x₁	DIMACS 子句 2 0|强制 x₂ 为真|1 -2 0 进而要求 x₁ 为真	-	-
-saucy3	logic	f = a∧b|Swap a and b|b∧a = f	函数 f = a∧b|交换 a 和 b|b∧a = f	-	-
-scleanup	logic	Sequential AIG|Prune unused logic|Check register and AND counts	时序 AIG|裁剪无用逻辑|核对寄存器数和 AND 数	-	-
-scorr	proof	Candidate signal pairs|Induct across several frames|Merge proven equivalents	候选信号对|跨多帧做归纳验证|合并已证等价的信号	-	-
+rwsat	logic	Hash and rewrite|Balance and rewrite again|Refactor before solving	结构哈希与重写|平衡后再次重写|在求解前重新提取因子	The alias ends with refactoring. Run sat separately on the optimized comparison circuit to obtain a verdict.	脚本以因式分解结束。还需对优化后的比较电路另行执行 sat，才能获得判定。
+satclp	logic	Start with a multilevel AIG|Find cubes for each output|One logic level on pilot	输入多层 AIG|为每个输出寻找乘积项|pilot 最终只有一层逻辑	For example, 11– covers a·b regardless of c. The separate pilot run ends with nine cubes across three output functions.	例如 11– 覆盖 a·b，与 c 取值无关。下方 pilot 实测的三个输出函数共含九个乘积项。
+satoko	proof	DIMACS clause 2 0|x₂ must be true|1 -2 0 then forces x₁	DIMACS 子句 2 0|强制 x₂ 为真|1 -2 0 进而要求 x₁ 为真	Substitute x₂ = 1 into x₁ ∨ ¬x₂. Only x₁ remains, so setting both variables to 1 satisfies the file.	将 x₂ = 1 代入 x₁ ∨ ¬x₂ 后仅剩 x₁。两个变量都取 1 即可满足该文件。
+saucy3	logic	f = a∧b|Swap a and b|b∧a = f	函数 f = a∧b|交换 a 和 b|b∧a = f	Swapping a and b leaves every row of the AND truth table unchanged. The permutation is a symmetry of the function.	交换 a 和 b 不改变与函数真值表的任何一行，因此该置换是函数的一种对称性。
+scleanup	logic	Both registers start at 0|Next states differ|Both registers survive	两寄存器均从 0 开始|次态函数不同|两个寄存器均保留	In safe.blif, en = 1 takes 00 to 10. Equal initial values alone cannot justify merging q and r.	在 safe.blif 中，en = 1 使 00 变为 10。仅凭初值相同不能合并 q 和 r。
+scorr	proof	Two next-state functions|Their product is zero|Remove the unused cone	两个次态函数|两者乘积恒为零|删除不再需要的逻辑锥	In safe.blif, bad starts at 0. Opposite requirements on en keep it at 0, so the sole output can become constant.	在 safe.blif 中，bad 初值为 0。两个次态对 en 的要求相反，bad 始终为 0，唯一的输出可以替换成常量。
 share	logic	Group AIG into logic nodes|Extract terms with SOP and fx|Finish with resyn2	把 AIG 合并成多输入节点|转与或式并用 fx 提取子式|以 resyn2 整理结构	-	-
-sim	time	Random input patterns|Simulate multiple frames|Look for a bad output	随机输入模式|模拟多帧|寻找触发的坏输出	-	-
+sim	time	One possible random prefix|States reached in bug.blif|Check bad at each frame	一段可能的随机输入|bug.blif 中到达的状态|逐帧观察 bad	Two consecutive high inputs are enough to find this bug. Missing such a pattern in a finite simulation cannot establish safety.	连续两拍高电平即可触发这个错误。有限仿真没有碰到这类输入不能证明安全。
 sim3	cycle	Seeded simulation|Favor rare register groups|Search for more failures	按指定种子仿真|优先探索罕见寄存器组合|继续搜索更多失败轨迹	-	-
 simsec	proof	Similar sequential designs|Exploit matching structure|Test sequential equivalence	相似的时序设计|利用匹配结构|验证时序等价性	-	-
-sparsify	logic	Global BDD|Sample true and false rows|Partial on/off sets	全局 BDD|抽取值为一和零的行|部分指定的开集与关集	-	-
+sparsify	logic	Global BDD|Sample true and false rows|Partial on/off sets	全局 BDD|抽取值为一和零的行|部分指定的开集与关集	The selected on-set and off-set rows constrain the new function. Rows left out of both sets remain unspecified.	选中的开集和关集行约束新函数。两组都没选中的行保留为未指定值。
 speedup	time	Critical LUT paths|Add structural choices|Remap to compare delay	LUT 关键路径|添加等价备选结构|重新映射后比较延迟	-	-
-src_rs	logic	Structurally hash|Try cuts of 6, 9, 12 leaves|Allow up to two new nodes	结构哈希|依次尝试 6、9、12 叶割|允许最多两个新节点	-	-
+src_rs	logic	Search cuts up to 6 leaves|Raise the limit to 9|Then allow 12 leaves	先搜索至多 6 叶的割|上限扩大到 9 叶|再扩大到 12 叶	Each pass allows up to two new nodes. The dots show the upper bound on cut inputs.	每次重代入最多允许新建两个节点。图中的点表示割输入数的上限，实际可少于此数。
 src_rw	logic	Rewrite with relaxed levels|Allow zero gain twice|Inspect final depth	放宽层级限制重写|再做两轮允许零收益的重写|检查最终深度	-	-
-src_rws	logic	Rewrite then resubstitute|Grow cut limit from 6 to 12|Compare with src_rw	重写后重代入|割上限从 6 增至 12|与 src_rw 对照	-	-
+src_rws	logic	Rewrite, resubstitute at 6|Zero-gain rewrite, then 9|Repeat with limit 12	重写后以 6 叶割重代入|允许零收益重写后改用 9 叶|再将上限扩大到 12 叶	rwz allows changes with no immediate saving. Each resubstitution sees the graph left by the preceding rewrite.	rwz 允许没有即时收益的替换。每轮重代入都使用前一步重写过的图。
 ssweep	proof	Initial prefix|Check equality by k-induction|Merge on success	初始前缀|用 k 步归纳检查相等关系|证明后合并	-	-
 strash	logic	a∧b and b∧a|Hash ordered fanin pairs|One shared AND node	a∧b 与 b∧a|将扇入对排序后做哈希|共用一个与节点	The key includes edge polarity. Both orders share one node, but a∧¬b needs a different key.	哈希键包含边的极性。交换输入次序仍能共享节点，但 a∧¬b 的键不同。
 sweep	logic	x = a∧0|Propagate x = 0|y = b∨x becomes b	x = a∧0|传播常量 x = 0|y = b∨x 化简为 b	Once y can use b directly, x can disappear if it has no remaining users. Sweep applies these simplifications across the logic network.	当 y 可以直接使用 b 时，若 x 再无其他用户，就能删除它。这类化简会沿逻辑网络继续传播。
-symfun	logic	Three inputs|Weights 0,1,2,3|1110 describes NAND	三个输入|一的个数为 0、1、2、3|1110 表示与非函数	-	-
+symfun	logic	Three inputs|Weights 0,1,2,3|1110 describes NAND	三个输入|一的个数为 0、1、2、3|1110 表示与非函数	A symmetric function depends only on the count of ones. For NAND the output first falls to zero at weight 3.	对称函数只取决于输入中 1 的个数。三输入与非门到权重 3 时输出才降为 0。
 synch	time	Multiple possible starts|Apply a synchronizing word|Converge to a common state	多个可能的初态|施加同步输入序列|汇聚到共同状态	-	-
 tempor	time	Startup behavior|Separate remaining property|Map trace back with -c	启动阶段行为|分离后续待检性质|-c 将轨迹映回原时间轴	-	-
-testcex	proof	Current counterexample|Replay on the selected graph|Check output and frame	当前反例|在所选图上回放|核对触发的输出与时帧	-	-
+testcex	proof	Replay the stored inputs|Reconstruct the state trace|Check the reported failure	重放保存的输入|还原状态轨迹|检查报告的失败点	On bug.blif, replay reaches bad = 1 at frame 2. A successful replay verifies this witness without ruling out shorter ones.	在 bug.blif 上，重放到第 2 帧时 bad = 1。这能核验该反例，不能排除更短的反例。
 testdec	inspect	Same truth tables|Compare decompositions|Total AIG node counts	同一批真值表|比较不同分解算法|汇总 AIG 节点数	-	-
-testexact	proof	8-2-1.bool|Read target and LUT budget|Check saved implementation	解文件 8-2-1.bool|读取目标函数与 LUT 预算|检查已存实现	-	-
-testnpn	inspect	Truth tables|Group by NPN forms|Count function classes	真值表|按 NPN 形式归组|统计函数类数	-	-
-testrand	file	Six variables|64 bits per truth table|16 hex digits per function	六个变量|每张真值表 64 位|每个函数 16 个十六进制数码	-	-
+testexact	proof	8-2-1.bool|Read target and LUT budget|Check saved implementation	解文件 8-2-1.bool|读取目标函数与 LUT 预算|检查已存实现	The name encodes a truth table of 8, LUT width 2 and one node. Check the saved circuit against all four input rows.	文件名编码真值表 8、LUT 宽度 2 和一个节点。需要对四种输入逐行核验保存的电路。
+testnpn	inspect	Truth tables|Group by NPN forms|Count function classes	真值表|按 NPN 形式归组|统计函数类数	Permuting or inverting inputs and optionally inverting the output can map several truth tables to one representative.	通过输入置换、输入反相和可选的输出反相，可把多个真值表归到同一个代表。
+testrand	file	Six variables|64 bits per truth table|16 hex digits per function	六个变量|每张真值表 64 位|每个函数 16 个十六进制数码	Six independent inputs give 64 assignments. Packing four output bits per hex digit takes 16 digits.	六个独立输入给出 64 种赋值。每四个输出位合成一个十六进制数码，共需 16 位。
 testrpo	inspect	Function file|Set variable count|Test RPO under a threshold	函数文件|指定变量数|在给定阈值下测试 RPO	-	-
 testscorr	file	Sequential design file|Compute equivalent signals|Save classes to a file	时序设计文件|计算等价信号|将等价类存入文件	-	-
 testssw	proof	Design from file|Set prefix -N and depth -F|Test sequential sweeping	从文件读入设计|设置前缀 -N 和深度 -F|测试时序归约	-	-
-testsupp	logic	Fix x to 0 and 1|Equal cofactors?|Drop x if equal	分别将 x 置零和置一|两个余因子相等吗？|相等即可去掉 x	-	-
+testsupp	logic	Fix x to 0 and 1|Equal cofactors?|Drop x if equal	分别将 x 置零和置一|两个余因子相等吗？|相等即可去掉 x	If both cofactors agree on every other input, flipping x never changes the result. The function can drop x.	若两个余因子在其余所有输入上都相同，翻转 x 就不会影响结果，函数可以去掉 x。
 testtruth	inspect	Binary truth tables|Build logic for each|AND counts and levels	二进制真值表|逐个构造逻辑|与节点数和层数	-	-
 topoexact	logic	Target AIG + fixed BLIF|Check matching I/O counts|Synthesize node functions	目标 AIG 与固定 BLIF 拓扑|检查输入输出数对应关系|综合节点函数	-	-
-trace	time	LUT delay model|Propagate arrival times|Trace critical paths	LUT 延迟模型|传播到达时间|追踪关键路径	-	-
+trace	time	Two arrivals at 2 and 5|Add one unit per pin|The later path sets 6	两路到达时间为 2 和 5|各引脚增加单位延迟|较晚路径决定输出时间为 6	At a LUT, take the maximum of input arrival plus pin delay. This local example shows why the later input controls timing.	对一个 LUT，分别将各输入到达时间加上引脚延迟，再取最大值。这个局部例子说明了较晚输入为何决定时序。
 twoexact	logic	Four-input AND|u = a∧b, v = c∧d|Third gate computes u∧v	四输入与函数|u = a∧b，v = c∧d|第三个门计算 u∧v	-	-
 twoexact2	logic	Truth table or network|Search two-input gates|Install solution on success	真值表或当前网络|搜索二输入门实现|有解时更新当前网络	-	-
-undc	time	Two unknown initial bits|Two free inputs at reset|Share one control register	两个未知初值|复位时取两个自由输入|共用一个控制寄存器	-	-
+undc	time	Two unknown initial bits|Two free inputs at reset|Share one control register	两个未知初值|复位时取两个自由输入|共用一个控制寄存器	Each free input chooses one unknown bit at startup. The shared control switches both paths back to normal updates afterward.	启动时每个自由输入指定一个未知位，随后共享控制将两路都切回正常更新。
 unfold	logic	Miter with hidden constraints|Extract conditions|Separate constraint outputs	带隐含约束的比较电路|提取约束条件|单列为约束输出	-	-
 unfold2	logic	Single sequential target|Extract over one frame|Expose implicit constraints	单个时序目标|在一帧内提取|显式列出隐含约束	-	-
 unpermute	flow	Shuffled ports and registers|Apply stored inverse|Restore positional alignment	置换过的端口与寄存器|应用已存的逆置换|恢复原有位置对应关系	-	-
@@ -248,5 +248,5 @@ varmin	logic	Difference matrix|Select distinguishing bits|Reduced support candid
 write_box	file	Active box library|Serialize delay tables|Ordinary box file	当前盒库|写出延迟表|普通格式的盒库文件	-	-
 xec	proof	Networks with X values|Validate SAT witness|Reject spurious mismatch	含未知值 X 的网络|验证 SAT 见证|排除虚假差异	-	-
 xsat	proof	Unit clause forces x₂|x₁ ∨ ¬x₂ forces x₁|Two propagations, no branches	单元子句强制 x₂ 为真|x₁ ∨ ¬x₂ 强制 x₁ 为真|两次传播，无需决策	-	-
-xsim	time	qr = 00, AND = 0|qr = X0, AND = 0|qr = XX, AND = X	初态 00，与输出为 0|状态 X0，与输出为 0|状态 XX，与输出为 X	-	-
-zero	time	q starts at 1|Store ¬q starting at 0|Invert both read and update	q 初值为一|改存初值为零的 ¬q|读取与更新两侧都反相	-	-
+xsim	time	qr = 00, AND = 0|qr = X0, AND = 0|qr = XX, AND = X	初态 00，与输出为 0|状态 X0，与输出为 0|状态 XX，与输出为 X	X marks an unknown value. At frame 1 the other AND input is still 0, so the output remains known. At frame 2 both inputs are unknown.	X 表示未知。第 1 帧与门的另一个输入仍为 0，输出确定为 0。到第 2 帧，两路输入都未知。
+zero	time	Original q starts at 1|Store z = ¬q instead|Invert both sides of z	原寄存器 q 初值为 1|改用 z = ¬q 存储|在 z 的两侧反相	At reset z is 0, so reading ¬z gives the original 1. Loading ¬D at each edge preserves the same visible state sequence.	复位时 z 为 0，读出 ¬z 得到原来的 1。每个时钟沿写入 ¬D，外部所见的状态序列保持不变。

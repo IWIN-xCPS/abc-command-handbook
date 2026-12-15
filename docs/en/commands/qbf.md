@@ -4,7 +4,7 @@
 
 Find parameters making a single-output combinational function true for every remaining input. Place parameters first in the input order.
 
-![Choose a → Require a∧b for all b → b = 0 defeats every a](../figures/qbf.svg)
+![Choose a → Require a∧b for all b → b = 0 defeats every a · A parameter choice must work for every input. When b = 0 the output is 0 regardless of a, so no parameter works.](../figures/qbf.svg)
 
 ## When to use
 

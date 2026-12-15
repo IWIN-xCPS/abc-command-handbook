@@ -4,7 +4,7 @@
 
 查看 ABC 普通当前网络的规模与深度，输出字段随网络表示而变化。
 
-![SOP 或 AIG → 按表示方式计数 → nd 或 and 以及 lev · 对 pilot.blif 执行 strash 后，14 个 SOP 节点转为 20 个二输入与节点。深度仍为 7 层。](../figures/print_stats.svg)
+![为什么 14 个节点变成了 20 个？ 在 pilot 中，一个 SOP 节点可以包含多个乘积项。strash 后每个与节点只有两个输入。深度需要单独比较。](../figures/print_stats.svg)
 
 ## 何时用
 
