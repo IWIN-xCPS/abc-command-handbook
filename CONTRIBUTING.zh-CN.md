@@ -52,3 +52,14 @@ python -m pip install playwright
 python -m playwright install chromium
 python scripts/test_site.py site/index.html
 ```
+
+## 网站预览与发布
+
+在仓库根目录构建网站，输出目录需为空或尚未创建。预览时打开 `build/web/index.html`。浏览器测试会启动仅监听本机的临时服务器，检查子目录部署、独立命令链接、搜索和离线下载。
+
+```sh
+python scripts/website.py build/web
+python scripts/test_website.py build/web
+```
+
+部署仅对公开仓库生效。首次上线时，将 GitHub Pages 的来源设为 GitHub Actions，将仓库变量 `HANDBOOK_PAGES` 设为 `enabled`，再在 `main` 手动运行 **Publish handbook**。后续推送到 `main` 时，工作流会在检查通过后部署同一份网站。上线后，用部署返回的地址更新 README 和仓库主页。移除变量可停止后续部署，已上线的网站需在 Pages 设置中另行下线。

@@ -52,3 +52,14 @@ python -m pip install playwright
 python -m playwright install chromium
 python scripts/test_site.py site/index.html
 ```
+
+## Website preview and deployment
+
+Build the site from the repository root into a new or empty directory. Open `build/web/index.html` to preview it. The browser test starts a temporary loopback server to check project subpaths, command URLs, search and the offline download.
+
+```sh
+python scripts/website.py build/web
+python scripts/test_website.py build/web
+```
+
+Deployment requires a public repository. For the first launch, choose GitHub Actions as the Pages source, set the repository variable `HANDBOOK_PAGES` to `enabled` and run **Publish handbook** on `main`. Future pushes to `main` deploy the tested site after checks pass. Use the returned URL for the README and repository homepage. Removing the variable stops future deployments. To take a live site down, unpublish it in Pages settings.

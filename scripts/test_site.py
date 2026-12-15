@@ -29,7 +29,10 @@ def check(browser):
       &&match('abc 02> &if -K 4')[0]?.id==='gia-if'&&match('rw -z')[0]?.id==='rewrite'""")
     assert p.locator('html').get_attribute('lang')=='en'
     assert p.locator('#lang').inner_text()=='中文'
-    go('gia-if')
+    assert p.evaluate("key==='home'")
+    p.locator('#query').fill('&if -K 4')
+    p.locator('#query').press('Enter')
+    p.wait_for_function("key==='gia-if'")
     for expected in ('zh-CN','en'):
         p.locator('#lang').click()
         p.reload()

@@ -121,11 +121,12 @@ article:focus,h1[tabindex]:focus,h2[tabindex]:focus,h3[tabindex]:focus{outline:n
  .flagTable .initial::before{content:attr(data-heading) ' · '}
  .flagTable .noValue{display:none}
 }
+/*HOME-CSS*/
 </style>
 <button class="skip" id="skip"></button>
 <header><div>
 <button id="hamb" aria-label="Menu" aria-controls="navigation" aria-expanded="false">☰</button>
-<a class="brand" href="#rewrite"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect fill="#155ace" width="36" height="36" rx="9"/><g stroke="#fff" stroke-width="2" fill="none"><path d="M6 11H15V24H6M15 18H26"/><circle cx="26" cy="18" r="2.5" fill="#155ace"/><path d="M12 6H19V12H25M12 30H19V24H25" opacity=".58"/></g></svg><span>ABC<span class="long"> Command</span> Handbook</span></a>
+<a class="brand" href="#home"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect fill="#155ace" width="36" height="36" rx="9"/><g stroke="#fff" stroke-width="2" fill="none"><path d="M6 11H15V24H6M15 18H26"/><circle cx="26" cy="18" r="2.5" fill="#155ace"/><path d="M12 6H19V12H25M12 30H19V24H25" opacity=".58"/></g></svg><span>ABC<span class="long"> Command</span> Handbook</span></a>
 <a id="topIndex" href="#index"></a><a id="topPaths" class="long" href="#paths"></a><a id="topLab" class="long" href="#lab"></a><a class="long" id="topStart" href="#start"></a><button id="theme"></button><button id="lang"></button>
 </div></header>
 <div id="shade" hidden></div>
@@ -161,7 +162,46 @@ const badge=r=>'<b class="'+(r.verification==='tested'?'verified':'condition')+'
 function archive(){
  const a=document.createElement('a');a.download='examples.zip';a.href='data:application/zip;base64,'+D.archive;a.click()
 }
-function go(k){if(location.hash==='#'+k)render();else location.hash=k}
+/*HOME-JS*/
+const siteRoot=document.documentElement.dataset.root?new URL(document.documentElement.dataset.root,location.href):null;
+const hosted=siteRoot && /^https?:$/.test(location.protocol);
+function pageKey(){
+ if(location.hash)return location.hash.slice(1);
+ return siteRoot&&location.pathname.includes('/commands/')?location.pathname.split('/').pop().replace(/\.html$/,''):'home'
+}
+function go(k){
+ if(!hosted){if(location.hash==='#'+k)render();else location.hash=k;return}
+ const url=new URL(keys.has(k)?'commands/'+k+'.html':k==='home'?'':'#'+encodeURI(k),siteRoot);
+ if(location.href!==url.href)history.pushState(null,'',url);
+ render();
+ art.focus({preventScroll:true})
+}
+function linkKey(a){return a.dataset.guide||a.hash.slice(1)}
+const canonical=document.querySelector('link[rel="canonical"]');
+const canonicalRoot=canonical?new URL(document.documentElement.dataset.root,canonical.href):null;
+function connectSite(){
+ // Restore the in-app destinations of the static fallback header.
+ document.querySelectorAll('header a').forEach(a=>a.setAttribute('href',a.hash||'#home'));
+ // Preserve native command URLs for copying and opening a new tab.
+ function linkGuides(){
+  for(const a of document.querySelectorAll('a[href^="#"]:not([data-idx])')){
+   const id=a.hash.slice(1);
+   if(keys.has(id)){
+    a.dataset.guide=id;
+    a.href=new URL('commands/'+id+'.html',siteRoot)
+   }
+  }
+ }
+ linkGuides();
+ new MutationObserver(linkGuides).observe(document.body,{subtree:true,childList:true});
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(!a.dataset.guide&&!a.getAttribute('href')?.startsWith('#'))return;
+  e.preventDefault();go(linkKey(a))
+ });
+ window.onpopstate=()=>render()
+}
 const unavailable=new Map(D.aliases.filter(a=>a.unresolved).map(a=>[a.name,a.unresolved]));
 const missingNames=new Set([...D.unresolved.map(r=>r.declared),...[...unavailable.values()].flatMap(v=>v.split(' '))].filter(n=>!resolve.has(n)));
 function missingQuery(input){
@@ -183,8 +223,18 @@ function match(q){
  const parts=queryTokens(q),v=parts.join(' ');
  if(!v)return D.order.map(k=>keys.get(k));
  const target=resolve.get(parts[0]);
+ const tasks=[
+  [/^(?:reduce (?:logic )?depth|shorten (?:a )?path|降低深度|减少层数|缩短路径)$/i,['balance','rewrite']],
+  [/^(?:reduce (?:gate count|area)|减少节点|减小面积|优化面积)$/i,['rewrite','refactor','resyn2']],
+  [/^(?:(?:check )?equivalence(?: checking)?|compare (?:two )?circuits|等价性?检查|等价验证)$/i,['cec','gia-cec','miter']],
+  [/^(?:(?:find (?:a )?)?counterexample|寻找反例|反例)$/i,['sat','miter','cec','pdr']],
+  [/^(?:fpga(?: mapping)?|lut mapping|map to luts|查找表映射|fpga 映射)$/i,['if','gia-if','gia-ps']],
+  [/^(?:read verilog|读取 ?verilog)$/i,['read_verilog','read']]
+ ];
+ const preferred=tasks.find(([pattern])=>pattern.test(v))?.[1]||[];
  function score(r){
   if(r.id===target)return 0;
+  if(preferred.includes(r.id))return 1+preferred.indexOf(r.id)/10;
   if(r.name.toLowerCase().startsWith(v))return 2;
   if(r.name.toLowerCase().includes(v))return 3;
   if(r.other_names.toLowerCase().includes(v))return 4;
@@ -193,7 +243,7 @@ function match(q){
   if(parts.every(p=>(first(guide.zh)+' '+first(guide.en)).toLowerCase().includes(p)))return 6;
   return 7
  }
- return D.items.filter(r=>r.id===target||parts.every(p=>corpus.get(r.id).includes(p)))
+ return D.items.filter(r=>r.id===target||preferred.includes(r.id)||parts.every(p=>corpus.get(r.id).includes(p)))
   .map(r=>[r,score(r)]).sort(([a,i],[b,j])=>i-j||core.has(b.id)-core.has(a.id)||a.name.length-b.name.length).map(([r])=>r)
 }
 function menu(){
@@ -269,7 +319,7 @@ function indexPage(){
   e.preventDefault();
   const missing=missingQuery(q),target=resolve.get(queryTokens(q)[0]);
   if(missing)go(missing);
-  else if(link&&(link.hash==='#'+target||!$('#results tbody tr:nth-child(2)')))link.click();
+  else if(link&&(linkKey(link)===target||!$('#results tbody tr:nth-child(2)')))link.click();
   else link?.focus()
  };
  $('#iq').oninput=$('#st').onchange=$('#tier').onchange=$('#group').onchange=update;update()
@@ -412,14 +462,15 @@ function commandLayout(){
  }
 }
 function route(h){
- if(!h)return 'rewrite';
+ if(!h||h==='home')return 'home';
+ if(/^paths\/[1-9]$/.test(h))return 'paths';
  if(keys.has(h)||sectionsByName.has(h))return h;
  if(unavailable.has(h)||missingNames.has(h))return 'audit';
  return resolve.get(h)||null
 }
 function render(target){
  if(observer)observer.disconnect();
- let h=typeof target==='string'?target:location.hash.slice(1);
+ let h=typeof target==='string'?target:pageKey();
  if(!route(h)){try{h=decodeURIComponent(h)}catch{}}
  key=route(h);
  if(!key){q=h;key='index'}
@@ -434,7 +485,9 @@ function render(target){
  theme(document.documentElement.dataset.theme);menu();
  art.className=['index','versions'].includes(key)?'wide':'';rail.hidden=!!art.className;
  document.querySelectorAll('header a').forEach(a=>a.classList.toggle('current',a.hash==='#'+key&&!a.classList.contains('brand')));
- if(key==='index')indexPage();
+ document.body.classList.toggle('landing',key==='home');
+ if(key==='home')homePage();
+ else if(key==='index')indexPage();
  else if(key==='lab'){art.innerHTML=D.labGuide[viewLang()];addExamples(art);explore(key,art.querySelector('h2'));moreLab()}
  else if(key==='glossary'||key==='paths'){art.innerHTML=D[key][viewLang()];addExamples(art)}
  else if(key==='audit'){
@@ -448,9 +501,6 @@ function render(target){
  art.innerHTML=`<div class="crumb"><a href="#index">${esc(r.group)}</a><span>/</span><a href="#paths">${t('学习路线','Learning paths')}</a></div>`+v[viewLang()];
  const presets=D.aliases.filter(a=>a.canonical===r.name&&a.kind==='preset'&&!a.unresolved&&!art.textContent.includes(a.expansion));
  if(presets.length&&core.has(key))art.querySelectorAll('h2')[3].insertAdjacentHTML('afterend','<p class="tiny">abc.rc · '+presets.map(x=>'<code>'+esc(x.name)+'</code> → <code>'+esc(x.expansion)+'</code>').join('　')+'</p>');
- if(key==='rewrite'&&!location.hash){
-  art.querySelector('.crumb').insertAdjacentHTML('afterend',`<div class="tiny"><a href="#start">${t('第一次使用 ABC？先跑一个小电路','New to ABC? Run a small circuit first')} →</a></div>`)
- }
  if(D.views.zh[key])enhance(key);
  const img=art.querySelector('img[data-figure]');
  if(img&&D.figures[viewLang()][key])img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(D.figures[viewLang()][key][0]);
@@ -468,7 +518,12 @@ function render(target){
  let step=i=>D.order[(id+i+D.order.length)%D.order.length];
  art.insertAdjacentHTML('beforeend',`<div class="foot"><a href="#${step(-1)}">← ${esc(D.docs[step(-1)].name)}</a><a href="#${step(1)}">${esc(D.docs[step(1)].name)} →</a></div>`)
  }
- document.title=art.querySelector('h1').textContent+(zh?' · ABC 命令手册':' · ABC Command Handbook');
+ document.title=key==='home'?t('ABC 命令手册','ABC Command Handbook'):art.querySelector('h1').textContent+(zh?' · ABC 命令手册':' · ABC Command Handbook');
+ if(siteRoot){
+  if(canonical)canonical.href=new URL(keys.has(key)?'commands/'+key+'.html':'',canonicalRoot);
+  const summary=art.querySelector('p')?.textContent||document.title;
+  document.querySelector('meta[name="description"]').content=summary.slice(0,210)
+ }
  const sections=[...art.querySelectorAll('h2, h3.experiment')];
  rail.innerHTML='<strong>'+t('本页内容','On this page')+'</strong>'+sections.map((e,i)=>`<a href="#${key}" class="${e.tagName==='H3'?'sub':''}" data-idx="${i}">${esc([...e.childNodes].filter(n=>n.tagName!=='BUTTON').map(n=>n.textContent).join(''))}</a>`).join('')+`<div class="assets"><a href="#glossary">${t('术语速查','Glossary')}</a><a href="#lab">${t('对照实验','Experiments')}</a></div><div class="assets"><strong>${t('自己试试','Try it yourself')}</strong><button onclick="archive()">↓ examples.zip</button><br><a href="#start">${t('如何运行示例','Run the examples')}</a><a href="#audit">${t("手册说明","About the handbook")}</a></div>`;
  const toc=[...rail.querySelectorAll('[data-idx]')];toc.forEach((a,i)=>a.onclick=e=>{e.preventDefault();focusSection(sections[i])});
@@ -478,6 +533,7 @@ function render(target){
  if(keys.has(key))commandLayout();
  if(target?.type==='hashchange')art.focus({preventScroll:true});
  window.scrollTo(0,0);
+ if(key==='paths'&&h.startsWith('paths/'))focusSection(art.querySelectorAll('h2')[Number(h.slice(6))-1]);
  const active=$('#list a.current');
  if(active&&!search.value.trim()&&(active.offsetTop>nav.scrollTop+nav.clientHeight-90||active.offsetTop<nav.scrollTop+60))nav.scrollTop=Math.max(0,active.offsetTop-140);
 }
@@ -505,7 +561,7 @@ search.oninput=()=>{menu();nav.scrollTop=0};
 document.addEventListener('keydown',e=>{
  if(e.isComposing||e.keyCode===229||e.altKey||e.metaKey||e.ctrlKey)return;
  if(e.key==='/'&&!e.target.matches('input,select,textarea,[contenteditable]')){
-  e.preventDefault();drawer(true);return
+  e.preventDefault();if(key==='home')$('#query').focus();else drawer(true);return
  }
  if(e.key==='Escape'&&(nav.contains(e.target)||nav.classList.contains('show'))){
   e.preventDefault();search.value='';menu();nav.scrollTop=0;
@@ -518,7 +574,7 @@ document.addEventListener('keydown',e=>{
   e.preventDefault();
   const v=search.value.trim().toLowerCase(),token=queryTokens(v)[0];
   const links=nav.querySelectorAll('#list a');
-  const k=missingQuery(v)||resolve.get(token)||(links.length===1&&links[0].hash.slice(1));
+  const k=missingQuery(v)||resolve.get(token)||(links.length===1&&linkKey(links[0]));
   if(v&&k){drawer(false);search.blur();go(k)}else openIndex(search.value);
   return
  }
@@ -531,5 +587,6 @@ document.addEventListener('keydown',e=>{
  dest.focus({preventScroll:true});
  if(dest!==search)dest.scrollIntoView({block:'nearest'})
 });
-window.onhashchange=render;render();
+if(hosted)connectSite();else window.onhashchange=render;
+render();
 </script></html>

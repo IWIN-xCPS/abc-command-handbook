@@ -2,7 +2,7 @@
 
 这本手册收录了 **827 个 [Berkeley ABC](https://github.com/berkeley-abc/abc) 命令**。读逻辑综合或形式验证脚本时，可以直接用脚本里的一行查命令、看参数、读懂输出。
 
-**[命令索引](docs/zh/index.md)** · [学习路线](docs/zh/paths.md) · [术语表](docs/zh/glossary.md) · [对照实验](docs/zh/experiments.md) · [离线阅读](#离线阅读) · [English](README.md)
+**[命令索引](docs/zh/index.md)** · [学习路线](docs/zh/paths.md) · [术语表](docs/zh/glossary.md) · [对照实验](docs/zh/experiments.md) · [网页预览](#网页预览) · [离线阅读](#离线阅读) · [English](README.md)
 
 ## 脚本里这一行是什么意思？
 
@@ -27,6 +27,19 @@
 | 在普通网络和 GIA 工作区之间传递电路 | [`&get`](docs/zh/commands/gia-get.md) · [`&ps`](docs/zh/commands/gia-ps.md) · [`&put`](docs/zh/commands/gia-put.md) |
 | 将逻辑映射到 FPGA 查找表 | [`if`](docs/zh/commands/if.md) · [`&if`](docs/zh/commands/gia-if.md) |
 | 验证等价性或寻找反例 | [`cec`](docs/zh/commands/cec.md) · [`sat`](docs/zh/commands/sat.md) · [`pdr`](docs/zh/commands/pdr.md) |
+
+## 网页预览
+
+从首页按任务找命令，粘贴整行脚本，或直接进入某一节教程。按 `/` 聚焦搜索框，用方向键选择结果。可以试试“降低深度”或 `rwz`。
+
+用 Python 3.12 在仓库根目录执行以下命令。输出目录需为空或尚未创建。
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/website.py build/web
+```
+
+打开 `build/web/index.html`。每条命令在 `commands/` 下都有独立页面，例如 `commands/gia-if.html`。也可以从网站首页下载单文件离线版。
 
 ## 离线阅读
 

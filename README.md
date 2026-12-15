@@ -2,7 +2,7 @@
 
 A searchable reference for **827 [Berkeley ABC](https://github.com/berkeley-abc/abc) commands**. Look up a line from a synthesis or verification script, unpack its options, and learn how to read the output.
 
-**[Browse commands](docs/en/index.md)** · [Learning paths](docs/en/paths.md) · [Glossary](docs/en/glossary.md) · [Experiments](docs/en/experiments.md) · [Offline reader](#offline-reader) · [简体中文](README.zh-CN.md)
+**[Read on GitHub](docs/en/index.md)** · [Learning paths](docs/en/paths.md) · [Glossary](docs/en/glossary.md) · [Experiments](docs/en/experiments.md) · [Website preview](#website-preview) · [Offline reader](#offline-reader) · [简体中文](README.zh-CN.md)
 
 ## Reading a script?
 
@@ -28,11 +28,24 @@ Paste `&if -K 4` into the offline reader’s search box and press **Enter**, or 
 | Map logic to FPGA lookup tables | [`if`](docs/en/commands/if.md) · [`&if`](docs/en/commands/gia-if.md) |
 | Check equivalence or find a counterexample | [`cec`](docs/en/commands/cec.md) · [`sat`](docs/en/commands/sat.md) · [`pdr`](docs/en/commands/pdr.md) |
 
+## Website preview
+
+Browse by task, search full command lines or jump to a lesson. Press `/` to search and use the arrow keys to select a result. Try `reduce logic depth` or `rwz`.
+
+To preview the static site from a checkout, run the following in the repository root with Python 3.12. Choose a new or empty output directory.
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/website.py build/web
+```
+
+Open `build/web/index.html`. Each command has a shareable page under `commands/`, such as `commands/gia-if.html`. The site also includes a single-file download for offline use.
+
 ## Offline reader
 
 Open `ABC-Handbook.html` directly if you have the standalone file or the packaged `ABC-Handbook.zip`. Select **Run examples** for the circuit files, or **中文** to switch languages on the current page.
 
-A Git checkout or GitHub source archive contains the [Markdown handbook](docs/en/index.md). To build the searchable reader, run these commands from the repository root with Python 3.12.
+To build only the offline file from a checkout, run the following from the repository root with Python 3.12.
 
 ```sh
 python -m pip install -r requirements.txt

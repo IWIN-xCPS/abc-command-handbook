@@ -1,0 +1,162 @@
+"""Check the project subpath with a loopback-only server and browser."""
+import csv
+import re
+import sys
+from html import unescape
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+from functools import lru_cache
+from xml.etree import ElementTree
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(sys.argv[1]).resolve()
+PREFIX='/abc-command-handbook/'
+
+class Files(SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        name=unquote(urlsplit(path).path)
+        target=(ROOT/name.removeprefix(PREFIX)).resolve()
+        if not name.startswith(PREFIX) or not target.is_relative_to(ROOT):
+            return str(ROOT/'no-such-page')
+        return str(target)
+
+    def log_message(self,*args):
+        pass
+
+@lru_cache(maxsize=None)
+def valid_link(url):
+    f=(ROOT/'commands'/urlsplit(url).path).resolve()
+    return f.is_relative_to(ROOT) and f.is_file()
+
+
+def check_files():
+    with (Path(__file__).resolve().parents[1]/'data/catalog.csv').open(encoding='utf-8-sig') as f:
+        names={row['id']:row['name'] for row in csv.DictReader(f)}
+    paths=list((ROOT/'commands').glob('*.html'))
+    assert len(paths)==len(names)==827
+    home=(ROOT/'index.html').read_text(encoding='utf8')
+    for page in paths:
+        body=page.read_text(encoding='utf8')
+        assert f'commands/{page.name}"' in home,page
+        assert '<title>'+names[page.stem]+' · ' in unescape(body),page
+        assert body.count('<h2>')==6 and '<meta name="description"' in body,page
+        for url in re.findall(r'(?:href|src)="([^"]+)"',body):
+            if url.startswith('https://'):continue
+            assert valid_link(url),(page,url)
+    sitemap=ROOT/'sitemap.xml'
+    if sitemap.exists():
+        urls={x.text for x in ElementTree.parse(sitemap).iterfind('.//{*}loc')}
+        assert len(urls)==828
+        for path in paths+[ROOT/'index.html']:
+            address=re.search(r'rel="canonical" href="([^"]+)"',path.read_text(encoding='utf8'))[1]
+            assert address in urls,path
+    print('Verified 827 static command pages, metadata and local resources.',flush=True)
+
+def browse(browser):
+    ctx=browser.new_context(service_workers='block',viewport={'width':1340,'height':960})
+    errors=[]
+    def serve(route):
+        url=route.request.url
+        if url.startswith(BASE):
+            return route.continue_()
+        errors.append(url)
+        route.abort()
+    ctx.route('**/*',serve)
+    p=ctx.new_page()
+    p.on('pageerror',lambda err:errors.append(str(err)))
+    p.set_default_timeout(5000)
+    p.goto(BASE)
+    def at(k):
+        p.wait_for_function('k=>key===k',arg=k)
+        if k not in ('home','paths','index'):
+            assert p.url==BASE+'commands/'+k+'.html',p.url
+    at('home')
+    assert not errors,errors
+    assert p.locator('#lang').inner_text()=='中文'
+    assert p.evaluate("match('reduce logic depth')[0].id==='balance' && match('等价验证')[0].id==='cec'")
+    p.keyboard.press('/')
+    box=p.locator('#query')
+    assert box.evaluate('el=>document.activeElement===el')
+    box.fill('xyzzy-unlisted')
+    assert 'No match' in p.locator('#hits').inner_text()
+    box.fill('&if -K 4')
+    assert p.locator('#hits').evaluate('''el=>{
+        const b=el.getBoundingClientRect();
+        for(let y=b.top+12;y<b.bottom-2;y+=12){
+            if(!el.contains(document.elementFromPoint(b.right-34,y)))return false;
+        }
+        return true
+    }'''), 'Another link covers the suggestions'
+    box.fill('abc 01> &if -K 4')
+    box.press('Enter')
+    at('gia-if')
+    p.reload()
+    at('gia-if')
+    assert p.locator('article h1').inner_text()=='&if'
+    p.locator('article button').filter(has_text='K = 4').first.click()
+    assert p.locator('article button[aria-pressed=true]').filter(has_text='K = 4').count()
+    p.go_back()
+    at('home')
+    p.go_forward()
+    at('gia-if')
+    p.locator('.brand').click()
+    at('home')
+    box.fill('rwz')
+    box.press('ArrowDown')
+    box.press('Enter')
+    at('rewrite')
+    p.locator('.brand').click()
+    p.locator('.course').nth(1).click()
+    at('paths')
+    assert 'FPGA' in p.evaluate('document.activeElement.textContent')
+    p.locator('.brand').click()
+    p.locator('#theme').click()
+    p.locator('#lang').click()
+    p.reload()
+    at('home')
+    assert p.locator('html').get_attribute('lang')=='zh-CN'
+    assert p.locator('html').get_attribute('data-theme')=='dark'
+    for width in [320,375,768,1080]:
+        p.set_viewport_size({'width':width,'height':830})
+        assert p.evaluate('document.body.scrollWidth<=innerWidth+1'),width
+    box.fill('反例')
+    assert p.locator('#hits a').first.get_attribute('href').endswith('/commands/sat.html')
+    box.press('Escape')
+    with p.expect_download() as event:
+        p.locator('.offline').click()
+    assert event.value.path().read_bytes()==(ROOT/'ABC-Handbook.html').read_bytes()
+    p.locator('.task a').first.click()
+    at('read')
+    p.reload()
+    at('read')
+    assert p.locator('article h2').first.inner_text()=='何时用'
+    p.locator('#search').fill('rw -z')
+    p.locator('#search').press('Enter')
+    at('rewrite')
+    assert not errors,errors[:5]
+    ctx.close()
+    local=browser.new_page(offline=True)
+    local.goto((ROOT/'index.html').as_uri())
+    local.locator('#query').fill('rwz')
+    local.locator('#query').press('Enter')
+    local.wait_for_function("key==='rewrite'")
+    local.close()
+    print('Hosted navigation, search, deep links, course jumps, mobile layout, language, theme and download passed.')
+
+if __name__=='__main__':
+    check_files()
+    with ThreadingHTTPServer(('127.0.0.1',0),Files) as server:
+        host,port=server.server_address
+        BASE=f'http://{host}:{port}'+PREFIX
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        try:
+            with sync_playwright() as engine:
+                browser=engine.chromium.launch()
+                try:browse(browser)
+                finally:browser.close()
+        finally:
+            server.shutdown()
+            thread.join()

@@ -49,7 +49,7 @@ def local_script(script,paths):
         return n if n=='i10.aig' else paths[n]
     return re.sub(r'(?<![\w/])\w+\.(?:blif|aig|genlib)\b',filename,script).replace('; ','\n')
 
-def build(dest):
+def catalog():
     d={'docs':{},'pin':PIN,'tests':[], 'items':records('catalog'),'aliases':records('aliases'),
        'previous':records('reference/previous'),
        'unresolved':records('unresolved'),'raw':[r['name'] for r in records('builtins')]}
@@ -80,10 +80,17 @@ def build(dest):
         if n in runs:
             run=runs[n]
             d['tests'].append(dict(id=k,example=1,code=run['code'],output=run['output'],appended='',verdict=''))
+    return d
+
+def template():
     s=load('scripts/view.html')
-    for tag,f in [('DEPTH-CSS','depth.css'),('DEPTH-JS','depth.js'),('TUTORIAL-CSS','tutorial.css'),('TUTORIAL-JS','tutorial.js')]:
+    for tag,f in [('HOME-CSS','home.css'),('HOME-JS','home.js'),('DEPTH-CSS','depth.css'),('DEPTH-JS','depth.js'),('TUTORIAL-CSS','tutorial.css'),('TUTORIAL-JS','tutorial.js')]:
         s=s.replace('/*'+tag+'*/',load('scripts/'+f))
-    s=s.replace('/*CATALOG*/',json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
+    return s
+
+def build(dest):
+    d=catalog()
+    s=template().replace('/*CATALOG*/',json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     dest.parent.mkdir(exist_ok=True,parents=True)
     dest.write_text(s,encoding='utf8',newline='\n')
     print(len(d['docs']),'guides,',len(d['tests']),'recorded examples,',dest.stat().st_size,'bytes')
