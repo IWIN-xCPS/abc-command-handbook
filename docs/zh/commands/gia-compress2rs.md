@@ -1,5 +1,7 @@
 # `&compress2rs`
 
+[English](../../en/commands/gia-compress2rs.md)
+
 把 GIA 送入普通工作区，执行放宽层级限制并穿插重代入的压缩脚本，再取回结果。
 
 ## 何时用

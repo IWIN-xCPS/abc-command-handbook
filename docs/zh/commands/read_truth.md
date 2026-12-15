@@ -1,5 +1,7 @@
 # `read_truth`
 
+[English](../../en/commands/read_truth.md)
+
 用真值表构造节点。十六进制 8 的四个位为 1000，表示两输入与。
 
 ## 何时用

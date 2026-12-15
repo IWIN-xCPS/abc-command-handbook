@@ -1,5 +1,7 @@
 # `extwin`
 
+[English](../../en/commands/extwin.md)
+
 从时序 AIG 中按中心对象编号和半径提取局部窗口，供独立优化或验证。
 
 ## 何时用

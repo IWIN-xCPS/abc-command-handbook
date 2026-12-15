@@ -1,5 +1,7 @@
 # `&embed`
 
+[English](../../en/commands/gia-embed.md)
+
 通过高维图嵌入估计节点布局，用连接关系研究哪些逻辑适合放在附近。
 
 ## 何时用

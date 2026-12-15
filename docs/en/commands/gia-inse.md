@@ -1,5 +1,7 @@
 # `&inse`
 
+[简体中文](../../zh/commands/gia-inse.md)
+
 Experiment with register initialization classes starting from all zeros. A new run discards any previous classification.
 
 ## When to use

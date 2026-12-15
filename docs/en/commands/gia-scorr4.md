@@ -1,5 +1,7 @@
 # `&scorr4`
 
+[简体中文](../../zh/commands/gia-scorr4.md)
+
 Compute sequential correspondence using the fourth engine. Align conflict budgets when comparing with the third engine because the defaults differ.
 
 ## When to use

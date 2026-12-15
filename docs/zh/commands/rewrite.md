@@ -1,5 +1,7 @@
 # `rewrite`
 
+[English](../../en/commands/rewrite.md)
+
 用预先计算好的等价小电路替换 AIG 中的局部逻辑，优先减少整个网络里的与节点数。
 
 ![重用两个现成的与节点，净省两个节点](../figures/rewrite.svg)

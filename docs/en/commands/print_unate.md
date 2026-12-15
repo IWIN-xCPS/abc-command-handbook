@@ -1,5 +1,7 @@
 # `print_unate`
 
+[简体中文](../../zh/commands/print_unate.md)
+
 Check whether outputs are unate in each input. A variable that can both raise and lower an output under different conditions is binate.
 
 ## When to use

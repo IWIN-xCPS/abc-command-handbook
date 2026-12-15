@@ -1,5 +1,7 @@
 # `|test`
 
+[简体中文](../../zh/commands/pla-test.md)
+
 An experimental PLA command that currently leaves the cover unchanged.
 
 ## When to use

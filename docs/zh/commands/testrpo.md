@@ -1,5 +1,7 @@
 # `testrpo`
 
+[English](../../en/commands/testrpo.md)
+
 对文件中的函数运行 RPO 测试算法。
 
 ## 何时用

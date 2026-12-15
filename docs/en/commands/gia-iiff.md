@@ -1,5 +1,7 @@
 # `&iiff`
 
+[简体中文](../../zh/commands/gia-iiff.md)
+
 An experimental entry for trying an alternative logic mapping method.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&scorr3`
 
+[简体中文](../../zh/commands/gia-scorr3.md)
+
 Call the third sequential correspondence engine directly. Control its effort with the induction depth and per-node conflict bound.
 
 ## When to use

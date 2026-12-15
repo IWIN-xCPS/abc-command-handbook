@@ -1,5 +1,7 @@
 # `&slice`
 
+[简体中文](../../zh/commands/gia-slice.md)
+
 Slice off the input-side region of a graph by support size to isolate logic that depends on few inputs.
 
 ## When to use

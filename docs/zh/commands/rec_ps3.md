@@ -1,5 +1,7 @@
 # `rec_ps3`
 
+[English](../../en/commands/rec_ps3.md)
+
 查看当前 LMS 库中已记录的 AIG 子图统计，用于判断新增样本是否扩展了库。
 
 ## 何时用

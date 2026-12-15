@@ -1,5 +1,7 @@
 # `&fadds`
 
+[简体中文](../../zh/commands/gia-fadds.md)
+
 Recognize full-adder chains and represent them as white boxes so later passes can preserve carry structure.
 
 ## When to use

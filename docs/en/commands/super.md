@@ -1,5 +1,7 @@
 # `super`
 
+[简体中文](../../zh/commands/super.md)
+
 Enumerate bounded gate trees from a GENLIB file to precompute supergates.
 
 ## When to use

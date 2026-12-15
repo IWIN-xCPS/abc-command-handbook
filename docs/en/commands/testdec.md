@@ -1,5 +1,7 @@
 # `testdec`
 
+[简体中文](../../zh/commands/testdec.md)
+
 Benchmark Boolean decomposition algorithms on the same truth tables. `-A 1` algebraically factors an irredundant SOP.
 
 ## When to use

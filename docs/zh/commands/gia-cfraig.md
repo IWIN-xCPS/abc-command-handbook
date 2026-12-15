@@ -1,5 +1,7 @@
 # `&cfraig`
 
+[English](../../en/commands/gia-cfraig.md)
+
 只在约束允许的输入上做 SAT 扫描。约束位于输出末尾，值为零表示满足。
 
 ## 何时用

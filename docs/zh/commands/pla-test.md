@@ -1,5 +1,7 @@
 # `|test`
 
+[English](../../en/commands/pla-test.md)
+
 用于试验 PLA 乘积项变换，目前不会改变覆盖表。
 
 ## 何时用

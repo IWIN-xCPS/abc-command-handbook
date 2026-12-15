@@ -1,5 +1,7 @@
 # `&read_blif`
 
+[English](../../en/commands/gia-read_blif.md)
+
 通过层次 BLIF 专用路径建立 GIA，适合检查带子模型的设计展开后的规模。
 
 ## 何时用

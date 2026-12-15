@@ -1,5 +1,7 @@
 # `%retime`
 
+[English](../../en/commands/word-retime.md)
+
 对 NDR 设计尝试移动寄存器边界。
 
 ## 何时用

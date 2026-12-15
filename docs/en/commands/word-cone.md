@@ -1,5 +1,7 @@
 # `%cone`
 
+[简体中文](../../zh/commands/word-cone.md)
+
 Extract the logic feeding selected word-level outputs. Output numbering starts at zero.
 
 ## When to use

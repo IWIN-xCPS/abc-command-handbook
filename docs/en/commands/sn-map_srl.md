@@ -1,5 +1,7 @@
 # `@map_srl`
 
+[简体中文](../../zh/commands/sn-map_srl.md)
+
 Recognize shift-register memories and extract behavioral SRL primitives that preserve the shifting operation.
 
 ## When to use

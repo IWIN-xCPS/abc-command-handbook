@@ -1,5 +1,7 @@
 # `&atree2`
 
+[简体中文](../../zh/commands/gia-atree2.md)
+
 Profile XORs, adders and regions grouped by bit weight. Export JSON to compare recognition across design revisions.
 
 ## When to use

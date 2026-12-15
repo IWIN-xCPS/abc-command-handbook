@@ -1,5 +1,7 @@
 # `pdr`
 
+[简体中文](../../zh/commands/pdr.md)
+
 Search for an input sequence that drives a bad output high from the initial state, or prove that it stays low for every cycle.
 
 ![Two high inputs take the pipeline to bad state 11 while the interlock stays at 10](../figures/pdr.svg)

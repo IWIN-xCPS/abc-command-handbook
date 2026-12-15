@@ -1,5 +1,7 @@
 # `&reachp`
 
+[简体中文](../../zh/commands/gia-reachp.md)
+
 Partition transition logic before computing BDD reachability. For small designs, `-N 1` avoids excessive splitting with the default setting.
 
 ## When to use

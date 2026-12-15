@@ -1,5 +1,7 @@
 # `dch`
 
+[简体中文](../../zh/commands/dch.md)
+
 Keep several implementations of the same logic function in the current AIG so the mapper can choose among them.
 
 ![Choices save one level on mux16 with four-input LUTs](../figures/dch.svg)

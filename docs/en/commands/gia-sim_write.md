@@ -1,5 +1,7 @@
 # `&sim_write`
 
+[简体中文](../../zh/commands/gia-sim_write.md)
+
 Export simulation data. Choose between inputs and outputs and select a matrix orientation for the consumer.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&isost`
 
+[English](../../en/commands/gia-isost.md)
+
 用结构哈希路径检查组合输出锥的同构性，删除重复代表。可与 `&isonpn` 的分组对照。
 
 ## 何时用

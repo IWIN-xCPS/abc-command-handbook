@@ -1,5 +1,7 @@
 # `rewire`
 
+[简体中文](../../zh/commands/rewire.md)
+
 Restructure ordinary-network logic by reconnecting signals and extracting shared terms. Run `strash` first for default AIG mode and use `-R 1` to preserve the depth bound.
 
 ## When to use

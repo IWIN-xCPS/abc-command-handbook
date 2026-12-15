@@ -1,5 +1,7 @@
 # `&fla_gla`
 
+[简体中文](../../zh/commands/gia-fla_gla.md)
+
 Expand a retained-register selection into a gate abstraction map. The original register map is released.
 
 ## When to use

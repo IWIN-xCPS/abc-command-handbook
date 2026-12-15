@@ -1,5 +1,7 @@
 # `reorder`
 
+[English](../../en/commands/reorder.md)
+
 用筛选法重新排列节点局部 BDD 的变量顺序，尝试减少决策图节点数量。
 
 ## 何时用

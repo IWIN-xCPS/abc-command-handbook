@@ -1,5 +1,7 @@
 # `&equiv_filter`
 
+[简体中文](../../zh/commands/gia-equiv_filter.md)
+
 Discard disproved speculative reductions.
 
 ## When to use

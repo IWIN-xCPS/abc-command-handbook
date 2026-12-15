@@ -1,5 +1,7 @@
 # `exdc_set`
 
+[简体中文](../../zh/commands/exdc_set.md)
+
 Attach external don’t-cares from a file. Marked inputs may permit implementation differences, so verify the mask first.
 
 ## When to use

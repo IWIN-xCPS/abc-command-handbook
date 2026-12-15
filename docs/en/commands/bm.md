@@ -1,5 +1,7 @@
 # `bm`
 
+[简体中文](../../zh/commands/bm.md)
+
 Check whether two networks match under port permutations.
 
 ## When to use

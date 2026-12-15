@@ -1,5 +1,7 @@
 # `&satlut`
 
+[简体中文](../../zh/commands/gia-satlut.md)
+
 Search for replacement mappings in windows of an existing LUT cover using SAT. Compare LUT count and levels after remapping.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `runeco2`
 
+[简体中文](../../zh/commands/runeco2.md)
+
 Generate and formally verify a combinational ECO patch.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `print_fanio`
 
+[English](../../en/commands/print_fanio.md)
+
 统计节点的扇入和扇出分布，找出输入过宽或被大量复用的信号。
 
 ## 何时用

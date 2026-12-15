@@ -1,5 +1,7 @@
 # `load_plugin`
 
+[简体中文](../../zh/commands/load_plugin.md)
+
 Query a trusted external plugin and register its commands under a chosen section.
 
 ## When to use

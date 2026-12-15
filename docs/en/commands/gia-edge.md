@@ -1,5 +1,7 @@
 # `&edge`
 
+[简体中文](../../zh/commands/gia-edge.md)
+
 Assign dedicated edges in a LUT network and assess delay. Recovering edges from packing requires packing data.
 
 ## When to use

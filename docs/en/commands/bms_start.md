@@ -1,5 +1,7 @@
 # `bms_start`
 
+[简体中文](../../zh/commands/bms_start.md)
+
 Start the manager that records optimum networks and optionally load previous entries from a file.
 
 ## When to use

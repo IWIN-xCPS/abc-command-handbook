@@ -1,5 +1,7 @@
 # `unalias`
 
+[English](../../en/commands/unalias.md)
+
 删除会话中指定的短名。
 
 ## 何时用

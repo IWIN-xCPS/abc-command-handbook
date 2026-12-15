@@ -1,5 +1,7 @@
 # `constr`
 
+[简体中文](../../zh/commands/constr.md)
+
 Manage verification constraints. Before tagging the last outputs with `-N`, check output order and active polarity.
 
 ## When to use

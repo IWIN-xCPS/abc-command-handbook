@@ -1,5 +1,7 @@
 # `allexact`
 
+[简体中文](../../zh/commands/allexact.md)
+
 Search for an implementation of a hexadecimal truth table under fixed input count, gate width and node budget.
 
 ## When to use

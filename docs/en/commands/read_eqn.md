@@ -1,5 +1,7 @@
 # `read_eqn`
 
+[简体中文](../../zh/commands/read_eqn.md)
+
 Rebuild combinational logic from equations and inspect expressions and port names.
 
 ## When to use

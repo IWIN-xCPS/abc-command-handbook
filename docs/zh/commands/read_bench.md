@@ -1,5 +1,7 @@
 # `read_bench`
 
+[English](../../en/commands/read_bench.md)
+
 解析 BENCH 门级连接关系，载入后核对输入、输出和锁存器数量。
 
 ## 何时用

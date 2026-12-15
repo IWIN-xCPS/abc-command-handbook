@@ -1,5 +1,7 @@
 # `unset`
 
+[English](../../en/commands/unset.md)
+
 移除会话参数的绑定。若脚本依赖该设置，应在下次运行前重新赋值。
 
 ## 何时用

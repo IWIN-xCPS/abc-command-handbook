@@ -1,5 +1,7 @@
 # `short_names`
 
+[简体中文](../../zh/commands/short_names.md)
+
 Shorten input, output and latch names. Keep port names with `-k` if later checks match them by name.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_hie`
 
+[简体中文](../../zh/commands/write_hie.md)
+
 Write the current network using an original hierarchical design to supply module boundaries and interfaces.
 
 ## When to use

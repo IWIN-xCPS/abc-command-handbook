@@ -1,5 +1,7 @@
 # `%gen`
 
+[简体中文](../../zh/commands/word-gen.md)
+
 Generate a test design from mini-Verilog.
 
 ## When to use

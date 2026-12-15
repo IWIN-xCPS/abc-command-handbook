@@ -1,5 +1,7 @@
 # `outdec`
 
+[English](../../en/commands/outdec.md)
+
 对 AIG 的第一个输出做质蕴含项分解。此实现只处理含一个或两个文字的项。
 
 ## 何时用

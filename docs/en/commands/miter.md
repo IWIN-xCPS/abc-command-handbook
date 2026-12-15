@@ -1,5 +1,7 @@
 # `miter`
 
+[简体中文](../../zh/commands/miter.md)
+
 Build a circuit whose output flags a difference between two designs, ready for a solver to find a distinguishing input.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `logic`
 
+[简体中文](../../zh/commands/logic.md)
+
 Convert a strashed AIG into a logic network with sum-of-products node functions for commands requiring SOP input.
 
 ## When to use

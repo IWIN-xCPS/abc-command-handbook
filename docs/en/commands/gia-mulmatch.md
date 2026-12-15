@@ -1,5 +1,7 @@
 # `&mulmatch`
 
+[简体中文](../../zh/commands/gia-mulmatch.md)
+
 Replace the graph with a reference for an unsigned square multiplier. Order the inputs as A then B, both operands and the product least significant bit first.
 
 ## When to use

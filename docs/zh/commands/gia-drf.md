@@ -1,5 +1,7 @@
 # `&drf`
 
+[English](../../en/commands/gia-drf.md)
+
 对普通 GIA 做一轮因式分解，缓存可复用的分解结果。默认限制层数增长。
 
 ## 何时用

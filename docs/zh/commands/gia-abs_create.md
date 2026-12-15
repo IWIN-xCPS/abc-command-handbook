@@ -1,5 +1,7 @@
 # `&abs_create`
 
+[English](../../en/commands/gia-abs_create.md)
+
 按从零开始的寄存器编号创建保留表。用逗号分隔多个编号，再用 `&abs_derive` 查看实际模型。
 
 ## 何时用

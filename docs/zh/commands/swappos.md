@@ -1,5 +1,7 @@
 # `swappos`
 
+[English](../../en/commands/swappos.md)
+
 将第 0 个输出的驱动与指定输出的驱动互换，便于把待分析目标放到首位。
 
 ## 何时用

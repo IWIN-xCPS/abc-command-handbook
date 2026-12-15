@@ -1,5 +1,7 @@
 # `&sat3`
 
+[English](../../en/commands/gia-sat3.md)
+
 用 SAT3 求解 GIA。指定 `-s` 会逐个提取输出锥，入口只把分拆设置传给求解过程。
 
 ## 何时用

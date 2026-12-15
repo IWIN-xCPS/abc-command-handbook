@@ -1,5 +1,7 @@
 # `backup`
 
+[简体中文](../../zh/commands/backup.md)
+
 Copy the network to a dedicated backup slot for later `restore`. A new backup overwrites that slot.
 
 ## When to use

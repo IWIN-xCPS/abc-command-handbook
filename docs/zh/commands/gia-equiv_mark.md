@@ -1,5 +1,7 @@
 # `&equiv_mark`
 
+[English](../../en/commands/gia-equiv_mark.md)
+
 依据外部比较电路标注等价关系。输入应来自 `&srm -s` 并经求解器至少部分处理。
 
 ## 何时用

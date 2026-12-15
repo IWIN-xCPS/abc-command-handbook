@@ -1,5 +1,7 @@
 # `unfold2`
 
+[简体中文](../../zh/commands/unfold2.md)
+
 Recover implicit constraints in a sequential AIG. Combine multiple targets into one output before functional extraction.
 
 ## When to use

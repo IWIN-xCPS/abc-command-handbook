@@ -1,5 +1,7 @@
 # `expand`
 
+[简体中文](../../zh/commands/expand.md)
+
 Expand cubes in a single-level SOP without entering the off-set. Omitting the file uses the current function’s complement as the off-set.
 
 ## When to use

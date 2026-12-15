@@ -1,5 +1,7 @@
 # `@write`
 
+[English](../../en/commands/sn-write.md)
+
 按后缀写出 SN 二进制文件或 Verilog 系列网表。写 Verilog 时可尽量保留唯一信号名和实例名。
 
 ## 何时用

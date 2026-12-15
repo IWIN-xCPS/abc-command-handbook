@@ -1,5 +1,7 @@
 # `lutpack`
 
+[简体中文](../../zh/commands/lutpack.md)
+
 Rewrite local regions of a mapped LUT network under limits on region size and added levels.
 
 ## When to use

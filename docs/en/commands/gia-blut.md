@@ -1,5 +1,7 @@
 # `&blut`
 
+[简体中文](../../zh/commands/gia-blut.md)
+
 Rebalance logic for a target LUT input capacity. Remap before comparing LUT counts and depth.
 
 ## When to use

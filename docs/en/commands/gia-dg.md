@@ -1,5 +1,7 @@
 # `&dg`
 
+[简体中文](../../zh/commands/gia-dg.md)
+
 Convert multi-output logic into a decision graph. Use the current GIA by default or learn from an IWLS-format file with `-f`.
 
 ## When to use

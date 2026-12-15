@@ -1,5 +1,7 @@
 # `compress2rs`
 
+[简体中文](../../zh/commands/compress2rs.md)
+
 Interleave compression with resubstitution searches from six to twelve cut leaves, allowing extra depth for sharing.
 
 ## When to use

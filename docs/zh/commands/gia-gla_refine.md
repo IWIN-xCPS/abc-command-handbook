@@ -1,5 +1,7 @@
 # `&gla_refine`
 
+[English](../../en/commands/gia-gla_refine.md)
+
 根据当前反例细化门级抽象。
 
 ## 何时用

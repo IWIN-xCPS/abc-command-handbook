@@ -1,5 +1,7 @@
 # `if`
 
+[简体中文](../../zh/commands/if.md)
+
 Map the current network to FPGA lookup tables (LUTs) to compare logic counts and depth at different LUT sizes.
 
 ![Node counts and levels on adder8 across LUT widths and objectives](../figures/if.svg)

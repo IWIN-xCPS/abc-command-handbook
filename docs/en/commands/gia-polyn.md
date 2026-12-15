@@ -1,5 +1,7 @@
 # `&polyn`
 
+[简体中文](../../zh/commands/gia-polyn.md)
+
 Expand the AIG into an algebraic polynomial to inspect arithmetic terms and signs. Signed interpretation is optional.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `quit`
 
+[English](../../en/commands/quit.md)
+
 退出命令解释器。
 
 ## 何时用

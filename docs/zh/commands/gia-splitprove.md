@@ -1,5 +1,7 @@
 # `&splitprove`
 
+[English](../../en/commands/gia-splitprove.md)
+
 把组合等价问题按条件拆成子问题。一个反例即可否定等价，证明等价则要覆盖所有分支。
 
 ## 何时用

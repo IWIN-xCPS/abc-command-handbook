@@ -1,5 +1,7 @@
 # `&gen`
 
+[简体中文](../../zh/commands/gia-gen.md)
+
 Originally intended to generate a layered LUT network.
 
 ## When to use

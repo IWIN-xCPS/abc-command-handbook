@@ -1,5 +1,7 @@
 # `dsd_merge`
 
+[简体中文](../../zh/commands/dsd_merge.md)
+
 Merge DSD structures from another file into the current manager to filter several collections together.
 
 ## When to use

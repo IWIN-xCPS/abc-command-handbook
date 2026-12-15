@@ -1,5 +1,7 @@
 # `print_lut`
 
+[简体中文](../../zh/commands/print_lut.md)
+
 Inspect area and delay by LUT width to understand the library model used by `if` when `-K` is omitted.
 
 ## When to use

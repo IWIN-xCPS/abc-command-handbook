@@ -1,5 +1,7 @@
 # `&abs_derive`
 
+[简体中文](../../zh/commands/gia-abs_derive.md)
+
 Build a circuit from the register map. Omitted state bits can become free inputs, allowing additional behaviors.
 
 ## When to use

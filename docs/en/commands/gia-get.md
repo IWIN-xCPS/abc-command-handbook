@@ -1,5 +1,7 @@
 # `&get`
 
+[简体中文](../../zh/commands/gia-get.md)
+
 Convert the current ABC network into the GIA workspace used by `&` commands, replacing the graph there.
 
 ## When to use

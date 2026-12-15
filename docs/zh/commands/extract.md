@@ -1,5 +1,7 @@
 # `extract`
 
+[English](../../en/commands/extract.md)
+
 在多输入异或或与逻辑中寻找重复子式，让多个分支共用一份计算。
 
 ## 何时用

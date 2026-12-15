@@ -1,5 +1,7 @@
 # `dualrail`
 
+[简体中文](../../zh/commands/dualrail.md)
+
 Encode logic values on two rails and construct a miter that can detect an unknown X at the outputs.
 
 ## When to use

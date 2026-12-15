@@ -1,5 +1,7 @@
 # `&muxdec`
 
+[简体中文](../../zh/commands/gia-muxdec.md)
+
 Restructure functions into six-variable cofactors and mux trees. The command accepts 7 to 26 combinational inputs and truth-table cost grows quickly with width.
 
 ## When to use

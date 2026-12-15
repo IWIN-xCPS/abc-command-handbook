@@ -1,5 +1,7 @@
 # `read_json`
 
+[English](../../en/commands/read_json.md)
+
 解析 JSON 对象和字符串表并存入会话，后续由 write_json 使用。它不会把对象自动转成当前逻辑网络。
 
 ## 何时用

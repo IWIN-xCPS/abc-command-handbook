@@ -1,5 +1,7 @@
 # `%blast`
 
+[English](../../en/commands/word-blast.md)
+
 把字级对象展开成逐位逻辑，在 GIA 工作区查看位级输入输出和与节点数量。
 
 ## 何时用

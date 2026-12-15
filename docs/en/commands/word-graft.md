@@ -1,5 +1,7 @@
 # `%graft`
 
+[简体中文](../../zh/commands/word-graft.md)
+
 Substitute module instances in a hierarchy to compare implementations with matching interfaces.
 
 ## When to use

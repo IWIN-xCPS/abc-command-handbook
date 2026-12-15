@@ -1,5 +1,7 @@
 # `&bsfind`
 
+[简体中文](../../zh/commands/gia-bsfind.md)
+
 Use simulation and refinement to select a bound set for multi-output decomposition and identify inputs to group in a LUT.
 
 ## When to use

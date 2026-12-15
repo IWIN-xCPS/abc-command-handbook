@@ -1,5 +1,7 @@
 # `&verify`
 
+[简体中文](../../zh/commands/gia-verify.md)
+
 Check a combinational design against a reference file. Verify interface and timing information when boxes are present.
 
 ## When to use

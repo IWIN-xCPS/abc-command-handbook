@@ -1,5 +1,7 @@
 # `&rexwalk`
 
+[English](../../en/commands/gia-rexwalk.md)
+
 模拟正则表达式自动机的多次游走。控制步数和游走次数，检查可能的符号路径。
 
 ## 何时用

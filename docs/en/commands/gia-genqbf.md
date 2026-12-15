@@ -1,5 +1,7 @@
 # `&genqbf`
 
+[简体中文](../../zh/commands/gia-genqbf.md)
+
 Build a QBF miter for inductive invariant search. This revision supports one frame and one LUT with enough register inputs.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&str_eco`
 
+[简体中文](../../zh/commands/gia-str_eco.md)
+
 Apply an ECO patch to the current implementation by SAT sweeping, then check the patched design with a miter. This entry checks for one positional argument.
 
 ## When to use

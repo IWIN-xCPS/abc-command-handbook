@@ -1,5 +1,7 @@
 # `fraig_sweep`
 
+[简体中文](../../zh/commands/fraig_sweep.md)
+
 Sweep a logic network for functionally equivalent signals. For a hashed input, use an AIG reduction command.
 
 ## When to use

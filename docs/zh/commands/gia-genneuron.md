@@ -1,5 +1,7 @@
 # `&genneuron`
 
+[English](../../en/commands/gia-genneuron.md)
+
 从十六进制权重和偏置生成单个神经元电路。
 
 ## 何时用

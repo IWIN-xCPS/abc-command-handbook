@@ -1,5 +1,7 @@
 # `powerdown`
 
+[English](../../en/commands/powerdown.md)
+
 依据翻转概率和关键路径范围，把 LUT 网络转成包含低活动率候选结构的 AIG，供后续映射评估。
 
 ## 何时用

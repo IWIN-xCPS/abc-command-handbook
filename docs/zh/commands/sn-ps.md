@@ -1,5 +1,7 @@
 # `@ps`
 
+[English](../../en/commands/sn-ps.md)
+
 按模块查看 SN 设计规模。`-d` 展开统计对象类型与位宽，`-a` 可查看物理单元分布和 Liberty 面积。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&mltest`
 
+[简体中文](../../zh/commands/gia-mltest.md)
+
 Compare sample labels with the first output of a combinational GIA. The report includes errors, accuracy and a simple guessing baseline.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `emap`
 
+[English](../../en/commands/emap.md)
+
 对结构哈希 AIG 做基于 GENLIB 的结构映射，库中存在合适的多输出门时也会考虑它们。
 
 ## 何时用

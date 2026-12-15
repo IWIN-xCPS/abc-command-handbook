@@ -1,5 +1,7 @@
 # `&nf`
 
+[简体中文](../../zh/commands/gia-nf.md)
+
 Map GIA combinational logic into a loaded standard-cell library and record the selected gates and pin connections on the graph.
 
 ## When to use

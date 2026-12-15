@@ -1,5 +1,7 @@
 # `daomap`
 
+[English](../../en/commands/daomap.md)
+
 对扁平与或式网络运行三轮 DAOmap，得到指定宽度的 LUT 网络。可直接提供扁平 BLIF 文件。
 
 ## 何时用

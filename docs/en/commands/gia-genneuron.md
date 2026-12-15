@@ -1,5 +1,7 @@
 # `&genneuron`
 
+[简体中文](../../zh/commands/gia-genneuron.md)
+
 Generate a single neuron from hexadecimal weights and bias.
 
 ## When to use

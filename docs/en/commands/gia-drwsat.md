@@ -1,5 +1,7 @@
 # `&drwsat`
 
+[简体中文](../../zh/commands/gia-drwsat.md)
+
 Run a quick rewrite, refactor and rewrite sequence on a plain AIG before verification. Invoke a solver separately.
 
 ## When to use

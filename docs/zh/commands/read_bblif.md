@@ -1,5 +1,7 @@
 # `read_bblif`
 
+[English](../../en/commands/read_bblif.md)
+
 读入二进制 BLIF，适合与 write_bblif 配对检查网表往返转换。
 
 ## 何时用

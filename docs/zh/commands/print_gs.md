@@ -1,5 +1,7 @@
 # `print_gs`
 
+[English](../../en/commands/print_gs.md)
+
 结合当前 Liberty 库统计映射结果所用的门尺寸，可对照升档、降档前后的分布。
 
 ## 何时用

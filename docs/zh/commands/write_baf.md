@@ -1,5 +1,7 @@
 # `write_baf`
 
+[English](../../en/commands/write_baf.md)
+
 将网络按 BAF 写出。此版本帮助首句误写为 BLIF，处理函数实际选择 IO_FILE_BAF。
 
 ## 何时用

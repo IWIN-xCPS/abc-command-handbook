@@ -1,5 +1,7 @@
 # `fx`
 
+[简体中文](../../zh/commands/fx.md)
+
 Find recurring divisors in sums of products and extract new shared nodes to reduce literal count.
 
 ## When to use

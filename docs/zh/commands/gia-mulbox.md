@@ -1,5 +1,7 @@
 # `&mulbox`
 
+[English](../../en/commands/gia-mulbox.md)
+
 从未映射的与反图提取乘法器和寄存器白盒，同时把单元延迟模型写入指定的盒库文件。
 
 ## 何时用

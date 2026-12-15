@@ -1,5 +1,7 @@
 # `%cone`
 
+[English](../../en/commands/word-cone.md)
+
 从指定输出向后收集依赖节点，生成较小的字级网络。输出序号从 0 开始。
 
 ## 何时用

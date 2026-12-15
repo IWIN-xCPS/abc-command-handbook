@@ -1,5 +1,7 @@
 # `&iso`
 
+[简体中文](../../zh/commands/gia-iso.md)
+
 Compare sequential cones of influence, keep a representative per isomorphic output class and retain the grouping.
 
 ## When to use

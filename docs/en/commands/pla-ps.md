@@ -1,5 +1,7 @@
 # `|ps`
 
+[简体中文](../../zh/commands/pla-ps.md)
+
 Report input and output counts, cubes and literals in the PLA workspace to measure cover compression.
 
 ## When to use

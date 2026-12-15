@@ -1,5 +1,7 @@
 # `print_constr`
 
+[English](../../en/commands/print_constr.md)
+
 将当前约束管理器中的时序约束写到终端。尽管帮助列出文件参数，打印本身无需文件名。
 
 ## 何时用

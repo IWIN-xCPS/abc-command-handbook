@@ -1,5 +1,7 @@
 # `empty`
 
+[简体中文](../../zh/commands/empty.md)
+
 Remove stored networks from this session. Save designs you need before starting an independent experiment.
 
 ## When to use

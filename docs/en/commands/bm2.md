@@ -1,5 +1,7 @@
 # `bm2`
 
+[简体中文](../../zh/commands/bm2.md)
+
 Look for input and output permutations that align two networks. First check that the respective port counts agree.
 
 ## When to use

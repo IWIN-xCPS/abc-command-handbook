@@ -1,5 +1,7 @@
 # `unmap`
 
+[English](../../en/commands/unmap.md)
+
 解除当前网络的标准单元绑定，用与或式（SOP）保存各门的逻辑功能。
 
 ## 何时用

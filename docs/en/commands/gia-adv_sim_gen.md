@@ -1,5 +1,7 @@
 # `&adv_sim_gen`
 
+[简体中文](../../zh/commands/gia-adv_sim_gen.md)
+
 Generate simulation patterns to distinguish nodes during combinational SAT sweeping. Tune rounds and words per round independently.
 
 ## When to use

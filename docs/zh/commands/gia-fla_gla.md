@@ -1,5 +1,7 @@
 # `&fla_gla`
 
+[English](../../en/commands/gia-fla_gla.md)
+
 把保留寄存器的范围展开为门级抽象表。转换后原寄存器表被释放。
 
 ## 何时用

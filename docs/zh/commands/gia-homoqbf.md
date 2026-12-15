@@ -1,5 +1,7 @@
 # `&homoqbf`
 
+[English](../../en/commands/gia-homoqbf.md)
+
 用指定数量和大小的 LUT 构造编码问题的 QBF 比较电路，供后续量化求解。
 
 ## 何时用

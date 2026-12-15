@@ -1,5 +1,7 @@
 # `xsim`
 
+[English](../../en/commands/xsim.md)
+
 用 0、1 和未知值 X 仿真时序 AIG，观察输入或状态的不确定性如何传播。
 
 ## 何时用

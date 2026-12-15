@@ -1,5 +1,7 @@
 # `xsat`
 
+[简体中文](../../zh/commands/xsat.md)
+
 Read and solve a DIMACS file directly to check satisfiability of an exported CNF independently.
 
 ## When to use

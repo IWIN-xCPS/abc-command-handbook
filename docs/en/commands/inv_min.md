@@ -1,5 +1,7 @@
 # `inv_min`
 
+[简体中文](../../zh/commands/inv_min.md)
+
 Try removing redundant clauses or literals from an invariant.
 
 ## When to use

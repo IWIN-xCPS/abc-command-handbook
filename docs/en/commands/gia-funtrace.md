@@ -1,5 +1,7 @@
 # `&funtrace`
 
+[简体中文](../../zh/commands/gia-funtrace.md)
+
 Locate local functions matching a hexadecimal truth table or import a target function set from an AIG file.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `@slang`
 
+[简体中文](../../zh/commands/sn-slang.md)
+
 Use the external sn frontend to read Verilog or SystemVerilog with an optional top module.
 
 ## When to use

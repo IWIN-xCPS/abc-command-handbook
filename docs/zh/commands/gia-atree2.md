@@ -1,5 +1,7 @@
 # `&atree2`
 
+[English](../../en/commands/gia-atree2.md)
+
 统计异或、加法器与各位权区域。导出 JSON 可在两版电路之间比较识别结果。
 
 ## 何时用

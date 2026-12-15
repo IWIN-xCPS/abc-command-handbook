@@ -1,5 +1,7 @@
 # `abcrc`
 
+[简体中文](../../zh/commands/abcrc.md)
+
 Search for and execute abc.rc again.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sprove2`
 
+[English](../../en/commands/gia-sprove2.md)
+
 按保存的策略轨迹重放 &sprove。需要配套的设计、轨迹和兼容构建。
 
 ## 何时用

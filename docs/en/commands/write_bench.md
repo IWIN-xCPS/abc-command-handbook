@@ -1,5 +1,7 @@
 # `write_bench`
 
+[简体中文](../../zh/commands/write_bench.md)
+
 Export a BENCH gate description. Check inversions and constants when reading it back.
 
 ## When to use

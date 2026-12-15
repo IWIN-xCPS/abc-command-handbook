@@ -1,5 +1,7 @@
 # `cascade`
 
+[简体中文](../../zh/commands/cascade.md)
+
 Try to implement the output function as a chain of lookup tables.
 
 ## When to use

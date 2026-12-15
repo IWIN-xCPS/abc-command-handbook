@@ -1,5 +1,7 @@
 # `majgen`
 
+[English](../../en/commands/majgen.md)
+
 按变量数上限枚举多数门网络。
 
 ## 何时用

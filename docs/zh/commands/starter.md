@@ -1,5 +1,7 @@
 # `starter`
 
+[English](../../en/commands/starter.md)
+
 按指定并发度执行文件中列出的命令行。
 
 ## 何时用

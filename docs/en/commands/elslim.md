@@ -1,5 +1,7 @@
 # `elslim`
 
+[简体中文](../../zh/commands/elslim.md)
+
 Replace small regions of a LUT network with SAT-based exact synthesis. Set the permitted gate fanin before comparing area.
 
 ## When to use

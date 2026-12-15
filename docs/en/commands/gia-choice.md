@@ -1,5 +1,7 @@
 # `&choice`
 
+[简体中文](../../zh/commands/gia-choice.md)
+
 Retain combinationally equivalent alternatives as choices for a mapper that can exploit them.
 
 ## When to use

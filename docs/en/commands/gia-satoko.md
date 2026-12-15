@@ -1,5 +1,7 @@
 # `&satoko`
 
+[简体中文](../../zh/commands/gia-satoko.md)
+
 Check GIA outputs with Satoko or supply a DIMACS file directly. Split the query to identify satisfiable outputs.
 
 ## When to use

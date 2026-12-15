@@ -1,5 +1,7 @@
 # `move_names`
 
+[English](../../en/commands/move_names.md)
+
 从另一网络移植输入、输出和锁存器名称。数量匹配只说明能配对，还要核对位序。
 
 ## 何时用

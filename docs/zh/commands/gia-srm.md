@@ -1,5 +1,7 @@
 # `&srm`
 
+[English](../../en/commands/gia-srm.md)
+
 将候选对应关系转成推测归约模型。先用 `&equiv -s` 建立候选。默认生成 `gsrm.aig`，请避免覆盖已有文件。
 
 ## 何时用

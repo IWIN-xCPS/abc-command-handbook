@@ -1,5 +1,7 @@
 # `node`
 
+[简体中文](../../zh/commands/node.md)
+
 Extract one node’s local function with its immediate fanins as the interface. Use `cone` to retain upstream logic.
 
 ## When to use

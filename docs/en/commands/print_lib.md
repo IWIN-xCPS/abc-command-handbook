@@ -1,5 +1,7 @@
 # `print_lib`
 
+[简体中文](../../zh/commands/print_lib.md)
+
 Inspect cell classes in the current Liberty library. Use `-i` to list only single-input classes when checking inverter and buffer drive options.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `%profile`
 
+[简体中文](../../zh/commands/word-profile.md)
+
 Profile arithmetic components in a word-level design to locate operators worth inspecting before bit blasting.
 
 ## When to use

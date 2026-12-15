@@ -1,5 +1,7 @@
 # `print_mffc`
 
+[English](../../en/commands/print_mffc.md)
+
 逐节点查看最大无扇出锥的统计，估算替换某个根后可能释放多少逻辑。
 
 ## 何时用

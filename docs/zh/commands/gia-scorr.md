@@ -1,5 +1,7 @@
 # `&scorr`
 
+[English](../../en/commands/gia-scorr.md)
+
 通过时序信号对应关系识别可合并节点。比较时使用相同的初态假设和归纳深度。
 
 ## 何时用

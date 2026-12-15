@@ -1,5 +1,7 @@
 # `&bidec`
 
+[简体中文](../../zh/commands/gia-bidec.md)
+
 Rewrite a LUT-mapped GIA using bi-decomposition. Run `&if` first if mapping data is absent.
 
 ## When to use

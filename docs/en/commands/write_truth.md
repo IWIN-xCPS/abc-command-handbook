@@ -1,5 +1,7 @@
 # `write_truth`
 
+[简体中文](../../zh/commands/write_truth.md)
+
 Write output truth tables to a file. Each extra input doubles the number of rows in a complete table.
 
 ## When to use

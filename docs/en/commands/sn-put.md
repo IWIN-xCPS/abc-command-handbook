@@ -1,5 +1,7 @@
 # `@put`
 
+[简体中文](../../zh/commands/sn-put.md)
+
 Reinsert module logic extracted with `@blast` into the SN design. Confirm that the saved boundary still matches the current result.
 
 ## When to use

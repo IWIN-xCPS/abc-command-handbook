@@ -1,5 +1,7 @@
 # `&solver`
 
+[English](../../en/commands/gia-solver.md)
+
 将当前 GIA 写入临时 AIGER 文件，把路径作为最后一个参数交给外部 solver。只在可信且支持该接口的环境使用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&prodadd`
 
+[简体中文](../../zh/commands/gia-prodadd.md)
+
 Generate separate AIGER files for partial products and the adder tree at the chosen operand widths, so each multiplication stage can be studied independently.
 
 ## When to use

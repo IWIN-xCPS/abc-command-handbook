@@ -1,5 +1,7 @@
 # `dsat`
 
+[简体中文](../../zh/commands/dsat.md)
+
 Find a satisfying input for a single-output combinational AIG. For a difference circuit the model distinguishes the implementations.
 
 ## When to use

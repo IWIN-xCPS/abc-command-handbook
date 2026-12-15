@@ -1,5 +1,7 @@
 # `irws`
 
+[English](../../en/commands/irws.md)
+
 用 Ivy 做时序 AIG 重写，允许在寄存器相关结构中寻找替换。后续应采用时序等价检查。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&satsyn`
 
+[简体中文](../../zh/commands/gia-satsyn.md)
+
 Use a SAT solver to look for an alternative implementation of a small region of logic.
 
 ## When to use

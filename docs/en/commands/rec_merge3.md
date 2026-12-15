@@ -1,5 +1,7 @@
 # `rec_merge3`
 
+[简体中文](../../zh/commands/rec_merge3.md)
+
 Merge another AIGER library into active LMS storage and inspect statistics before exporting.
 
 ## When to use

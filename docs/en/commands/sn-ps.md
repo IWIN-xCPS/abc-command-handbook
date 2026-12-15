@@ -1,5 +1,7 @@
 # `@ps`
 
+[简体中文](../../zh/commands/sn-ps.md)
+
 Inspect SN size by module. Use `-d` for elaborated object types and widths or `-a` for physical cell counts and Liberty area.
 
 ## When to use

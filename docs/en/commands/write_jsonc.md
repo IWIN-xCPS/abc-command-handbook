@@ -1,5 +1,7 @@
 # `write_jsonc`
 
+[简体中文](../../zh/commands/write_jsonc.md)
+
 Export a cell-mapped network in JSONC form to inspect instances and wiring.
 
 ## When to use

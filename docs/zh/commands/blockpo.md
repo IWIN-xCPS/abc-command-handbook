@@ -1,5 +1,7 @@
 # `blockpo`
 
+[English](../../en/commands/blockpo.md)
+
 添加启动延迟链并与输出相与，使前几帧输出为零。帮助中的 true 与实际门控逻辑相反。
 
 ## 何时用

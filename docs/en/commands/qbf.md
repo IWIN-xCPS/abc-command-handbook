@@ -1,5 +1,7 @@
 # `qbf`
 
+[简体中文](../../zh/commands/qbf.md)
+
 Find parameters making a single-output combinational function true for every remaining input. Place parameters first in the input order.
 
 ## When to use

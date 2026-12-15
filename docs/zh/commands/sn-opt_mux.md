@@ -1,5 +1,7 @@
 # `@opt_mux`
 
+[English](../../en/commands/sn-opt_mux.md)
+
 在寄存器输入的多路器锥中找出重复的数据选项并共享，减少重复的选择逻辑。
 
 ## 何时用

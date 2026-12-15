@@ -1,5 +1,7 @@
 # `lutresyn`
 
+[简体中文](../../zh/commands/lutresyn.md)
+
 Reimplement LUT cones whose internal nodes have no outside users to realize the same function with fewer LUTs.
 
 ## When to use

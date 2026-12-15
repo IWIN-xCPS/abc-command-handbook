@@ -1,5 +1,7 @@
 # `qvar`
 
+[简体中文](../../zh/commands/qvar.md)
+
 Quantify a selected variable. Existential quantification ORs its two cofactors and universal quantification ANDs them.
 
 ## When to use

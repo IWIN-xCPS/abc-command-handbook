@@ -1,5 +1,7 @@
 # `source`
 
+[简体中文](../../zh/commands/source.md)
+
 Execute ABC commands from a text file. Echo lines with -x to locate the last command reached in a long flow.
 
 ## When to use

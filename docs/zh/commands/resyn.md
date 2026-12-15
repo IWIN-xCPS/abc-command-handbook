@@ -1,5 +1,7 @@
 # `resyn`
 
+[English](../../en/commands/resyn.md)
+
 用 `abc.rc` 中的六步别名交替运行平衡与局部重写，得到一份便于比较的优化基线。
 
 ## 何时用

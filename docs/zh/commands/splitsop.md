@@ -1,5 +1,7 @@
 # `splitsop`
 
+[English](../../en/commands/splitsop.md)
+
 将积项数量超过阈值的 SOP 节点拆成较小节点，观察局部规模和逻辑深度如何变化。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `leak2area`
 
+[简体中文](../../zh/commands/leak2area.md)
+
 Replace library area costs with a weighted sum of original area and leakage to study leakage tradeoffs with area optimization.
 
 ## When to use

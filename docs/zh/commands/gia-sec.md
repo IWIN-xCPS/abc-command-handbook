@@ -1,5 +1,7 @@
 # `&sec`
 
+[English](../../en/commands/gia-sec.md)
+
 比较两个单时钟 HDL 设计的时序行为，或以 -m 检查一个已有的差异电路。
 
 ## 何时用

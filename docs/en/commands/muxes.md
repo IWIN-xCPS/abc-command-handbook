@@ -1,5 +1,7 @@
 # `muxes`
 
+[简体中文](../../zh/commands/muxes.md)
+
 Implement local BDD decision branches as multiplexers to study how a decision diagram maps to hardware.
 
 ## When to use

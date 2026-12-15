@@ -1,5 +1,7 @@
 # `print_sharing`
 
+[English](../../en/commands/print_sharing.md)
+
 统计不同组合输出的传递扇入锥中共用的节点。共享越多，独立优化每个输出越容易重复计算。
 
 ## 何时用

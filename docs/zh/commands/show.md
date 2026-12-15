@@ -1,5 +1,7 @@
 # `show`
 
+[English](../../en/commands/show.md)
+
 将网络结构交给 DOT 和外部查看器显示。只想保存图形数据时可用 write_dot。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&print_truth`
 
+[English](../../en/commands/gia-print_truth.md)
+
 用十六进制显示输出真值表，适合手算核对小函数。组合输入总数不能超过六个。
 
 ## 何时用

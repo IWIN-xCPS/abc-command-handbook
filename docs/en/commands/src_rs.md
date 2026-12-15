@@ -1,5 +1,7 @@
 # `src_rs`
 
+[简体中文](../../zh/commands/src_rs.md)
+
 Hash first and try resubstitution with 6, 9 and 12 cut leaves, allowing two new nodes per replacement and relaxing level bounds.
 
 ## When to use

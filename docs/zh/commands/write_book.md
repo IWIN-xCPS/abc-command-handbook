@@ -1,5 +1,7 @@
 # `write_book`
 
+[English](../../en/commands/write_book.md)
+
 将网络导出为一组 Bookshelf 布局文件。即使只有一个与门，导出也可能中途退出。
 
 ## 何时用

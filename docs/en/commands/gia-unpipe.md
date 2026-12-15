@@ -1,5 +1,7 @@
 # `&unpipe`
 
+[简体中文](../../zh/commands/gia-unpipe.md)
+
 Try removing pipeline flops to obtain a combinational graph. Verify the pipeline assumptions before using it in a comparison.
 
 ## When to use

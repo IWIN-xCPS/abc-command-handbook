@@ -1,5 +1,7 @@
 # `@map_ff`
 
+[简体中文](../../zh/commands/sn-map_ff.md)
+
 Match native flip-flop and latch bits to library cells. Use `-i` for a survey. The `-d` option discards explicit initialization and can change behavior.
 
 ## When to use

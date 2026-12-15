@@ -1,5 +1,7 @@
 # `dsd_ps`
 
+[简体中文](../../zh/commands/dsd_ps.md)
+
 Inspect DSD manager statistics and select structures by occurrence count or support size.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&reachm`
 
+[简体中文](../../zh/commands/gia-reachm.md)
+
 Organize BDD reachability by a dependency matrix, iterating successor sets and testing for bad states.
 
 ## When to use

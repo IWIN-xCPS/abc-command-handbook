@@ -1,5 +1,7 @@
 # `&exmap`
 
+[English](../../en/commands/gia-exmap.md)
+
 用 SAT 为至多六变量的十六进制真值表搜索实现。
 
 ## 何时用

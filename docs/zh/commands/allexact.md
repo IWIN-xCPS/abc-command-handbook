@@ -1,5 +1,7 @@
 # `allexact`
 
+[English](../../en/commands/allexact.md)
+
 给定输入数、单门宽度和节点预算，搜索实现十六进制真值表的电路。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&pms`
 
+[简体中文](../../zh/commands/gia-pms.md)
+
 Summarize miter outputs by whether they have collapsed to constant zero. Every other output is labeled sat without a fresh SAT query.
 
 ## When to use

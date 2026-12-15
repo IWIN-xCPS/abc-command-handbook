@@ -1,5 +1,7 @@
 # `%blast`
 
+[简体中文](../../zh/commands/word-blast.md)
+
 Expand word operators into bit-level logic. Inspect individual bits and AND nodes in the GIA workspace.
 
 ## When to use

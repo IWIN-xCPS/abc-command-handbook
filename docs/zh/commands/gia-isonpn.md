@@ -1,5 +1,7 @@
 # `&isonpn`
 
+[English](../../en/commands/gia-isonpn.md)
+
 按输入取反、重排和输出取反下的函数同构关系归并组合输出。分组时允许极性变化。
 
 ## 何时用

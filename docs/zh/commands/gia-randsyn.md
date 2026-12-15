@@ -1,5 +1,7 @@
 # `&randsyn`
 
+[English](../../en/commands/gia-randsyn.md)
+
 按给定种子产生另一种综合结构。固定映射器和目标宽度再比较，便能观察结构选择对映射的影响。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `psat`
 
+[简体中文](../../zh/commands/psat.md)
+
 Solve a combinational AIG using partitions to explore the effect of partition size on SAT solving.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sim_read`
 
+[English](../../en/commands/gia-sim_read.md)
+
 为组合图读入仿真向量，输入数量和文件位序必须与生成向量时一致。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `@map_mem`
 
+[English](../../en/commands/sn-map_mem.md)
+
 将存储器映射到 UltraScale+ 存储原语。希望使用专用存储资源时，在展开数组为寄存器之前执行。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `@collapse`
 
+[简体中文](../../zh/commands/sn-collapse.md)
+
 Flatten user hierarchy while preserving mapped technology primitives to inspect cell distribution in a flat design.
 
 ## When to use

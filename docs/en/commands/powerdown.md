@@ -1,5 +1,7 @@
 # `powerdown`
 
+[简体中文](../../zh/commands/powerdown.md)
+
 Use switching probability and critical-path bounds to derive a choice AIG from a LUT network for later power-aware mapping.
 
 ## When to use

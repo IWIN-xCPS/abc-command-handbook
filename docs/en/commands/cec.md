@@ -1,5 +1,7 @@
 # `cec`
 
+[简体中文](../../zh/commands/cec.md)
+
 Check whether two circuits always produce the same outputs for the same combinational inputs. When ABC finds a difference, it usually reports an input that reproduces it, called a counterexample.
 
 ![AND and OR disagree at inputs 1 and 0](../figures/cec.svg)

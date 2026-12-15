@@ -1,5 +1,7 @@
 # `&atree`
 
+[简体中文](../../zh/commands/gia-atree.md)
+
 Trace adder trees back from outputs. Extra observation outputs can expose arithmetic structure in the resulting graph.
 
 ## When to use

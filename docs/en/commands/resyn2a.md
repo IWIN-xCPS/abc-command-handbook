@@ -1,5 +1,7 @@
 # `resyn2a`
 
+[简体中文](../../zh/commands/resyn2a.md)
+
 Alternate balancing and rewriting across eight passes, allowing zero gain later. Compare with `resyn2` to assess refactoring.
 
 ## When to use

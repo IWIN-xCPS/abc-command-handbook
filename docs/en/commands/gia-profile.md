@@ -1,5 +1,7 @@
 # `&profile`
 
+[简体中文](../../zh/commands/gia-profile.md)
+
 Profile recurring gate structures in an AIG. NPN classification requires a prior mapping to LUTs with at most three inputs.
 
 ## When to use

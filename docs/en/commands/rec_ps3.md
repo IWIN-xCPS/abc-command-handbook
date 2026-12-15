@@ -1,5 +1,7 @@
 # `rec_ps3`
 
+[简体中文](../../zh/commands/rec_ps3.md)
+
 Inspect recorded AIG subgraph statistics to see whether new samples have expanded the active LMS library.
 
 ## When to use

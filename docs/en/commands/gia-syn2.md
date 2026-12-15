@@ -1,5 +1,7 @@
 # `&syn2`
 
+[简体中文](../../zh/commands/gia-syn2.md)
+
 Run AIG synthesis with a configurable delay relaxation ratio. Record baseline depth before changing the area objective.
 
 ## When to use

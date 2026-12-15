@@ -1,5 +1,7 @@
 # `&lnetsim`
 
+[简体中文](../../zh/commands/gia-lnetsim.md)
+
 Simulate the current GIA on samples from the first file and write the resulting output vectors to the second.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `clockgate`
 
+[English](../../en/commands/clockgate.md)
+
 利用寄存器更新对输出不可观测的条件生成时钟门控。可另给关心网络限制分析范围。
 
 ## 何时用

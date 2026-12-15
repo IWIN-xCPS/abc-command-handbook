@@ -1,5 +1,7 @@
 # `&if2`
 
+[简体中文](../../zh/commands/gia-if2.md)
+
 Map priority cuts directly on the GIA and recover LUT area. With structural choices, the defaults retain four nontrivial cuts and remove irrelevant variables.
 
 ## When to use

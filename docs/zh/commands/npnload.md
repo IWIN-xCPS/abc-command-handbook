@@ -1,5 +1,7 @@
 # `npnload`
 
+[English](../../en/commands/npnload.md)
+
 从已有文件加载六输入函数库，供后续按输入置换和极性归类时复用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&qvar`
 
+[简体中文](../../zh/commands/gia-qvar.md)
+
 Keep the first P inputs as parameters and cofactor the rest. OR the cofactors for existential quantification or AND them for universal quantification.
 
 ## When to use

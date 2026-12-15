@@ -1,5 +1,7 @@
 # `fold2`
 
+[简体中文](../../zh/commands/fold2.md)
+
 Fold constraint outputs into a sequential AIG through an alternative implementation. The help synopsis prints `fold` for the command `fold2`.
 
 ## When to use

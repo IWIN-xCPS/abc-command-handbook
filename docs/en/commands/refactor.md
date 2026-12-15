@@ -1,5 +1,7 @@
 # `refactor`
 
+[简体中文](../../zh/commands/refactor.md)
+
 Derive a fresh factored expression from a local truth table and try to implement the same function with fewer AND nodes.
 
 ## When to use

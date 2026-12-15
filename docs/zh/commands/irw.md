@@ -1,5 +1,7 @@
 # `irw`
 
+[English](../../en/commands/irw.md)
+
 用 Ivy 实现做组合 AIG 重写。允许零收益替换后可为后续优化改变局部结构。
 
 ## 何时用

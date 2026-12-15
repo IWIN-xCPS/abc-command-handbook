@@ -1,5 +1,7 @@
 # `&anorm`
 
+[简体中文](../../zh/commands/gia-anorm.md)
+
 Normalize recognized adder trees before arithmetic comparison. If recognition fails, the resulting graph is a copy of the input.
 
 ## When to use

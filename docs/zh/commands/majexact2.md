@@ -1,5 +1,7 @@
 # `majexact2`
 
+[English](../../en/commands/majexact2.md)
+
 为单调函数搜索正极性的三输入多数门网络。
 
 ## 何时用

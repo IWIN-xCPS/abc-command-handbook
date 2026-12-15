@@ -1,5 +1,7 @@
 # `@map_cell`
 
+[English](../../en/commands/sn-map_cell.md)
+
 用 NF 对可达模块定义分别进行标准单元映射，保留层次和状态、宏单元边界。目标库须先由 `@read_lib` 核验。
 
 ## 何时用

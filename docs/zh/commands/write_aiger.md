@@ -1,5 +1,7 @@
 # `write_aiger`
 
+[English](../../en/commands/write_aiger.md)
+
 将普通工作区的 AIG 写成二进制 AIGER，可选择保留端口名。
 
 ## 何时用

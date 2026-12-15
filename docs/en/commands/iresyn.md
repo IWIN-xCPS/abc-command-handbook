@@ -1,5 +1,7 @@
 # `iresyn`
 
+[简体中文](../../zh/commands/iresyn.md)
+
 Run Ivy combinational resynthesis on a hashed network. Toggle level preservation and compare size with depth.
 
 ## When to use

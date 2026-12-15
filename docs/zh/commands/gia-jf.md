@@ -1,5 +1,7 @@
 # `&jf`
 
+[English](../../en/commands/gia-jf.md)
+
 用 JF 引擎在最多八输入的 LUT 上做割映射。默认偏向面积，输入不能含屏障缓冲器。
 
 ## 何时用

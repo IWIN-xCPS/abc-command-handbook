@@ -1,5 +1,7 @@
 # `&read_ver`
 
+[English](../../en/commands/gia-read_ver.md)
+
 先读入层次 Verilog 网表，再展开模块边界得到 GIA。用于已结构化的设计。
 
 ## 何时用

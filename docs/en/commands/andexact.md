@@ -1,5 +1,7 @@
 # `andexact`
 
+[简体中文](../../zh/commands/andexact.md)
+
 Synthesize a function with two-input gates, optionally restricted to ANDs with `-a`.
 
 ## When to use

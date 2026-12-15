@@ -1,5 +1,7 @@
 # `npnsave`
 
+[简体中文](../../zh/commands/npnsave.md)
+
 Write the current six-input function library to a file for later sessions to read with `npnload`.
 
 ## When to use

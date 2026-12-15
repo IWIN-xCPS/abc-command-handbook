@@ -1,5 +1,7 @@
 # `&flow`
 
+[English](../../en/commands/gia-flow.md)
+
 交替执行综合和 LUT 映射。可让流程优化平均延迟，并选择是否调用 `mfs2`。
 
 ## 何时用

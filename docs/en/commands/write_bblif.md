@@ -1,5 +1,7 @@
 # `write_bblif`
 
+[简体中文](../../zh/commands/write_bblif.md)
+
 Encode the network as binary BLIF. Save a text BLIF alongside it for human inspection.
 
 ## When to use

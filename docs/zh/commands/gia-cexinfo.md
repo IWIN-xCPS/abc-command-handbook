@@ -1,5 +1,7 @@
 # `&cexinfo`
 
+[English](../../en/commands/gia-cexinfo.md)
+
 结合当前 GIA 分析已保存的反例。先运行能找到失败轨迹的验证命令，期间不要更换电路。
 
 ## 何时用

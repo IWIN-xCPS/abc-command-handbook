@@ -1,5 +1,7 @@
 # `&scl`
 
+[简体中文](../../zh/commands/gia-scl.md)
+
 Perform structural sequential cleanup. Inspect register counts and output cones to see which logic remains.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&reduce`
 
+[简体中文](../../zh/commands/gia-reduce.md)
+
 Merge redundant nodes using existing equivalence classes on the graph. Reduce only with relationships established reliably.
 
 ## When to use

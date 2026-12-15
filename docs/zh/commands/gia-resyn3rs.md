@@ -1,5 +1,7 @@
 # `&resyn3rs`
 
+[English](../../en/commands/gia-resyn3rs.md)
+
 在多轮综合中穿插重代入，尝试让已有信号替代一部分新逻辑。可与 `&resyn3` 比较节点数和层数。
 
 ## 何时用

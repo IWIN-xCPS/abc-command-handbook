@@ -1,5 +1,7 @@
 # `&lneteval`
 
+[English](../../en/commands/gia-lneteval.md)
+
 按当前 GIA 的输出数和指定组宽解释已仿真的输出，计算分类准确率。并列最高时取编号较大的组。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&mulbox`
 
+[简体中文](../../zh/commands/gia-mulbox.md)
+
 Extract multiplier and register white boxes from an unmapped AIG and write a unit-delay box library to the named output.
 
 ## When to use

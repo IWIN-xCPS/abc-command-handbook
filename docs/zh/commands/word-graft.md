@@ -1,5 +1,7 @@
 # `%graft`
 
+[English](../../en/commands/word-graft.md)
+
 在层次设计中替换模块实例，适合对比接口相同的两种实现。
 
 ## 何时用

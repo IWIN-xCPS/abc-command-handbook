@@ -1,5 +1,7 @@
 # `lutabsorb`
 
+[English](../../en/commands/lutabsorb.md)
+
 只有合并后的所有用户都能放入目标 LUT 时，才把多扇出 LUT 吸收到各个用户中。
 
 ## 何时用

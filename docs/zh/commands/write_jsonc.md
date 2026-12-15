@@ -1,5 +1,7 @@
 # `write_jsonc`
 
+[English](../../en/commands/write_jsonc.md)
+
 将已有单元映射的网络写成 JSONC 描述，适合检查单元实例与连线。
 
 ## 何时用

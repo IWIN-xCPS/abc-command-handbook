@@ -1,5 +1,7 @@
 # `read_plamo`
 
+[English](../../en/commands/read_plamo.md)
+
 读取多输出 PLA，利用共同的输入乘积项处理多个输出。
 
 ## 何时用

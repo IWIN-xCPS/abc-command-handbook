@@ -1,5 +1,7 @@
 # `&test`
 
+[简体中文](../../zh/commands/gia-test.md)
+
 Access the GIA test entry. Supplying an AIGER file reads a second graph and updates combinational output phases in the current graph.
 
 ## When to use

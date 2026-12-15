@@ -1,5 +1,7 @@
 # `inv_put`
 
+[简体中文](../../zh/commands/inv_put.md)
+
 Interpret the ordinary network as a candidate invariant.
 
 ## When to use

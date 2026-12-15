@@ -1,5 +1,7 @@
 # `&vta_gla`
 
+[简体中文](../../zh/commands/gia-vta_gla.md)
+
 Consolidate frame-specific gate selections into a fixed gate map for flows requiring one structure.
 
 ## When to use

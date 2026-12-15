@@ -1,5 +1,7 @@
 # `scrgen`
 
+[English](../../en/commands/scrgen.md)
+
 为一批输入生成 ABC 脚本。
 
 ## 何时用

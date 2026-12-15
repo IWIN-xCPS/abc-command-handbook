@@ -1,5 +1,7 @@
 # `&blut`
 
+[English](../../en/commands/gia-blut.md)
+
 按目标 LUT 的输入容量重排逻辑层次。重新映射后再比较 LUT 数量和深度。
 
 ## 何时用

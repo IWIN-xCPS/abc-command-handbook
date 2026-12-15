@@ -1,5 +1,7 @@
 # `print_symm`
 
+[简体中文](../../zh/commands/print_symm.md)
+
 Find input variables whose exchange preserves an output function, useful for checking symmetric operators and interchangeable pins.
 
 ## When to use

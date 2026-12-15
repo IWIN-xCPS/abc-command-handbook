@@ -1,5 +1,7 @@
 # `&cec`
 
+[English](../../en/commands/gia-cec.md)
+
 在 ABC9 中按位置对齐接口，检查两个电路的组合功能是否相等。
 
 ## 何时用

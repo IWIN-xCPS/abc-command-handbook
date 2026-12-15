@@ -1,5 +1,7 @@
 # `absec`
 
+[English](../../en/commands/absec.md)
+
 将时序电路按指定帧数展开后做组合等价检查。
 
 ## 何时用

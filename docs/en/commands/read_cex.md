@@ -1,5 +1,7 @@
 # `read_cex`
 
+[简体中文](../../zh/commands/read_cex.md)
+
 Load a witness against the current design, using write_cex -a to produce the expected format. Omitting -a fails on this example.
 
 ## When to use

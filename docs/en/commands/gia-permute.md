@@ -1,5 +1,7 @@
 # `&permute`
 
+[简体中文](../../zh/commands/gia-permute.md)
+
 Randomly permute and complement combinational interfaces using a seed to test sensitivity to ordering and polarity.
 
 ## When to use

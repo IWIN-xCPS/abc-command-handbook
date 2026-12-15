@@ -1,5 +1,7 @@
 # `exdc_get`
 
+[English](../../en/commands/exdc_get.md)
+
 将附属的外部无关项电路取出作为当前网络，便于单独检查哪些输入被排除。
 
 ## 何时用

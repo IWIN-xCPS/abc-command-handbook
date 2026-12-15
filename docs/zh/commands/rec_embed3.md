@@ -1,5 +1,7 @@
 # `rec_embed3`
 
+[English](../../en/commands/rec_embed3.md)
+
 把现有六输入 LMS 库编码为紧凑的 C 初始化数据，供需要内嵌库的构建使用。
 
 ## 何时用

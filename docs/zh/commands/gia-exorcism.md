@@ -1,5 +1,7 @@
 # `&exorcism`
 
+[English](../../en/commands/gia-exorcism.md)
+
 启发式合并异或积之和中的立方项并写到文件。可从当前图或已有 ESOP 文件开始。
 
 ## 何时用

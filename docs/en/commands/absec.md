@@ -1,5 +1,7 @@
 # `absec`
 
+[简体中文](../../zh/commands/absec.md)
+
 Unroll sequential designs for a specified frame count and check combinational equivalence.
 
 ## When to use

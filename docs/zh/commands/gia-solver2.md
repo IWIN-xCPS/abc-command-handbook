@@ -1,5 +1,7 @@
 # `&solver2`
 
+[English](../../en/commands/gia-solver2.md)
+
 把指定参数直接交给外部 solver。
 
 ## 何时用

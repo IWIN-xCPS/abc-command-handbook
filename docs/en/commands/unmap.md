@@ -1,5 +1,7 @@
 # `unmap`
 
+[简体中文](../../zh/commands/unmap.md)
+
 Remove standard-cell bindings from the current network and express each gate function as a sum of products (SOP).
 
 ## When to use

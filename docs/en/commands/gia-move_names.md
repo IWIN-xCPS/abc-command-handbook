@@ -1,5 +1,7 @@
 # `&move_names`
 
+[简体中文](../../zh/commands/gia-move_names.md)
+
 Copy combinational port names by position from the ordinary network to the GIA. Counts are checked, so verify the ordering separately.
 
 ## When to use

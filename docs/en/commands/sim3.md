@@ -1,5 +1,7 @@
 # `sim3`
 
+[简体中文](../../zh/commands/sim3.md)
+
 Simulate a sequential miter using a chosen random seed for repeatability. Multi-output mode can keep searching after finding one failure.
 
 ## When to use

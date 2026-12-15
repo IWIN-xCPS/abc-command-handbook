@@ -1,5 +1,7 @@
 # `&frames`
 
+[简体中文](../../zh/commands/gia-frames.md)
+
 Unroll consecutive frames into combinational logic. Register initialization controls the states allowed in the first frame.
 
 ## When to use

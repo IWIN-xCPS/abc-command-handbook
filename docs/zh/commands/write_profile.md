@@ -1,5 +1,7 @@
 # `write_profile`
 
+[English](../../en/commands/write_profile.md)
+
 只将当前门库使用记录中计数为正的条目写入文件。尚未加载使用记录时文件可能为空。
 
 ## 何时用

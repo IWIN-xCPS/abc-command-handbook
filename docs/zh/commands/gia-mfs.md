@@ -1,5 +1,7 @@
 # `&mfs`
 
+[English](../../en/commands/gia-mfs.md)
+
 利用局部无关项减少已映射 LUT 的输入或更换依赖信号。先用 `&ps` 确认图上有 LUT 映射。
 
 ## 何时用

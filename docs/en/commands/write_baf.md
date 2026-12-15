@@ -1,5 +1,7 @@
 # `write_baf`
 
+[简体中文](../../zh/commands/write_baf.md)
+
 Write a BAF network. The help mentions BLIF, but the handler selects IO_FILE_BAF.
 
 ## When to use

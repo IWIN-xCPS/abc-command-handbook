@@ -1,5 +1,7 @@
 # `&unpipe`
 
+[English](../../en/commands/gia-unpipe.md)
+
 尝试移除流水寄存器得到组合图。只有符合流水结构假设时才适合用该结果比较组合逻辑。
 
 ## 何时用

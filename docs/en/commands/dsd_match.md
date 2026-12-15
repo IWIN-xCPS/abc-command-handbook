@@ -1,5 +1,7 @@
 # `dsd_match`
 
+[简体中文](../../zh/commands/dsd_match.md)
+
 Check whether stored DSD structures fit a target cell. Set a conflict budget for each matching attempt.
 
 ## When to use

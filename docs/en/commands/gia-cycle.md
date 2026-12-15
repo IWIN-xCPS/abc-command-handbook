@@ -1,5 +1,7 @@
 # `&cycle`
 
+[简体中文](../../zh/commands/gia-cycle.md)
+
 Simulate several cycles and use the reached state as the new initialization. Subsequent reachability conclusions depend on this starting state.
 
 ## When to use

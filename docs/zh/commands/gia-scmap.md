@@ -1,5 +1,7 @@
 # `&scmap`
 
+[English](../../en/commands/gia-scmap.md)
+
 选择共享覆盖的标准单元映射，同时考虑缓冲和尺寸调整对结果的影响。
 
 ## 何时用

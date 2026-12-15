@@ -1,5 +1,7 @@
 # `&times`
 
+[简体中文](../../zh/commands/gia-times.md)
+
 Replicate a design into parallel instances. Compare port and node counts as the copy count grows.
 
 ## When to use

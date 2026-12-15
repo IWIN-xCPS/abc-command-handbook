@@ -1,5 +1,7 @@
 # `reach`
 
+[English](../../en/commands/reach.md)
+
 用 BDD 表示状态集合并向前探索可达状态，检查能否到达时序 miter 的错误输出。
 
 ## 何时用

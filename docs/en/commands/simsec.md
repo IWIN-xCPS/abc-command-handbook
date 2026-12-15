@@ -1,5 +1,7 @@
 # `simsec`
 
+[简体中文](../../zh/commands/simsec.md)
+
 Exploit structural similarity to check sequential equivalence when two implementations retain substantial matching logic.
 
 ## When to use

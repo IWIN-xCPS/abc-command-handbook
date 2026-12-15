@@ -1,5 +1,7 @@
 # `scandir`
 
+[English](../../en/commands/scandir.md)
+
 运行此构建专用的目录扫描逻辑。
 
 ## 何时用

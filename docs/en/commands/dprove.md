@@ -1,5 +1,7 @@
 # `dprove`
 
+[简体中文](../../zh/commands/dprove.md)
+
 Try to prove bad outputs unreachable in a sequential miter by combining sequential simplification and verification passes.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `timescale`
 
+[简体中文](../../zh/commands/timescale.md)
+
 Rescale timing information already on the ordinary network. The design needs an attached timing manager.
 
 ## When to use

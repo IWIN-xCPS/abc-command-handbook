@@ -1,5 +1,7 @@
 # `gentf`
 
+[English](../../en/commands/gentf.md)
+
 按输入权值和末尾的阈值构造逻辑，`-W` 指定计算位宽。
 
 ## 何时用

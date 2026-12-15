@@ -1,5 +1,7 @@
 # `print_miter`
 
+[简体中文](../../zh/commands/print_miter.md)
+
 Inspect the current status of miter outputs. Solve any differences that structural simplification leaves unresolved.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&gla_vta`
 
+[简体中文](../../zh/commands/gia-gla_vta.md)
+
 Expand a shared gate map into frame-specific selections. The handler also checks the session’s frame count, so `-F` alone may be insufficient.
 
 ## When to use

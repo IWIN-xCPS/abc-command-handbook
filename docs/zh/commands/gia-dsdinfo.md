@@ -1,5 +1,7 @@
 # `&dsdinfo`
 
+[English](../../en/commands/gia-dsdinfo.md)
+
 针对一个输入检查不相交支撑分解关系。矩阵路径要求单输出图，先抽取目标输出的逻辑锥。
 
 ## 何时用

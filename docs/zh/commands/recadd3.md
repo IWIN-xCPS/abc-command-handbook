@@ -1,5 +1,7 @@
 # `recadd3`
 
+[English](../../en/commands/recadd3.md)
+
 依次在结构哈希、平衡、压缩与映射等阶段收集子图。脚本要求提前启动 `rec_start3`。
 
 ## 何时用

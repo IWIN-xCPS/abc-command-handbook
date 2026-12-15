@@ -1,5 +1,7 @@
 # `&sat3`
 
+[简体中文](../../zh/commands/gia-sat3.md)
+
 Run SAT3 on a GIA. The `-s` flag extracts one cone per output. Splitting is the only parsed setting forwarded to the solver.
 
 ## When to use

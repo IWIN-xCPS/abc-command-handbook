@@ -1,5 +1,7 @@
 # `fix_aig`
 
+[English](../../en/commands/fix_aig.md)
+
 先把 AIG 转回逻辑网络，处理不确定初态后重新结构哈希并统一为零初态。
 
 ## 何时用

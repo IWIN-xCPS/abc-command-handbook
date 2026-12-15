@@ -1,5 +1,7 @@
 # `cone`
 
+[简体中文](../../zh/commands/cone.md)
+
 Keep the logic needed to drive a selected signal. Extract an output’s fanin cone to isolate its behavior.
 
 ## When to use

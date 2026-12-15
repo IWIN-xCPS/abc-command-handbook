@@ -1,5 +1,7 @@
 # `bidec`
 
+[简体中文](../../zh/commands/bidec.md)
+
 Try bi-decomposition on nodes with local AIG functions, expressing a complex function as a combination of two subfunctions.
 
 ## When to use

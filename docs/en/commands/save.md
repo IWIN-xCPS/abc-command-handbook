@@ -1,5 +1,7 @@
 # `save`
 
+[简体中文](../../zh/commands/save.md)
+
 Compare the mapped design with the saved candidate and update the slot on improvement. Use `-a` to prioritize area.
 
 ## When to use

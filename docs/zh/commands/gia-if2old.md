@@ -1,5 +1,7 @@
 # `&if2old`
 
+[English](../../en/commands/gia-if2old.md)
+
 早期的 LUT 映射命令，用于把逻辑划分成查找表。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&sim2`
 
+[简体中文](../../zh/commands/gia-sim2.md)
+
 Apply matching random patterns to two AIGER files to look for differences. Compare identical files as an interface control.
 
 ## When to use

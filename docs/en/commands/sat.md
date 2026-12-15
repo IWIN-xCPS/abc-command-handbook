@@ -1,5 +1,7 @@
 # `sat`
 
+[简体中文](../../zh/commands/sat.md)
+
 Decide whether any input can make the target of the current combinational network true.
 
 ![AND and OR differ on two inputs, yet AND always implies OR](../figures/sat.svg)

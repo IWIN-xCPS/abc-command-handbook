@@ -1,5 +1,7 @@
 # `&mfs2`
 
+[简体中文](../../zh/commands/gia-mfs2.md)
+
 Optimize and remap LUTs with SAT, aiming by default to reduce count without increasing LUT depth. Unmapped inputs get an initial cover first.
 
 ## When to use

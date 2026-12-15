@@ -1,5 +1,7 @@
 # `inv_ps`
 
+[简体中文](../../zh/commands/inv_ps.md)
+
 Summarize the invariant size and compare clause and literal counts before and after inv_min.
 
 ## When to use

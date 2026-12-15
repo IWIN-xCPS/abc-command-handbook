@@ -1,5 +1,7 @@
 # `&mfs`
 
+[简体中文](../../zh/commands/gia-mfs.md)
+
 Use local don’t-cares to remove LUT inputs or replace dependencies in an existing cover. Check for LUT mapping with `&ps` first.
 
 ## When to use

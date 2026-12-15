@@ -1,5 +1,7 @@
 # `&save2`
 
+[English](../../en/commands/gia-save2.md)
+
 独立维护第二份最优映射。可与 &save 组合，分别保存按不同目标筛选的结果。
 
 ## 何时用

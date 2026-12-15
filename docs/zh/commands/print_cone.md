@@ -1,5 +1,7 @@
 # `print_cone`
 
+[English](../../en/commands/print_cone.md)
+
 在含寄存器的网络中逐帧查看各输出的影响锥，定位跨周期依赖的状态位。
 
 ## 何时用

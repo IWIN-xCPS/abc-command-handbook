@@ -1,5 +1,7 @@
 # `rec_add3`
 
+[English](../../en/commands/rec_add3.md)
+
 从当前 AIG 的局部割中收集子图，追加到已启动的 LMS 记录器。可在不同优化阶段重复采集。
 
 ## 何时用

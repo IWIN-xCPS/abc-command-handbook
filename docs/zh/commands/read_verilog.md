@@ -1,5 +1,7 @@
 # `read_verilog`
 
+[English](../../en/commands/read_verilog.md)
+
 读取 ABC 支持的结构化 Verilog 子集，将选定的顶层电路载入普通工作区。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&splitsat`
 
+[English](../../en/commands/gia-splitsat.md)
+
 对 CNF 随机选择划分变量并分支求解，比较不同随机种子对搜索的影响。
 
 ## 何时用

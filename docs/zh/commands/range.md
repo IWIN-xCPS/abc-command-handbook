@@ -1,5 +1,7 @@
 # `range`
 
+[English](../../en/commands/range.md)
+
 将 AIG 能产生的输出组合编码为一个节点，便于判断哪些输出模式可以同时出现。
 
 ## 何时用

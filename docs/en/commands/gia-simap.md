@@ -1,5 +1,7 @@
 # `&simap`
 
+[简体中文](../../zh/commands/gia-simap.md)
+
 Install the simple cell library and search for an AIG mapping of bounded size using an external `kadical` solver. Prepare a compatible solver executable first.
 
 ## When to use

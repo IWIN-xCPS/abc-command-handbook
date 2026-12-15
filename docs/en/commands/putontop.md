@@ -1,5 +1,7 @@
 # `putontop`
 
+[简体中文](../../zh/commands/putontop.md)
+
 Cascade combinational networks by connecting the file’s inputs to the current outputs. Verify the intermediate interface first.
 
 ## When to use

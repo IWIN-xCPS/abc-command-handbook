@@ -1,5 +1,7 @@
 # `funenum`
 
+[简体中文](../../zh/commands/funenum.md)
+
 Enumerate minimum two-input-gate implementations of small functions under support and gate limits to study coverage by size.
 
 ## When to use

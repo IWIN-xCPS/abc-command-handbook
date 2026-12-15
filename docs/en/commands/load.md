@@ -1,5 +1,7 @@
 # `load`
 
+[简体中文](../../zh/commands/load.md)
+
 Retrieve the best mapped network selected by `save`. Its slot is separate from the ordinary `backup` copy.
 
 ## When to use

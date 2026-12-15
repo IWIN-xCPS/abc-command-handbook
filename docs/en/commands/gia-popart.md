@@ -1,5 +1,7 @@
 # `&popart`
 
+[简体中文](../../zh/commands/gia-popart.md)
+
 Partition primary outputs using pivot signals and record group membership. Use `-m` to retain the largest group as the current network.
 
 ## When to use

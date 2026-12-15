@@ -1,5 +1,7 @@
 # `read_box`
 
+[English](../../en/commands/read_box.md)
+
 读取模块盒库供带盒边界的时序与映射流程使用。扩展格式需选用相应读取模式。
 
 ## 何时用

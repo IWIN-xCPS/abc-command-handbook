@@ -1,5 +1,7 @@
 # `&semi`
 
+[简体中文](../../zh/commands/gia-semi.md)
+
 Refine candidate equivalence classes by semi-formal search. Build sequential candidates with `&equiv -s` first, then use counterexamples to eliminate incorrect pairs.
 
 ## When to use

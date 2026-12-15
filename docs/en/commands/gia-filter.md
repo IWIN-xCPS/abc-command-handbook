@@ -1,5 +1,7 @@
 # `&filter`
 
+[简体中文](../../zh/commands/gia-filter.md)
+
 Filter existing equivalence classes by partition membership.
 
 ## When to use

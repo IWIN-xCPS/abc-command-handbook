@@ -1,5 +1,7 @@
 # `&transduction`
 
+[简体中文](../../zh/commands/gia-transduction.md)
+
 Try alternative connections in combinational logic while preserving the outputs.
 
 ## When to use

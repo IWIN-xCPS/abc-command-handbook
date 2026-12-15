@@ -1,5 +1,7 @@
 # `testcex`
 
+[简体中文](../../zh/commands/testcex.md)
+
 Replay a trace against a graph to check which output it triggers. The default checks the GIA and `-a` selects the regular AIG.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&b`
 
+[简体中文](../../zh/commands/gia-b.md)
+
 Rebalance logic trees in the GIA to reduce depth and look for shared subexpressions by default.
 
 ## When to use

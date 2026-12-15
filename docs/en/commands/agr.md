@@ -1,5 +1,7 @@
 # `agr`
 
+[简体中文](../../zh/commands/agr.md)
+
 Restructure a combinational AIG adaptively using placement geometry. Vary the initial movement step and compare estimated wirelength.
 
 ## When to use

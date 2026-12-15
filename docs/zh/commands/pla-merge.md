@@ -1,5 +1,7 @@
 # `|merge`
 
+[English](../../en/commands/pla-merge.md)
+
 原本用于合并只相差一位的 PLA 乘积项。这里的合并步骤没有实现，覆盖表会保持原样。
 
 ## 何时用

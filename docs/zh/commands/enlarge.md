@@ -1,5 +1,7 @@
 # `enlarge`
 
+[English](../../en/commands/enlarge.md)
+
 把若干步内能到达目标的前驱状态并入验证目标，改变后续可达性搜索的起点。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `satoko`
 
+[English](../../en/commands/satoko.md)
+
 读取 DIMACS 文件并直接调用 Satoko 求解，便于脱离当前网络检查现有 CNF。
 
 ## 何时用

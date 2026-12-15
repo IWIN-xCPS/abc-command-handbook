@@ -1,5 +1,7 @@
 # `&store`
 
+[简体中文](../../zh/commands/gia-store.md)
+
 Collect distinct AIG structures in the session and inspect store statistics. Clearing the store discards the collected structures.
 
 ## When to use

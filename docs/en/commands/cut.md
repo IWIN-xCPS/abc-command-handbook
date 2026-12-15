@@ -1,5 +1,7 @@
 # `cut`
 
+[简体中文](../../zh/commands/cut.md)
+
 Enumerate cuts with bounded leaf count in an AIG to see which cones can fit into one LUT.
 
 ## When to use

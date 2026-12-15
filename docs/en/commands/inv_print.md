@@ -1,5 +1,7 @@
 # `inv_print`
 
+[简体中文](../../zh/commands/inv_print.md)
+
 Print the stored inductive invariant to relate its clauses to register conditions.
 
 ## When to use

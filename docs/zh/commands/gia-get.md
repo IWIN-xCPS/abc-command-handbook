@@ -1,5 +1,7 @@
 # `&get`
 
+[English](../../en/commands/gia-get.md)
+
 将 ABC 当前网络转换到 `&` 命令使用的 GIA 工作区，替换其中原有的图。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `@read`
 
+[English](../../en/commands/sn-read.md)
+
 将二进制 SN 设计装入层次工作区。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `write_mm`
 
+[简体中文](../../zh/commands/write_mm.md)
+
 Save the mapped ordinary network for reloading with read_mm.
 
 ## When to use

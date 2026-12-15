@@ -1,5 +1,7 @@
 # `&loadaig`
 
+[简体中文](../../zh/commands/gia-loadaig.md)
+
 Restore a copy of the `&saveaig` snapshot over the current GIA to undo an experimental structural change.
 
 ## When to use

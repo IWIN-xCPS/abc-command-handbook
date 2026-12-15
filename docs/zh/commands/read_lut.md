@@ -1,5 +1,7 @@
 # `read_lut`
 
+[English](../../en/commands/read_lut.md)
+
 把一份或多份 LUT 库装入按顺序编号的槽位，替换原有模型。用 `print_lut` 核对当前库。
 
 ## 何时用

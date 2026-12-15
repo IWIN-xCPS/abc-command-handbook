@@ -1,5 +1,7 @@
 # `|merge`
 
+[简体中文](../../zh/commands/pla-merge.md)
+
 Intended to merge PLA product terms that differ in one position. The merge step is inactive, so the cover stays unchanged.
 
 ## When to use

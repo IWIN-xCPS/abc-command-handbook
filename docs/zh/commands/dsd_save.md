@@ -1,5 +1,7 @@
 # `dsd_save`
 
+[English](../../en/commands/dsd_save.md)
+
 将当前 DSD 管理器的结构和状态写入文件，供其他会话重新载入。
 
 ## 何时用

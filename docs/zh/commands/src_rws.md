@@ -1,5 +1,7 @@
 # `src_rws`
 
+[English](../../en/commands/src_rws.md)
+
 交替重写和重代入，逐步把割上限从 6 增到 12。与 `src_rw` 对照可观察重代入的额外作用。
 
 ## 何时用

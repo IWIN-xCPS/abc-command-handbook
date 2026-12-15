@@ -1,5 +1,7 @@
 # `testrpo`
 
+[简体中文](../../zh/commands/testrpo.md)
+
 Run the RPO test algorithm on a function file.
 
 ## When to use

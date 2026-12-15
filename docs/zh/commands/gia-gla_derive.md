@@ -1,5 +1,7 @@
 # `&gla_derive`
 
+[English](../../en/commands/gia-gla_derive.md)
+
 依据已有门级表生成抽象 GIA。可用 `&ps` 对照保留的逻辑和新增的自由输入。
 
 ## 何时用

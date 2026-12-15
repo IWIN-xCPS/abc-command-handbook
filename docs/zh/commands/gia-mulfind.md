@@ -1,5 +1,7 @@
 # `&mulfind`
 
+[English](../../en/commands/gia-mulfind.md)
+
 按节点枚举割寻找乘法器结构。用 `-C` 调整每个节点考察的割数，观察是否仍能识别候选。
 
 ## 何时用

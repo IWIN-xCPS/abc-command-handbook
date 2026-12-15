@@ -1,5 +1,7 @@
 # `&filter`
 
+[English](../../en/commands/gia-filter.md)
+
 根据分区成员筛选已有等价类。
 
 ## 何时用

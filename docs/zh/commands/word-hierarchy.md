@@ -1,5 +1,7 @@
 # `%hierarchy`
 
+[English](../../en/commands/word-hierarchy.md)
+
 标记指定模块，供后续展开过程选择是否把这些实例视为黑盒。
 
 ## 何时用

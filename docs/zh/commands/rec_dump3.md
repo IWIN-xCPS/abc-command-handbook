@@ -1,5 +1,7 @@
 # `rec_dump3`
 
+[English](../../en/commands/rec_dump3.md)
+
 将记录的子图写成 AIGER 库。若只需要函数，可切换到文本或二进制真值表输出。
 
 ## 何时用

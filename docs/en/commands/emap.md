@@ -1,5 +1,7 @@
 # `emap`
 
+[简体中文](../../zh/commands/emap.md)
+
 Structurally map a hashed AIG with GENLIB, considering suitable multi-output gates when available.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&catbtor`
 
+[简体中文](../../zh/commands/gia-catbtor.md)
+
 Parse and print a BTOR file to inspect expressions and node references before importing the model.
 
 ## When to use

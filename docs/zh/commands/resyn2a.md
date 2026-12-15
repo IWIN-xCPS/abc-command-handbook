@@ -1,5 +1,7 @@
 # `resyn2a`
 
+[English](../../en/commands/resyn2a.md)
+
 用八轮平衡与重写优化 AIG，后半程允许零收益重写。适合与含因式分解的 `resyn2` 对照。
 
 ## 何时用

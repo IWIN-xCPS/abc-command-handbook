@@ -1,5 +1,7 @@
 # `&brecover`
 
+[简体中文](../../zh/commands/gia-brecover.md)
+
 Recover hierarchical boundaries in the current implementation by SAT sweeping. Load the implementation into GIA first and supply a specification with boundary buffers.
 
 ## When to use

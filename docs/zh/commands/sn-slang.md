@@ -1,5 +1,7 @@
 # `@slang`
 
+[English](../../en/commands/sn-slang.md)
+
 调用外部 sn 前端读取 Verilog 或 SystemVerilog，并可指定顶层模块。
 
 ## 何时用

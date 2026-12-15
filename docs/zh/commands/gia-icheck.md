@@ -1,5 +1,7 @@
 # `&icheck`
 
+[English](../../en/commands/gia-icheck.md)
+
 用指定帧数做专用归纳检查，搜索足以支持归纳步骤的较小下一状态函数集合。
 
 ## 何时用

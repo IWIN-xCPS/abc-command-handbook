@@ -1,5 +1,7 @@
 # `&enable`
 
+[简体中文](../../zh/commands/gia-enable.md)
+
 Model enables by adding a register feedback selection path that holds state. Removal mode targets existing enable structures.
 
 ## When to use

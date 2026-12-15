@@ -1,5 +1,7 @@
 # `&synch2`
 
+[简体中文](../../zh/commands/gia-synch2.md)
+
 Derive choices from alternative synthesis results so a later mapper can use different local boundaries.
 
 ## When to use

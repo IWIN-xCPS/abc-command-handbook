@@ -1,5 +1,7 @@
 # `print_xcut`
 
+[简体中文](../../zh/commands/print_xcut.md)
+
 Measure the crosscut between visited and pending logic to estimate how many signals a traversal must keep live.
 
 ## When to use

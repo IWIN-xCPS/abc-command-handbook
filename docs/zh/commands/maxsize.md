@@ -1,5 +1,7 @@
 # `maxsize`
 
+[English](../../en/commands/maxsize.md)
+
 把已映射门统一换成各自类别中最大的规格，用作驱动能力实验的一个端点。
 
 ## 何时用

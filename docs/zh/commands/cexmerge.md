@@ -1,5 +1,7 @@
 # `cexmerge`
 
+[English](../../en/commands/cexmerge.md)
+
 用一条较短的当前反例替换已存反例中的一段，合并后的轨迹写回保存槽。
 
 ## 何时用

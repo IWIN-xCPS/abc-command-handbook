@@ -1,5 +1,7 @@
 # `&fraig`
 
+[简体中文](../../zh/commands/gia-fraig.md)
+
 Combine simulation and SAT to identify equivalent combinational nodes in the GIA. A larger conflict budget allows more work on difficult comparisons.
 
 ## When to use

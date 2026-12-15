@@ -1,5 +1,7 @@
 # `ssweep`
 
+[简体中文](../../zh/commands/ssweep.md)
+
 Check and merge equivalent sequential AIG signals with k-induction. Configure the initial prefix and induction depth separately.
 
 ## When to use

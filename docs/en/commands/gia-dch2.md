@@ -1,5 +1,7 @@
 # `&dch2`
 
+[简体中文](../../zh/commands/gia-dch2.md)
+
 Build structural choices from fast synthesis snapshots. Two snapshots use optimized graphs and a third includes the input.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `set`
 
+[English](../../en/commands/set.md)
+
 给会话参数赋值。
 
 ## 何时用

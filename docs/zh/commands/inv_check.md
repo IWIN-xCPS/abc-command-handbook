@@ -1,5 +1,7 @@
 # `inv_check`
 
+[English](../../en/commands/inv_check.md)
+
 在 GIA 工作区的设计上核验会话中的不变式是否具有归纳性。
 
 ## 何时用

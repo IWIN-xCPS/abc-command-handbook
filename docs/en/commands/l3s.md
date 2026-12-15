@@ -1,5 +1,7 @@
 # `l3s`
 
+[简体中文](../../zh/commands/l3s.md)
+
 Convert liveness checks to safety checks. In the multi-property mode each liveness target can have its own output to localize failures.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `short_names`
 
+[English](../../en/commands/short_names.md)
+
 用短字符串重命名输入、输出和锁存器。若后续仍按原端口名配对，可用 `-k` 保留输入输出名称。
 
 ## 何时用

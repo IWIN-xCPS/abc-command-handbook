@@ -1,5 +1,7 @@
 # `write`
 
+[简体中文](../../zh/commands/write.md)
+
 Choose a writer by filename extension. Use a dedicated command when format-specific options matter.
 
 ## When to use

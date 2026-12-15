@@ -1,5 +1,7 @@
 # `dc2`
 
+[简体中文](../../zh/commands/dc2.md)
+
 Run rewriting, refactoring and balancing on the current structurally hashed AIG and inspect the cumulative effect of several optimization passes.
 
 ## When to use

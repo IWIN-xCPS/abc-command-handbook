@@ -1,5 +1,7 @@
 # `&satoko`
 
+[English](../../en/commands/gia-satoko.md)
+
 用 Satoko 检查当前 GIA 的输出，也可直接给 DIMACS 文件。分拆模式便于定位可满足的输出。
 
 ## 何时用

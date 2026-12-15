@@ -1,5 +1,7 @@
 # `testexact`
 
+[English](../../en/commands/testexact.md)
+
 读取精确综合解文件并运行内置检查，适合核验保存的候选实现。
 
 ## 何时用

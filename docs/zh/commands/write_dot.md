@@ -1,5 +1,7 @@
 # `write_dot`
 
+[English](../../en/commands/write_dot.md)
+
 导出 Graphviz DOT 图，便于在 ABC 外部绘制小电路的连接关系。
 
 ## 何时用

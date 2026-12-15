@@ -1,5 +1,7 @@
 # `fold`
 
+[简体中文](../../zh/commands/fold.md)
+
 Fold separate constraints into a sequential property so later checks can analyze bad outputs on admissible traces.
 
 ## When to use

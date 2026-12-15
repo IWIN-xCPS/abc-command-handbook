@@ -1,5 +1,7 @@
 # `&splitsat`
 
+[简体中文](../../zh/commands/gia-splitsat.md)
+
 Split a CNF problem by randomized variable selection and solve the cases. Compare seeds to study how the search changes.
 
 ## When to use

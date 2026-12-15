@@ -1,5 +1,7 @@
 # `write_verilog`
 
+[English](../../en/commands/write_verilog.md)
+
 把当前网络导出为 Verilog，可以输出逻辑表达式、映射单元或给定宽度的 LUT 实例。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&odc`
 
+[简体中文](../../zh/commands/gia-odc.md)
+
 Force the node to zero and one, then negate the combined output difference. A one marks an unobservable change in this revision, opposite to the polarity described by help.
 
 ## When to use

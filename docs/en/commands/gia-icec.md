@@ -1,5 +1,7 @@
 # `&icec`
 
+[简体中文](../../zh/commands/gia-icec.md)
+
 Check whether two circuits implement inverse mappings.
 
 ## When to use

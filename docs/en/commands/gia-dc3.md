@@ -1,5 +1,7 @@
 # `&dc3`
 
+[简体中文](../../zh/commands/gia-dc3.md)
+
 Coordinate area optimization passes on a plain GIA. Convert graphs with choices, explicit XOR or MUX nodes, or barrier buffers first.
 
 ## When to use

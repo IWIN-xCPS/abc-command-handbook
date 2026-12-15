@@ -1,5 +1,7 @@
 # `&mf`
 
+[简体中文](../../zh/commands/gia-mf.md)
+
 Find a LUT cover with MF priority cuts. Vary area-flow and local exact-area rounds independently to study the cost of shared logic.
 
 ## When to use

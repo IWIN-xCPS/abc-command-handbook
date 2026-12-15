@@ -1,5 +1,7 @@
 # `read_eqn`
 
+[English](../../en/commands/read_eqn.md)
+
 从方程文件恢复组合逻辑，便于核对表达式和端口名。
 
 ## 何时用

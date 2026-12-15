@@ -1,5 +1,7 @@
 # `pa_rw`
 
+[简体中文](../../zh/commands/pa_rw.md)
+
 Evaluate equivalent rewrites of four-input cuts on a placed AIG and use geometry when selecting local implementations.
 
 ## When to use

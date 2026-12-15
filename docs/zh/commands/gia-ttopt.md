@@ -1,5 +1,7 @@
 # `&ttopt`
 
+[English](../../en/commands/gia-ttopt.md)
+
 用小支持集和分组输出做专用真值表优化，关注有效输入条件对优化空间的影响。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `genfsm`
 
+[简体中文](../../zh/commands/genfsm.md)
+
 Generate a random KISS machine with chosen input, output, state and transition counts for testing finite-state tools.
 
 ## When to use

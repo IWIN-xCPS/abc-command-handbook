@@ -1,5 +1,7 @@
 # `topoexact`
 
+[English](../../en/commands/topoexact.md)
+
 以当前 AIG 为功能目标，在指定 BLIF 拓扑中搜索满足目标的节点函数。
 
 ## 何时用

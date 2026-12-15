@@ -1,5 +1,7 @@
 # `@opt_arith`
 
+[English](../../en/commands/sn-opt_arith.md)
+
 在字级融合进位输入并压缩加减法树。用 `-n` 预览候选，不更改设计和 GIA。
 
 ## 何时用

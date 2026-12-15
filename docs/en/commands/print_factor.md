@@ -1,5 +1,7 @@
 # `print_factor`
 
+[简体中文](../../zh/commands/print_factor.md)
+
 Print factored expressions for logic nodes. Compare a sum of products with the expression after common factors are pulled out.
 
 ## When to use

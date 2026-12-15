@@ -1,5 +1,7 @@
 # `|read`
 
+[English](../../en/commands/pla-read.md)
+
 将 PLA 文件读入专门的两级覆盖管理器。
 
 ## 何时用

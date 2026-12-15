@@ -1,5 +1,7 @@
 # `pathenum`
 
+[English](../../en/commands/pathenum.md)
+
 枚举方格上不重复访问顶点的路径。
 
 ## 何时用

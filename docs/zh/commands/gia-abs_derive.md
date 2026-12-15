@@ -1,5 +1,7 @@
 # `&abs_derive`
 
+[English](../../en/commands/gia-abs_derive.md)
+
 按已有的寄存器表生成抽象电路。未保留的状态位可作为自由输入，使模型容许更多行为。
 
 ## 何时用

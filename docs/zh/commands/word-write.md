@@ -1,5 +1,7 @@
 # `%write`
 
+[English](../../en/commands/word-write.md)
+
 导出当前字级设计。扩展名 .ndr 选择 NDR 写出器，其余路径进入 Verilog 写出流程。
 
 ## 何时用

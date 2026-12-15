@@ -1,5 +1,7 @@
 # `mfsmap`
 
+[简体中文](../../zh/commands/mfsmap.md)
+
 Exploit don’t-cares in a cell-mapped network. The default reduces area under the initial GENLIB block-delay bound.
 
 ## When to use

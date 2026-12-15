@@ -1,5 +1,7 @@
 # `read_super`
 
+[English](../../en/commands/read_super.md)
+
 加载预计算的超级门匹配库。先读入构成这些门树的基础 GENLIB 库。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&eslim`
 
+[English](../../en/commands/gia-eslim.md)
+
 用 SAT 精确综合改进局部子电路。模式 1 同时限制导出 AIG 的节点数与层数。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `phase_map`
 
+[English](../../en/commands/phase_map.md)
+
 在已映射网络中试用互补极性的门实现来节省面积。优化后应另查路径延迟。
 
 ## 何时用

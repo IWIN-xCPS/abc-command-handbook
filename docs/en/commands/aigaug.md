@@ -1,5 +1,7 @@
 # `aigaug`
 
+[简体中文](../../zh/commands/aigaug.md)
+
 Try random transformations at different points in an AND-inverter graph to generate structural variants.
 
 ## When to use

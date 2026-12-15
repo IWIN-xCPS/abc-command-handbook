@@ -1,5 +1,7 @@
 # `&bidec`
 
+[English](../../en/commands/gia-bidec.md)
+
 在已有 LUT 映射的 GIA 上用二分解重写逻辑。缺少映射时先运行 `&if`。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # Glossary
 
+[简体中文](../zh/glossary.md)
+
 Identify the representation before reading the numbers. The same design can be a graph of ANDs or a network of lookup tables. The paths counted by `lev` change with the representation.
 
 ## Circuits and workspaces

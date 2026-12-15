@@ -1,5 +1,7 @@
 # `majexact`
 
+[简体中文](../../zh/commands/majexact.md)
+
 Build an odd-input majority function from a chosen number of three-input majority gates.
 
 ## When to use

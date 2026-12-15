@@ -1,5 +1,7 @@
 # `testcolor`
 
+[简体中文](../../zh/commands/testcolor.md)
+
 Run the built-in color test to check terminal rendering of colored messages.
 
 ## When to use

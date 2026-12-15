@@ -1,5 +1,7 @@
 # `v2p`
 
+[简体中文](../../zh/commands/v2p.md)
+
 Convert an existing variable-timeframe abstraction to gate-level form, write `1.aig` and run PDR. Check the abstraction state and fixed output filename first.
 
 ## When to use

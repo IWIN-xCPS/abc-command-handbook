@@ -1,5 +1,7 @@
 # `read_blif`
 
+[English](../../en/commands/read_blif.md)
+
 将 BLIF 文本网表读入普通工作区，可选择保留逻辑节点或直接建立 AIG。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `sat`
 
+[English](../../en/commands/sat.md)
+
 求解当前组合网络，判断是否存在让目标输出为 1 的输入。
 
 ![与门和或门的两个差异输入都不违反单向蕴含](../figures/sat.svg)

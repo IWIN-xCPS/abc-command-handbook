@@ -1,5 +1,7 @@
 # `@map_dsp`
 
+[简体中文](../../zh/commands/sn-map_dsp.md)
+
 Map eligible multiplications to UltraScale+ DSP primitives to see which operations can use dedicated arithmetic resources.
 
 ## When to use

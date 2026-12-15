@@ -1,5 +1,7 @@
 # `&mfs2`
 
+[English](../../en/commands/gia-mfs2.md)
+
 用 SAT 优化并重映射 LUT，默认以不增加原 LUT 深度为前提减少用量。未映射输入会先经过初始映射。
 
 ## 何时用

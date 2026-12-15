@@ -1,5 +1,7 @@
 # `&bsfind`
 
+[English](../../en/commands/gia-bsfind.md)
+
 用仿真和迭代筛选多输出函数的绑定变量集，评估哪些输入适合先在同一 LUT 内分解。
 
 ## 何时用

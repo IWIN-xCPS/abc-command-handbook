@@ -1,5 +1,7 @@
 # `dropsat`
 
+[简体中文](../../zh/commands/dropsat.md)
+
 Use per-output counterexamples to force already refuted outputs low and clean up their logic, leaving other targets for further solving.
 
 ## When to use

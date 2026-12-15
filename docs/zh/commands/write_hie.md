@@ -1,5 +1,7 @@
 # `write_hie`
 
+[English](../../en/commands/write_hie.md)
+
 按原始层次设计和当前网络重写输出文件。原始文件提供模块边界与接口信息。
 
 ## 何时用

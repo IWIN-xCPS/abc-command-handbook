@@ -1,5 +1,7 @@
 # `zeropo`
 
+[简体中文](../../zh/commands/zeropo.md)
+
 Tie an indexed output to constant 0 while retaining its position. Use `-o` for constant 1.
 
 ## When to use

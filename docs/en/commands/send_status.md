@@ -1,5 +1,7 @@
 # `send_status`
 
+[简体中文](../../zh/commands/send_status.md)
+
 Report the current verification status and available trace to the host in bridge mode.
 
 ## When to use

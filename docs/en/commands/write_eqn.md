@@ -1,5 +1,7 @@
 # `write_eqn`
 
+[简体中文](../../zh/commands/write_eqn.md)
+
 Write logic functions as equations for manual inspection of intermediate signals.
 
 ## When to use

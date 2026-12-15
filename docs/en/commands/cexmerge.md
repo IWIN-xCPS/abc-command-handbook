@@ -1,5 +1,7 @@
 # `cexmerge`
 
+[简体中文](../../zh/commands/cexmerge.md)
+
 Use a shorter current trace to replace part of a saved counterexample. The merged trace goes back into storage.
 
 ## When to use

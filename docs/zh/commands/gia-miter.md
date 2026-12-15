@@ -1,5 +1,7 @@
 # `&miter`
 
+[English](../../en/commands/gia-miter.md)
+
 将当前 GIA 与另一份 AIGER 的对应输出逐对比较，构建差异电路。接下来还需证明差异输出能否为 1。
 
 ## 何时用

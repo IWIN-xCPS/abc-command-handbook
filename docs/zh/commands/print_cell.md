@@ -1,5 +1,7 @@
 # `print_cell`
 
+[English](../../en/commands/print_cell.md)
+
 查看由 `read_cell` 加载的 IF 单元库，确认当前可供匹配的单元描述。
 
 ## 何时用

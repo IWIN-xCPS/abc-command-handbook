@@ -1,5 +1,7 @@
 # `scorr`
 
+[简体中文](../../zh/commands/scorr.md)
+
 Use multi-step induction to validate sequential equivalences and merge internal signals that agree on reachable states.
 
 ## When to use

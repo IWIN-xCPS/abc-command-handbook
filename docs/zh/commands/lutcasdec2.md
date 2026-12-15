@@ -1,5 +1,7 @@
 # `lutcasdec2`
 
+[English](../../en/commands/lutcasdec2.md)
+
 从输出向输入启发式搜索单轨 LUT 级联，无需求助 SAT。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `twoexact2`
 
+[简体中文](../../zh/commands/twoexact2.md)
+
 Build a two-input-gate synthesis problem from a truth table or current network and install the implementation on success.
 
 ## When to use

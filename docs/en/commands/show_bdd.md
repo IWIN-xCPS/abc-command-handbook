@@ -1,5 +1,7 @@
 # `show_bdd`
 
+[简体中文](../../zh/commands/show_bdd.md)
+
 Visualize global binary decision diagrams of output functions with an external viewer. Start small and check variable order.
 
 ## When to use

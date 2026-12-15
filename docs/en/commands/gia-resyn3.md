@@ -1,5 +1,7 @@
 # `&resyn3`
 
+[简体中文](../../zh/commands/gia-resyn3.md)
+
 Alternate balancing, rewriting and refactoring on a GIA using level information to guide replacements.
 
 ## When to use

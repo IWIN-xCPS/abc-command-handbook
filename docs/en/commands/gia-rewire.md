@@ -1,5 +1,7 @@
 # `&rewire`
 
+[简体中文](../../zh/commands/gia-rewire.md)
+
 Optimize an AIG by iteratively reconnecting logic and extracting shared terms. Bound both iterations and time on a first trial.
 
 ## When to use

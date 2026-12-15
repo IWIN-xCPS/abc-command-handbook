@@ -1,5 +1,7 @@
 # `&times`
 
+[English](../../en/commands/gia-times.md)
+
 复制设计形成多个并行实例。检查端口和节点数量随复制份数的变化。
 
 ## 何时用

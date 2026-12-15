@@ -1,5 +1,7 @@
 # `&nf4`
 
+[简体中文](../../zh/commands/gia-nf4.md)
+
 Map to single-output cells, considering repeated pin connections for cut widths of at least five and arithmetic matches at six.
 
 ## When to use

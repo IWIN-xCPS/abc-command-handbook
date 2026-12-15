@@ -1,5 +1,7 @@
 # `print_dsd`
 
+[简体中文](../../zh/commands/print_dsd.md)
+
 Inspect disjoint-support decomposition of a single-output function. Start with a small function before trying recursive cofactoring.
 
 ## When to use

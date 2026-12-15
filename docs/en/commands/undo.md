@@ -1,5 +1,7 @@
 # `undo`
 
+[简体中文](../../zh/commands/undo.md)
+
 Restore the previously saved network. Check its statistics after the rollback. Files already written remain on disk.
 
 ## When to use

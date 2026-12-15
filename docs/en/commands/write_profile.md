@@ -1,5 +1,7 @@
 # `write_profile`
 
+[简体中文](../../zh/commands/write_profile.md)
+
 Write only positive entries of the current library profile. The file can be empty if no profile has been loaded.
 
 ## When to use

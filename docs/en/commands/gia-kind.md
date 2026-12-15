@@ -1,5 +1,7 @@
 # `&kind`
 
+[简体中文](../../zh/commands/gia-kind.md)
+
 Try bounded k-induction from zero-initialized registers. A frame limit can leave the property undecided if induction does not close.
 
 ## When to use

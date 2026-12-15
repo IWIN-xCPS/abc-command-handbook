@@ -1,5 +1,7 @@
 # `@partition`
 
+[简体中文](../../zh/commands/sn-partition.md)
+
 Split local module workloads into acyclic blocks and verify measured area limits. Indivisible oversized modules are retained and reported.
 
 ## When to use

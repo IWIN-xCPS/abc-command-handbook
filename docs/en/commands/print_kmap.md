@@ -1,5 +1,7 @@
 # `print_kmap`
 
+[简体中文](../../zh/commands/print_kmap.md)
+
 Display a node's truth table as a Karnaugh map to spot adjacent assignments that can be grouped.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `restore`
 
+[English](../../en/commands/restore.md)
+
 从 `backup` 槽取回网络副本，适合在同一初始设计上重复比较不同优化。
 
 ## 何时用

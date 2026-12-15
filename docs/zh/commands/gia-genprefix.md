@@ -1,5 +1,7 @@
 # `&genprefix`
 
+[English](../../en/commands/gia-genprefix.md)
+
 搜索较浅的前缀加法器。
 
 ## 何时用

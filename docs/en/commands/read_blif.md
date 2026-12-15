@@ -1,5 +1,7 @@
 # `read_blif`
 
+[简体中文](../../zh/commands/read_blif.md)
+
 Read a BLIF text netlist into the regular workspace as logic nodes or directly as an AIG.
 
 ## When to use

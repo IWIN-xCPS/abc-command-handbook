@@ -1,5 +1,7 @@
 # `print_cell`
 
+[简体中文](../../zh/commands/print_cell.md)
+
 Inspect the IF cell library loaded by `read_cell` to verify the cell descriptions available for matching.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `pa_strash`
 
+[English](../../en/commands/pa_strash.md)
+
 把已布局的单元网络转换为结构哈希 AIG，让新节点继承来源单元的中心位置。
 
 ## 何时用

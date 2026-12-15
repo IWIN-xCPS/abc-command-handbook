@@ -1,5 +1,7 @@
 # `&write`
 
+[English](../../en/commands/gia-write.md)
+
 把当前 GIA 写到文件，默认输出 AIGER，也可选择 Verilog、MiniAIG 或 MiniLUT。
 
 ## 何时用

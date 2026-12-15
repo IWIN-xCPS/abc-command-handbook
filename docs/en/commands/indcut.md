@@ -1,5 +1,7 @@
 # `indcut`
 
+[简体中文](../../zh/commands/indcut.md)
+
 Strengthen k-induction with properties extracted from local cuts to exclude spurious states that obstruct proof.
 
 ## When to use

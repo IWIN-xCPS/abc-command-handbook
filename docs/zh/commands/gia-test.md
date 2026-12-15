@@ -1,5 +1,7 @@
 # `&test`
 
+[English](../../en/commands/gia-test.md)
+
 调用 GIA 实验入口。提供一份 AIGER 文件时，代码读取那份图并更新当前图的组合输出相位。
 
 ## 何时用

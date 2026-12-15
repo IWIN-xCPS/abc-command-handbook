@@ -1,5 +1,7 @@
 # `varmin`
 
+[简体中文](../../zh/commands/varmin.md)
+
 Test selecting fewer support variables from a difference matrix.
 
 ## When to use

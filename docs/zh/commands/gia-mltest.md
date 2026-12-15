@@ -1,5 +1,7 @@
 # `&mltest`
 
+[English](../../en/commands/gia-mltest.md)
+
 将样本标注与组合 GIA 的第一个输出比较，报告错误数、准确率和简单猜测的得分。
 
 ## 何时用

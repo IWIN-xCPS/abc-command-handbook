@@ -1,5 +1,7 @@
 # `&speci`
 
+[简体中文](../../zh/commands/gia-speci.md)
+
 Use speculative reduction to check candidate equivalences. First run `&equiv -s` to attach candidate relations to the sequential graph.
 
 ## When to use

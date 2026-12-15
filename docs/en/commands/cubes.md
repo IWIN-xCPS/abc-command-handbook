@@ -1,5 +1,7 @@
 # `cubes`
 
+[简体中文](../../zh/commands/cubes.md)
+
 Expose products and sums in local SOPs as separate nodes to inspect the cost of individual input patterns.
 
 ## When to use

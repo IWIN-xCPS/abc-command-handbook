@@ -1,5 +1,7 @@
 # `&back_reach`
 
+[English](../../en/commands/gia-back_reach.md)
+
 通过电路余因子反向搜索可能到达坏状态的前驱。要求单主输出图。
 
 ## 何时用

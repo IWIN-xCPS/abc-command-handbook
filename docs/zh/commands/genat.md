@@ -1,5 +1,7 @@
 # `genat`
 
+[English](../../en/commands/genat.md)
+
 按各列的位数生成加法树，写入 `out.blif` 并读回当前网络。
 
 ## 何时用

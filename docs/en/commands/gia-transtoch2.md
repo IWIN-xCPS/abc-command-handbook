@@ -1,5 +1,7 @@
 # `&transtoch2`
 
+[简体中文](../../zh/commands/gia-transtoch2.md)
+
 Try randomized transduction repeatedly in one thread, optionally supplying external don't-cares for a combinational graph.
 
 ## When to use

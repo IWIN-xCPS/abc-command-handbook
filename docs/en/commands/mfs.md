@@ -1,5 +1,7 @@
 # `mfs`
 
+[简体中文](../../zh/commands/mfs.md)
+
 Simplify nodes using assignments hidden by downstream logic in a local window. Window size and conflict limits control effort.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&satclp`
 
+[简体中文](../../zh/commands/gia-satclp.md)
+
 Use SAT to collapse multiple logic levels into output functions.
 
 ## When to use

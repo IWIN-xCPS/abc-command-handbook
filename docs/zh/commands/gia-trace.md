@@ -1,5 +1,7 @@
 # `&trace`
 
+[English](../../en/commands/gia-trace.md)
+
 原意是追踪映射后电路的关键路径。它目前不会打印路径或生成路径文件。
 
 ## 何时用

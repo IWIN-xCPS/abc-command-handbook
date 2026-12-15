@@ -1,5 +1,7 @@
 # `&ttopt`
 
+[简体中文](../../zh/commands/gia-ttopt.md)
+
 Optimize truth tables with bounded supports and grouped outputs. Inspect how care conditions affect the available changes.
 
 ## When to use

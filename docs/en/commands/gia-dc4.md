@@ -1,5 +1,7 @@
 # `&dc4`
 
+[简体中文](../../zh/commands/gia-dc4.md)
+
 Alternate balancing, seven-input and five-input `&jf` passes and factor extraction to expose sharing across rounds.
 
 ## When to use

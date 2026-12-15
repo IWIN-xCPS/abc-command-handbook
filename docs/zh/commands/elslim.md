@@ -1,5 +1,7 @@
 # `elslim`
 
+[English](../../en/commands/elslim.md)
+
 用 SAT 精确综合替换 LUT 网络中的小区域。指定允许的门扇入数后再比较面积收益。
 
 ## 何时用

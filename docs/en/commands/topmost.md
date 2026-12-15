@@ -1,5 +1,7 @@
 # `topmost`
 
+[简体中文](../../zh/commands/topmost.md)
+
 Keep levels nearest the combinational AIG outputs and expose the cut boundary as new inputs.
 
 ## When to use

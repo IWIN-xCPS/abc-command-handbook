@@ -1,5 +1,7 @@
 # `&rrr2`
 
+[简体中文](../../zh/commands/gia-rrr2.md)
+
 Try redundancy removal and resubstitution with the built-in SAT path. This build accepts one worker and can retain final polishing that grows neither area nor depth.
 
 ## When to use

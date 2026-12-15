@@ -1,5 +1,7 @@
 # `kcs`
 
+[English](../../en/commands/kcs.md)
+
 用 k-Liveness 将活性验证转成对重复访问次数的逐步检查，关注各个 k 值下的证明状态。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `read_blif_mv`
 
+[简体中文](../../zh/commands/read_blif_mv.md)
+
 Import multivalued BLIF. Check variable domains and encodings before comparing the resulting binary network.
 
 ## When to use

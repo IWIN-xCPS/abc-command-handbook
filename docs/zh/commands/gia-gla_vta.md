@@ -1,5 +1,7 @@
 # `&gla_vta`
 
+[English](../../en/commands/gia-gla_vta.md)
+
 将共用的门表扩展成逐帧抽象。入口还会检查会话记录的帧数，仅给 `-F` 可能仍无法转换。
 
 ## 何时用

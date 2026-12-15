@@ -1,5 +1,7 @@
 # `rec_stop3`
 
+[English](../../en/commands/rec_stop3.md)
+
 结束当前记录会话并释放子图存储。要保留结果，先执行 `rec_dump3`。
 
 ## 何时用

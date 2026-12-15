@@ -1,5 +1,7 @@
 # `&sim4`
 
+[简体中文](../../zh/commands/gia-sim4.md)
+
 Combine rarity simulation with bounded searches from reachable states. Supply a plain zero-initialized AIG without constraints or boxes.
 
 ## When to use

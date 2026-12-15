@@ -1,5 +1,7 @@
 # `&syn2`
 
+[English](../../en/commands/gia-syn2.md)
+
 运行可设置延迟放宽比例的 AIG 综合。改变面积目标前先记录基准图的层数。
 
 ## 何时用

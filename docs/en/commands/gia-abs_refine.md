@@ -1,5 +1,7 @@
 # `&abs_refine`
 
+[简体中文](../../zh/commands/gia-abs_refine.md)
+
 Use an abstract counterexample to identify registers to restore.
 
 ## When to use

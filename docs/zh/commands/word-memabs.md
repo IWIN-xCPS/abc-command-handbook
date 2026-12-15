@@ -1,5 +1,7 @@
 # `%memabs`
 
+[English](../../en/commands/word-memabs.md)
+
 在内存抽象和反例检查间迭代，减少验证时必须显式表示的存储状态。
 
 ## 何时用

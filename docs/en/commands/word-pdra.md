@@ -1,5 +1,7 @@
 # `%pdra`
 
+[简体中文](../../zh/commands/word-pdra.md)
+
 Combine word-level abstraction with property-directed reachability. Identify the property output before selecting operators to abstract.
 
 ## When to use

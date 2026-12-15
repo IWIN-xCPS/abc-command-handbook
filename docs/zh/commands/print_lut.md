@@ -1,5 +1,7 @@
 # `print_lut`
 
+[English](../../en/commands/print_lut.md)
+
 列出当前 LUT 库各宽度的面积和延迟，用来解释未指定 `-K` 时 `if` 所依赖的模型。
 
 ## 何时用

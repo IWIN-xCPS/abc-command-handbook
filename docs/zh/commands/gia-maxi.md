@@ -1,5 +1,7 @@
 # `&maxi`
 
+[English](../../en/commands/gia-maxi.md)
+
 沿用当前寄存器初态分类做进一步的多帧实验，用新结果替换原分类。
 
 ## 何时用

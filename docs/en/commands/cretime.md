@@ -1,5 +1,7 @@
 # `cretime`
 
+[简体中文](../../zh/commands/cretime.md)
+
 Use equivalence classes for forward retiming of a sequential logic network and inspect how far register boundaries can move.
 
 ## When to use

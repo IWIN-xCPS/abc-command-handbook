@@ -1,5 +1,7 @@
 # `send_aig`
 
+[English](../../en/commands/send_aig.md)
+
 在桥接模式中将当前图发送给宿主进程。普通交互会话没有这一通道。
 
 ## 何时用

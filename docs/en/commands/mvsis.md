@@ -1,5 +1,7 @@
 # `mvsis`
 
+[简体中文](../../zh/commands/mvsis.md)
+
 Exchange the network with an external MVSIS process through BLIF and invoke its command. Use a trusted local installation.
 
 ## When to use

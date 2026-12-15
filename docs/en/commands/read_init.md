@@ -1,5 +1,7 @@
 # `read_init`
 
+[简体中文](../../zh/commands/read_init.md)
+
 Set register initial values from a BENCH initialization file. Match its state names to the loaded design.
 
 ## When to use

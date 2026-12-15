@@ -1,5 +1,7 @@
 # `&simrsb`
 
+[English](../../en/commands/gia-simrsb.md)
+
 根据组合图中的仿真数据尝试重代入。先生成向量，参数字母以处理函数识别的 -N 为准。
 
 ## 何时用

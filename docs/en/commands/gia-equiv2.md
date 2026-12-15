@@ -1,5 +1,7 @@
 # `&equiv2`
 
+[简体中文](../../zh/commands/gia-equiv2.md)
+
 Filter sequential equivalence candidates through bounded checking rounds. Restrict the search to register outputs or refine with a stored witness.
 
 ## When to use

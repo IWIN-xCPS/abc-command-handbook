@@ -1,5 +1,7 @@
 # `move_names`
 
+[简体中文](../../zh/commands/move_names.md)
+
 Transfer input, output and latch names from another network. Matching counts permit pairing, but verify bit order too.
 
 ## When to use

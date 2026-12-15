@@ -1,5 +1,7 @@
 # `&read_stg`
 
+[English](../../en/commands/gia-read_stg.md)
+
 读取状态转移图并构造 K 热码的时序与反图，用编码位中的 K 个有效位表示状态。
 
 ## 何时用

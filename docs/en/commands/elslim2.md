@@ -1,5 +1,7 @@
 # `elslim2`
 
+[简体中文](../../zh/commands/elslim2.md)
+
 Intensify local LUT synthesis under a depth bound. Set two to six fanins and tune iterations per window.
 
 ## When to use

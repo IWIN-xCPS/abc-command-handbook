@@ -1,5 +1,7 @@
 # `blif2aig`
 
+[English](../../en/commands/blif2aig.md)
+
 在已读入的网络上处理无关初值并做结构哈希，最后归一化为零初态。别名自身不读取 BLIF 文件。
 
 ## 何时用

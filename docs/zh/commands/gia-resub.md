@@ -1,5 +1,7 @@
 # `&resub`
 
+[English](../../en/commands/gia-resub.md)
+
 单轮寻找可替换局部逻辑的现有信号。可限制新增节点数，默认控制深度增长。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `istrash`
 
+[English](../../en/commands/istrash.md)
+
 借助 Ivy 对包含寄存器的网络做时序结构哈希。记录前后的寄存器与 AND 数。
 
 ## 何时用

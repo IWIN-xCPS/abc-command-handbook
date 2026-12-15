@@ -1,5 +1,7 @@
 # `daomap`
 
+[简体中文](../../zh/commands/daomap.md)
+
 Run three DAOmap passes on a flat SOP network to produce LUTs of a chosen width. A flat BLIF file can also supply the input.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_cell`
 
+[English](../../en/commands/read_cell.md)
+
 将 IF 使用的单元描述文件装入当前会话。读入后用 `print_cell` 核对。
 
 ## 何时用

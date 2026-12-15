@@ -1,5 +1,7 @@
 # `bottommost`
 
+[简体中文](../../zh/commands/bottommost.md)
+
 Keep levels nearest the inputs of a combinational AIG for isolated analysis. The extracted network replaces the current one.
 
 ## When to use

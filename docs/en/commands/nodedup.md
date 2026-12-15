@@ -1,5 +1,7 @@
 # `nodedup`
 
+[简体中文](../../zh/commands/nodedup.md)
+
 Duplicate high-fanout internal nodes to distribute load and inspect the tradeoff between fanout and logic count.
 
 ## When to use

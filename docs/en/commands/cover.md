@@ -1,5 +1,7 @@
 # `cover`
 
+[简体中文](../../zh/commands/cover.md)
+
 Decompose an AIG into local sums or exclusive sums of products to study two-level covers and sharing.
 
 ## When to use

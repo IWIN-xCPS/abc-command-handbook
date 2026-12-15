@@ -1,5 +1,7 @@
 # `pa_rs`
 
+[简体中文](../../zh/commands/pa_rs.md)
+
 Use placement in resubstitution over eight-input cuts, reusing existing signals with up to two new nodes per replacement.
 
 ## When to use

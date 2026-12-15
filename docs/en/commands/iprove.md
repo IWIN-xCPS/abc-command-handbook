@@ -1,5 +1,7 @@
 # `iprove`
 
+[简体中文](../../zh/commands/iprove.md)
+
 Combine rewriting and SAT on a combinational miter. If the output encodes an implication violation, unsatisfiability proves the implication.
 
 ## When to use

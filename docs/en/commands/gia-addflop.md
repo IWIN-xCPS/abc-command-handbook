@@ -1,5 +1,7 @@
 # `&addflop`
 
+[简体中文](../../zh/commands/gia-addflop.md)
+
 Add one register with constant-zero next state to exercise sequential flows on a combinational graph. Existing registers suppress the addition.
 
 ## When to use

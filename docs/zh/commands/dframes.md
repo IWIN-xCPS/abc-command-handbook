@@ -1,5 +1,7 @@
 # `dframes`
 
+[English](../../en/commands/dframes.md)
+
 展开时序逻辑并化简，可设置展开前缀长度。指定 `-i` 后首帧使用电路初态。
 
 ## 何时用

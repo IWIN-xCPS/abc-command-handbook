@@ -1,5 +1,7 @@
 # `&kissat`
 
+[简体中文](../../zh/commands/gia-kissat.md)
+
 The current GIA uses Kissat’s integrated API by default. A DIMACS filename instead selects the external Kissat executable.
 
 ## When to use

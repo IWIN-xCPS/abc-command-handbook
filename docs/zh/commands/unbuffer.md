@@ -1,5 +1,7 @@
 # `unbuffer`
 
+[English](../../en/commands/unbuffer.md)
+
 折叠已映射网络中的缓冲树。选用反相器移除模式时还需要保留输入极性信息。
 
 ## 何时用

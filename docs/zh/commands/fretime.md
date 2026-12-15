@@ -1,5 +1,7 @@
 # `fretime`
 
+[English](../../en/commands/fretime.md)
+
 利用网络流寻找减少寄存器数量的重定时方案。带等价选择的图需要先消除选择节点。
 
 ## 何时用

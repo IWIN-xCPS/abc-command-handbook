@@ -1,5 +1,7 @@
 # `&maxi`
 
+[简体中文](../../zh/commands/gia-maxi.md)
+
 Continue a multi-frame experiment from the current register-initialization classes and replace them with the new classification.
 
 ## When to use

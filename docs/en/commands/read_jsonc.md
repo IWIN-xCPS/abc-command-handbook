@@ -1,5 +1,7 @@
 # `read_jsonc`
 
+[简体中文](../../zh/commands/read_jsonc.md)
+
 Build a network from a JSONC netlist. Check the library and cell names first.
 
 ## When to use

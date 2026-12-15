@@ -1,5 +1,7 @@
 # `&glucose2`
 
+[简体中文](../../zh/commands/gia-glucose2.md)
+
 Use the second Glucose interface on CNF or the current GIA.
 
 ## When to use

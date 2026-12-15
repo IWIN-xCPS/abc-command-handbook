@@ -1,5 +1,7 @@
 # `ifraig`
 
+[简体中文](../../zh/commands/ifraig.md)
+
 Use simulation to propose equivalent nodes in a structurally hashed AIG, then use SAT to prove which signals can merge.
 
 ## When to use

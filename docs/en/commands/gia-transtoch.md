@@ -1,5 +1,7 @@
 # `&transtoch`
 
+[简体中文](../../zh/commands/gia-transtoch.md)
+
 Try different starting points in the search for a smaller combinational circuit.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_ntk`
 
+[English](../../en/commands/write_ntk.md)
+
 以 ABC 的文本格式导出节点及扇入关系，便于追踪内部编号。
 
 ## 何时用

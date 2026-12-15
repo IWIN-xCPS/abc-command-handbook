@@ -1,5 +1,7 @@
 # `exdc_free`
 
+[English](../../en/commands/exdc_free.md)
+
 移除附在当前网络上的外部无关项，便于恢复按完整输入空间检查的流程。
 
 ## 何时用

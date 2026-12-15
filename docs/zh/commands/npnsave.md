@@ -1,5 +1,7 @@
 # `npnsave`
 
+[English](../../en/commands/npnsave.md)
+
 将当前六输入函数库写入文件，以便后续会话通过 `npnload` 读取。
 
 ## 何时用

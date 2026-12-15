@@ -1,5 +1,7 @@
 # `sparsify`
 
+[简体中文](../../zh/commands/sparsify.md)
+
 Sample on-set and off-set minterms of a combinational BDD network with up to 16 inputs. Collapse the example first because direct `bdd` conversion of the multilevel example caused this build to exit abnormally.
 
 ## When to use

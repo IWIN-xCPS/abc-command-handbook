@@ -1,5 +1,7 @@
 # `print_npn`
 
+[简体中文](../../zh/commands/print_npn.md)
+
 Enumerate the NPN class of a hexadecimal truth table under permutations and input or output complementation.
 
 ## When to use

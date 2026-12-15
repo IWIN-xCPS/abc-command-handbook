@@ -1,5 +1,7 @@
 # `send_status`
 
+[English](../../en/commands/send_status.md)
+
 在桥接会话中把当前求解状态及可用反例交给宿主。
 
 ## 何时用

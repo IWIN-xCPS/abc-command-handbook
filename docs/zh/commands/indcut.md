@@ -1,5 +1,7 @@
 # `indcut`
 
+[English](../../en/commands/indcut.md)
+
 从局部割提取辅助性质以加强 k 步归纳，尝试排除妨碍证明的伪状态。
 
 ## 何时用

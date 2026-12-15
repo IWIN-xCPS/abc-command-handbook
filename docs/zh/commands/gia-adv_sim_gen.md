@@ -1,5 +1,7 @@
 # `&adv_sim_gen`
 
+[English](../../en/commands/gia-adv_sim_gen.md)
+
 为组合 SAT 扫描生成区分节点的仿真向量。轮数和每轮仿真字数分别控制搜索预算。
 
 ## 何时用

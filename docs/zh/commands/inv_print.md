@@ -1,5 +1,7 @@
 # `inv_print`
 
+[English](../../en/commands/inv_print.md)
+
 打印会话当前保存的归纳不变式，便于把子句对应到寄存器条件。
 
 ## 何时用

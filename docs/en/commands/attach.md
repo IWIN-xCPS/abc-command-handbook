@@ -1,5 +1,7 @@
 # `attach`
 
+[简体中文](../../zh/commands/attach.md)
+
 Bind existing SOP nodes individually to matching library gates. Use it when node boundaries are fixed and only cell bindings are missing.
 
 ## When to use

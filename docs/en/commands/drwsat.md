@@ -1,5 +1,7 @@
 # `drwsat`
 
+[简体中文](../../zh/commands/drwsat.md)
+
 Optimize a hashed network with DAR before SAT solving. Optional balancing changes the graph and a separate solver call tests it.
 
 ## When to use

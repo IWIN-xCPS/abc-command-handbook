@@ -1,5 +1,7 @@
 # `atmap`
 
+[简体中文](../../zh/commands/atmap.md)
+
 Specify a rectangular adder tree by rank count and bits per rank. Compress successive layers with generalized parallel counters and inspect LUT costs.
 
 ## When to use

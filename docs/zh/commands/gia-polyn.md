@@ -1,5 +1,7 @@
 # `&polyn`
 
+[English](../../en/commands/gia-polyn.md)
+
 将与反图表示成代数多项式，便于检查算术逻辑的项与符号。可切换有符号解释。
 
 ## 何时用

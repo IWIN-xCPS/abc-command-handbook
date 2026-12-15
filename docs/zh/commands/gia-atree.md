@@ -1,5 +1,7 @@
 # `&atree`
 
+[English](../../en/commands/gia-atree.md)
+
 从输出反向识别加法树。可增加观察输出，让内部算术结构在新图中可见。
 
 ## 何时用

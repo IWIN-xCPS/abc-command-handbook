@@ -1,5 +1,7 @@
 # `&read`
 
+[English](../../en/commands/gia-read.md)
+
 从文件直接读取与反图到 GIA 工作区，默认使用 AIGER 格式。
 
 ## 何时用

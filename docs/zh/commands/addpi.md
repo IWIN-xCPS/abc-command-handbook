@@ -1,5 +1,7 @@
 # `addpi`
 
+[English](../../en/commands/addpi.md)
+
 网络没有主输入时补一个占位输入。已有输入的网络保持原接口。
 
 ## 何时用

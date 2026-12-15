@@ -1,5 +1,7 @@
 # `comb`
 
+[简体中文](../../zh/commands/comb.md)
+
 Cut at registers to expose present state as inputs and next state as outputs. Use `-L` to add latches to a combinational network.
 
 ## When to use

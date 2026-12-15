@@ -1,5 +1,7 @@
 # `runscript`
 
+[简体中文](../../zh/commands/runscript.md)
+
 Repeat a script. An asterisk can stand for the number generated from the starting value and increment for parameter sweeps.
 
 ## When to use

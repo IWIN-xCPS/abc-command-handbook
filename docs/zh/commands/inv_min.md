@@ -1,5 +1,7 @@
 # `inv_min`
 
+[English](../../en/commands/inv_min.md)
+
 尝试删除不变式中的冗余子句或文字。
 
 ## 何时用

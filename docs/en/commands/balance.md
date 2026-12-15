@@ -1,5 +1,7 @@
 # `balance`
 
+[简体中文](../../zh/commands/balance.md)
+
 Regroup a deep chain of ANDs so more gates can evaluate in parallel. The resulting AND-inverter graph (AIG) replaces the current network.
 
 ![Four inputs, three ANDs, three levels in a chain or two in a tree](../figures/balance.svg)

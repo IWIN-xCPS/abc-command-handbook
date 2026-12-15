@@ -1,5 +1,7 @@
 # `dretime`
 
+[English](../../en/commands/dretime.md)
+
 移动时序 AIG 中的寄存器边界，尝试减少寄存器或向前推动寄存器。变换后核对初始行为。
 
 ## 何时用

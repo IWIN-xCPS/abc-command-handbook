@@ -1,5 +1,7 @@
 # `write_sorter_cnf`
 
+[简体中文](../../zh/commands/write_sorter_cnf.md)
+
 Generate a CNF test instance for a sorting network.
 
 ## When to use

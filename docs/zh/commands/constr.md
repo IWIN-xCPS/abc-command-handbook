@@ -1,5 +1,7 @@
 # `constr`
 
+[English](../../en/commands/constr.md)
+
 管理验证约束。用 `-N` 指定末尾几个输出为约束时，先核对输出顺序和有效极性。
 
 ## 何时用

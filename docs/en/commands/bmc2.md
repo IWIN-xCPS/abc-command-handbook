@@ -1,5 +1,7 @@
 # `bmc2`
 
+[简体中文](../../zh/commands/bmc2.md)
+
 Unroll sequential logic on demand to test bad outputs. Check earlier frames separately if starting later with `-S`.
 
 ## When to use

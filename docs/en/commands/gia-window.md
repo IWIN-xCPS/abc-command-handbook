@@ -1,5 +1,7 @@
 # `&window`
 
+[简体中文](../../zh/commands/gia-window.md)
+
 Build a local window supported by the listed node IDs. Recheck object numbers after rebuilding the graph.
 
 ## When to use

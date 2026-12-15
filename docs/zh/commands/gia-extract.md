@@ -1,5 +1,7 @@
 # `&extract`
 
+[English](../../en/commands/gia-extract.md)
+
 在异或密集的组合逻辑中提取可共享子表达式，减少多处重复计算。
 
 ## 何时用

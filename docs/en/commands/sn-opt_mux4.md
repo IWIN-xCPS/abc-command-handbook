@@ -1,5 +1,7 @@
 # `@opt_mux4`
 
+[简体中文](../../zh/commands/sn-opt_mux4.md)
+
 Balance mux trees and compress triplets for four-input LUTs before mapping selection logic.
 
 ## When to use

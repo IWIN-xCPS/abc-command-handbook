@@ -1,5 +1,7 @@
 # `sweep`
 
+[简体中文](../../zh/commands/sweep.md)
+
 Clean dangling logic, propagate constants and bypass removable buffers and inverters in a logic network.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `range`
 
+[简体中文](../../zh/commands/range.md)
+
 Encode the AIG’s attainable output combinations as one node to study which output patterns can occur together.
 
 ## When to use

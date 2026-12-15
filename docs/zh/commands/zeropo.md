@@ -1,5 +1,7 @@
 # `zeropo`
 
+[English](../../en/commands/zeropo.md)
+
 把指定输出的驱动信号换成常量 0，保留输出位置。加 `-o` 可改接常量 1。
 
 ## 何时用

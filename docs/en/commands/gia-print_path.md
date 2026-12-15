@@ -1,5 +1,7 @@
 # `&print_path`
 
+[简体中文](../../zh/commands/gia-print_path.md)
+
 Report long combinational paths by sequential endpoint category, separating input-to-register, register-to-register and output paths.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_cnf`
 
+[简体中文](../../zh/commands/write_cnf.md)
+
 Export a satisfiability query for the current circuit as DIMACS CNF for an external SAT solver.
 
 ## When to use

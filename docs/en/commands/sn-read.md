@@ -1,5 +1,7 @@
 # `@read`
 
+[简体中文](../../zh/commands/sn-read.md)
+
 Load a binary SN design into the hierarchical workspace.
 
 ## When to use

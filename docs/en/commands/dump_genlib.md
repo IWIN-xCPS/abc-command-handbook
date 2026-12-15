@@ -1,5 +1,7 @@
 # `dump_genlib`
 
+[简体中文](../../zh/commands/dump_genlib.md)
+
 Derive a GENLIB file from the current SCL library using slew and gain settings to reuse a simplified gate cost model.
 
 ## When to use

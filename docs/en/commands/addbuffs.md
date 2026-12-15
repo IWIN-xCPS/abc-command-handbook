@@ -1,5 +1,7 @@
 # `addbuffs`
 
+[简体中文](../../zh/commands/addbuffs.md)
+
 Insert buffers to balance combinational input-to-output paths in a logic network. Compare `nd` before and after for the node overhead.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&dsd`
 
+[简体中文](../../zh/commands/gia-dsd.md)
+
 Collapse logic by disjoint-support decomposition, separating subfunctions that depend on disjoint input sets.
 
 ## When to use

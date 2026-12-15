@@ -1,5 +1,7 @@
 # `unfold2`
 
+[English](../../en/commands/unfold2.md)
+
 在时序 AIG 中提取尚未单列的约束。使用功能提取时，先将多个目标合并为单输出。
 
 ## 何时用

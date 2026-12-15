@@ -1,5 +1,7 @@
 # `@opt_mux4`
 
+[English](../../en/commands/sn-opt_mux4.md)
+
 针对四输入 LUT 平衡多路器树并压缩三元组合，适合在 LUT 映射前评估选择逻辑。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&gen_hie`
 
+[English](../../en/commands/gia-gen_hie.md)
+
 把 AIGER 模块连接成分层 Verilog，最多接受 16 个文件。前一模块输出数至少要达到下一模块输入数。
 
 ## 何时用

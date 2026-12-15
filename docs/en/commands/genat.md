@@ -1,5 +1,7 @@
 # `genat`
 
+[简体中文](../../zh/commands/genat.md)
+
 Generate an adder tree from bit counts per column, write `out.blif` and load it as the current network.
 
 ## When to use

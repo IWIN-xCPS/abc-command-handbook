@@ -1,5 +1,7 @@
 # `read_profile`
 
+[简体中文](../../zh/commands/read_profile.md)
+
 Load gate usage into the current GENLIB library for profile-aware mapping. Match the library’s gate names to the profile first.
 
 ## When to use

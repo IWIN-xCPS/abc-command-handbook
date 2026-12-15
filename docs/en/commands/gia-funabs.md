@@ -1,5 +1,7 @@
 # `&funabs`
 
+[简体中文](../../zh/commands/gia-funabs.md)
+
 Abstract a single-output combinational function by cofactor classes of selected inputs. Leave at least one input unabstracted.
 
 ## When to use

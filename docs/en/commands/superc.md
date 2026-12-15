@@ -1,5 +1,7 @@
 # `superc`
 
+[简体中文](../../zh/commands/superc.md)
+
 Expose equivalent supergate implementations on a hashed AIG to broaden the structural alternatives for later mapping.
 
 ## When to use

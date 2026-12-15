@@ -1,5 +1,7 @@
 # `@read_lib`
 
+[简体中文](../../zh/commands/sn-read_lib.md)
+
 Load and validate an SN mapping target while preserving parser-order cell IDs. Binary targets also need the original text with matching size and hash.
 
 ## When to use

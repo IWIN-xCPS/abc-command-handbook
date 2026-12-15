@@ -1,5 +1,7 @@
 # `&add1hot`
 
+[简体中文](../../zh/commands/gia-add1hot.md)
+
 Append one-hot constraints as outputs. They apply to registers in sequential circuits and primary inputs in combinational ones.
 
 ## When to use

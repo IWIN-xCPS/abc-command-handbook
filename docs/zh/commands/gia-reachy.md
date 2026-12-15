@@ -1,5 +1,7 @@
 # `&reachy`
 
+[English](../../en/commands/gia-reachy.md)
+
 用另一套非线性 BDD 可达性引擎验证时序性质。可与 `&reachn` 对照节点预算和收敛情况。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&mesh`
 
+[简体中文](../../zh/commands/gia-mesh.md)
+
 Use SAT to explore an AIG implementation within a grid and time bound. The graph must have one combinational output and at most twenty combinational inputs.
 
 ## When to use

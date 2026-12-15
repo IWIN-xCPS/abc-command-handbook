@@ -1,5 +1,7 @@
 # `write_status`
 
+[简体中文](../../zh/commands/write_status.md)
+
 Save the latest solver status as a log. Export the design and witness separately when both are needed.
 
 ## When to use

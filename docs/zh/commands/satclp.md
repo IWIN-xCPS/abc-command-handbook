@@ -1,5 +1,7 @@
 # `satclp`
 
+[English](../../en/commands/satclp.md)
+
 用 SAT 把多层网络折叠到积之和表示。可限制覆盖大小与冲突次数，避免展开代价过高。
 
 ## 何时用

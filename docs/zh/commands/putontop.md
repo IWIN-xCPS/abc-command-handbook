@@ -1,5 +1,7 @@
 # `putontop`
 
+[English](../../en/commands/putontop.md)
+
 将文件中组合网络的输入接到当前组合网络的输出，形成级联。先检查中间接口是否相容。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&dc3old`
 
+[简体中文](../../zh/commands/gia-dc3old.md)
+
 Interleave balancing with six-input and four-input `&jf` passes. Expand the alias to observe each stage.
 
 ## When to use

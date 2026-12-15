@@ -1,5 +1,7 @@
 # `icut`
 
+[English](../../en/commands/icut.md)
+
 用 Ivy 枚举跨时序边界的割。调整叶数上限，了解时序重写能覆盖的局部范围。
 
 ## 何时用

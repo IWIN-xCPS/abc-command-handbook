@@ -1,5 +1,7 @@
 # `read_genlib`
 
+[English](../../en/commands/read_genlib.md)
+
 加载 GENLIB 文件中的门函数、面积和引脚延迟，供标准单元映射使用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `renode`
 
+[简体中文](../../zh/commands/renode.md)
+
 Group an AIG into larger logic nodes by selecting cuts. Optimize for either SOP cube count or BDD size.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&load`
 
+[English](../../en/commands/gia-load.md)
+
 从 `&save` 保存的最佳图复制出当前 GIA，连同已有映射一起恢复，方便从同一结果重试。
 
 ## 何时用

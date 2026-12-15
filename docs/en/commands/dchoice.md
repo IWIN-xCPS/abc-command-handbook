@@ -1,5 +1,7 @@
 # `dchoice`
 
+[简体中文](../../zh/commands/dchoice.md)
+
 Compute structural choices by partitioned solving. Limit levels and SAT conflicts before using a choice-aware mapper.
 
 ## When to use

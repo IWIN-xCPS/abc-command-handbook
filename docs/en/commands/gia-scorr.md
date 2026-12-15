@@ -1,5 +1,7 @@
 # `&scorr`
 
+[简体中文](../../zh/commands/gia-scorr.md)
+
 Find signals that agree over time and can be merged. Compare runs with matching initial conditions and induction depth.
 
 ## When to use

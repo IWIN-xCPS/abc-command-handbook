@@ -1,5 +1,7 @@
 # `logicpush`
 
+[简体中文](../../zh/commands/logicpush.md)
+
 Move local computations to reduce structural bias in later mapping. Set the target LUT width with `-K`.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `genpop`
 
+[简体中文](../../zh/commands/genpop.md)
+
 Construct a cascade of population-count LUTs to study how stages encode the number of asserted inputs.
 
 ## When to use

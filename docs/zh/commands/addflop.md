@@ -1,5 +1,7 @@
 # `addflop`
 
+[English](../../en/commands/addflop.md)
+
 给没有寄存器的 AIG 加一个占位寄存器，便于测试需要时序输入的流程。
 
 ## 何时用

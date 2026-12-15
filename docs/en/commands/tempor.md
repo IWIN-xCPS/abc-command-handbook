@@ -1,5 +1,7 @@
 # `tempor`
 
+[简体中文](../../zh/commands/tempor.md)
+
 Separate startup behavior from later sequential behavior to check the initialization prefix and remaining property separately.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&cof`
 
+[简体中文](../../zh/commands/gia-cof.md)
+
 Fix an input to a constant and inspect the function on the remaining variables. Input numbering starts at zero.
 
 ## When to use

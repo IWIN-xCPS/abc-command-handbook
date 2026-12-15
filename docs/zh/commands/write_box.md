@@ -1,5 +1,7 @@
 # `write_box`
 
+[English](../../en/commands/write_box.md)
+
 把当前盒库写入单独文件，方便在另一会话恢复模块的边界模型。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `order`
 
+[English](../../en/commands/order.md)
+
 为组合输入计算静态变量顺序，或从文件读取指定次序，用于控制后续 BDD 构造。
 
 ## 何时用

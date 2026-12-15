@@ -1,5 +1,7 @@
 # `%read`
 
+[简体中文](../../zh/commands/word-read.md)
+
 Read a supported Verilog, SMT or NDR design into the word-level workspace and retain operations and widths for analysis.
 
 ## When to use

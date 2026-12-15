@@ -1,5 +1,7 @@
 # `&transduction`
 
+[English](../../en/commands/gia-transduction.md)
+
 尝试重新连接组合逻辑中可以改变的部分，同时保持电路输出不变。
 
 ## 何时用

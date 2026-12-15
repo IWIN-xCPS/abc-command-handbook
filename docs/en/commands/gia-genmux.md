@@ -1,5 +1,7 @@
 # `&genmux`
 
+[简体中文](../../zh/commands/gia-genmux.md)
+
 Specify a multiplexer tree by control count or grouping string.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `resub_core`
 
+[简体中文](../../zh/commands/resub_core.md)
+
 Search one resubstitution instance over several rounds.
 
 ## When to use

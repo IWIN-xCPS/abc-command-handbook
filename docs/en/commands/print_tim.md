@@ -1,5 +1,7 @@
 # `print_tim`
 
+[简体中文](../../zh/commands/print_tim.md)
+
 Inspect the timing manager attached to the GIA. Verbose mode also reports box-copy information.
 
 ## When to use

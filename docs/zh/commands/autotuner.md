@@ -1,5 +1,7 @@
 # `autotuner`
 
+[English](../../en/commands/autotuner.md)
+
 根据配置与设计文件清单试验多组优化方案。
 
 ## 何时用

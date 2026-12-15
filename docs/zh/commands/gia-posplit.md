@@ -1,5 +1,7 @@
 # `&posplit`
 
+[English](../../en/commands/gia-posplit.md)
+
 对性质输出所依赖的一部分变量取余因子，把不同赋值下的性质拆开检查。
 
 ## 何时用

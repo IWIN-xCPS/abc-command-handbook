@@ -1,5 +1,7 @@
 # `&compress3rs`
 
+[English](../../en/commands/gia-compress3rs.md)
+
 用多轮重写压缩 GIA，允许逻辑变深。对照运行前后的 AND 数与最大层级。
 
 ## 何时用

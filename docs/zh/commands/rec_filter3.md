@@ -1,5 +1,7 @@
 # `rec_filter3`
 
+[English](../../en/commands/rec_filter3.md)
+
 检查或调整已载入 LMS 库针对晚到输入的精确筛选和获胜结构缓存。`-v` 只查看状态。
 
 ## 何时用

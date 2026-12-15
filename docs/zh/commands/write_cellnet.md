@@ -1,5 +1,7 @@
 # `write_cellnet`
 
+[English](../../en/commands/write_cellnet.md)
+
 提取单元和网络连接信息，供后续布局或连接分析使用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `compress`
 
+[简体中文](../../zh/commands/compress.md)
+
 Alternate balancing and rewriting in the six steps of `resyn`, relaxing level requirements with `-l` on every pass.
 
 ## When to use

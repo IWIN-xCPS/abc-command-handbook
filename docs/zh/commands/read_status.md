@@ -1,5 +1,7 @@
 # `read_status`
 
+[English](../../en/commands/read_status.md)
+
 从验证日志恢复求解状态，配合 write_status 在会话间传递结果。
 
 ## 何时用

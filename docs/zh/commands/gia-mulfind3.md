@@ -1,5 +1,7 @@
 # `&mulfind3`
 
+[English](../../en/commands/gia-mulfind3.md)
+
 预留的乘法器识别命令，目前不会执行搜索。
 
 ## 何时用

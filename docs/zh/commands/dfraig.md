@@ -1,5 +1,7 @@
 # `dfraig`
 
+[English](../../en/commands/dfraig.md)
+
 在普通 AIG 上使用 DAR 做功能归约。可保留等价实现，或单独启用更激进的推测模式。
 
 ## 何时用

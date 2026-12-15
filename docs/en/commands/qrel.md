@@ -1,5 +1,7 @@
 # `qrel`
 
+[简体中文](../../zh/commands/qrel.md)
+
 Convert a sequential network into a combinational relation of allowed state transitions. Primary inputs are quantified out by default.
 
 ## When to use

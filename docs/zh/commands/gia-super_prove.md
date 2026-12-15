@@ -1,5 +1,7 @@
 # `&super_prove`
 
+[English](../../en/commands/gia-super_prove.md)
+
 组合简化、证明和抽象引擎处理困难的验证目标。先明确性质输出与初态，再分配求解预算。
 
 ## 何时用

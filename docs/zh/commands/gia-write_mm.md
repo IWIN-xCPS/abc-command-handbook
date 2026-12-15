@@ -1,5 +1,7 @@
 # `&write_mm`
 
+[English](../../en/commands/gia-write_mm.md)
+
 将已有标准单元映射信息的 GIA 转为网络并写入映射文件。仅做 LUT 映射不能满足这一前提。
 
 ## 何时用

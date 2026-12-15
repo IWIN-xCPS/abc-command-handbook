@@ -1,5 +1,7 @@
 # `&sattest`
 
+[简体中文](../../zh/commands/gia-sattest.md)
+
 Exercise on-demand CNF loading to inspect how constraints enter the solver.
 
 ## When to use

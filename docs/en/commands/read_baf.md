@@ -1,5 +1,7 @@
 # `read_baf`
 
+[简体中文](../../zh/commands/read_baf.md)
+
 Restore a network from ABC's binary AIG format. Use the AIGER reader for AIGER files.
 
 ## When to use

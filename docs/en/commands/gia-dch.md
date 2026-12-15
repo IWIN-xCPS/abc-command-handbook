@@ -1,5 +1,7 @@
 # `&dch`
 
+[简体中文](../../zh/commands/gia-dch.md)
+
 Find equivalent structures in the ABC9 graph (GIA). The default keeps alternatives for mapping. Use `-e` to merge equivalent nodes directly.
 
 ![Two equivalent implementations for the mapper](../figures/gia-dch.svg)

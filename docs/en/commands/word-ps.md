@@ -1,5 +1,7 @@
 # `%ps`
 
+[简体中文](../../zh/commands/word-ps.md)
+
 Count word-level ports, registers and operators. Use &ps after bit blasting to inspect two-input ANDs.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&rewire2`
 
+[English](../../en/commands/gia-rewire2.md)
+
 在改接搜索中加入连续无改善停止条件。外部关心集需与当前图的组合接口兼容。
 
 ## 何时用

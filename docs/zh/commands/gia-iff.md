@@ -1,5 +1,7 @@
 # `&iff`
 
+[English](../../en/commands/gia-iff.md)
+
 在已有 LUT 映射上试验结构化 LUT 实现。需要当前 LUT 库来评估候选。四输入 LUT 打包需要最大输入数为 7 或 10 的库。
 
 ## 何时用

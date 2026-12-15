@@ -1,5 +1,7 @@
 # `write_gml`
 
+[简体中文](../../zh/commands/write_gml.md)
+
 Serialize the network as GML for node and edge analysis in graph tools.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_pla`
 
+[简体中文](../../zh/commands/write_pla.md)
+
 Export a two-level product cover. Collapse a multilevel network first and inspect the resulting size.
 
 ## When to use

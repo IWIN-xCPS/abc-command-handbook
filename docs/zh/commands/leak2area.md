@@ -1,5 +1,7 @@
 # `leak2area`
 
+[English](../../en/commands/leak2area.md)
+
 在库中把面积代价改为原面积和漏电值的加权和，方便用面积优化器探索漏电权衡。
 
 ## 何时用

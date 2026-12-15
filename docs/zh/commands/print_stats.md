@@ -1,5 +1,7 @@
 # `print_stats`
 
+[English](../../en/commands/print_stats.md)
+
 查看 ABC 普通当前网络的规模与深度，输出字段随网络表示而变化。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `dprove`
 
+[English](../../en/commands/dprove.md)
+
 在已有时序 miter 上尝试证明坏输出不可达，可结合多种时序化简和验证过程。
 
 ## 何时用

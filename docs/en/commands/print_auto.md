@@ -1,5 +1,7 @@
 # `print_auto`
 
+[简体中文](../../zh/commands/print_auto.md)
+
 Look for XOR shifts that preserve an output function. Try complementing both inputs of a two-input XOR.
 
 ## When to use

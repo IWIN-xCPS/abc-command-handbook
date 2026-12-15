@@ -1,5 +1,7 @@
 # `&write_resub`
 
+[简体中文](../../zh/commands/gia-write_resub.md)
+
 Write the graph in resubstitution format for separate analysis of replacement nodes and candidate signals. This example also writes a companion .sol file.
 
 ## When to use

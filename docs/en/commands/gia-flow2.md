@@ -1,5 +1,7 @@
 # `&flow2`
 
+[简体中文](../../zh/commands/gia-flow2.md)
+
 Optionally balance sums of products during synthesis and inspect mapped depth at the chosen LUT size.
 
 ## When to use

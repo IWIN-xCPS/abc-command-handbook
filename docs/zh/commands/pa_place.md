@@ -1,5 +1,7 @@
 # `pa_place`
 
+[English](../../en/commands/pa_place.md)
+
 为结构哈希 AIG 或单元网络建立初始布局，供布局感知的重写、重构和重代入使用。
 
 ## 何时用

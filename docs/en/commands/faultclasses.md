@@ -1,5 +1,7 @@
 # `faultclasses`
 
+[简体中文](../../zh/commands/faultclasses.md)
+
 Group equivalent faults in a mapped netlist to reduce redundant test targets. Generation mode writes a fault list.
 
 ## When to use

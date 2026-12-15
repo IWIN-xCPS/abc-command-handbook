@@ -1,5 +1,7 @@
 # `&drwsat`
 
+[English](../../en/commands/gia-drwsat.md)
+
 快速执行重写、因式分解、再重写，供验证前化简普通 AIG。求解仍需单独执行。
 
 ## 何时用

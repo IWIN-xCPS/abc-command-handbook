@@ -1,5 +1,7 @@
 # `write_json`
 
+[English](../../en/commands/write_json.md)
+
 写出会话保存的 JSON 对象。先用 read_json 装入数据，普通网表需要对应的网表写出器。
 
 ## 何时用

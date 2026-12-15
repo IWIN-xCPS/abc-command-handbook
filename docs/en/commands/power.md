@@ -1,5 +1,7 @@
 # `power`
 
+[简体中文](../../zh/commands/power.md)
+
 Estimate power using Liberty data and switching across simulation frames. Prefix frames provide a warm-up period.
 
 ## When to use

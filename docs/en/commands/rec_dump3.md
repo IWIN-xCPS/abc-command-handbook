@@ -1,5 +1,7 @@
 # `rec_dump3`
 
+[简体中文](../../zh/commands/rec_dump3.md)
+
 Write recorded subgraphs as an AIGER library or request text or binary truth tables when only functions are needed.
 
 ## When to use

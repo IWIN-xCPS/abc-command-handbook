@@ -1,5 +1,7 @@
 # `&abs_create`
 
+[简体中文](../../zh/commands/gia-abs_create.md)
+
 Mark the registers to retain by zero-based index. Separate indices with commas and use `&abs_derive` to inspect the model.
 
 ## When to use

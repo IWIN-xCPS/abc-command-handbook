@@ -1,5 +1,7 @@
 # `eco`
 
+[简体中文](../../zh/commands/eco.md)
+
 Try to generate a local patch that makes an existing circuit satisfy a revised specification.
 
 ## When to use

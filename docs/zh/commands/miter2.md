@@ -1,5 +1,7 @@
 # `miter2`
 
+[English](../../en/commands/miter2.md)
+
 按文件列出的内部节点名称构造专用 miter。先从带有原始名称的 BLIF 逻辑网络开始。
 
 ## 何时用

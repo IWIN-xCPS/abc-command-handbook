@@ -1,5 +1,7 @@
 # `kcs`
 
+[简体中文](../../zh/commands/kcs.md)
+
 Apply k-Liveness to check repeated visits under increasing bounds. Inspect the proof status at each k.
 
 ## When to use

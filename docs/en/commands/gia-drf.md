@@ -1,5 +1,7 @@
 # `&drf`
 
+[简体中文](../../zh/commands/gia-drf.md)
+
 Run one refactoring pass on a plain GIA and cache reusable factorizations. Level preservation starts enabled.
 
 ## When to use

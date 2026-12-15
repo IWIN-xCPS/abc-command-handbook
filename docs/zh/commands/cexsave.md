@@ -1,5 +1,7 @@
 # `cexsave`
 
+[English](../../en/commands/cexsave.md)
+
 将当前时序反例复制到独立保存槽，供后续加载或合并。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&store`
 
+[English](../../en/commands/gia-store.md)
+
 在会话中保存不同的 AIG 结构并打印存储统计。清空存储会丢失已收集的结构。
 
 ## 何时用

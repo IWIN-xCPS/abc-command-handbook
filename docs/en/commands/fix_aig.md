@@ -1,5 +1,7 @@
 # `fix_aig`
 
+[简体中文](../../zh/commands/fix_aig.md)
+
 Convert an AIG back to logic, resolve unknown initialization, then rehash and normalize the initial state to zero.
 
 ## When to use

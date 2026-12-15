@@ -1,5 +1,7 @@
 # `&of`
 
+[English](../../en/commands/gia-of.md)
+
 从未映射的 GIA 搜索 LUT 覆盖，可把优化目标从最大层数切换到平均层数。
 
 ## 何时用

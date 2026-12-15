@@ -1,5 +1,7 @@
 # `dsd_save`
 
+[简体中文](../../zh/commands/dsd_save.md)
+
 Save the active DSD manager’s structures and state to a file for reuse in another session.
 
 ## When to use

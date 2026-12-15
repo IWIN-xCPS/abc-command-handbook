@@ -1,5 +1,7 @@
 # `lutexact2`
 
+[简体中文](../../zh/commands/lutexact2.md)
+
 Synthesize a general LUT topology exactly.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&pfan`
 
+[简体中文](../../zh/commands/gia-pfan.md)
+
 Inspect fanin and fanout distributions and list a requested number of high-fanout nodes to locate heavily shared signals.
 
 ## When to use

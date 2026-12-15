@@ -1,5 +1,7 @@
 # `print_latch`
 
+[English](../../en/commands/print_latch.md)
+
 查看锁存器和寄存器的分布与初始状态。时序变换前后可据此核对状态边界。
 
 ## 何时用

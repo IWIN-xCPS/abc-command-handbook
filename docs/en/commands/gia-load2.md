@@ -1,5 +1,7 @@
 # `&load2`
 
+[简体中文](../../zh/commands/gia-load2.md)
+
 Move the `&save2` snapshot into the current GIA and clear that slot. Save again before attempting another restore.
 
 ## When to use

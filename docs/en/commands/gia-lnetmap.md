@@ -1,5 +1,7 @@
 # `&lnetmap`
 
+[简体中文](../../zh/commands/gia-lnetmap.md)
+
 Try LNet’s grouped-output LUT mapping. The resulting logic network goes to the ordinary workspace for inspection with `print_stats`.
 
 ## When to use

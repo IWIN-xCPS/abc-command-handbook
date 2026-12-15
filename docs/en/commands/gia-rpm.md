@@ -1,5 +1,7 @@
 # `&rpm`
 
+[简体中文](../../zh/commands/gia-rpm.md)
+
 Check range equivalence at cuts to seek a smaller structural parameterization of the inputs before verification.
 
 ## When to use

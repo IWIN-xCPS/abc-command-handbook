@@ -1,5 +1,7 @@
 # `&load`
 
+[简体中文](../../zh/commands/gia-load.md)
+
 Copy the best graph saved by `&save` into the current GIA with its mapping, allowing repeated trials from the same result.
 
 ## When to use

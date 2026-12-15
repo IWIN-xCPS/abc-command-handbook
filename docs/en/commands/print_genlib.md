@@ -1,5 +1,7 @@
 # `print_genlib`
 
+[简体中文](../../zh/commands/print_genlib.md)
+
 List gates in the active GENLIB library to check functions and costs before mapping. Use `-s` for a compact listing.
 
 ## When to use

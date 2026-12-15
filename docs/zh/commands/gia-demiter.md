@@ -1,5 +1,7 @@
 # `&demiter`
 
+[English](../../en/commands/gia-demiter.md)
+
 从单输出比较电路拆出差异项，默认尝试分解顶层 OR。结果取决于输入保留的结构。
 
 ## 何时用

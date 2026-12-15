@@ -1,5 +1,7 @@
 # `&dsdinfo`
 
+[简体中文](../../zh/commands/gia-dsdinfo.md)
+
 Inspect disjoint-support relationships for one input. The matrix path requires a single-output graph, so extract the target cone first.
 
 ## When to use

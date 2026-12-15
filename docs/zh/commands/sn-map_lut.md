@@ -1,5 +1,7 @@
 # `@map_lut`
 
+[English](../../en/commands/sn-map_lut.md)
+
 保留模块层次，分别运行各分区的 LUT 映射脚本。串行模式会把最后处理的分区留在 GIA 工作区。
 
 ## 何时用

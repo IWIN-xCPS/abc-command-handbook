@@ -1,5 +1,7 @@
 # `&rex2gia`
 
+[English](../../en/commands/gia-rex2gia.md)
+
 把正则表达式编译为时序与反图，以输入符号驱动自动机状态转移。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `bseval`
 
+[简体中文](../../zh/commands/bseval.md)
+
 Evaluate candidate bound sets for decomposing a hexadecimal truth table.
 
 ## When to use

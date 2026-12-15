@@ -1,5 +1,7 @@
 # `frames`
 
+[简体中文](../../zh/commands/frames.md)
+
 Unroll multiple register transitions into combinational logic. Use `-i` to fix the initial state for post-reset analysis.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `lutcas`
 
+[简体中文](../../zh/commands/lutcas.md)
+
 Organize mapped LUTs into cascades using logic and direct-connection delays. Existing nodes must fit the chosen capacity.
 
 ## When to use

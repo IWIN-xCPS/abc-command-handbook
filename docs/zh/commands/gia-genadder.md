@@ -1,5 +1,7 @@
 # `&genadder`
 
+[English](../../en/commands/gia-genadder.md)
+
 指定操作数位宽生成加法器。
 
 ## 何时用

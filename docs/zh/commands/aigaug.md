@@ -1,5 +1,7 @@
 # `aigaug`
 
+[English](../../en/commands/aigaug.md)
+
 在与反相图的不同位置随机选择变换，尝试生成同一电路的不同结构。
 
 ## 何时用

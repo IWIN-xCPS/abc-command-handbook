@@ -1,5 +1,7 @@
 # `write_cex`
 
+[简体中文](../../zh/commands/write_cex.md)
+
 Write the solver's counterexample to a file to reproduce the first output mismatch.
 
 ## When to use

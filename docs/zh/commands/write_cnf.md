@@ -1,5 +1,7 @@
 # `write_cnf`
 
+[English](../../en/commands/write_cnf.md)
+
 把当前电路的可满足性问题写成 DIMACS CNF 文件，供外部 SAT 求解器使用。
 
 ## 何时用

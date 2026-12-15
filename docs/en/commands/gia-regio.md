@@ -1,5 +1,7 @@
 # `&regio`
 
+[简体中文](../../zh/commands/gia-regio.md)
+
 Register both primary inputs and outputs by default while retaining internal structure. Account for the added cycles during verification.
 
 ## When to use

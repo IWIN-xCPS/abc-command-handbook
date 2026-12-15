@@ -1,5 +1,7 @@
 # `&exorcism`
 
+[简体中文](../../zh/commands/gia-exorcism.md)
+
 Heuristically combine cubes in an exclusive sum of products and write a file. Start from the current graph or an existing ESOP file.
 
 ## When to use

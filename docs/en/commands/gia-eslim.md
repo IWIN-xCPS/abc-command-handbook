@@ -1,5 +1,7 @@
 # `&eslim`
 
+[简体中文](../../zh/commands/gia-eslim.md)
+
 Improve local circuits with SAT-based exact synthesis. Mode 1 bounds both exported AIG size and depth.
 
 ## When to use

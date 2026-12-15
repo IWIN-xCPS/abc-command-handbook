@@ -1,5 +1,7 @@
 # `read_json`
 
+[简体中文](../../zh/commands/read_json.md)
+
 Parse JSON objects and strings into session storage for write_json. The objects do not automatically become the current logic network.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `%memabs2`
 
+[English](../../en/commands/word-memabs2.md)
+
 建立存储器的抽象表示并更新字级网络，适合在位展开前观察建模规模。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&iwls21test`
 
+[English](../../en/commands/gia-iwls21test.md)
+
 按 IWLS 2021 竞赛数据格式测试分类电路。
 
 ## 何时用

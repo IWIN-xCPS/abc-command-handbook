@@ -1,5 +1,7 @@
 # `lutcasdec`
 
+[简体中文](../../zh/commands/lutcasdec.md)
+
 Decompose a single-output AIG into a bounded number of LUT stages. Tune direct rails and shared variables between stages.
 
 ## When to use

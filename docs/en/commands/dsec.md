@@ -1,5 +1,7 @@
 # `dsec`
 
+[简体中文](../../zh/commands/dsec.md)
+
 Check whether two registered designs, starting in their respective initial states, produce matching outputs cycle by cycle for the same inputs.
 
 ## When to use

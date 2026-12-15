@@ -1,5 +1,7 @@
 # `satclp`
 
+[简体中文](../../zh/commands/satclp.md)
+
 Use SAT to collapse multilevel logic into sums of products. Bound cover size and conflicts to control expansion cost.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&dc2`
 
+[English](../../en/commands/gia-dc2.md)
+
 在 GIA 上运行多轮平衡、重写和重构，生成一张新的与反图。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&lnetopt`
 
+[English](../../en/commands/gia-lnetopt.md)
+
 按输入支持大小、输出组和样本阈值优化 LNet 电路，成功时替换当前 GIA。
 
 ## 何时用

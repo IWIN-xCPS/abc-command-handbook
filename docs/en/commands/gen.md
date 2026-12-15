@@ -1,5 +1,7 @@
 # `gen`
 
+[简体中文](../../zh/commands/gen.md)
+
 Generate a regular test circuit of a chosen size, such as a ripple-carry adder, multiplier or sorting network.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `inv_get`
 
+[简体中文](../../zh/commands/inv_get.md)
+
 Convert a PDR invariant into an ordinary network.
 
 ## When to use

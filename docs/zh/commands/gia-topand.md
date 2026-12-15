@@ -1,5 +1,7 @@
 # `&topand`
 
+[English](../../en/commands/gia-topand.md)
+
 按组合差异电路顶层的与结构做分解，观察性质目标能否拆成更小的部分。
 
 ## 何时用

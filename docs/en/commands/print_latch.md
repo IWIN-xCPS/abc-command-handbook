@@ -1,5 +1,7 @@
 # `print_latch`
 
+[简体中文](../../zh/commands/print_latch.md)
+
 Inspect latches and their initial states. Compare the state boundary before and after sequential transformations.
 
 ## When to use

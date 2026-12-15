@@ -1,5 +1,7 @@
 # `&genprefix`
 
+[简体中文](../../zh/commands/gia-genprefix.md)
+
 Search for a shallow prefix adder.
 
 ## When to use

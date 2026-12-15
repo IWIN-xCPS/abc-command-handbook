@@ -1,5 +1,7 @@
 # `&qbf`
 
+[简体中文](../../zh/commands/gia-qbf.md)
+
 Find parameter values that force one combinational output high for every assignment of the remaining inputs. The first P primary inputs are parameters.
 
 ## When to use

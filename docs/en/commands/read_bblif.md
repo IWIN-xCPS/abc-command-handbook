@@ -1,5 +1,7 @@
 # `read_bblif`
 
+[简体中文](../../zh/commands/read_bblif.md)
+
 Import binary BLIF and pair it with write_bblif to test a network round trip.
 
 ## When to use

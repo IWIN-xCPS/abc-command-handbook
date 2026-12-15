@@ -1,5 +1,7 @@
 # `&reachn`
 
+[简体中文](../../zh/commands/gia-reachn.md)
+
 Use a nonlinear quantification schedule to control intermediate BDD sizes during successor computation.
 
 ## When to use

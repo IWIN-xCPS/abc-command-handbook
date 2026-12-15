@@ -1,5 +1,7 @@
 # `senseinput`
 
+[English](../../en/commands/senseinput.md)
+
 在约束条件下分析输出对输入的敏感性，要求组合 AIG 至少有两个输出。
 
 ## 何时用

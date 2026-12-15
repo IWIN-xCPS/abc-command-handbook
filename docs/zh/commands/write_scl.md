@@ -1,5 +1,7 @@
 # `write_scl`
 
+[English](../../en/commands/write_scl.md)
+
 把已解析的 Liberty 数据写为 SCL 库文件，之后可用 `read_scl` 恢复该模型。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&sec`
 
+[简体中文](../../zh/commands/gia-sec.md)
+
 Compare two single-clock HDL designs or check an existing miter with -m.
 
 ## When to use

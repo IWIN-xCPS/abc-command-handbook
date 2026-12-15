@@ -1,5 +1,7 @@
 # `%memabs`
 
+[简体中文](../../zh/commands/word-memabs.md)
+
 Alternate memory abstraction and counterexample checks to reduce the amount of stored state represented explicitly during verification.
 
 ## When to use

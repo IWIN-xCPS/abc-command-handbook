@@ -1,5 +1,7 @@
 # `wrap`
 
+[English](../../en/commands/wrap.md)
+
 把文本的各行包装成 C 语言打印语句写入另一文件。
 
 ## 何时用

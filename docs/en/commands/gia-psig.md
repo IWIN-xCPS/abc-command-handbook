@@ -1,5 +1,7 @@
 # `&psig`
 
+[简体中文](../../zh/commands/gia-psig.md)
+
 Inspect sequential control structure by recognizing enable, set and reset signals around registers.
 
 ## When to use

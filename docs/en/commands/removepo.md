@@ -1,5 +1,7 @@
 # `removepo`
 
+[简体中文](../../zh/commands/removepo.md)
+
 Remove a constant output by zero-based index. The default tests for constant 0 and `-z` selects constant 1.
 
 ## When to use

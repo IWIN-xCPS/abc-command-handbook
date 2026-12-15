@@ -2,6 +2,7 @@
 import argparse, html, io
 from reference_runs import REF,entries
 from options import *
+from languages import add_switch
 from option_effects import correction, UNUSED
 from sources import batch,tier,ADVANCED,PIN
 BASE='https://github.com/berkeley-abc/abc/blob/'+PIN+'/'
@@ -292,7 +293,7 @@ def page(n,lang):
     related=[k for k in dict.fromkeys(steps+group.split()+context) if k in index and k!=n]
     if n in {'|merge','|test'} and 'espresso' not in related:related.insert(0,'espresso')
     p.append(' · '.join([link(k) for k in related]+[t('[术语表](../glossary.md)','[Glossary](../glossary.md)')]))
-    return '\n\n'.join(p)+'\n'
+    return add_switch('\n\n'.join(p)+'\n',lang,ir['id']+'.md',True)
 
 def build(check):
     updated=0
@@ -323,7 +324,7 @@ def build(check):
         for g in ['Core']+sorted(set(r['group'] for r in index.values())):
             doc.append('## '+('核心命令' if z and g=='Core' else g))
             doc.append(' · '.join(link(n).replace('](','](commands/') for n,ir in index.items() if (n in CORE if g=='Core' else ir['group']==g)))
-        save(ROOT/'docs'/lang/'index.md','\n\n'.join(doc)+'\n')
+        save(ROOT/'docs'/lang/'index.md',add_switch('\n\n'.join(doc)+'\n',lang,'index.md'))
     print('827 canonical pages per language.',dict(Counter(state(n) for n in index)),updated,'updates')
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

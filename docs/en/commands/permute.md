@@ -1,5 +1,7 @@
 # `permute`
 
+[简体中文](../../zh/commands/permute.md)
+
 Randomly permute interfaces or nodes using a fixed seed for repeatability. Restore correspondence before positional comparison.
 
 ## When to use

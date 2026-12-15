@@ -1,5 +1,7 @@
 # `append`
 
+[English](../../en/commands/append.md)
+
 在当前 AIG 中接入另一份组合逻辑，按名复用已有输入并追加输出，便于同时观察两组函数。
 
 ## 何时用

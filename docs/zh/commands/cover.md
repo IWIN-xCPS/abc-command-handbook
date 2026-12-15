@@ -1,5 +1,7 @@
 # `cover`
 
+[English](../../en/commands/cover.md)
+
 将 AIG 分解成局部积之和或异或积之和，适合考察双层逻辑覆盖与共享。
 
 ## 何时用

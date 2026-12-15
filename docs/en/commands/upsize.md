@@ -1,5 +1,7 @@
 # `upsize`
 
+[简体中文](../../zh/commands/upsize.md)
+
 Increase drive strength selectively on critical paths and compare delay gains against area cost.
 
 ## When to use

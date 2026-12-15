@@ -1,5 +1,7 @@
 # `&icheck`
 
+[简体中文](../../zh/commands/gia-icheck.md)
+
 Run a specialized induction check over a selected number of frames and search for a smaller sufficient set of next-state functions.
 
 ## When to use

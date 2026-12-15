@@ -1,5 +1,7 @@
 # `rec_collect3`
 
+[English](../../en/commands/rec_collect3.md)
+
 记录六输入 LMS 库选中的函数和输入到达信息。`-r` 开始采样，无开关时指定文件导出。
 
 ## 何时用

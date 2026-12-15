@@ -1,5 +1,7 @@
 # `&bmiter`
 
+[简体中文](../../zh/commands/gia-bmiter.md)
+
 Build a boundary miter for the current specification and an implementation. Check boundary port correspondence before running it.
 
 ## When to use

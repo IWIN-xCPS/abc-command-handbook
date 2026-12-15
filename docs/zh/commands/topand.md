@@ -1,5 +1,7 @@
 # `topand`
 
+[English](../../en/commands/topand.md)
+
 沿单输出组合 miter 顶端的与结构拆分目标。要求输出直接由未取反的与节点驱动。
 
 ## 何时用

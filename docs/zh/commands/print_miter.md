@@ -1,5 +1,7 @@
 # `print_miter`
 
+[English](../../en/commands/print_miter.md)
+
 检视差异电路各输出当前可判定的状态。仍未化简的输出需要另行求解。
 
 ## 何时用

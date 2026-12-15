@@ -1,5 +1,7 @@
 # `print_gs`
 
+[简体中文](../../zh/commands/print_gs.md)
+
 Use the Liberty library to report mapped gate sizes and compare the distribution before and after resizing.
 
 ## When to use

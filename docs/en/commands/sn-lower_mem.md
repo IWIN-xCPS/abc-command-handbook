@@ -1,5 +1,7 @@
 # `@lower_mem`
 
+[简体中文](../../zh/commands/sn-lower_mem.md)
+
 Lower selected small arrays to registers and read multiplexers. Out-of-range reads return zero and out-of-range writes are ignored.
 
 ## When to use

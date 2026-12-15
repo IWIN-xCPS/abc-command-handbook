@@ -1,5 +1,7 @@
 # `dropsat`
 
+[English](../../en/commands/dropsat.md)
+
 根据逐输出反例数组把已找到反例的输出置零并清理逻辑，让后续求解集中于剩余目标。
 
 ## 何时用

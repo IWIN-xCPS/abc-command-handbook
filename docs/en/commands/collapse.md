@@ -1,5 +1,7 @@
 # `collapse`
 
+[简体中文](../../zh/commands/collapse.md)
+
 Build global output BDDs and collapse the network. Bound live BDD nodes to control memory on functions with large support.
 
 ## When to use

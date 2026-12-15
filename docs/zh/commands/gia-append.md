@@ -1,5 +1,7 @@
 # `&append`
 
+[English](../../en/commands/gia-append.md)
+
 把另一份 AIGER 电路并入当前图。默认各有输入和输出，选择共享输入时需核对接口。
 
 ## 何时用

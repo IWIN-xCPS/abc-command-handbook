@@ -1,5 +1,7 @@
 # `&splitprove`
 
+[简体中文](../../zh/commands/gia-splitprove.md)
+
 Split a combinational proof into cases. One counterexample refutes equivalence. A proof must cover all cases.
 
 ## When to use

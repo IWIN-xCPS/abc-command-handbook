@@ -1,5 +1,7 @@
 # `lutcasdec2`
 
+[简体中文](../../zh/commands/lutcasdec2.md)
+
 Search backward for a single-rail LUT cascade without SAT.
 
 ## When to use

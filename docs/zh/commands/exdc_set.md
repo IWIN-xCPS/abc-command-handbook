@@ -1,5 +1,7 @@
 # `exdc_set`
 
+[English](../../en/commands/exdc_set.md)
+
 从文件附加外部无关项。被标记的输入可允许实现差异，使用前先验证标记范围。
 
 ## 何时用

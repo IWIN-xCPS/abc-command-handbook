@@ -1,5 +1,7 @@
 # `eliminate`
 
+[简体中文](../../zh/commands/eliminate.md)
+
 Substitute internal functions into fanouts to remove intermediate logic. Bound the resulting support to control local growth.
 
 ## When to use

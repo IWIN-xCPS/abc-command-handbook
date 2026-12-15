@@ -1,5 +1,7 @@
 # `&resim`
 
+[简体中文](../../zh/commands/gia-resim.md)
+
 Replay a counterexample to refine candidate sequential equivalences. Check that both the candidate data and a counterexample exist first, since this revision can crash without a trace.
 
 ## When to use

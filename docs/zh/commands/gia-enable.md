@@ -1,5 +1,7 @@
 # `&enable`
 
+[English](../../en/commands/gia-enable.md)
+
 在寄存器输入上插入保持自身状态的选择路径来表达使能。去除模式用于已有使能结构。
 
 ## 何时用

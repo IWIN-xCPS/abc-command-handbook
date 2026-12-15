@@ -1,5 +1,7 @@
 # `@retime`
 
+[简体中文](../../zh/commands/sn-retime.md)
+
 Retime registers only when clock, reset, set and enable controls match, avoiding incompatible control boundaries.
 
 ## When to use

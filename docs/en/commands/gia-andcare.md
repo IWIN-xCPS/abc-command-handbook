@@ -1,5 +1,7 @@
 # `&andcare`
 
+[简体中文](../../zh/commands/gia-andcare.md)
+
 Intended to mask each output with a care set. Verify the result carefully because this revision reads the second fanin of a care output.
 
 ## When to use

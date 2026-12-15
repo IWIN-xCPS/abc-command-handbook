@@ -1,5 +1,7 @@
 # `&unate`
 
+[简体中文](../../zh/commands/gia-unate.md)
+
 Inspect unateness of combinational outputs. Positive unateness means raising an input cannot lower the output.
 
 ## When to use

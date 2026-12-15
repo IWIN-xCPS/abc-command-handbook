@@ -1,5 +1,7 @@
 # `&iff`
 
+[简体中文](../../zh/commands/gia-iff.md)
+
 Explore structured LUT implementations starting from a mapped GIA. The experiment requires a current LUT library. Packing four-input LUTs needs a library with a maximum size of seven or ten.
 
 ## When to use

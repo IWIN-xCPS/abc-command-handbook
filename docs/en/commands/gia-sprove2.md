@@ -1,5 +1,7 @@
 # `&sprove2`
 
+[简体中文](../../zh/commands/gia-sprove2.md)
+
 Replay a stored &sprove strategy with its matching design, trace file and build.
 
 ## When to use

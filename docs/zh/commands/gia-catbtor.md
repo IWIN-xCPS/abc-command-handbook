@@ -1,5 +1,7 @@
 # `&catbtor`
 
+[English](../../en/commands/gia-catbtor.md)
+
 解析并打印 BTOR 文件，便于在导入流程前检查表达式和节点引用。
 
 ## 何时用

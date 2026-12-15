@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ABC Command Handbook</title>
 <style>
 :root{--ink:#152b40;--sub:#4b647b;--tint:#e4effd;--accent:#115ad1;--line:#dae4ef;--soft:#f4f8fc;--mono:"Cascadia Mono","SFMono-Regular",Consolas,monospace}
@@ -134,7 +134,7 @@ article:focus,h1[tabindex]:focus,h2[tabindex]:focus,h3[tabindex]:focus{outline:n
 <script>
 const D=/*CATALOG*/;
 const $=s=>document.querySelector(s), art=$('article'), nav=$('nav'), rail=$('aside'), search=$('#search');
-let zh=true,key='rewrite',q='',observer;
+let zh=false,key='rewrite',q='',observer;
 const t=(a,b)=>zh?a:b, esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const keys=new Map(D.items.map(r=>[r.id,r])), resolve=new Map(), corpus=new Map(), statuses=['tested','conditional','limited'];
 const core=new Set(D.core),raw=new Set([...D.raw,...D.aliases.map(a=>a.name)]),previous=new Set(D.previous.map(x=>x.name));
@@ -147,7 +147,7 @@ for(const r of D.items){
 }
 for(const a of D.aliases)if(!a.unresolved&&resolve.has(a.canonical))resolve.set(a.name,resolve.get(a.canonical));
 function pref(k,v){try{if(v!==undefined)localStorage.setItem('handbook.'+k,v);return localStorage.getItem('handbook.'+k)}catch{return null}}
-zh=pref('lang')!=='en';
+zh=pref('lang')==='zh';
 function theme(v){
  document.documentElement.dataset.theme=v;
  $('#theme').textContent=v==='dark'?'☀':'☾';
@@ -429,6 +429,7 @@ function render(target){
  nav.setAttribute('aria-label',t('搜索与命令列表','Search and commands'));
  rail.setAttribute('aria-label',t('本页内容','On this page'));
  search.placeholder=t('搜索命令与全文  /','Search all guides  /');search.setAttribute('aria-label',search.placeholder);
+ $('#lang').lang=zh?'en':'zh-CN';
  $('#lang').textContent=t('English','中文');$('#topIndex').textContent=t('命令索引','Index');$('#topPaths').textContent=t('学习路线','Paths');$('#topLab').textContent=t('对照实验','Lab');$('#topStart').textContent=t('运行示例','Run examples');
  theme(document.documentElement.dataset.theme);menu();
  art.className=['index','versions'].includes(key)?'wide':'';rail.hidden=!!art.className;
@@ -467,7 +468,7 @@ function render(target){
  let step=i=>D.order[(id+i+D.order.length)%D.order.length];
  art.insertAdjacentHTML('beforeend',`<div class="foot"><a href="#${step(-1)}">← ${esc(D.docs[step(-1)].name)}</a><a href="#${step(1)}">${esc(D.docs[step(1)].name)} →</a></div>`)
  }
- document.title=art.querySelector('h1').textContent+' · ABC Handbook';
+ document.title=art.querySelector('h1').textContent+(zh?' · ABC 命令手册':' · ABC Command Handbook');
  const sections=[...art.querySelectorAll('h2, h3.experiment')];
  rail.innerHTML='<strong>'+t('本页内容','On this page')+'</strong>'+sections.map((e,i)=>`<a href="#${key}" class="${e.tagName==='H3'?'sub':''}" data-idx="${i}">${esc([...e.childNodes].filter(n=>n.tagName!=='BUTTON').map(n=>n.textContent).join(''))}</a>`).join('')+`<div class="assets"><a href="#glossary">${t('术语速查','Glossary')}</a><a href="#lab">${t('对照实验','Experiments')}</a></div><div class="assets"><strong>${t('自己试试','Try it yourself')}</strong><button onclick="archive()">↓ examples.zip</button><br><a href="#start">${t('如何运行示例','Run the examples')}</a><a href="#audit">${t("手册说明","About the handbook")}</a></div>`;
  const toc=[...rail.querySelectorAll('[data-idx]')];toc.forEach((a,i)=>a.onclick=e=>{e.preventDefault();focusSection(sections[i])});

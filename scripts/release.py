@@ -4,7 +4,10 @@ import hashlib, re, sys, tempfile, zipfile
 from sources import ROOT
 from preview import build
 
-TOP=('reports/coverage.md','reports/inventory.zh.md','reports/reproduction.md',
+TOP=('README.zh-CN.md','CONTRIBUTING.zh-CN.md',
+     'docs/assets/pilot-en.svg','docs/assets/pilot-zh.svg',
+     'reports/coverage.zh-CN.md','reports/reproduction.zh-CN.md','reports/inventory.md',
+     'reports/coverage.md','reports/inventory.zh.md','reports/reproduction.md',
      'README.md','CONTRIBUTING.md','LICENSE','ABC-COPYRIGHT.txt','abc.rc','requirements.txt',
      '.gitattributes','.gitignore','.github/workflows/handbook.yml','.github/workflows/pages.yml')
 RULES=(

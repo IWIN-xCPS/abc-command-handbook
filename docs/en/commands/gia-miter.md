@@ -1,5 +1,7 @@
 # `&miter`
 
+[简体中文](../../zh/commands/gia-miter.md)
+
 Build a difference circuit by comparing corresponding outputs of the GIA and another AIGER design. A separate proof determines whether a difference can reach one.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&resyn2rs`
 
+[简体中文](../../zh/commands/gia-resyn2rs.md)
+
 Move the GIA through the ordinary workspace for `resyn2rs` and its eight interleaved resubstitution passes, then retrieve the graph.
 
 ## When to use

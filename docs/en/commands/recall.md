@@ -1,5 +1,7 @@
 # `recall`
 
+[简体中文](../../zh/commands/recall.md)
+
 Recall a network by its saved step number. Replay the input flow if that step has fallen out of the backup history.
 
 ## When to use

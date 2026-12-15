@@ -1,5 +1,7 @@
 # `&compare`
 
+[English](../../en/commands/gia-compare.md)
+
 对照两个 AIG 文件的结构相似性。默认报告用于定位结构差异，功能比较需另行开启。
 
 ## 何时用

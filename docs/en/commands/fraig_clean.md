@@ -1,5 +1,7 @@
 # `fraig_clean`
 
+[简体中文](../../zh/commands/fraig_clean.md)
+
 Clear the internal snapshots reserved for FRAIG merging. Use this after the stored candidates are no longer needed.
 
 ## When to use

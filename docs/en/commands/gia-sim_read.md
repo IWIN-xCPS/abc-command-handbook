@@ -1,5 +1,7 @@
 # `&sim_read`
 
+[简体中文](../../zh/commands/gia-sim_read.md)
+
 Load simulation vectors for a combinational graph. Match the input count and bit order used to create the file.
 
 ## When to use

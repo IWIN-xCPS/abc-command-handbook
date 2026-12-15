@@ -1,5 +1,7 @@
 # `&nf2`
 
+[简体中文](../../zh/commands/gia-nf2.md)
+
 Guide candidate selection by the available standard cells. Use `-t` to preprocess constant and repeated pin connections.
 
 ## When to use

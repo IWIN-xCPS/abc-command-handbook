@@ -1,5 +1,7 @@
 # `rec_gen3`
 
+[简体中文](../../zh/commands/rec_gen3.md)
+
 Build a six-input LMS library from truth tables and arrivals. Canonicalize, deduplicate and retain area and pin-depth alternatives in a new file.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `refactor`
 
+[English](../../en/commands/refactor.md)
+
 从一片局部逻辑的真值表重新提取公因子，尝试用更少的与节点实现同一功能。
 
 ## 何时用

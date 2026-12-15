@@ -1,5 +1,7 @@
 # `|gen`
 
+[简体中文](../../zh/commands/pla-gen.md)
+
 Generate random or specialized products in the PLA workspace and inspect cube and literal counts.
 
 ## When to use

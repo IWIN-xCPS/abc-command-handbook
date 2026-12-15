@@ -1,5 +1,7 @@
 # `%retime`
 
+[简体中文](../../zh/commands/word-retime.md)
+
 Try relocating register boundaries in an NDR design.
 
 ## When to use

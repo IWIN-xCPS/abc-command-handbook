@@ -1,5 +1,7 @@
 # `&nf3`
 
+[简体中文](../../zh/commands/gia-nf3.md)
+
 Recover area structurally after cell mapping. With `-R` at least 2 the search can consider local two-cell decompositions.
 
 ## When to use

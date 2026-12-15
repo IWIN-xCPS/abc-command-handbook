@@ -1,5 +1,7 @@
 # `load_plugin`
 
+[English](../../en/commands/load_plugin.md)
+
 查询可信外部插件提供的命令，将它们注册到指定分组。
 
 ## 何时用

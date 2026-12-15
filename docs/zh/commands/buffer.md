@@ -1,5 +1,7 @@
 # `buffer`
 
+[English](../../en/commands/buffer.md)
+
 依据 Liberty 延迟和负载调整单元尺寸并插入缓冲器。可指定最大扇出以控制长驱动树。
 
 ## 何时用

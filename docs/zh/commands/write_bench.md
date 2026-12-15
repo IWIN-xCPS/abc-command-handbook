@@ -1,5 +1,7 @@
 # `write_bench`
 
+[English](../../en/commands/write_bench.md)
+
 将网络导出为 BENCH 门级描述。回读时核对反相与常量节点的表示。
 
 ## 何时用

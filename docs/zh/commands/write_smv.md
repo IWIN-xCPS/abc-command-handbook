@@ -1,5 +1,7 @@
 # `write_smv`
 
+[English](../../en/commands/write_smv.md)
+
 为模型检查工具写出 SMV 表示，核对状态边界与输出定义后再使用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&genmux`
 
+[English](../../en/commands/gia-genmux.md)
+
 用控制位数量或分组字符串指定多路器树。
 
 ## 何时用

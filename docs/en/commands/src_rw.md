@@ -1,5 +1,7 @@
 # `src_rw`
 
+[简体中文](../../zh/commands/src_rw.md)
+
 Run three rewrites with relaxed level limits. The last two allow zero gain to change the structure available to later searches.
 
 ## When to use

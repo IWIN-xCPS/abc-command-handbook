@@ -1,5 +1,7 @@
 # `drwsat`
 
+[English](../../en/commands/drwsat.md)
+
 在 SAT 求解前用 DAR 优化结构哈希网络。可插入平衡步骤，命令本身只改写电路。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `sleep`
 
+[简体中文](../../zh/commands/sleep.md)
+
 Pause for a number of seconds.
 
 ## When to use

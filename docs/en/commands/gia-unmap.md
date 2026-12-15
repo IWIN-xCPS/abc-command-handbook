@@ -1,5 +1,7 @@
 # `&unmap`
 
+[简体中文](../../zh/commands/gia-unmap.md)
+
 Clear mapping and packing information to remap the underlying graph. The -c switch takes a separate cell-to-LUT conversion path.
 
 ## When to use

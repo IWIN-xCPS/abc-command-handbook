@@ -1,5 +1,7 @@
 # `read_constr`
 
+[简体中文](../../zh/commands/read_constr.md)
+
 Load timing constraints for a standard-cell design. The new format binds constraints by port names, so load the design first.
 
 ## When to use

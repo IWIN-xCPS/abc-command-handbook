@@ -1,5 +1,7 @@
 # `&save`
 
+[简体中文](../../zh/commands/gia-save.md)
+
 Compare the current LUT mapping with the session's best result and update the first slot if selected. Retrieve it with &load.
 
 ## When to use

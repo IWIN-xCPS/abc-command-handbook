@@ -1,5 +1,7 @@
 # `&scorr2`
 
+[简体中文](../../zh/commands/gia-scorr2.md)
+
 Select a signal-correspondence engine through one entry point. This version defaults to the third engine, so record the selection.
 
 ## When to use

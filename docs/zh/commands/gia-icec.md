@@ -1,5 +1,7 @@
 # `&icec`
 
+[English](../../en/commands/gia-icec.md)
+
 检查两份电路能否互为逆映射。
 
 ## 何时用

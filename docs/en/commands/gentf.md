@@ -1,5 +1,7 @@
 # `gentf`
 
+[简体中文](../../zh/commands/gentf.md)
+
 Build threshold logic from input weights followed by a threshold. Set the arithmetic width with `-W`.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `ifif`
 
+[简体中文](../../zh/commands/ifif.md)
+
 Evaluate LUT clusters or cascades from existing node boundaries. Maximum fanin must fit the library and wire delay must stay below its pin-plus-wire delays.
 
 ## When to use

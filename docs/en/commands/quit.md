@@ -1,5 +1,7 @@
 # `quit`
 
+[简体中文](../../zh/commands/quit.md)
+
 Exit the command interpreter.
 
 ## When to use

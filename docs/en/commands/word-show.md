@@ -1,5 +1,7 @@
 # `%show`
 
+[简体中文](../../zh/commands/word-show.md)
+
 Visualize the word-level data flow with external graph tools before expanding individual bits.
 
 ## When to use

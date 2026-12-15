@@ -1,5 +1,7 @@
 # `%hierarchy`
 
+[简体中文](../../zh/commands/word-hierarchy.md)
+
 Mark a module so a later hierarchy pass can treat its instances as black boxes.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&show`
 
+[English](../../en/commands/gia-show.md)
+
 把当前 GIA 交给外部查看器绘制。适合检查小图或已有映射的局部连接。
 
 ## 何时用

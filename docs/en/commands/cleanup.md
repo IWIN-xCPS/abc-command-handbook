@@ -1,5 +1,7 @@
 # `cleanup`
 
+[简体中文](../../zh/commands/cleanup.md)
+
 On logic networks `cleanup` removes dangling logic. On structurally hashed AIGs it removes unused inputs and zero outputs by default and rebuilds port names.
 
 ## When to use

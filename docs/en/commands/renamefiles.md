@@ -1,5 +1,7 @@
 # `renamefiles`
 
+[简体中文](../../zh/commands/renamefiles.md)
+
 Rename files on disk in a selected directory.
 
 ## When to use

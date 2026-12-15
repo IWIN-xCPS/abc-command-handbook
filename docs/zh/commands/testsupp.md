@@ -1,5 +1,7 @@
 # `testsupp`
 
+[English](../../en/commands/testsupp.md)
+
 从文件读取真值表，去掉函数不依赖的变量，再按支撑规模整理输出。
 
 ## 何时用

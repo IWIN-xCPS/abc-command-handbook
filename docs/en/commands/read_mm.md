@@ -1,5 +1,7 @@
 # `read_mm`
 
+[简体中文](../../zh/commands/read_mm.md)
+
 Restore the ordinary network from a mapped file, clearing the previous verification status.
 
 ## When to use

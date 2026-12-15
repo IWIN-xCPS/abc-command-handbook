@@ -1,5 +1,7 @@
 # `&save2`
 
+[简体中文](../../zh/commands/gia-save2.md)
+
 Maintain a second best-mapping slot. Pair with &save to keep results selected under different objectives.
 
 ## When to use

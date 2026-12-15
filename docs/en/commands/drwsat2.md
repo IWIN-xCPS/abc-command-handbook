@@ -1,5 +1,7 @@
 # `drwsat2`
 
+[简体中文](../../zh/commands/drwsat2.md)
+
 Hash first, alternate DAR rewriting, refactoring and balancing, and merge signals midway with a low-conflict `ifraig` pass.
 
 ## When to use

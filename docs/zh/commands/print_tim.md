@@ -1,5 +1,7 @@
 # `print_tim`
 
+[English](../../en/commands/print_tim.md)
+
 检查 GIA 所附的时序管理器。详细模式还会列出盒实例的复制信息。
 
 ## 何时用

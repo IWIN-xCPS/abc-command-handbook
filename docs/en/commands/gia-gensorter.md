@@ -1,5 +1,7 @@
 # `&gensorter`
 
+[简体中文](../../zh/commands/gia-gensorter.md)
+
 Generate a pairwise sorting network.
 
 ## When to use

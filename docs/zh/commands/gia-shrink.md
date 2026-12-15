@@ -1,5 +1,7 @@
 # `&shrink`
 
+[English](../../en/commands/gia-shrink.md)
+
 依据现有映射的边界快速缩减逻辑。在相同 LUT 宽度下重新测量才能评估收益。
 
 ## 何时用

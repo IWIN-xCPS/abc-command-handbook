@@ -1,5 +1,7 @@
 # `print_status`
 
+[简体中文](../../zh/commands/print_status.md)
+
 Check the last verification result and see whether a counterexample was found.
 
 ## When to use

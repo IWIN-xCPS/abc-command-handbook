@@ -1,5 +1,7 @@
 # `&genrel`
 
+[English](../../en/commands/gia-genrel.md)
+
 按给定窗口输入和输出的节点编号枚举可行赋值，写出布尔关系供局部综合使用。
 
 ## 何时用

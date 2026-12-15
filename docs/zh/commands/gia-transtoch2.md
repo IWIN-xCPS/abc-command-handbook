@@ -1,5 +1,7 @@
 # `&transtoch2`
 
+[English](../../en/commands/gia-transtoch2.md)
+
 在单线程中反复尝试随机化的 transduction 优化，可为组合图附加外部无关条件。
 
 ## 何时用

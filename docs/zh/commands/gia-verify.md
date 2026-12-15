@@ -1,5 +1,7 @@
 # `&verify`
 
+[English](../../en/commands/gia-verify.md)
+
 对照文件检查当前组合设计，处理含盒子结构的图时先核对接口与时序信息。
 
 ## 何时用

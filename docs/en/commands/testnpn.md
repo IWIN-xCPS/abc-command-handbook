@@ -1,5 +1,7 @@
 # `testnpn`
 
+[简体中文](../../zh/commands/testnpn.md)
+
 Test canonical or semi-canonical NPN forms. Cofactor one-counts offer a quick screening alternative to exhaustive enumeration.
 
 ## When to use

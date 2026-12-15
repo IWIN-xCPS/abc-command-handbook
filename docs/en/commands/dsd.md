@@ -1,5 +1,7 @@
 # `dsd`
 
+[简体中文](../../zh/commands/dsd.md)
+
 Split outputs into subfunctions on disjoint input groups. Local mode requires a logic network with BDD functions.
 
 ## When to use

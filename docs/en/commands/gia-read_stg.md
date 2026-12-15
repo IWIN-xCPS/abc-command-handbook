@@ -1,5 +1,7 @@
 # `&read_stg`
 
+[简体中文](../../zh/commands/gia-read_stg.md)
+
 Read a state-transition graph and build a sequential AIG with K-hot encoding, using K asserted bits per state.
 
 ## When to use

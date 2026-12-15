@@ -1,5 +1,7 @@
 # `speedup`
 
+[English](../../en/commands/speedup.md)
+
 在 LUT 网络的关键路径附近引入等价候选，生成可供重新映射的选择 AIG。重映射后再判断延迟收益。
 
 ## 何时用

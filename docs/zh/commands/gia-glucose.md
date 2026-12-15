@@ -1,5 +1,7 @@
 # `&glucose`
 
+[English](../../en/commands/gia-glucose.md)
+
 用 Glucose 求解 DIMACS CNF，省略文件时处理当前 GIA。
 
 ## 何时用

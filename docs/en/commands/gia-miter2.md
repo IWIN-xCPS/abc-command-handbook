@@ -1,5 +1,7 @@
 # `&miter2`
 
+[简体中文](../../zh/commands/gia-miter2.md)
+
 Build a miter between two copies of the design using an initialization file. Its string must cover primary inputs as well as registers.
 
 ## When to use

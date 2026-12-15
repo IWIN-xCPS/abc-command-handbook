@@ -1,5 +1,7 @@
 # `&lneteval`
 
+[简体中文](../../zh/commands/gia-lneteval.md)
+
 Compute classification accuracy from saved simulation outputs, the current GIA output count and a group width. The higher group index wins a tie.
 
 ## When to use

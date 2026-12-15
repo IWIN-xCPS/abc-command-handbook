@@ -1,5 +1,7 @@
 # `&cfs`
 
+[English](../../en/commands/gia-cfs.md)
+
 用于研究仿真时哪些信号组合很少出现，哪些还没出现过。
 
 ## 何时用

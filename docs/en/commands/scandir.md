@@ -1,5 +1,7 @@
 # `scandir`
 
+[简体中文](../../zh/commands/scandir.md)
+
 Run this build's specialized directory scan.
 
 ## When to use

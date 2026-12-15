@@ -1,5 +1,7 @@
 # `topmost`
 
+[English](../../en/commands/topmost.md)
+
 只保留组合 AIG 最靠近输出的若干层，把截断边界作为新输入。
 
 ## 何时用

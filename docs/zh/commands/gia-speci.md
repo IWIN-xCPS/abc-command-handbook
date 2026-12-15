@@ -1,5 +1,7 @@
 # `&speci`
 
+[English](../../en/commands/gia-speci.md)
+
 通过推测归约检查候选等价类。先运行 `&equiv -s`，让当前时序图带有候选关系。
 
 ## 何时用

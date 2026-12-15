@@ -1,5 +1,7 @@
 # `fraig_trust`
 
+[English](../../en/commands/fraig_trust.md)
+
 将专门编码选择关系的积之和网络恢复为 AIG。输入中的备选实现被视为已经等价，须先确认来源。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `read_rom`
 
+[简体中文](../../zh/commands/read_rom.md)
+
 Convert a ROM table to PLA and load it as logic.
 
 ## When to use

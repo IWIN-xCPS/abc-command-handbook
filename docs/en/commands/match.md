@@ -1,5 +1,7 @@
 # `match`
 
+[简体中文](../../zh/commands/match.md)
+
 Use simulation to locate structural correspondences and changed regions between sequential designs before formal equivalence checking.
 
 ## When to use

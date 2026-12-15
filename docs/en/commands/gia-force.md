@@ -1,5 +1,7 @@
 # `&force`
 
+[简体中文](../../zh/commands/gia-force.md)
+
 Iteratively refine a one-dimensional order with FORCE to study how ordering affects connection span.
 
 ## When to use

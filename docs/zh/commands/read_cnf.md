@@ -1,5 +1,7 @@
 # `read_cnf`
 
+[English](../../en/commands/read_cnf.md)
+
 从 CNF 文件构造逻辑网络。需要求解可满足性时再调用求解器。
 
 ## 何时用

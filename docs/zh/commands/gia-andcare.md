@@ -1,5 +1,7 @@
 # `&andcare`
 
+[English](../../en/commands/gia-andcare.md)
+
 设计意图是让各输出与关心集相与。实现读取关心集输出的第二扇入，使用前须核实结果。
 
 ## 何时用

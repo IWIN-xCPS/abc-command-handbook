@@ -1,5 +1,7 @@
 # `dretime`
 
+[简体中文](../../zh/commands/dretime.md)
+
 Move register boundaries in a sequential AIG to reduce register count or push registers forward. Check initial behavior afterward.
 
 ## When to use

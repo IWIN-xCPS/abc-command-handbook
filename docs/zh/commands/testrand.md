@@ -1,5 +1,7 @@
 # `testrand`
 
+[English](../../en/commands/testrand.md)
+
 批量生成十六进制真值表。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `rec_embed3`
 
+[简体中文](../../zh/commands/rec_embed3.md)
+
 Encode a six-input LMS library as compact C initializer data for a build that embeds the library.
 
 ## When to use

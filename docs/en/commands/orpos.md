@@ -1,5 +1,7 @@
 # `orpos`
 
+[简体中文](../../zh/commands/orpos.md)
+
 Combine outputs into one disjunctive target. Any asserted original output activates it.
 
 ## When to use

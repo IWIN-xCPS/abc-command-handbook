@@ -1,5 +1,7 @@
 # `read_formula`
 
+[简体中文](../../zh/commands/read_formula.md)
+
 Create a logic network from a DSD expression. The asterisk denotes AND and the plus sign denotes XOR here.
 
 ## When to use

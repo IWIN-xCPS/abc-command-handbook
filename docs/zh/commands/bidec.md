@@ -1,5 +1,7 @@
 # `bidec`
 
+[English](../../en/commands/bidec.md)
+
 对已有局部 AIG 的节点尝试二分解，将复杂函数拆为两个子函数再组合。
 
 ## 何时用

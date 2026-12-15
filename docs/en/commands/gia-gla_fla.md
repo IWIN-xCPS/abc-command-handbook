@@ -1,5 +1,7 @@
 # `&gla_fla`
 
+[简体中文](../../zh/commands/gia-gla_fla.md)
+
 Convert a gate abstraction into a register selection for rebuilding the model at whole state-bit boundaries.
 
 ## When to use

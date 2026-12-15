@@ -1,5 +1,7 @@
 # `dsd_load`
 
+[简体中文](../../zh/commands/dsd_load.md)
+
 Restore a DSD manager from a file for structural matching or filtering.
 
 ## When to use

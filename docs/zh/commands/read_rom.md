@@ -1,5 +1,7 @@
 # `read_rom`
 
+[English](../../en/commands/read_rom.md)
+
 把 ROM 数据转换成 PLA 后载入网络。
 
 ## 何时用

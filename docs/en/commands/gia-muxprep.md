@@ -1,5 +1,7 @@
 # `&muxprep`
 
+[简体中文](../../zh/commands/gia-muxprep.md)
+
 Prepare decoded mux trees, priority chains and comparisons for mapping while guarding AIG depth.
 
 ## When to use

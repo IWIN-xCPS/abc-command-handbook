@@ -1,5 +1,7 @@
 # `@blast`
 
+[简体中文](../../zh/commands/sn-blast.md)
+
 Flatten a selected SN module into a GIA. Check the extraction boundary with `@status` before reinserting optimized logic.
 
 ## When to use

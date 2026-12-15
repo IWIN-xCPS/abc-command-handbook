@@ -1,5 +1,7 @@
 # `saucy3`
 
+[简体中文](../../zh/commands/saucy3.md)
+
 Analyze functional symmetry to find interchangeable inputs. Restrict analysis to one output if needed.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_hmetis`
 
+[简体中文](../../zh/commands/write_hmetis.md)
+
 Export a hypergraph for hMetis partitioning to study connections crossing partition boundaries.
 
 ## When to use

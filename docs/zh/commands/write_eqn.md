@@ -1,5 +1,7 @@
 # `write_eqn`
 
+[English](../../en/commands/write_eqn.md)
+
 将逻辑函数写成方程文本，便于手工核对中间信号。
 
 ## 何时用

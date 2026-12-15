@@ -1,5 +1,7 @@
 # `irws`
 
+[简体中文](../../zh/commands/irws.md)
+
 Use Ivy sequential AIG rewriting to seek replacements in register-related logic. Follow with a sequential equivalence check.
 
 ## When to use

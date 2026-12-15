@@ -1,5 +1,7 @@
 # `unfold`
 
+[English](../../en/commands/unfold.md)
+
 从差异逻辑中识别隐含约束，恢复为独立输出，便于检查约束与目标的分界。
 
 ## 何时用

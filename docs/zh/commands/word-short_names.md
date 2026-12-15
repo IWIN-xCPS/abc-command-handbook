@@ -1,5 +1,7 @@
 # `%short_names`
 
+[English](../../en/commands/word-short_names.md)
+
 给字级对象生成短名以简化导出文本。需要跟踪原始信号名时先保留原设计。
 
 ## 何时用

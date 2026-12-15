@@ -1,5 +1,7 @@
 # `stime`
 
+[简体中文](../../zh/commands/stime.md)
+
 Perform static timing analysis with Liberty models to check critical paths after mapping or resizing.
 
 ## When to use

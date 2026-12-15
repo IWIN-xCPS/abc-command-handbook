@@ -1,5 +1,7 @@
 # `version`
 
+[简体中文](../../zh/commands/version.md)
+
 Print the ABC version string.
 
 ## When to use

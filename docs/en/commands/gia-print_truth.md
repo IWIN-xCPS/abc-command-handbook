@@ -1,5 +1,7 @@
 # `&print_truth`
 
+[简体中文](../../zh/commands/gia-print_truth.md)
+
 Display output truth tables in hexadecimal to check small functions by hand. The entire graph must have at most six combinational inputs.
 
 ## When to use

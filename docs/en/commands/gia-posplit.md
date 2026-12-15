@@ -1,5 +1,7 @@
 # `&posplit`
 
+[简体中文](../../zh/commands/gia-posplit.md)
+
 Cofactor a property output on a subset of its support to check separate cases under different assignments.
 
 ## When to use

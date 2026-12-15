@@ -1,5 +1,7 @@
 # `dsd_match`
 
+[English](../../en/commands/dsd_match.md)
+
 检查库中的 DSD 结构能否匹配目标单元。可为每个检查设置冲突预算。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `write_blif`
 
+[English](../../en/commands/write_blif.md)
+
 把当前网络写成 BLIF 文本，供后续检查、重新读入或交给其他逻辑工具。
 
 ## 何时用

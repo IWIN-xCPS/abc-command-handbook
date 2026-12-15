@@ -1,5 +1,7 @@
 # `&read_gig`
 
+[简体中文](../../zh/commands/gia-read_gig.md)
+
 Read a GIG design into the GIA workspace.
 
 ## When to use

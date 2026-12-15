@@ -1,5 +1,7 @@
 # `&cec`
 
+[简体中文](../../zh/commands/gia-cec.md)
+
 Check combinational equivalence in ABC9 by matching interfaces positionally.
 
 ## When to use

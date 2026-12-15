@@ -1,5 +1,7 @@
 # `multi`
 
+[简体中文](../../zh/commands/multi.md)
+
 Group neighboring two-input ANDs into larger logic nodes. Inspect SOPs or remap the resulting logic network.
 
 ## When to use

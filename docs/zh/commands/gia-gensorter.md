@@ -1,5 +1,7 @@
 # `&gensorter`
 
+[English](../../en/commands/gia-gensorter.md)
+
 生成成对排序网络。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `@check`
 
+[简体中文](../../zh/commands/sn-check.md)
+
 Check structural consistency across the whole SN design after hierarchy changes or module reinsertion. Verify functionality separately.
 
 ## When to use

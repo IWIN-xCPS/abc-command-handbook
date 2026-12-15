@@ -1,5 +1,7 @@
 # `scrgen`
 
+[简体中文](../../zh/commands/scrgen.md)
+
 Generate an ABC batch script for a directory of inputs.
 
 ## When to use

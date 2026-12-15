@@ -1,5 +1,7 @@
 # `renamefiles`
 
+[English](../../en/commands/renamefiles.md)
+
 批量改写目录中的文件名，按扩展名选择对象。
 
 ## 何时用

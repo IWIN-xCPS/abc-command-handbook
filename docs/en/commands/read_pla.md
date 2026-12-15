@@ -1,5 +1,7 @@
 # `read_pla`
 
+[简体中文](../../zh/commands/read_pla.md)
+
 Turn a PLA cover into logic.
 
 ## When to use

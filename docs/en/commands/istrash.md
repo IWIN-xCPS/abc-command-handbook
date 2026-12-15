@@ -1,5 +1,7 @@
 # `istrash`
 
+[简体中文](../../zh/commands/istrash.md)
+
 Use Ivy to structurally hash a sequential network. Compare register and AND counts before and after.
 
 ## When to use

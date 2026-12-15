@@ -1,5 +1,7 @@
 # `lcorr`
 
+[简体中文](../../zh/commands/lcorr.md)
+
 Use one-step induction to identify matching register values and reduce the sequential circuit by merging proven correspondences.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&gencex`
 
+[简体中文](../../zh/commands/gia-gencex.md)
+
 Find assignments asserting each miter output and write them to a file. Simulation and SAT search can be controlled separately.
 
 ## When to use

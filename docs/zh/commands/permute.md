@@ -1,5 +1,7 @@
 # `permute`
 
+[English](../../en/commands/permute.md)
+
 随机重排图的接口或节点，用固定种子复现实验。按位置比较前要恢复对应顺序。
 
 ## 何时用

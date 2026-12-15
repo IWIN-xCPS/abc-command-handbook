@@ -1,5 +1,7 @@
 # `&kf`
 
+[简体中文](../../zh/commands/gia-kf.md)
+
 Evaluate LUTs up to sixteen inputs wide with KF. Hold the cut budget fixed when comparing cover depth across widths.
 
 ## When to use

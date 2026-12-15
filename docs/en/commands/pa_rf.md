@@ -1,5 +1,7 @@
 # `pa_rf`
 
+[简体中文](../../zh/commands/pa_rf.md)
+
 Refactor local logic using existing placement, with limits of ten inputs per node and sixteen per cone.
 
 ## When to use

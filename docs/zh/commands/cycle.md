@@ -1,5 +1,7 @@
 # `cycle`
 
+[English](../../en/commands/cycle.md)
+
 仿真若干周期后把到达的状态设为新初态。AIG 默认使用随机二值输入，`-x` 改用未知值。
 
 ## 何时用

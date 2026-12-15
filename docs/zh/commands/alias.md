@@ -1,5 +1,7 @@
 # `alias`
 
+[English](../../en/commands/alias.md)
+
 列出、查询或定义命令别名。先查看 resyn2 的展开式，再判断脚本里实际运行了哪些优化。
 
 ## 何时用

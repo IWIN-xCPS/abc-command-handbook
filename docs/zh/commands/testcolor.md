@@ -1,5 +1,7 @@
 # `testcolor`
 
+[English](../../en/commands/testcolor.md)
+
 调用内置颜色输出测试，检查终端能否正常显示带颜色的消息。
 
 ## 何时用

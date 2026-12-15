@@ -1,5 +1,7 @@
 # `&write_ver`
 
+[English](../../en/commands/gia-write_ver.md)
+
 将当前 GIA 导出为 Verilog，或用 `-l` 导出已有 LUT 映射。若要按原始层次恢复模块，`-S` 需要普通工作区的对应网络。
 
 ## 何时用

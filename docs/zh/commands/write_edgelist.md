@@ -1,5 +1,7 @@
 # `write_edgelist`
 
+[English](../../en/commands/write_edgelist.md)
+
 将连接逐边写入文本文件，供图算法统计入度、出度或可达关系。
 
 ## 何时用

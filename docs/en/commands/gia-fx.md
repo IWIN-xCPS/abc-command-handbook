@@ -1,5 +1,7 @@
 # `&fx`
 
+[简体中文](../../zh/commands/gia-fx.md)
+
 Use classical fast extraction to find common factors in a LUT-mapped GIA. Run `&if` first if mapping is absent.
 
 ## When to use

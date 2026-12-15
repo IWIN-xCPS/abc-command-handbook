@@ -1,5 +1,7 @@
 # `minisimp`
 
+[English](../../en/commands/minisimp.md)
+
 原本用于在求解前简化 CNF 公式。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `expand`
 
+[English](../../en/commands/expand.md)
+
 在不覆盖必须为零区域的前提下扩大单层 SOP 的输入立方。省略文件时使用当前函数的补集作为零集。
 
 ## 何时用

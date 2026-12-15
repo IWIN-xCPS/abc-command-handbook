@@ -1,5 +1,7 @@
 # `&funabs`
 
+[English](../../en/commands/gia-funabs.md)
+
 按选定输入的余因子类别抽象单输出组合函数。至少保留一个未抽象输入。
 
 ## 何时用

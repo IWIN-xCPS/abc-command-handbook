@@ -1,5 +1,7 @@
 # `&save`
 
+[English](../../en/commands/gia-save.md)
+
 比较当前 LUT 映射与会话最优记录，满足比较条件时更新第一份记录。用 &load 取回。
 
 ## 何时用

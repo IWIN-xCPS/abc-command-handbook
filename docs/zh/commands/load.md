@@ -1,5 +1,7 @@
 # `load`
 
+[English](../../en/commands/load.md)
+
 取回 `save` 选出的最佳映射网络。该槽与普通 `backup` 备份分开。
 
 ## 何时用

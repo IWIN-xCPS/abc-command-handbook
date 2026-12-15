@@ -1,5 +1,7 @@
 # `dcec`
 
+[简体中文](../../zh/commands/dcec.md)
+
 Use the DAR combinational equivalence checker on two designs, or select `-m` for an existing difference circuit.
 
 ## When to use

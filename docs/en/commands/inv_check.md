@@ -1,5 +1,7 @@
 # `inv_check`
 
+[简体中文](../../zh/commands/inv_check.md)
+
 Check the stored invariant for inductiveness against the design in the GIA workspace.
 
 ## When to use

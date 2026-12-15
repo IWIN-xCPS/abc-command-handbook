@@ -1,5 +1,7 @@
 # `&mlgen`
 
+[English](../../en/commands/gia-mlgen.md)
+
 对组合 GIA 随机仿真，生成训练与验证样本。固定随机种子便于复查不同电路版本的预测。
 
 ## 何时用

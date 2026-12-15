@@ -1,5 +1,7 @@
 # `rewrite`
 
+[简体中文](../../zh/commands/rewrite.md)
+
 Replace small regions of an AIG with equivalent circuits from a precomputed library, aiming to reduce the AND count across the whole network.
 
 ![Reusing two ANDs saves two nodes](../figures/rewrite.svg)

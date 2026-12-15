@@ -1,5 +1,7 @@
 # `rec_stop3`
 
+[简体中文](../../zh/commands/rec_stop3.md)
+
 Close the recording session and release subgraph storage. Run `rec_dump3` first to keep the results.
 
 ## When to use

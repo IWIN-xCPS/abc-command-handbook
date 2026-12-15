@@ -1,5 +1,7 @@
 # `&write_cnf`
 
+[简体中文](../../zh/commands/gia-write_cnf.md)
+
 Export CNF constraints for the GIA. Check how outputs are constrained before passing the file to a SAT solver.
 
 ## When to use

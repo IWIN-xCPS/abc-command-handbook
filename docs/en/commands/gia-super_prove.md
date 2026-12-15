@@ -1,5 +1,7 @@
 # `&super_prove`
 
+[简体中文](../../zh/commands/gia-super_prove.md)
+
 Combine simplification, proof and abstraction engines for difficult properties. Confirm the property outputs and initial states before budgeting effort.
 
 ## When to use

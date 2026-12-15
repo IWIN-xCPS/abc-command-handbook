@@ -1,5 +1,7 @@
 # `upsize`
 
+[English](../../en/commands/upsize.md)
+
 针对关键路径有选择地增大门驱动能力，比较调整前后的延迟收益与面积代价。
 
 ## 何时用

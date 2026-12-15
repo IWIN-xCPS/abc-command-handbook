@@ -1,5 +1,7 @@
 # `int`
 
+[简体中文](../../zh/commands/int.md)
+
 Extract interpolants from unsatisfiable unrollings to approximate reachable states and prove safety.
 
 ## When to use

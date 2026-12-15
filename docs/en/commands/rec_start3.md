@@ -1,5 +1,7 @@
 # `rec_start3`
 
+[简体中文](../../zh/commands/rec_start3.md)
+
 Start recording AIG subgraphs.
 
 ## When to use

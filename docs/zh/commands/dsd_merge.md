@@ -1,5 +1,7 @@
 # `dsd_merge`
 
+[English](../../en/commands/dsd_merge.md)
+
 把另一个文件里的 DSD 结构合并到当前管理器，便于集中筛选多批收集结果。
 
 ## 何时用

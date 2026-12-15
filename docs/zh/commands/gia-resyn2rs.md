@@ -1,5 +1,7 @@
 # `&resyn2rs`
 
+[English](../../en/commands/gia-resyn2rs.md)
+
 将 GIA 传到普通工作区，运行穿插八次重代入的 `resyn2rs`，再取回优化图。
 
 ## 何时用

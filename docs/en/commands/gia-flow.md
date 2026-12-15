@@ -1,5 +1,7 @@
 # `&flow`
 
+[简体中文](../../zh/commands/gia-flow.md)
+
 Interleave synthesis with LUT mapping. Optionally target average delay and include `mfs2`.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&setregnum`
 
+[简体中文](../../zh/commands/gia-setregnum.md)
+
 Interpret trailing input and output pairs as register boundaries. Use only when the interface already follows that convention.
 
 ## When to use

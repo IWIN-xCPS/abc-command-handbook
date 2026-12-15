@@ -1,5 +1,7 @@
 # `write_hmetis`
 
+[English](../../en/commands/write_hmetis.md)
+
 将网络导出为 hMetis 超图，便于以跨分区连线为目标做划分。
 
 ## 何时用

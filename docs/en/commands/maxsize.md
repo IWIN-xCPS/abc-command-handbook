@@ -1,5 +1,7 @@
 # `maxsize`
 
+[简体中文](../../zh/commands/maxsize.md)
+
 Select the largest size in each mapped gate class as one endpoint for drive-strength experiments.
 
 ## When to use

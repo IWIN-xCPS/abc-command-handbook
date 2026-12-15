@@ -1,5 +1,7 @@
 # `resub_check`
 
+[简体中文](../../zh/commands/resub_check.md)
+
 Check a proposed solution against a resubstitution instance.
 
 ## When to use

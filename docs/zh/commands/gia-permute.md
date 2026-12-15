@@ -1,5 +1,7 @@
 # `&permute`
 
+[English](../../en/commands/gia-permute.md)
+
 按种子随机重排组合图的输入输出并改变极性，用于测试对端口排列和取反的敏感性。
 
 ## 何时用

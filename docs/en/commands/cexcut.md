@@ -1,5 +1,7 @@
 # `cexcut`
 
+[简体中文](../../zh/commands/cexcut.md)
+
 Extract bad-state logic from selected frames of the current counterexample and install a new network for analysis.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&fftest`
 
+[English](../../en/commands/gia-fftest.md)
+
 按选定故障模型生成或检查区分向量。组合固定故障与时序延迟故障采用不同模型。
 
 ## 何时用

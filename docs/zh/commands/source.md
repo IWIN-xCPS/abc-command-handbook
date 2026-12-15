@@ -1,5 +1,7 @@
 # `source`
 
+[English](../../en/commands/source.md)
+
 从文本文件逐行执行 ABC 命令。调试长流程时用 -x 查看实际执行到哪一行。
 
 ## 何时用

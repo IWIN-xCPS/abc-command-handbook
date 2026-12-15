@@ -1,5 +1,7 @@
 # `@map_add`
 
+[English](../../en/commands/sn-map_add.md)
+
 把达到最小位宽的加减法器映射到 UltraScale+ 的 CARRY4 进位链，让较窄运算留给其他逻辑映射步骤。
 
 ## 何时用

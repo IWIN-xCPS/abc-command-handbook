@@ -1,5 +1,7 @@
 # `bseval`
 
+[English](../../en/commands/bseval.md)
+
 对十六进制真值表评估绑定变量集的分解效果。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `icut`
 
+[简体中文](../../zh/commands/icut.md)
+
 Enumerate sequential cuts with Ivy. Vary the leaf limit to inspect the local scope available for sequential rewriting.
 
 ## When to use

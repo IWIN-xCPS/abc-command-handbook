@@ -1,5 +1,7 @@
 # `&lnetsim`
 
+[English](../../en/commands/gia-lnetsim.md)
+
 将输入文件里的样本送入当前 GIA 仿真，把得到的输出向量写入第二个文件。
 
 ## 何时用

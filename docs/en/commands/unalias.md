@@ -1,5 +1,7 @@
 # `unalias`
 
+[简体中文](../../zh/commands/unalias.md)
+
 Remove named aliases from the session.
 
 ## When to use

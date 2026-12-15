@@ -1,5 +1,7 @@
 # `pathenum`
 
+[简体中文](../../zh/commands/pathenum.md)
+
 Enumerate self-avoiding paths on a square grid.
 
 ## When to use

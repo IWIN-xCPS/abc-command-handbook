@@ -1,5 +1,7 @@
 # `inv_put`
 
+[English](../../en/commands/inv_put.md)
+
 把普通工作区中的网络解释为候选不变式。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&putontop`
 
+[简体中文](../../zh/commands/gia-putontop.md)
+
 Stack AIG files into a single graph. Check that outputs of one layer match the inputs of the next.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_aiger`
 
+[简体中文](../../zh/commands/read_aiger.md)
+
 Load an AND-inverter graph, its interface and registers from binary AIGER into the regular workspace.
 
 ## When to use

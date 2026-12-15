@@ -1,5 +1,7 @@
 # `&embed`
 
+[简体中文](../../zh/commands/gia-embed.md)
+
 Estimate placement by high-dimensional graph embedding and inspect which connected logic should be nearby.
 
 ## When to use

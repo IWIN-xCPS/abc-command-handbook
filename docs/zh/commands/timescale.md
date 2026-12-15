@@ -1,5 +1,7 @@
 # `timescale`
 
+[English](../../en/commands/timescale.md)
+
 按比例调整当前普通网络已有的时序信息。输入设计必须带时序管理器。
 
 ## 何时用

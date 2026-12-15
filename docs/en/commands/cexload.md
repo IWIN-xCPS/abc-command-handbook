@@ -1,5 +1,7 @@
 # `cexload`
 
+[简体中文](../../zh/commands/cexload.md)
+
 Copy the stored counterexample into the active slot to revisit an earlier trace.
 
 ## When to use

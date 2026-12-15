@@ -27,8 +27,17 @@ def check(browser):
       D.aliases.every(a=>a.unresolved||route(a.name)===resolve.get(a.canonical))""")
     assert p.evaluate("""()=>[...resolve].every(([n,k])=>match(n+' -v demo.blif')[0]?.id===k)
       &&match('abc 02> &if -K 4')[0]?.id==='gia-if'&&match('rw -z')[0]?.id==='rewrite'""")
+    assert p.locator('html').get_attribute('lang')=='en'
+    assert p.locator('#lang').inner_text()=='中文'
+    go('gia-if')
+    for expected in ('zh-CN','en'):
+        p.locator('#lang').click()
+        p.reload()
+        p.wait_for_function("key==='gia-if' && document.querySelector('h1')?.textContent==='&if'")
+        assert p.locator('html').get_attribute('lang')==expected
+        assert p.locator('article h2').first.inner_text()==('何时用' if expected=='zh-CN' else 'When to use')
     for i in range(2):
-        assert p.evaluate('zh')==(not i)
+        assert p.evaluate('zh')==bool(i)
         reports=p.evaluate(r"""()=>{
           const bad=[];
           for(const k of D.order){

@@ -1,5 +1,7 @@
 # `&reachn`
 
+[English](../../en/commands/gia-reachn.md)
+
 用非线性量化调度安排 BDD 运算，尽量控制求后继状态时的中间表示规模。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `read_baf`
 
+[English](../../en/commands/read_baf.md)
+
 从 ABC 的 BAF 二进制表示恢复网络。与 AIGER 交换时应改用对应的读写器。
 
 ## 何时用

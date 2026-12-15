@@ -1,5 +1,7 @@
 # `exact`
 
+[简体中文](../../zh/commands/exact.md)
+
 Supply hexadecimal truth tables to search by SAT from a small gate count.
 
 ## When to use

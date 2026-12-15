@@ -1,5 +1,7 @@
 # `&stochsyn`
 
+[简体中文](../../zh/commands/gia-stochsyn.md)
+
 Run a supplied synthesis script on graph partitions and compare area and levels across partitions. Use a trusted script.
 
 ## When to use

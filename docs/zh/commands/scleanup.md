@@ -1,5 +1,7 @@
 # `scleanup`
 
+[English](../../en/commands/scleanup.md)
+
 清理时序 AIG 中的冗余寄存器和无用逻辑。对照前后寄存器数和节点数判断变化。
 
 ## 何时用

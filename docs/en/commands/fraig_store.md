@@ -1,5 +1,7 @@
 # `fraig_store`
 
+[简体中文](../../zh/commands/fraig_store.md)
+
 Save an implementation for later merging. Store before and after optimization so `fraig_restore` can use both structures.
 
 ## When to use

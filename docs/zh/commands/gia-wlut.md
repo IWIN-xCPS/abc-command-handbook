@@ -1,5 +1,7 @@
 # `&wlut`
 
+[English](../../en/commands/gia-wlut.md)
+
 把当前 LUT 覆盖信息导出为二进制文件。保留对应底层图，便于正确解释节点编号。
 
 ## 何时用

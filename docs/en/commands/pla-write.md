@@ -1,5 +1,7 @@
 # `|write`
 
+[简体中文](../../zh/commands/pla-write.md)
+
 Write the PLA workspace's products to a file. Give it an explicit .pla name to identify the format.
 
 ## When to use

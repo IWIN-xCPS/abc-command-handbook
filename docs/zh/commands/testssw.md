@@ -1,5 +1,7 @@
 # `testssw`
 
+[English](../../en/commands/testssw.md)
+
 从文件启动时序归纳扫描测试，便于对固定输入比较不同归纳深度。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `onehot`
 
+[简体中文](../../zh/commands/onehot.md)
+
 Convert binary states of a sequential logic network to one-hot encoding, trading more registers for different decoding logic.
 
 ## When to use

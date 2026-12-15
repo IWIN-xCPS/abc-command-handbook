@@ -1,5 +1,7 @@
 # `&lnetread`
 
+[English](../../en/commands/gia-lnetread.md)
+
 双文件模式提取仿真输入并写到第二个文件。
 
 ## 何时用

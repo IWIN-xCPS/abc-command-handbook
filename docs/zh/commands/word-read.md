@@ -1,5 +1,7 @@
 # `%read`
 
+[English](../../en/commands/word-read.md)
+
 把支持的 Verilog、SMT 或 NDR 设计载入字级工作区，保留运算符和位宽供分析。
 
 ## 何时用

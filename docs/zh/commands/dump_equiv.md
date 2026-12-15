@@ -1,5 +1,7 @@
 # `dump_equiv`
 
+[English](../../en/commands/dump_equiv.md)
+
 比较两份 BLIF 的内部信号，写出跨网络的等价类。适合追踪同一逻辑的不同命名。
 
 ## 何时用

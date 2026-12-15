@@ -1,5 +1,7 @@
 # `print_symm`
 
+[English](../../en/commands/print_symm.md)
+
 寻找交换后不改变输出函数的输入变量，适合核对对称运算和可互换引脚。
 
 ## 何时用

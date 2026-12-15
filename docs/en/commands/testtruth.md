@@ -1,5 +1,7 @@
 # `testtruth`
 
+[简体中文](../../zh/commands/testtruth.md)
+
 Report AND counts and levels for a binary batch of truth tables.
 
 ## When to use

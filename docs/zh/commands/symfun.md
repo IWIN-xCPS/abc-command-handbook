@@ -1,5 +1,7 @@
 # `symfun`
 
+[English](../../en/commands/symfun.md)
+
 按输入中 1 的个数指定对称函数的输出。
 
 ## 何时用

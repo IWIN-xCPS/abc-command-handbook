@@ -1,5 +1,7 @@
 # `write_cellnet`
 
+[简体中文](../../zh/commands/write_cellnet.md)
+
 Export cells and nets for placement or connectivity analysis.
 
 ## When to use

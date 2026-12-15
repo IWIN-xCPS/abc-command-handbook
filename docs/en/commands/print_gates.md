@@ -1,5 +1,7 @@
 # `print_gates`
 
+[简体中文](../../zh/commands/print_gates.md)
+
 Count gate types and instances. On a mapped design inspect which cells are used most often.
 
 ## When to use

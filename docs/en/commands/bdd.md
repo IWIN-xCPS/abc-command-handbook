@@ -1,5 +1,7 @@
 # `bdd`
 
+[简体中文](../../zh/commands/bdd.md)
+
 Convert local node functions to binary decision diagrams for subsequent variable-based analysis.
 
 ## When to use

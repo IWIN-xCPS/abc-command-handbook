@@ -1,5 +1,7 @@
 # `&fx`
 
+[English](../../en/commands/gia-fx.md)
+
 在 LUT 映射后的 GIA 中用经典快速提取算法寻找共用因子。未映射时先运行 `&if`。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&gla`
 
+[简体中文](../../zh/commands/gia-gla.md)
+
 Use one gate map across time frames and refine the retained logic using proofs and counterexamples.
 
 ## When to use

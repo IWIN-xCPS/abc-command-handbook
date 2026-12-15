@@ -1,5 +1,7 @@
 # `@map_mem`
 
+[简体中文](../../zh/commands/sn-map_mem.md)
+
 Map memories to UltraScale+ memory primitives. Run this before lowering arrays to registers when targeting dedicated memory resources.
 
 ## When to use

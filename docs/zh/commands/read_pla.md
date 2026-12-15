@@ -1,5 +1,7 @@
 # `read_pla`
 
+[English](../../en/commands/read_pla.md)
+
 将 PLA 覆盖表转成逻辑网络。
 
 ## 何时用

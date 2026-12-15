@@ -1,5 +1,7 @@
 # `lutexact`
 
+[English](../../en/commands/lutexact.md)
+
 给定 LUT 数量和宽度，搜索能实现目标真值表的网络。
 
 ## 何时用

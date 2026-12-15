@@ -1,5 +1,7 @@
 # `demiter`
 
+[简体中文](../../zh/commands/demiter.md)
+
 Try to separate a sequential comparison circuit into its two sides. Use `-d` when paired outputs have yet to be XORed.
 
 ## When to use

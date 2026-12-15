@@ -1,5 +1,7 @@
 # `ssweep`
 
+[English](../../en/commands/ssweep.md)
+
 用 k 步归纳检验并合并时序 AIG 中的等价信号，可分别设置初始前缀和归纳深度。
 
 ## 何时用

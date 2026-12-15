@@ -1,5 +1,7 @@
 # `append`
 
+[简体中文](../../zh/commands/append.md)
+
 Append combinational logic to the current AIG, reusing named inputs and adding outputs so both sets of functions can be observed.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&satlut`
 
+[English](../../en/commands/gia-satlut.md)
+
 在已有 LUT 覆盖的局部窗口内用 SAT 寻找替代映射，比较重新覆盖后的 LUT 数和层数。
 
 ## 何时用

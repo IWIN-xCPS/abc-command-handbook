@@ -1,5 +1,7 @@
 # `&if`
 
+[简体中文](../../zh/commands/gia-if.md)
+
 `&if` groups the circuit’s logic into lookup tables (LUTs). For example, `&if -K 4` allows up to four inputs per table. Run `&ps` to see how many tables you need and how many lie on the longest path.
 
 ![A four-input AND using two three-input LUTs](../figures/gia-if.svg)

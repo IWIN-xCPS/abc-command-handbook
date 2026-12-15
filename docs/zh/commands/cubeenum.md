@@ -1,5 +1,7 @@
 # `cubeenum`
 
+[English](../../en/commands/cubeenum.md)
+
 枚举二阶魔方从初始布局可达的状态，适合作为状态空间遍历实验。
 
 ## 何时用

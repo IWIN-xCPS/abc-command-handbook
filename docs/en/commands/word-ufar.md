@@ -1,5 +1,7 @@
 # `%ufar`
 
+[简体中文](../../zh/commands/word-ufar.md)
+
 Run UFAR verification with uninterpreted functions on a loaded word-level design. An empty workspace returns before option parsing.
 
 ## When to use

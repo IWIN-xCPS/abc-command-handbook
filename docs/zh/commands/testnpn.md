@@ -1,5 +1,7 @@
 # `testnpn`
 
+[English](../../en/commands/testnpn.md)
+
 测试布尔函数的 NPN 规范化或半规范化算法。按余因子中 1 的个数分类比穷举更适合快速筛选。
 
 ## 何时用

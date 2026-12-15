@@ -1,5 +1,7 @@
 # `&addflop`
 
+[English](../../en/commands/gia-addflop.md)
+
 为纯组合图增加一个下一状态恒为零的寄存器，方便测试要求时序输入的流程。已有寄存器时跳过。
 
 ## 何时用

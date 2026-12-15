@@ -1,5 +1,7 @@
 # `ifraig`
 
+[English](../../en/commands/ifraig.md)
+
 在结构哈希 AIG 上用仿真筛选可能等价的节点，再用 SAT 证明哪些信号可以合并。
 
 ## 何时用

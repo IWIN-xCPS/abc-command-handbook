@@ -1,5 +1,7 @@
 # `print_io`
 
+[English](../../en/commands/print_io.md)
+
 查看当前网络的端口名称和顺序，或指定一个节点查看直接连接的上下游。
 
 ## 何时用

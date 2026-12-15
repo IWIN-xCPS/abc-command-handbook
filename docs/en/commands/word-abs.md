@@ -1,5 +1,7 @@
 # `%abs`
 
+[简体中文](../../zh/commands/word-abs.md)
+
 Abstract word-level operators and state elements by width. Start with wide multipliers and check whether the smaller model still exposes the property failure.
 
 ## When to use

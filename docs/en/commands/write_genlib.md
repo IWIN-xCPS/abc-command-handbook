@@ -1,5 +1,7 @@
 # `write_genlib`
 
+[简体中文](../../zh/commands/write_genlib.md)
+
 Export the current GENLIB library, optionally selecting minimum-area gates. Use `-g` for Verilog to inspect gate functions.
 
 ## When to use

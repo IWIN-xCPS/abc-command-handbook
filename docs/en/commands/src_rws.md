@@ -1,5 +1,7 @@
 # `src_rws`
 
+[简体中文](../../zh/commands/src_rws.md)
+
 Alternate rewriting and resubstitution while increasing the cut bound from 6 to 12. Compare with `src_rw` to assess the added resubstitution passes.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sweep`
 
+[简体中文](../../zh/commands/gia-sweep.md)
+
 Merge nodes proved equivalent by SAT sweeping. Graphs with boxes use a dedicated path.
 
 ## When to use

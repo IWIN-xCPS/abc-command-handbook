@@ -1,5 +1,7 @@
 # `cexcut`
 
+[English](../../en/commands/cexcut.md)
+
 从当前反例的选定帧提取坏状态逻辑，生成可继续分析的新网络。
 
 ## 何时用

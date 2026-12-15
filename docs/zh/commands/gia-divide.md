@@ -1,5 +1,7 @@
 # `&divide`
 
+[English](../../en/commands/gia-divide.md)
+
 按逻辑层切成两部分并写出 AIG 文件。后端断言要求恰好两部分，零层级参数会自动选中间层。
 
 ## 何时用

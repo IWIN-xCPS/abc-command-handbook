@@ -1,5 +1,7 @@
 # `lutexact2`
 
+[English](../../en/commands/lutexact2.md)
+
 对一般 LUT 拓扑做精确综合，找到解后可替换当前网络。
 
 ## 何时用

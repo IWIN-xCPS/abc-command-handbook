@@ -1,5 +1,7 @@
 # `&read`
 
+[简体中文](../../zh/commands/gia-read.md)
+
 Read an AND-inverter graph directly into the GIA workspace, using AIGER by default.
 
 ## When to use

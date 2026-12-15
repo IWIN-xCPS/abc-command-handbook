@@ -1,5 +1,7 @@
 # `&equiv3`
 
+[English](../../en/commands/gia-equiv3.md)
+
 利用稀有状态仿真筛除时序等价猜想，可调整每轮向量规模与重启间隔。
 
 ## 何时用

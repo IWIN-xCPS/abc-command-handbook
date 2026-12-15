@@ -1,5 +1,7 @@
 # `read_constr`
 
+[English](../../en/commands/read_constr.md)
+
 加载标准单元设计的时序约束。新格式通过当前网络的端口名绑定约束，需先读入设计。
 
 ## 何时用

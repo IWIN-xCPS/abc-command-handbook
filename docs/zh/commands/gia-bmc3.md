@@ -1,5 +1,7 @@
 # `&bmc3`
 
+[English](../../en/commands/gia-bmc3.md)
+
 用 CaDiCaL 增量检查 GIA 的连续时帧。达到帧上限仍未命中时，只能报告已检查的范围。
 
 ## 何时用

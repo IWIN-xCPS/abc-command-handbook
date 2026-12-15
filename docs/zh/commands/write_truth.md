@@ -1,5 +1,7 @@
 # `write_truth`
 
+[English](../../en/commands/write_truth.md)
+
 把输出函数的真值表写到文件。输入数每增加一位，完整表的行数翻倍。
 
 ## 何时用

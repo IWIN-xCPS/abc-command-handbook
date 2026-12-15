@@ -1,5 +1,7 @@
 # `andexact`
 
+[English](../../en/commands/andexact.md)
+
 用二输入门精确合成目标函数，`-a` 限定只使用与门。
 
 ## 何时用

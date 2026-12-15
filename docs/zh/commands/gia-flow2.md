@@ -1,5 +1,7 @@
 # `&flow2`
 
+[English](../../en/commands/gia-flow2.md)
+
 将积之和平衡作为可选综合步骤，再检查目标 LUT 大小下的映射层数。
 
 ## 何时用

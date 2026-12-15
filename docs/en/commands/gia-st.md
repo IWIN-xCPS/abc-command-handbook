@@ -1,5 +1,7 @@
 # `&st`
 
+[简体中文](../../zh/commands/gia-st.md)
+
 Rehash the GIA to share nodes with identical inputs and polarities. Select how to handle explicit multiplexers.
 
 ## When to use

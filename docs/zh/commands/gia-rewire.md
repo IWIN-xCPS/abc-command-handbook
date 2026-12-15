@@ -1,5 +1,7 @@
 # `&rewire`
 
+[English](../../en/commands/gia-rewire.md)
+
 通过多轮改接和提取共享项优化与反图。默认迭代预算较大，初试可同时限制轮数和时间。
 
 ## 何时用

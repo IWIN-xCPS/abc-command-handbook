@@ -1,5 +1,7 @@
 # `&compress2rs`
 
+[简体中文](../../zh/commands/gia-compress2rs.md)
+
 Transfer the GIA to the ordinary workspace, interleave resubstitution with relaxed-level compression and retrieve the result.
 
 ## When to use

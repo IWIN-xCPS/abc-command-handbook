@@ -1,5 +1,7 @@
 # `&saveaig`
 
+[English](../../en/commands/gia-saveaig.md)
+
 把当前 AIG 复制到内存存储区。用 &loadaig 恢复，结束会话前另行写出需要长期保留的版本。
 
 ## 何时用

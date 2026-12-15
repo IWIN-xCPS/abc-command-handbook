@@ -1,5 +1,7 @@
 # `collapse`
 
+[English](../../en/commands/collapse.md)
+
 构造输出的全局 BDD 并折叠网络。限制活跃 BDD 节点数可控制大支撑函数的内存开销。
 
 ## 何时用

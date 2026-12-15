@@ -1,5 +1,7 @@
 # `&of`
 
+[简体中文](../../zh/commands/gia-of.md)
+
 Search for a LUT cover on an unmapped GIA. The objective can switch from maximum to average depth.
 
 ## When to use

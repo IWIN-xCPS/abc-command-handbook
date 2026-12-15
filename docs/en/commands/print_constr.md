@@ -1,5 +1,7 @@
 # `print_constr`
 
+[简体中文](../../zh/commands/print_constr.md)
+
 Print timing constraints from the active constraint manager. Despite the usage text, printing needs no filename.
 
 ## When to use

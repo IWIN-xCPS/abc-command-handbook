@@ -1,5 +1,7 @@
 # `print_buf`
 
+[简体中文](../../zh/commands/print_buf.md)
+
 Inspect buffer trees in a mapped network with Liberty timing to see how high-fanout signals are distributed across stages.
 
 ## When to use

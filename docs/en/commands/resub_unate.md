@@ -1,5 +1,7 @@
 # `resub_unate`
 
+[简体中文](../../zh/commands/resub_unate.md)
+
 Use unateness to solve a resubstitution instance with separate limits on result nodes and binate divisors considered.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `pa_place`
 
+[简体中文](../../zh/commands/pa_place.md)
+
 Place a hashed AIG or cell network to initialize placement-aware rewriting, refactoring and resubstitution.
 
 ## When to use

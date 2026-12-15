@@ -1,5 +1,7 @@
 # `renode`
 
+[English](../../en/commands/renode.md)
+
 利用割选择把 AIG 重组为更大逻辑节点。可分别以积之和立方项数或 BDD 节点数作为代价。
 
 ## 何时用

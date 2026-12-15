@@ -1,5 +1,7 @@
 # `&brecover`
 
+[English](../../en/commands/gia-brecover.md)
+
 用 SAT 扫描在当前实现中恢复分层规格的逻辑边界。先把实现读入 GIA，再传入含边界缓冲器的规格文件。
 
 ## 何时用

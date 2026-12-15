@@ -1,5 +1,7 @@
 # `inswin`
 
+[简体中文](../../zh/commands/inswin.md)
+
 Insert an externally modified sequential window back into an AIG. Match the extraction center and radius.
 
 ## When to use

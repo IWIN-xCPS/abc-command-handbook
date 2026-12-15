@@ -1,5 +1,7 @@
 # `iprove`
 
+[English](../../en/commands/iprove.md)
+
 在组合差异电路上结合改写与 SAT 求解。若输出表示蕴含违例，无解即可证明蕴含成立。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&reveng`
 
+[简体中文](../../zh/commands/gia-reveng.md)
+
 Use simulation to compare structural similarity with an AIGER file and locate corresponding signals. Similarity alone cannot establish equivalence.
 
 ## When to use

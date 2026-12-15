@@ -1,5 +1,7 @@
 # `&int`
 
+[简体中文](../../zh/commands/gia-int.md)
+
 Approximate reachable states with interpolants to check one safety property. Fold separate constraints into the circuit first, then inspect status or a counterexample.
 
 ## When to use

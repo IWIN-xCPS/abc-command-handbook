@@ -1,5 +1,7 @@
 # `lutcas`
 
+[English](../../en/commands/lutcas.md)
+
 把已映射的 LUT 组织成级联，按逻辑延迟和直连代价选择路径。现有节点的扇入不能超过指定容量。
 
 ## 何时用

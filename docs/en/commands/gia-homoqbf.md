@@ -1,5 +1,7 @@
 # `&homoqbf`
 
+[简体中文](../../zh/commands/gia-homoqbf.md)
+
 Build a QBF miter for an encoding problem with a chosen LUT count and size for subsequent quantified solving.
 
 ## When to use

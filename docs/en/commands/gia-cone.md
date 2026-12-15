@@ -1,5 +1,7 @@
 # `&cone`
 
+[简体中文](../../zh/commands/gia-cone.md)
+
 Extract cones for a range of outputs, keeping their structural input support by default. Use the smaller graph to inspect those outputs.
 
 ## When to use

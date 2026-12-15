@@ -1,5 +1,7 @@
 # `drw`
 
+[简体中文](../../zh/commands/drw.md)
+
 Rewrite local structures in a structurally hashed AIG with DAR, or select resubstitution with a nonzero `-K`.
 
 ## When to use

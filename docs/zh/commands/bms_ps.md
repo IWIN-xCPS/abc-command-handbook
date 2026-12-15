@@ -1,5 +1,7 @@
 # `bms_ps`
 
+[English](../../en/commands/bms_ps.md)
+
 查看已启动的精确综合记录器统计，检查最优实现的积累情况。
 
 ## 何时用

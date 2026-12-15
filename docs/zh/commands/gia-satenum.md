@@ -1,5 +1,7 @@
 # `&satenum`
 
+[English](../../en/commands/gia-satenum.md)
+
 枚举组合差异电路的可满足赋值。为能产生大量反例的设计设定时间或冲突预算。
 
 ## 何时用

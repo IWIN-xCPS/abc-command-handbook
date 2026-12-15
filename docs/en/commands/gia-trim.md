@@ -1,5 +1,7 @@
 # `&trim`
 
+[简体中文](../../zh/commands/gia-trim.md)
+
 Remove unused inputs and selected constant outputs. Check port correspondence after this interface change.
 
 ## When to use

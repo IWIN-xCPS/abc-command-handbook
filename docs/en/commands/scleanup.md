@@ -1,5 +1,7 @@
 # `scleanup`
 
+[简体中文](../../zh/commands/scleanup.md)
+
 Clean redundant registers and unused logic from a sequential AIG. Compare register and node counts before and after.
 
 ## When to use

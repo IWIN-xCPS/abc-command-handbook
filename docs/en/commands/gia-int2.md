@@ -1,5 +1,7 @@
 # `&int2`
 
+[简体中文](../../zh/commands/gia-int2.md)
+
 Solve interpolation queries incrementally for one safety property. Use `-c` for extra checks on interpolants and the invariant.
 
 ## When to use

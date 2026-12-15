@@ -1,5 +1,7 @@
 # `testcex`
 
+[English](../../en/commands/testcex.md)
+
 在目标图上回放当前反例，检查它实际触发的输出。默认检查 GIA，`-a` 切换到普通 AIG。
 
 ## 何时用

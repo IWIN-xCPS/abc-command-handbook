@@ -1,5 +1,7 @@
 # `&write_ver`
 
+[简体中文](../../zh/commands/gia-write_ver.md)
+
 Export the current GIA as Verilog, or use `-l` to export its LUT mapping. Restoring hierarchy with `-S` requires the corresponding network in the ordinary workspace.
 
 ## When to use

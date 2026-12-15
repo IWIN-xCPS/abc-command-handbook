@@ -1,5 +1,7 @@
 # `&choice`
 
+[English](../../en/commands/gia-choice.md)
+
 将经组合等价检查的结构作为备选保留，供支持选择节点的映射器使用。
 
 ## 何时用

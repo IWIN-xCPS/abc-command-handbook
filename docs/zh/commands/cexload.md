@@ -1,5 +1,7 @@
 # `cexload`
 
+[English](../../en/commands/cexload.md)
+
 从内部保存槽复制反例到当前会话，便于再次分析此前找到的轨迹。
 
 ## 何时用

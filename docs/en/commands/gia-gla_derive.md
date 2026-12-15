@@ -1,5 +1,7 @@
 # `&gla_derive`
 
+[简体中文](../../zh/commands/gia-gla_derive.md)
+
 Derive an abstract GIA from a gate map. Inspect the retained logic and additional free inputs with `&ps`.
 
 ## When to use

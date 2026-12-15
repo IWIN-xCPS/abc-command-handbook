@@ -1,5 +1,7 @@
 # `&struct`
 
+[English](../../en/commands/gia-struct.md)
+
 检查当前 LUT 映射使用的分解结构。需要先建立映射信息。
 
 ## 何时用

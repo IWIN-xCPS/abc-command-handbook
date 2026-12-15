@@ -1,5 +1,7 @@
 # `write_blif_mv`
 
+[English](../../en/commands/write_blif_mv.md)
+
 将网络导出为 BLIF-MV，便于与多值网表处理工具交换数据。
 
 ## 何时用

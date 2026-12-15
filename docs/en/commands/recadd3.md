@@ -1,5 +1,7 @@
 # `recadd3`
 
+[简体中文](../../zh/commands/recadd3.md)
+
 Sample subgraphs across hashing, balancing, compression and mapping stages. Start `rec_start3` before this script.
 
 ## When to use

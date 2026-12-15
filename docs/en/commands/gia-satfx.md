@@ -1,5 +1,7 @@
 # `&satfx`
 
+[简体中文](../../zh/commands/gia-satfx.md)
+
 Use SAT to extract factors that multiple functions can share. Separate the number of rounds from the divisors extracted per round.
 
 ## When to use

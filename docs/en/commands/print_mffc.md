@@ -1,5 +1,7 @@
 # `print_mffc`
 
+[简体中文](../../zh/commands/print_mffc.md)
+
 Inspect maximum fanout-free cones to estimate how much logic removing a root could release.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&gencex`
 
+[English](../../en/commands/gia-gencex.md)
+
 为比较电路的每个输出搜索能使其为 1 的赋值并写到文件。可分别控制仿真和 SAT 搜索。
 
 ## 何时用

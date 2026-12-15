@@ -1,5 +1,7 @@
 # `&undo`
 
+[简体中文](../../zh/commands/gia-undo.md)
+
 Reverse the previous GIA transformation. Use undo for the ordinary network's history.
 
 ## When to use

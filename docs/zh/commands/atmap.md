@@ -1,5 +1,7 @@
 # `atmap`
 
+[English](../../en/commands/atmap.md)
+
 按位权列数和每列位数描述矩形加法树，用广义并行计数器逐层压缩并统计 LUT 成本。
 
 ## 何时用

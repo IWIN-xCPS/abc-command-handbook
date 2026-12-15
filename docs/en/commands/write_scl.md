@@ -1,5 +1,7 @@
 # `write_scl`
 
+[简体中文](../../zh/commands/write_scl.md)
+
 Save parsed Liberty data as an SCL library file for later restoration with `read_scl`.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_aiger`
 
+[简体中文](../../zh/commands/write_aiger.md)
+
 Write the regular workspace AIG as binary AIGER, optionally retaining port names.
 
 ## When to use

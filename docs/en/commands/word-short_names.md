@@ -1,5 +1,7 @@
 # `%short_names`
 
+[简体中文](../../zh/commands/word-short_names.md)
+
 Assign short names to word-level objects for compact output. Keep the original design for signal-level debugging.
 
 ## When to use

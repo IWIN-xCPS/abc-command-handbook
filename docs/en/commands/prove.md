@@ -1,5 +1,7 @@
 # `prove`
 
+[简体中文](../../zh/commands/prove.md)
+
 Combine SAT, logic rewriting and equivalent-node merging to decide whether a single-output combinational network can produce 1.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&divide`
 
+[简体中文](../../zh/commands/gia-divide.md)
+
 Split at a logic level and write two AIG files. The backend asserts exactly two parts. A zero level selects the midpoint automatically.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&acec2`
 
+[简体中文](../../zh/commands/gia-acec2.md)
+
 Compare combinational circuits using checked arithmetic regions. Verify bit order because ports match by index.
 
 ## When to use

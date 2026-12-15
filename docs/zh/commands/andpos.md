@@ -1,5 +1,7 @@
 # `andpos`
 
+[English](../../en/commands/andpos.md)
+
 将组合 AIG 的多个主输出合并为一个与信号。后续 SAT 查询要求所有原输出同时为真。
 
 ## 何时用

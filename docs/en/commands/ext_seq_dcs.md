@@ -1,5 +1,7 @@
 # `ext_seq_dcs`
 
+[简体中文](../../zh/commands/ext_seq_dcs.md)
+
 Extract unreachable states of a sequential AIG as external don’t-cares. Reevaluate them if reset conditions change.
 
 ## When to use

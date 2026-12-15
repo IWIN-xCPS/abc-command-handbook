@@ -1,5 +1,7 @@
 # `&iwls21test`
 
+[简体中文](../../zh/commands/gia-iwls21test.md)
+
 Evaluate a classifier on IWLS 2021 contest data.
 
 ## When to use

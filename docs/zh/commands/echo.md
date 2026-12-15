@@ -1,5 +1,7 @@
 # `echo`
 
+[English](../../en/commands/echo.md)
+
 写出脚本进度标记。
 
 ## 何时用

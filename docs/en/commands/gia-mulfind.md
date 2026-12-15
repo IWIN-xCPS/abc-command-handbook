@@ -1,5 +1,7 @@
 # `&mulfind`
 
+[简体中文](../../zh/commands/gia-mulfind.md)
+
 Enumerate node cuts to detect multiplier structures. Vary `-C` to see how the cut budget affects recognition.
 
 ## When to use

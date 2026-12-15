@@ -1,5 +1,7 @@
 # `majexact2`
 
+[简体中文](../../zh/commands/majexact2.md)
+
 Search for positive three-input majority networks for monotone functions.
 
 ## When to use

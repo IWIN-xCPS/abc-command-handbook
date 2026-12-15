@@ -1,5 +1,7 @@
 # `&read_gig`
 
+[English](../../en/commands/gia-read_gig.md)
+
 将 GIG 文件中的设计读入 GIA 工作区。
 
 ## 何时用

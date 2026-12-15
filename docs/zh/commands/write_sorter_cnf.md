@@ -1,5 +1,7 @@
 # `write_sorter_cnf`
 
+[English](../../en/commands/write_sorter_cnf.md)
+
 为排序网络生成 CNF 测试实例。
 
 ## 何时用

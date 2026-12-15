@@ -1,5 +1,7 @@
 # `ext_seq_dcs`
 
+[English](../../en/commands/ext_seq_dcs.md)
+
 将时序 AIG 的不可达状态提取为外部无关项。改变复位条件后需重新评估这些状态。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `fretime`
 
+[简体中文](../../zh/commands/fretime.md)
+
 Use network flow to seek a retiming with fewer registers. Resolve structural choices before applying it.
 
 ## When to use

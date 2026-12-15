@@ -1,5 +1,7 @@
 # `&lutabsorb`
 
+[English](../../en/commands/gia-lutabsorb.md)
+
 尝试把共享 LUT 的函数并入所有使用它的下游 LUT。只有每个合并结果都能装进目标宽度时才可删除该共享节点。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `swappos`
 
+[简体中文](../../zh/commands/swappos.md)
+
 Swap the drivers of output 0 and an indexed output to put the target of interest first.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&ps`
 
+[简体中文](../../zh/commands/gia-ps.md)
+
 Report node count, depth and available mapping information for the current GIA.
 
 ## When to use

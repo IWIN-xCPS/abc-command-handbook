@@ -1,5 +1,7 @@
 # `unfold`
 
+[简体中文](../../zh/commands/unfold.md)
+
 Identify hidden constraints in a miter and expose them as separate outputs for inspection.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `phase_map`
 
+[简体中文](../../zh/commands/phase_map.md)
+
 Try complementary gate implementations to save area in a mapped network. Check path delay separately afterward.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `fraig_restore`
 
+[English](../../en/commands/fraig_restore.md)
+
 合并多次保存的 AIG 快照，利用功能等价关系把不同结构作为选择放回当前网络。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `merge`
 
+[English](../../en/commands/merge.md)
+
 按拓扑距离、支撑与扇出条件寻找适合配对的 LUT。配对候选可供评估打包机会。
 
 ## 何时用

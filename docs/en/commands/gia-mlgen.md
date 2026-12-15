@@ -1,5 +1,7 @@
 # `&mlgen`
 
+[简体中文](../../zh/commands/gia-mlgen.md)
+
 Simulate a combinational GIA on random inputs to generate training and validation samples. Fix the seed to compare predictions across circuit revisions.
 
 ## When to use

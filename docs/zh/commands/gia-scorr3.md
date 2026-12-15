@@ -1,5 +1,7 @@
 # `&scorr3`
 
+[English](../../en/commands/gia-scorr3.md)
+
 直接调用第三套时序对应实现。通过归纳帧数和节点冲突上限控制验证开销。
 
 ## 何时用

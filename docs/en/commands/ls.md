@@ -1,5 +1,7 @@
 # `ls`
 
+[简体中文](../../zh/commands/ls.md)
+
 List the files in ABC’s working directory.
 
 ## When to use

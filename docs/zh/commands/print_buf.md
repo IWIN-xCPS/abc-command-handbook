@@ -1,5 +1,7 @@
 # `print_buf`
 
+[English](../../en/commands/print_buf.md)
+
 在有 Liberty 时序信息的已映射网络上查看缓冲树，检查高扇出信号如何分配到各缓冲级。
 
 ## 何时用

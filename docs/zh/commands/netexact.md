@@ -1,5 +1,7 @@
 # `netexact`
 
+[English](../../en/commands/netexact.md)
+
 用配置串限制网络结构，为多个同输入规模的真值表共同搜索实现，考察输出间逻辑共享。
 
 ## 何时用

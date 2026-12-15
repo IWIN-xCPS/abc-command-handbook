@@ -1,5 +1,7 @@
 # `&fftest`
 
+[简体中文](../../zh/commands/gia-fftest.md)
+
 Generate or check distinguishing test patterns for a selected fault model. Stuck-at and sequential delay faults use separate models.
 
 ## When to use

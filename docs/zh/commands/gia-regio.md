@@ -1,5 +1,7 @@
 # `&regio`
 
+[English](../../en/commands/gia-regio.md)
+
 默认在主输入和主输出边界都加寄存器，内部结构保留。验证前应考虑新增周期。
 
 ## 何时用

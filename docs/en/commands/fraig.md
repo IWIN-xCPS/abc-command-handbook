@@ -1,5 +1,7 @@
 # `fraig`
 
+[简体中文](../../zh/commands/fraig.md)
+
 Apply the original FRAIG algorithm to a logic network or AIG, using simulation and SAT to return a functionally reduced AIG.
 
 ## When to use

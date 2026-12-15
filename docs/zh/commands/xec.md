@@ -1,5 +1,7 @@
 # `xec`
 
+[English](../../en/commands/xec.md)
+
 在含未知值 X 的组合电路间检查等价性。
 
 ## 何时用

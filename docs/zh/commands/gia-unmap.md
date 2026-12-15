@@ -1,5 +1,7 @@
 # `&unmap`
 
+[English](../../en/commands/gia-unmap.md)
+
 撤去映射及打包等信息，保留底层图以便重新映射。-c 选择另一条单元映射转 LUT 的路径。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&move_names`
 
+[English](../../en/commands/gia-move_names.md)
+
 将普通网络的组合端口名按位置复制到 GIA。命令会检查两侧数量，仍需确认端口顺序没有变化。
 
 ## 何时用

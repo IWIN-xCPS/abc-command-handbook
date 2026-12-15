@@ -1,5 +1,7 @@
 # `read_jsonc`
 
+[English](../../en/commands/read_jsonc.md)
+
 从 JSONC 网表构造网络，先检查库和单元名称是否匹配。
 
 ## 何时用

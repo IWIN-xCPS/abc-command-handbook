@@ -1,5 +1,7 @@
 # `&shrink`
 
+[简体中文](../../zh/commands/gia-shrink.md)
+
 Shrink logic using boundaries of the current mapping. Compare results at the same LUT width.
 
 ## When to use

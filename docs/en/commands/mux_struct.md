@@ -1,5 +1,7 @@
 # `mux_struct`
 
+[简体中文](../../zh/commands/mux_struct.md)
+
 Try to restructure the connections between multiplexers.
 
 ## When to use

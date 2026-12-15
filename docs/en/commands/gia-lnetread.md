@@ -1,5 +1,7 @@
 # `&lnetread`
 
+[简体中文](../../zh/commands/gia-lnetread.md)
+
 Use two files to extract simulation inputs into the second file.
 
 ## When to use

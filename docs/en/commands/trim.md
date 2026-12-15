@@ -1,5 +1,7 @@
 # `trim`
 
+[简体中文](../../zh/commands/trim.md)
+
 Remove constant outputs and unused inputs. Port counts and indices can change after trimming.
 
 ## When to use

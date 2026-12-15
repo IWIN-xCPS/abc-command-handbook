@@ -1,5 +1,7 @@
 # `print_level`
 
+[简体中文](../../zh/commands/print_level.md)
+
 Group combinational outputs by depth, locate the deepest output or inspect the logic cone of one node.
 
 ## When to use

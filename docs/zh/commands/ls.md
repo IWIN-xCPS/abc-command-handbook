@@ -1,5 +1,7 @@
 # `ls`
 
+[English](../../en/commands/ls.md)
+
 列出 ABC 当前目录里的文件。
 
 ## 何时用

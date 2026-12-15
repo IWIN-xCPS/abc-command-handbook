@@ -1,5 +1,7 @@
 # `&vta_gla`
 
+[English](../../en/commands/gia-vta_gla.md)
+
 将逐帧的门选择合成一份固定门级抽象表，供需要统一结构的流程使用。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `map`
 
+[English](../../en/commands/map.md)
+
 把当前网络的组合逻辑实现为库中的标准单元，按库模型估算延迟和面积。
 
 ![用教学库比较两个串联的 AND2 与一个 AND3](../figures/map.svg)

@@ -1,5 +1,7 @@
 # `&semi`
 
+[English](../../en/commands/gia-semi.md)
+
 用半形式化搜索细分当前的候选等价类。先用 `&equiv -s` 建立时序候选，再用反例排除错误配对。
 
 ## 何时用

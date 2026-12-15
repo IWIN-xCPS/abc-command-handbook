@@ -1,5 +1,7 @@
 # `write_json`
 
+[简体中文](../../zh/commands/write_json.md)
+
 Serialize the JSON objects stored by read_json. Use a netlist writer for the ordinary logic network.
 
 ## When to use

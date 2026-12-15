@@ -1,5 +1,7 @@
 # `read_sf`
 
+[English](../../en/commands/read_sf.md)
+
 先把 SF 文件转换为 PLA，再调用网络读取流程。
 
 ## 何时用

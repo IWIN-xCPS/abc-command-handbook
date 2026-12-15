@@ -1,5 +1,7 @@
 # `resyn2`
 
+[简体中文](../../zh/commands/resyn2.md)
+
 Run a fixed sequence of ten AIG optimization passes that balance logic trees, rewrite small regions and refactor larger logic cones. The standard `abc.rc` defines the sequence as a script alias.
 
 ![Measured AND count and depth across ten passes on i10](../figures/resyn2.svg)

@@ -1,5 +1,7 @@
 # `enlarge`
 
+[简体中文](../../zh/commands/enlarge.md)
+
 Enlarge a verification target with states that can reach it within several steps, changing the starting set for reachability analysis.
 
 ## When to use

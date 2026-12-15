@@ -1,5 +1,7 @@
 # `simsec`
 
+[English](../../en/commands/simsec.md)
+
 利用结构相似性检查两个时序实现的等价性，适合内部仍有大量对应逻辑的设计。
 
 ## 何时用

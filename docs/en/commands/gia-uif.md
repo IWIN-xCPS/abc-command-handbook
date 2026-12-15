@@ -1,5 +1,7 @@
 # `&uif`
 
+[简体中文](../../zh/commands/gia-uif.md)
+
 Add uninterpreted-function constraints to a hierarchical graph so identical inputs to the same black box produce consistent outputs.
 
 ## When to use

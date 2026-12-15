@@ -1,5 +1,7 @@
 # `isat`
 
+[English](../../en/commands/isat.md)
+
 尝试用 Ivy 证明比较电路恒为零。冲突预算限制了对差异输出的搜索。
 
 ## 何时用

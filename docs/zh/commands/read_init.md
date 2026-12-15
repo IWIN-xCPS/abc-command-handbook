@@ -1,5 +1,7 @@
 # `read_init`
 
+[English](../../en/commands/read_init.md)
+
 依据 BENCH 初态文件设置已载入网络的寄存器初值。核实文件中的状态名与设计对应。
 
 ## 何时用

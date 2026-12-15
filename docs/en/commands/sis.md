@@ -1,5 +1,7 @@
 # `sis`
 
+[简体中文](../../zh/commands/sis.md)
+
 Send a BLIF network to an external SIS command and reload the result. Use a trusted local SIS installation.
 
 ## When to use

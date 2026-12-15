@@ -1,5 +1,7 @@
 # `fraig_sweep`
 
+[English](../../en/commands/fraig_sweep.md)
+
 对逻辑网络做功能扫描，查找可共用的等价信号。已结构哈希的输入应改用 AIG 归约命令。
 
 ## 何时用

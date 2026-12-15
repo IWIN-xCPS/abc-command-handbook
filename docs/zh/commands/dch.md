@@ -1,5 +1,7 @@
 # `dch`
 
+[English](../../en/commands/dch.md)
+
 为当前 AIG 保留同一逻辑函数的多种实现，让后续映射器从中选择。
 
 ![在 mux16 上保留结构选择，四输入 LUT 映射少一层](../figures/dch.svg)

@@ -1,5 +1,7 @@
 # `rwsat`
 
+[简体中文](../../zh/commands/rwsat.md)
+
 Hash first, then rewrite, balance, rewrite and refactor with relaxed level constraints to prepare a compact graph for SAT.
 
 ## When to use

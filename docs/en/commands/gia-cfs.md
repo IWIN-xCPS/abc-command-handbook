@@ -1,5 +1,7 @@
 # `&cfs`
 
+[简体中文](../../zh/commands/gia-cfs.md)
+
 Explore which signal patterns occur rarely or never during simulation.
 
 ## When to use

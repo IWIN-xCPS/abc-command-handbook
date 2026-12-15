@@ -1,5 +1,7 @@
 # `&bmc3`
 
+[简体中文](../../zh/commands/gia-bmc3.md)
+
 Check successive GIA frames incrementally with CaDiCaL. If the frame limit is reached without a hit, report only the checked range.
 
 ## When to use

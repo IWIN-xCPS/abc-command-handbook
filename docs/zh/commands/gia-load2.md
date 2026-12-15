@@ -1,5 +1,7 @@
 # `&load2`
 
+[English](../../en/commands/gia-load2.md)
+
 将 `&save2` 的第二个快照直接转为当前图，随后清空该槽。再次恢复前必须重新保存。
 
 ## 何时用

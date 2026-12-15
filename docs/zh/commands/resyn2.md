@@ -1,5 +1,7 @@
 # `resyn2`
 
+[English](../../en/commands/resyn2.md)
+
 按固定顺序运行十步 AIG 优化，交替平衡逻辑树、重写小片段、重新分解较大的逻辑锥。标准 `abc.rc` 将这串命令定义为脚本别名。
 
 ![i10 实测，十步前后的与节点数和逻辑深度](../figures/resyn2.svg)

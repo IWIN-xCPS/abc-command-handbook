@@ -1,5 +1,7 @@
 # `sim`
 
+[简体中文](../../zh/commands/sim.md)
+
 Simulate random inputs for several cycles to expose a bad output quickly. A clean run still needs a formal proof.
 
 ## When to use

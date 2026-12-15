@@ -1,5 +1,7 @@
 # `cof`
 
+[简体中文](../../zh/commands/cof.md)
+
 Fix an input or logic node to 0 or 1 to study the remaining circuit under that assignment.
 
 ## When to use

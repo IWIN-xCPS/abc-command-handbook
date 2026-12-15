@@ -1,5 +1,7 @@
 # `&solver2`
 
+[简体中文](../../zh/commands/gia-solver2.md)
+
 Forward arguments directly to an external solver.
 
 ## When to use

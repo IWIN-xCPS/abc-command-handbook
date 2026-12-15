@@ -1,5 +1,7 @@
 # `&sat`
 
+[English](../../en/commands/gia-sat.md)
+
 对 GIA 的组合输出逐项检查能否置 1，适合处理多输出差异电路。
 
 ## 何时用

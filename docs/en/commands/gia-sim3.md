@@ -1,5 +1,7 @@
 # `&sim3`
 
+[简体中文](../../zh/commands/gia-sim3.md)
+
 Use rarity-guided sequential simulation to explore register combinations that ordinary random vectors seldom reach.
 
 ## When to use

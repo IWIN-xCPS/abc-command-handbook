@@ -1,5 +1,7 @@
 # `print_stats`
 
+[简体中文](../../zh/commands/print_stats.md)
+
 Inspect the size and depth of ABC’s current network, with fields that depend on its representation.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_blif`
 
+[简体中文](../../zh/commands/write_blif.md)
+
 Export the current network as BLIF text for inspection, reloading or another logic tool.
 
 ## When to use

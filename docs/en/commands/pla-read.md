@@ -1,5 +1,7 @@
 # `|read`
 
+[简体中文](../../zh/commands/pla-read.md)
+
 Read a PLA file into the dedicated two-level cover manager.
 
 ## When to use

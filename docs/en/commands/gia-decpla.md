@@ -1,5 +1,7 @@
 # `&decpla`
 
+[简体中文](../../zh/commands/gia-decpla.md)
+
 Decompose and verify an explicit `.type fr` PLA.
 
 ## When to use

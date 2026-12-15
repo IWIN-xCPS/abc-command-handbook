@@ -1,5 +1,7 @@
 # `&kissat`
 
+[English](../../en/commands/gia-kissat.md)
+
 当前 GIA 默认经内置 Kissat 接口求解。直接提供 DIMACS 路径时，程序另行查找外部 Kissat 可执行文件。
 
 ## 何时用

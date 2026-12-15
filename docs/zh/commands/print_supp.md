@@ -1,5 +1,7 @@
 # `print_supp`
 
+[English](../../en/commands/print_supp.md)
+
 查看每个组合输出依赖的输入集合。区分图上可达的输入与真正能改变函数值的输入。
 
 ## 何时用

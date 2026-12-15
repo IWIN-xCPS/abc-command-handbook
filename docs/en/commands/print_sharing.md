@@ -1,5 +1,7 @@
 # `print_sharing`
 
+[简体中文](../../zh/commands/print_sharing.md)
+
 Count shared nodes in transitive fanin cones of combinational outputs. Optimizing cones independently may duplicate that logic.
 
 ## When to use

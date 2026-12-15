@@ -1,5 +1,7 @@
 # `autotuner`
 
+[简体中文](../../zh/commands/autotuner.md)
+
 Try optimization settings against designs listed in a file.
 
 ## When to use

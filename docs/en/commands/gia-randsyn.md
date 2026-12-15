@@ -1,5 +1,7 @@
 # `&randsyn`
 
+[简体中文](../../zh/commands/gia-randsyn.md)
+
 Generate an alternative synthesis structure from a seed. Hold the mapper and target width fixed to isolate its effect on mapping.
 
 ## When to use

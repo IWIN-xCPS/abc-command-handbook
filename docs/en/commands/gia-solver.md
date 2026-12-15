@@ -1,5 +1,7 @@
 # `&solver`
 
+[简体中文](../../zh/commands/gia-solver.md)
+
 Pass the current GIA to an external solver via a temporary AIGER file appended as the last argument. Use only in a trusted, supported environment.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `@lower_mem`
 
+[English](../../en/commands/sn-lower_mem.md)
+
 将选定的小型数组展开为寄存器和读多路器。越界读取返回零，越界写入被忽略。
 
 ## 何时用

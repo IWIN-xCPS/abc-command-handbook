@@ -1,5 +1,7 @@
 # `&sprove`
 
+[English](../../en/commands/gia-sprove.md)
+
 协调多种时序验证策略，适合单一验证引擎在预算内未能决定性质的情形。
 
 ## 何时用

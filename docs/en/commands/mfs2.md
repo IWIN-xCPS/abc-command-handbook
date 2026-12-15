@@ -1,5 +1,7 @@
 # `mfs2`
 
+[简体中文](../../zh/commands/mfs2.md)
+
 Search for replacements using don’t-cares in a logic network. Tune local windows or use information from induction checks.
 
 ## When to use

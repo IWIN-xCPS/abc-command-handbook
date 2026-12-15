@@ -1,5 +1,7 @@
 # `bottommost`
 
+[English](../../en/commands/bottommost.md)
+
 保留组合 AIG 靠近输入的若干层，便于单独研究底层逻辑。结果会替换当前网络。
 
 ## 何时用

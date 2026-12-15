@@ -1,5 +1,7 @@
 # `read_lib`
 
+[English](../../en/commands/read_lib.md)
+
 加载标准单元库，让 ABC 知道有哪些逻辑门可用、每个门占多大面积、信号通过它需要多久。
 
 ## 何时用

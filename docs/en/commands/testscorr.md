@@ -1,5 +1,7 @@
 # `testscorr`
 
+[简体中文](../../zh/commands/testscorr.md)
+
 Compute sequential equivalences from a design file and write the results to a separate file for offline analysis.
 
 ## When to use

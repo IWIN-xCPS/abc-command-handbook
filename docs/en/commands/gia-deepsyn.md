@@ -1,5 +1,7 @@
 # `&deepsyn`
 
+[简体中文](../../zh/commands/gia-deepsyn.md)
+
 Search for a smaller graph across synthesis rounds. Limit time and consecutive unproductive rounds. Some modes also require an LMS library.
 
 ## When to use

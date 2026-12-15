@@ -2,6 +2,7 @@
 from pathlib import Path
 import base64, hashlib, io, json, re, sys, zipfile
 import markdown
+from languages import for_reader
 from illustrations import assets
 from tutorial_pages import assets as tutorial_assets
 from sources import CORE, ROOT, PIN, records
@@ -11,7 +12,7 @@ def load(p):
     return (ROOT/p).read_text(encoding='utf8')
 
 def render(md):
-    s=markdown.markdown(md,extensions=['tables','fenced_code','sane_lists'])
+    s=markdown.markdown(for_reader(md),extensions=['tables','fenced_code','sane_lists'])
     s=re.sub(r'href="(?:\.\./docs/(?:zh|en)/commands/|\.\./|commands/)?([a-z0-9_-]+)\.md"',r'href="#\1"',s)
     s=s.replace('href="#experiments"','href="#lab"')
     s=re.sub(r'<img alt="([^"]*)" src="\.\./figures/([a-z0-9_-]+)\.svg"\s*/?>',r'<img alt="\1" data-figure="\2.svg">',s)

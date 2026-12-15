@@ -1,5 +1,7 @@
 # `dframes`
 
+[简体中文](../../zh/commands/dframes.md)
+
 Unroll and simplify sequential logic with a chosen prefix length. Use `-i` to initialize the first frame from the design.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `retime`
 
+[English](../../en/commands/retime.md)
+
 按选定模式移动寄存器以优化时延或寄存器数量。重定时后需要核对逐拍行为。
 
 ## 何时用

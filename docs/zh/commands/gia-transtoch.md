@@ -1,5 +1,7 @@
 # `&transtoch`
 
+[English](../../en/commands/gia-transtoch.md)
+
 多次改变搜索起点，尝试找到更小的组合电路。
 
 ## 何时用

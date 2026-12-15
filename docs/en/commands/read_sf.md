@@ -1,5 +1,7 @@
 # `read_sf`
 
+[简体中文](../../zh/commands/read_sf.md)
+
 Translate an SF file into PLA and load it.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `rungen`
 
+[简体中文](../../zh/commands/rungen.md)
+
 Apply a script to a set of random Boolean functions. Fix seed and input size to compare flows.
 
 ## When to use

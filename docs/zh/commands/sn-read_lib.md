@@ -1,5 +1,7 @@
 # `@read_lib`
 
+[English](../../en/commands/sn-read_lib.md)
+
 装入并核验 SN 映射目标，保留解析顺序中的单元编号。二进制目标还需要大小和哈希均匹配的原始文本。
 
 ## 何时用

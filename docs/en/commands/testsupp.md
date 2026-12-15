@@ -1,5 +1,7 @@
 # `testsupp`
 
+[简体中文](../../zh/commands/testsupp.md)
+
 Read truth tables, remove variables on which each function is independent and group results by support size.
 
 ## When to use

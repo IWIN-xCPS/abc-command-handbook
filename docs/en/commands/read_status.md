@@ -1,5 +1,7 @@
 # `read_status`
 
+[简体中文](../../zh/commands/read_status.md)
+
 Read solver status from a verification log produced by write_status to transfer a result between sessions.
 
 ## When to use

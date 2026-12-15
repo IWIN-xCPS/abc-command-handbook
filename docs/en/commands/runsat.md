@@ -1,5 +1,7 @@
 # `runsat`
 
+[简体中文](../../zh/commands/runsat.md)
+
 Repeat randomized SAT solving on a CNF.
 
 ## When to use

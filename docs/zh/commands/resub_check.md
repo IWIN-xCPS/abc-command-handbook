@@ -1,5 +1,7 @@
 # `resub_check`
 
+[English](../../en/commands/resub_check.md)
+
 核对重代入实例和给定解。
 
 ## 何时用

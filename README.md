@@ -1,38 +1,20 @@
 # ABC Command Handbook
 
-[中文手册](docs/zh/index.md) · [English handbook](docs/en/index.md) · [学习路线](docs/zh/paths.md) · [Learning paths](docs/en/paths.md)
+**[Command index](docs/en/index.md)** · [Learning paths](docs/en/paths.md) · [Experiments](docs/en/experiments.md) · [Glossary](docs/en/glossary.md) · [简体中文](README.zh-CN.md)
 
-想让电路少用几个逻辑门，或让信号少走几层？这本手册用小电路讲解 [Berkeley ABC](https://github.com/berkeley-abc/abc) 的命令。搜 `rewrite`、`&if -K 4` 或“反例”，就能看到命令的用途、例子和结果。
+A practical guide to logic synthesis and formal verification with [Berkeley ABC](https://github.com/berkeley-abc/abc). Look up a command, see what it changes in a circuit, and learn how to check the result.
 
-Want fewer gates or a shorter path through your circuit? Explore [Berkeley ABC](https://github.com/berkeley-abc/abc) with small examples. Search for `rewrite`, `&if -K 4` or “counterexample” to see when a command helps and how to read its output.
+**827 command guides** · **644 worked examples** · **169 comparison runs**
 
-## 选择阅读方式 · Choose how to read
+## Can you shorten a path without adding gates?
 
-| 拿到的文件 · What you have | 从哪里开始 · Where to start |
-| --- | --- |
-| `ABC-Handbook.html` | 双击打开，点“运行示例”下载示例。Open the file in a browser and download the examples from **Run examples**. |
-| `ABC-Handbook.zip` | 解压后打开其中的 `ABC-Handbook.html`，示例已在 `examples/`。Extract the archive and open the included HTML file. The examples are in `examples/`. |
-| Git 仓库或 GitHub 自动打包的源码 · Git checkout or source archive | 直接阅读[中文目录](docs/zh/index.md)，或[生成离线网页](#build)。Read the [English index](docs/en/index.md) or [build the offline reader](#build). |
+On [`pilot.blif`](examples/pilot.blif), [`balance`](docs/en/commands/balance.md) cuts the longest logic path from **7 levels to 4** while keeping the AND count at 20. Allowing duplication with `-d` costs one extra node without reducing depth any further.
 
-初次使用 ABC，可以从[学习路线](docs/zh/paths.md)和[术语表](docs/zh/glossary.md)开始。阅读手册无需安装 ABC，运行命令请先[准备 Berkeley ABC](reports/reproduction.md)。
+![Measured on pilot.blif. After strash, 7 levels and 20 ANDs. Balance gives 4 and 20. Balance with duplication gives 4 and 21.](docs/assets/pilot-en.svg)
 
-Start with the [learning paths](docs/en/paths.md) and [glossary](docs/en/glossary.md). You only need [Berkeley ABC](reports/reproduction.md) to run the commands.
+### Try it in ABC
 
-## 从一个问题开始 · Start with a question
-
-| 想做什么 | Task | 中文 | English |
-| --- | --- | --- | --- |
-| 读入设计，检查表示 | Load a design and inspect its representation | [read](docs/zh/commands/read.md) · [print_stats](docs/zh/commands/print_stats.md) | [read](docs/en/commands/read.md) · [print_stats](docs/en/commands/print_stats.md) |
-| 减少与节点或缩短路径 | Reduce AND count or depth | [rewrite](docs/zh/commands/rewrite.md) · [balance](docs/zh/commands/balance.md) | [rewrite](docs/en/commands/rewrite.md) · [balance](docs/en/commands/balance.md) |
-| 区分普通网络和 GIA | Choose the right workspace | [&get](docs/zh/commands/gia-get.md) · [&ps](docs/zh/commands/gia-ps.md) · [&put](docs/zh/commands/gia-put.md) | [&get](docs/en/commands/gia-get.md) · [&ps](docs/en/commands/gia-ps.md) · [&put](docs/en/commands/gia-put.md) |
-| 比较四输入 LUT 的映射结果 | Compare four-input LUT mappings | [if](docs/zh/commands/if.md) · [&if](docs/zh/commands/gia-if.md) | [if](docs/en/commands/if.md) · [&if](docs/en/commands/gia-if.md) |
-| 检查等价性或寻找时序反例 | Check equivalence or find a failing trace | [cec](docs/zh/commands/cec.md) · [pdr](docs/zh/commands/pdr.md) | [cec](docs/en/commands/cec.md) · [pdr](docs/en/commands/pdr.md) |
-
-## 一个例子 · A first example
-
-`balance` 能让电路的最长路径变短吗？先看下面两个 `print_stats` 的结果。想亲自试试，在包含 `examples/` 的目录启动 `abc -s`，把这几行粘贴到 ABC 提示符下。
-
-Can `balance` shorten the longest path? Compare the two `print_stats` results below. To try it, start `abc -s` in the folder containing `examples/` and paste these lines at the ABC prompt.
+With [ABC installed](reports/reproduction.md), start `abc -s` in the directory containing `examples/`. Paste these six lines at the ABC prompt.
 
 ```abc
 read examples/pilot.blif
@@ -43,33 +25,41 @@ print_stats
 cec examples/pilot.blif
 ```
 
-| 命令 · Command | 输出 · Output | 如何理解 · Meaning |
-| --- | --- | --- |
-| 第一次 · First `print_stats` | `and = 20`, `lev = 7` | 20 个二输入与节点，最长路径 7 层 · 20 two-input ANDs, seven levels |
-| 第二次 · Second `print_stats` | `and = 20`, `lev = 4` | 节点数不变，最长路径少 3 层 · Same AND count, three fewer levels |
-| `cec` | `Networks are equivalent.` | 原电路与当前结果的组合功能相同 · The original circuit and the current network agree on all inputs |
+Compare `and` and `lev` in the two [`print_stats`](docs/en/commands/print_stats.md) reports. The final [`cec`](docs/en/commands/cec.md) check should print `Networks are equivalent.` This confirms that the circuit still produces the same outputs for every input.
 
-这里最长路径少了三层，与节点数保持不变。最后用 [`cec`](docs/zh/commands/cec.md) 确认新旧电路的输出始终相同。
+To try the third row, start again and replace `balance` with `balance -d`. [Compare the same options on five circuits](docs/en/commands/balance.md#controlled-comparison).
 
-The longest path is three levels shorter, with the same number of AND gates. [`cec`](docs/en/commands/cec.md) confirms that both circuits produce the same outputs for every input.
+## Find the right command
 
-## 更多资料 · More resources
+| I want to… | Start here |
+| --- | --- |
+| Load a circuit and inspect its logic | [`read`](docs/en/commands/read.md) · [`strash`](docs/en/commands/strash.md) · [`print_stats`](docs/en/commands/print_stats.md) |
+| Reduce gate count or logic depth | [`rewrite`](docs/en/commands/rewrite.md) · [`balance`](docs/en/commands/balance.md) · [`resyn2`](docs/en/commands/resyn2.md) |
+| Move between the current network and the GIA workspace | [`&get`](docs/en/commands/gia-get.md) · [`&ps`](docs/en/commands/gia-ps.md) · [`&put`](docs/en/commands/gia-put.md) |
+| Map logic to FPGA lookup tables | [`if`](docs/en/commands/if.md) · [`&if`](docs/en/commands/gia-if.md) |
+| Check equivalence or find a counterexample | [`cec`](docs/en/commands/cec.md) · [`sat`](docs/en/commands/sat.md) · [`pdr`](docs/en/commands/pdr.md) |
 
-[全部命令 · Catalog](data/catalog.csv) · [示例与环境 · Setup](reports/reproduction.md) · [手册范围 · Scope](reports/coverage.md) · [贡献指南 · Contributing](CONTRIBUTING.md)
+**Reading a script?** The prefix matters. `if` maps the current network, while `&if` works on the GIA graph. Even `&if -h` runs a mapping operation. Check [the option table](docs/en/commands/gia-if.md#options) before trying a flag.
 
-<a id="build"></a>
+## Read offline
 
-## 从源码构建离线手册 · Build the offline reader
+Open `ABC-Handbook.html` directly if you have the standalone file or the packaged `ABC-Handbook.zip`. Search for `rw -z`, `&if -K 4`, or `counterexample`. Select **Run examples** for the circuit files, or **中文** to switch languages on the current page.
 
-在源码根目录用 Python 3.12 运行以下命令。Run these commands from the source directory with Python 3.12.
+A Git checkout or GitHub source archive contains the [Markdown handbook](docs/en/index.md). To build the searchable reader, run these commands from the repository root with Python 3.12.
 
 ```sh
 python -m pip install -r requirements.txt
 python scripts/preview.py site/index.html
 ```
 
-双击生成的 `site/index.html` 即可阅读。Open the generated `site/index.html` in a browser.
+Open `site/index.html` in a browser. Reading the handbook requires no ABC installation or local server.
 
+## Coverage and contributions
 
-手册采用 [MIT](LICENSE)。ABC 随附的帮助和输出保留[上游版权声明](ABC-COPYRIGHT.txt)。本项目为独立参考资料。  
-The handbook uses the [MIT license](LICENSE). See the [upstream notice](ABC-COPYRIGHT.txt) for ABC material. This is an independent reference.
+[Browse the catalog](data/catalog.csv) or [see how coverage is counted](reports/coverage.md). Of the 827 guides, 594 have worked examples, 215 require extra inputs or setup, and 18 describe restricted commands. The reference follows [ABC 564d3abc](https://github.com/berkeley-abc/abc/tree/564d3abc8d9b6d68d37e4a588318a4a951d14708).
+
+Found a flag that behaves differently? [Check the recorded runs](reports/reproduction.md) and [contribute a correction](CONTRIBUTING.md).
+
+---
+
+Independent reference for Berkeley ABC. [MIT license](LICENSE) · [ABC copyright notice](ABC-COPYRIGHT.txt)

@@ -1,5 +1,7 @@
 # `lutabsorb`
 
+[简体中文](../../zh/commands/lutabsorb.md)
+
 Absorb a shared LUT into its fanouts only when every resulting function fits the target LUT size.
 
 ## When to use

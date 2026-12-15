@@ -1,5 +1,7 @@
 # `&read_blif`
 
+[简体中文](../../zh/commands/gia-read_blif.md)
+
 Build a GIA through the hierarchical BLIF reader and inspect the resulting size of a design with submodels.
 
 ## When to use

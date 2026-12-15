@@ -1,5 +1,7 @@
 # `topoexact`
 
+[简体中文](../../zh/commands/topoexact.md)
+
 Use the current AIG as the functional target and synthesize node functions within a fixed BLIF topology.
 
 ## When to use

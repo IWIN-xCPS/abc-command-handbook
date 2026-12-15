@@ -1,5 +1,7 @@
 # `order`
 
+[简体中文](../../zh/commands/order.md)
+
 Compute a static combinational input order or read an explicit order from a file to guide later BDD construction.
 
 ## When to use

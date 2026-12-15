@@ -1,5 +1,7 @@
 # `read_lib`
 
+[简体中文](../../zh/commands/read_lib.md)
+
 Load a standard-cell library so ABC knows which gates are available, their area and their timing.
 
 ## When to use

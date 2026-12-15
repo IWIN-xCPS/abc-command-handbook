@@ -1,5 +1,7 @@
 # `&vta`
 
+[简体中文](../../zh/commands/gia-vta.md)
+
 Let each time frame retain a different set of gates. This suits a single-output sequential design whose dependencies change over time.
 
 ## When to use

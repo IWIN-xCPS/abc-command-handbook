@@ -1,5 +1,7 @@
 # `|write`
 
+[English](../../en/commands/pla-write.md)
+
 把 PLA 工作区的乘积项写出到指定文件。显式给出 .pla 文件名便于识别格式。
 
 ## 何时用

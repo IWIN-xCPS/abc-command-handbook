@@ -1,5 +1,7 @@
 # `&gprove`
 
+[简体中文](../../zh/commands/gia-gprove.md)
+
 Run a verification command per group of property outputs. This build can exit abnormally when a group yields a counterexample, so the example uses a safe circuit.
 
 ## When to use

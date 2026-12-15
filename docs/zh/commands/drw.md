@@ -1,5 +1,7 @@
 # `drw`
 
+[English](../../en/commands/drw.md)
+
 用 DAR 在结构哈希 AIG 上做局部重写，或用非零 `-K` 切换到重代入算法。
 
 ## 何时用

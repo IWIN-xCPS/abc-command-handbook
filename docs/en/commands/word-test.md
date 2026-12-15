@@ -1,5 +1,7 @@
 # `%test`
 
+[简体中文](../../zh/commands/word-test.md)
+
 Run experimental word-level memory analysis or simulation. Inspect the selected branch before using a test result.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&dsdb`
 
+[简体中文](../../zh/commands/gia-dsdb.md)
+
 Rebalance logic through disjoint-support decomposition for a target LUT size. For local processing choose either a level or a timing window.
 
 ## When to use

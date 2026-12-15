@@ -1,5 +1,7 @@
 # `&gla_fla`
 
+[English](../../en/commands/gia-gla_fla.md)
+
 把门级抽象转成寄存器级选择，以便按整个位的状态边界重建模型。
 
 ## 何时用

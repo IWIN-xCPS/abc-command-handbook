@@ -1,5 +1,7 @@
 # `&era`
 
+[简体中文](../../zh/commands/gia-era.md)
+
 Enumerate reachable states in a small sequential graph. Stop on an asserted miter output or cap the number of states.
 
 ## When to use

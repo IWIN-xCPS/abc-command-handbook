@@ -1,5 +1,7 @@
 # `&init1`
 
+[English](../../en/commands/gia-init1.md)
+
 对初值为 1 的寄存器同时翻转输入和输出极性。用 `&read -s` 读入含非零初值的普通 AIGER，以保留初值向量。
 
 ## 何时用

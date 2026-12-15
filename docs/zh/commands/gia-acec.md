@@ -1,5 +1,7 @@
 # `&acec`
 
+[English](../../en/commands/gia-acec.md)
+
 检查两份算术电路的组合等价性。只有一个文件名时，另一侧取当前 GIA。
 
 ## 何时用

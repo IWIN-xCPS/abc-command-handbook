@@ -1,5 +1,7 @@
 # `fraig`
 
+[English](../../en/commands/fraig.md)
+
 用早期 FRAIG 算法将逻辑网络或 AIG 转成经过仿真筛选与 SAT 归约的 AIG。
 
 ## 何时用

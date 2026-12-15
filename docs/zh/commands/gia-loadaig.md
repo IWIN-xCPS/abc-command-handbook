@@ -1,5 +1,7 @@
 # `&loadaig`
 
+[English](../../en/commands/gia-loadaig.md)
+
 复制 `&saveaig` 的图快照覆盖当前 GIA，可用来撤回一次试验性的结构变换。
 
 ## 何时用

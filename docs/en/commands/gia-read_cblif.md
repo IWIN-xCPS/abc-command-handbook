@@ -1,5 +1,7 @@
 # `&read_cblif`
 
+[简体中文](../../zh/commands/gia-read_cblif.md)
+
 Collapse CBLIF hierarchy into a single AIG.
 
 ## When to use

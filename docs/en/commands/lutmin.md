@@ -1,5 +1,7 @@
 # `lutmin`
 
+[简体中文](../../zh/commands/lutmin.md)
+
 Start from global BDD collapse and decompose to reduce FPGA LUT count. The implementation supports four- to six-input LUTs.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sim_write`
 
+[English](../../en/commands/gia-sim_write.md)
+
 把当前仿真数据写出到文件，按需要选择输入、输出和矩阵转置方式。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&satclp`
 
+[English](../../en/commands/gia-satclp.md)
+
 尝试用 SAT 求解器把多层逻辑整理成输出函数。
 
 ## 何时用

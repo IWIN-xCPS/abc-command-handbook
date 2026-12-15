@@ -1,5 +1,7 @@
 # `print_exdc`
 
+[简体中文](../../zh/commands/print_exdc.md)
+
 Inspect statistics of the attached external don't-care network to understand which inputs a comparison may exclude.
 
 ## When to use

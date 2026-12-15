@@ -1,5 +1,7 @@
 # `%abs2`
 
+[简体中文](../../zh/commands/word-abs2.md)
+
 Use the second word-level abstraction engine. Keep width thresholds fixed when comparing its refinement rounds and verdict with %abs.
 
 ## When to use

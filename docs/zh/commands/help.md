@@ -1,5 +1,7 @@
 # `help`
 
+[English](../../en/commands/help.md)
+
 按用途列出 ABC 命令，帮你找到需要的操作。
 
 ## 何时用

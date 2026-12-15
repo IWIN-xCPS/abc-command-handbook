@@ -1,5 +1,7 @@
 # `inswin`
 
+[English](../../en/commands/inswin.md)
+
 将外部修改过的时序窗口插回 AIG。中心对象和半径应与提取时匹配。
 
 ## 何时用

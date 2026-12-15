@@ -1,5 +1,7 @@
 # `write_cex`
 
+[English](../../en/commands/write_cex.md)
+
 把求解器留下的反例写入文件，便于定位首个输出差异。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `write_status`
 
+[English](../../en/commands/write_status.md)
+
 保存最近一次求解的状态日志。需要完整的网络和见证时还要分别导出相应文件。
 
 ## 何时用

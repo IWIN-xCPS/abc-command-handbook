@@ -1,5 +1,7 @@
 # `read_verilog`
 
+[简体中文](../../zh/commands/read_verilog.md)
+
 Read ABC’s supported structural Verilog subset into the regular workspace using the selected top module.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `print_delay`
 
+[简体中文](../../zh/commands/print_delay.md)
+
 Trace a critical path in a standard-cell network. Map with a library first, then optionally constrain the output and input names. The example has no complete timing constraints. Its large negative slack is a sentinel.
 
 ## When to use

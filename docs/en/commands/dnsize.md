@@ -1,5 +1,7 @@
 # `dnsize`
 
+[简体中文](../../zh/commands/dnsize.md)
+
 Replace cells with smaller equivalents where timing permits. Recheck slack with `stime` after downsizing.
 
 ## When to use

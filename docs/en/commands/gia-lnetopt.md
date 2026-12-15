@@ -1,5 +1,7 @@
 # `&lnetopt`
 
+[简体中文](../../zh/commands/gia-lnetopt.md)
+
 Optimize an LNet circuit using input support size, output grouping and a sample threshold. Success replaces the current GIA.
 
 ## When to use

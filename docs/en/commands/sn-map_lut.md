@@ -1,5 +1,7 @@
 # `@map_lut`
 
+[简体中文](../../zh/commands/sn-map_lut.md)
+
 Run a LUT mapping script independently on each hierarchy partition. Serial mode leaves the last processed partition in the GIA workspace.
 
 ## When to use

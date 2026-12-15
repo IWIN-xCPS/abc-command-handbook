@@ -1,5 +1,7 @@
 # `&bmci`
 
+[简体中文](../../zh/commands/gia-bmci.md)
+
 Experiment with bounded checking and optional ternary simulation on a sequential GIA with initialization classes.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&simrsb`
 
+[简体中文](../../zh/commands/gia-simrsb.md)
+
 Try resubstitution using simulation data on a combinational graph. Generate patterns first and use the parsed candidate switch -N.
 
 ## When to use

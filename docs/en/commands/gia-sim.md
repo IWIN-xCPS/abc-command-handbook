@@ -1,5 +1,7 @@
 # `&sim`
 
+[简体中文](../../zh/commands/gia-sim.md)
+
 Simulate a sequential miter over several random frames. Existing equivalence candidates can be refined from the results.
 
 ## When to use

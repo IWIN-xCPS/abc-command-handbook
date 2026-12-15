@@ -1,5 +1,7 @@
 # `%profile`
 
+[English](../../en/commands/word-profile.md)
+
 分析字级算术部件的构成，用于在位展开前定位需要重点检查的运算。
 
 ## 何时用

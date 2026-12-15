@@ -1,5 +1,7 @@
 # `&resyn3rs`
 
+[简体中文](../../zh/commands/gia-resyn3rs.md)
+
 Interleave resubstitution with synthesis passes to replace new logic with existing signals. Compare node count and depth with `&resyn3`.
 
 ## When to use

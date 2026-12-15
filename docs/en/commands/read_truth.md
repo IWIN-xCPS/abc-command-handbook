@@ -1,5 +1,7 @@
 # `read_truth`
 
+[简体中文](../../zh/commands/read_truth.md)
+
 Construct nodes from truth tables. Hexadecimal 8 has bits 1000 and encodes a two-input AND.
 
 ## When to use

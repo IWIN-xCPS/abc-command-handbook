@@ -1,5 +1,7 @@
 # `cretime`
 
+[English](../../en/commands/cretime.md)
+
 在带寄存器的逻辑网络上利用等价类做前向重定时，观察状态边界能推进到哪里。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&iiff`
 
+[English](../../en/commands/gia-iiff.md)
+
 用于试验另一种逻辑映射方法的入口。
 
 ## 何时用

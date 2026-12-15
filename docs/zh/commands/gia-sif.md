@@ -1,5 +1,7 @@
 # `&sif`
 
+[English](../../en/commands/gia-sif.md)
+
 调用 GIA 的 SIF 映射路径，适合与常规 &if 结果按相同器件约束做对照。
 
 ## 何时用

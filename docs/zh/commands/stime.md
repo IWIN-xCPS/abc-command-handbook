@@ -1,5 +1,7 @@
 # `stime`
 
+[English](../../en/commands/stime.md)
+
 根据 Liberty 时序模型做静态时序分析，用来检查映射或调整尺寸后的关键路径。
 
 ## 何时用

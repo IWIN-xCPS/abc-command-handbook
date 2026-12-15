@@ -1,5 +1,7 @@
 # `write_book`
 
+[简体中文](../../zh/commands/write_book.md)
+
 Export a network as a set of Bookshelf placement files. Even a single AND gate can cause the exporter to abort.
 
 ## When to use

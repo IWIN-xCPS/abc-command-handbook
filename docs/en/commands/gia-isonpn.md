@@ -1,5 +1,7 @@
 # `&isonpn`
 
+[简体中文](../../zh/commands/gia-isonpn.md)
+
 Group combinational outputs by functional isomorphism under input negation, permutation and output negation. Polarity can differ within a class.
 
 ## When to use

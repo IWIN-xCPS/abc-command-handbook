@@ -1,5 +1,7 @@
 # `compress`
 
+[English](../../en/commands/compress.md)
+
 按 `resyn` 的六个步骤交替平衡和重写，每步都用 `-l` 放宽层级要求。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&stochsyn`
 
+[English](../../en/commands/gia-stochsyn.md)
+
 对图的局部划分重复运行指定综合脚本，比较不同划分带来的面积和层级变化。只使用可信脚本。
 
 ## 何时用

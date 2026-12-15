@@ -1,5 +1,7 @@
 # `dsd_ps`
 
+[English](../../en/commands/dsd_ps.md)
+
 查看 DSD 管理器统计，按出现次数或支撑规模筛选值得检查的结构。
 
 ## 何时用

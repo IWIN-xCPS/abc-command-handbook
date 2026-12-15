@@ -1,5 +1,7 @@
 # `pa_strash`
 
+[简体中文](../../zh/commands/pa_strash.md)
+
 Convert a placed cell network into a hashed AIG whose new nodes inherit the centers of their source cells.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `runsat`
 
+[English](../../en/commands/runsat.md)
+
 对 CNF 重复随机化 SAT 求解。
 
 ## 何时用

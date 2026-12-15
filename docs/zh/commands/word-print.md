@@ -1,5 +1,7 @@
 # `%print`
 
+[English](../../en/commands/word-print.md)
+
 检查已载入层次库的模块及实例统计。
 
 ## 何时用

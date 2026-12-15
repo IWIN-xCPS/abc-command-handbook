@@ -1,5 +1,7 @@
 # `write_gml`
 
+[English](../../en/commands/write_gml.md)
+
 将网络导出为 GML 图，以便图分析程序读取节点和连线。
 
 ## 何时用

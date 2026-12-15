@@ -1,5 +1,7 @@
 # `&simap`
 
+[English](../../en/commands/gia-simap.md)
+
 安装简化单元库后，用外部求解器 `kadical` 搜索规模受限的 AIG 映射。运行前需准备相容的求解器程序。
 
 ## 何时用

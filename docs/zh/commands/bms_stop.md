@@ -1,5 +1,7 @@
 # `bms_stop`
 
+[English](../../en/commands/bms_stop.md)
+
 停止最优网络记录器。若要保留条目，在停止时给出输出文件名。
 
 ## 何时用

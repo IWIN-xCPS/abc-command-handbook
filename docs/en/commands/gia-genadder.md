@@ -1,5 +1,7 @@
 # `&genadder`
 
+[简体中文](../../zh/commands/gia-genadder.md)
+
 Generate an adder at a chosen operand width.
 
 ## When to use

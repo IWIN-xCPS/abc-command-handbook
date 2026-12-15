@@ -1,5 +1,7 @@
 # `&read_mm`
 
+[English](../../en/commands/gia-read_mm.md)
+
 先读取已映射网络，再转成 GIA。需要保留普通工作区网络时注意区分 read_mm。
 
 ## 何时用

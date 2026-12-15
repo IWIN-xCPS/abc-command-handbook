@@ -1,5 +1,7 @@
 # `print_mint`
 
+[English](../../en/commands/print_mint.md)
+
 统计各个局部 BDD 节点函数中输出为 1 的赋值数。要看整个输出函数，先折叠网络。
 
 ## 何时用

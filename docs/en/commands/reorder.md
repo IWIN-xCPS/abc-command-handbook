@@ -1,5 +1,7 @@
 # `reorder`
 
+[简体中文](../../zh/commands/reorder.md)
+
 Reorder local BDD variables by sifting to try to reduce decision-diagram size.
 
 ## When to use

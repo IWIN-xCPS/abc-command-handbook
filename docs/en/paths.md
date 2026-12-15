@@ -1,5 +1,7 @@
 # Learning paths
 
+[简体中文](../zh/paths.md)
+
 How does a circuit file become a logic graph, and how can its longest path shrink from seven levels to four? Begin with sections 1 and 3. For FPGA mapping, jump to section 6. To follow a counterexample, try sections 8 and 9.
 
 Each section includes commands and a guide to the output. For hands-on practice, start each section in a fresh ABC session in the examples package root. Section 2 writes `balanced.blif` and may overwrite an existing file.

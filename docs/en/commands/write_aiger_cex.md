@@ -1,5 +1,7 @@
 # `write_aiger_cex`
 
+[简体中文](../../zh/commands/write_aiger_cex.md)
+
 Export a stored counterexample as an AIGER witness for replay in other verification tools.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `removepo`
 
+[English](../../en/commands/removepo.md)
+
 按从零开始的编号移除已固定为常量的输出。默认检查常量 0，`-z` 改查常量 1。
 
 ## 何时用

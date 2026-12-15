@@ -1,5 +1,7 @@
 # `&putontop`
 
+[English](../../en/commands/gia-putontop.md)
+
 把多份 AIG 按层串接成一张图，先确保相邻层的输出和输入接口可以对应。
 
 ## 何时用

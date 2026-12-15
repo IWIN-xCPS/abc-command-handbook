@@ -1,5 +1,7 @@
 # `print_factor`
 
+[English](../../en/commands/print_factor.md)
+
 打印逻辑节点的因式分解式。对比展开的乘积项与提取公因子后的表达式。
 
 ## 何时用

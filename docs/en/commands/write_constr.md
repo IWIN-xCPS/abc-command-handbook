@@ -1,5 +1,7 @@
 # `write_constr`
 
+[简体中文](../../zh/commands/write_constr.md)
+
 Export active timing constraints to a `.constr` file for reuse in a later run.
 
 ## When to use

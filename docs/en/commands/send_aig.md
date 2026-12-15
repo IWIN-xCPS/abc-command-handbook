@@ -1,5 +1,7 @@
 # `send_aig`
 
+[简体中文](../../zh/commands/send_aig.md)
+
 Send the current graph to the host process in bridge mode. Ordinary interactive sessions lack this channel.
 
 ## When to use

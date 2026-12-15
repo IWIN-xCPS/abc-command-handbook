@@ -1,5 +1,7 @@
 # `unpermute`
 
+[简体中文](../../zh/commands/unpermute.md)
+
 Restore input, output and register order from before the last permutation for positional comparison with the original.
 
 ## When to use

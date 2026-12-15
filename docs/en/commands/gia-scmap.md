@@ -1,5 +1,7 @@
 # `&scmap`
 
+[简体中文](../../zh/commands/gia-scmap.md)
+
 Map to standard cells using a shared cover that accounts for buffering and gate sizing.
 
 ## When to use

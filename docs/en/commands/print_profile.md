@@ -1,5 +1,7 @@
 # `print_profile`
 
+[简体中文](../../zh/commands/print_profile.md)
+
 Print positive gate counts from the active GENLIB profile. See `print_gates` for the actual mapped instance histogram.
 
 ## When to use

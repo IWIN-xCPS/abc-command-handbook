@@ -1,5 +1,7 @@
 # `satoko`
 
+[简体中文](../../zh/commands/satoko.md)
+
 Read a DIMACS file and invoke Satoko directly to check an existing CNF independently of the current network.
 
 ## When to use

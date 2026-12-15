@@ -1,5 +1,7 @@
 # `@status`
 
+[English](../../en/commands/sn-status.md)
+
 对照 SN 版本、上次提取边界和当前 GIA，判断能否用 `@put` 或 `@put -n` 安全回填模块。
 
 ## 何时用

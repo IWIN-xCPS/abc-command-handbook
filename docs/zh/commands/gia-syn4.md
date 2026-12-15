@@ -1,5 +1,7 @@
 # `&syn4`
 
+[English](../../en/commands/gia-syn4.md)
+
 调用第四套 AIG 综合路径。与 &syn3 对照时还应在相同 K 下比较映射规模。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `topo`
 
+[简体中文](../../zh/commands/topo.md)
+
 Rebuild the logic network by depth-first traversal so each internal node follows its dependencies in topological order.
 
 ## When to use

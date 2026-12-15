@@ -1,5 +1,7 @@
 # `cleanup`
 
+[English](../../en/commands/cleanup.md)
+
 `cleanup` 在逻辑网络上删除悬空逻辑，在结构哈希 AIG 上则默认删除无用输入和恒零输出，并重建端口名。
 
 ## 何时用

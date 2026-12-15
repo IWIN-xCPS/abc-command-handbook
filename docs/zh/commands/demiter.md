@@ -1,5 +1,7 @@
 # `demiter`
 
+[English](../../en/commands/demiter.md)
+
 尝试把时序差异电路拆回左右两路。成对输出尚未异或时用 `-d`。
 
 ## 何时用

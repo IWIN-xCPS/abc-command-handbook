@@ -1,5 +1,7 @@
 # `&put`
 
+[简体中文](../../zh/commands/gia-put.md)
+
 Rebuild and replace ABC’s current network from the GIA so ordinary commands see the result of `&` operations.
 
 ## When to use

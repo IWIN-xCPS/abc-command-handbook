@@ -1,5 +1,7 @@
 # `&bmiter`
 
+[English](../../en/commands/gia-bmiter.md)
+
 为当前规格和实现构造边界比较电路。使用前核对两侧边界端口的对应关系。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # ABC 命令手册
 
+[English](../en/index.md)
+
 [入门路线](paths.md) · [术语表](glossary.md) · [对照实验](experiments.md)
 
 ## 核心命令

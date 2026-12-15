@@ -1,5 +1,7 @@
 # `&poxsim`
 
+[简体中文](../../zh/commands/gia-poxsim.md)
+
 Propagate unknown values across frames of a multi-output sequential miter to see which outputs still depend on uncertain signals.
 
 ## When to use

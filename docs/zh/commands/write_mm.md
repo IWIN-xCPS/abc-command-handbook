@@ -1,5 +1,7 @@
 # `write_mm`
 
+[English](../../en/commands/write_mm.md)
+
 将映射后的普通网络写到文件，与 read_mm 配合保存映射结构。
 
 ## 何时用

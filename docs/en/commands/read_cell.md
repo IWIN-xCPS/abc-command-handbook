@@ -1,5 +1,7 @@
 # `read_cell`
 
+[简体中文](../../zh/commands/read_cell.md)
+
 Load an IF cell description file into the session and inspect the result with `print_cell`.
 
 ## When to use

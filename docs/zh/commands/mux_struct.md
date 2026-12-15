@@ -1,5 +1,7 @@
 # `mux_struct`
 
+[English](../../en/commands/mux_struct.md)
+
 尝试重新组织多路选择器的连接结构。
 
 ## 何时用

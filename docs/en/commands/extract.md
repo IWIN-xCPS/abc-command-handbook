@@ -1,5 +1,7 @@
 # `extract`
 
+[简体中文](../../zh/commands/extract.md)
+
 Find repeated terms in multi-input XOR or AND logic so several branches can share one computation.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_cex`
 
+[English](../../en/commands/read_cex.md)
+
 读取与当前网络配套的反例，本例用 write_cex -a 生成匹配的见证格式，省略 -a 时回读失败。
 
 ## 何时用

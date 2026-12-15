@@ -1,5 +1,7 @@
 # `&srm`
 
+[简体中文](../../zh/commands/gia-srm.md)
+
 Turn candidate correspondences into a speculatively reduced model. Initialize candidates with `&equiv -s`. Protect any existing `gsrm.aig` before using the default filename.
 
 ## When to use

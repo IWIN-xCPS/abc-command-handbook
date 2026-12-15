@@ -1,5 +1,7 @@
 # `minsize`
 
+[English](../../en/commands/minsize.md)
+
 将所有已映射门换到各自类别的最小规格，建立统一的尺寸基准，再检查关键路径。
 
 ## 何时用

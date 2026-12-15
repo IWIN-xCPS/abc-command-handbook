@@ -1,5 +1,7 @@
 # `runscript`
 
+[English](../../en/commands/runscript.md)
+
 迭代执行脚本。脚本中的星号可替换为按起始值与步长生成的数字，便于扫描参数。
 
 ## 何时用

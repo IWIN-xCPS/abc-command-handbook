@@ -1,5 +1,7 @@
 # `fraig_store`
 
+[English](../../en/commands/fraig_store.md)
+
 保存当前实现供稍后合并。优化前后各保存一次，再用 `fraig_restore` 同时利用两种结构。
 
 ## 何时用

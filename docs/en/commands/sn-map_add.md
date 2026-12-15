@@ -1,5 +1,7 @@
 # `@map_add`
 
+[简体中文](../../zh/commands/sn-map_add.md)
+
 Map adders and subtractors meeting a minimum width to UltraScale+ CARRY4 chains. Narrower operations remain for other mapping passes.
 
 ## When to use

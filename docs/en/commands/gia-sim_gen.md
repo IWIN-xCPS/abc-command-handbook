@@ -1,5 +1,7 @@
 # `&sim_gen`
 
+[简体中文](../../zh/commands/gia-sim_gen.md)
+
 Generate packed input patterns for a combinational GIA. A word holds one input's values across 64 assignments.
 
 ## When to use

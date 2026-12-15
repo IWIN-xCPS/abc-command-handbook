@@ -1,5 +1,7 @@
 # `read_formula`
 
+[English](../../en/commands/read_formula.md)
+
 按 DSD 表达式语法创建逻辑网络。星号表示与，加号在这里表示异或。
 
 ## 何时用

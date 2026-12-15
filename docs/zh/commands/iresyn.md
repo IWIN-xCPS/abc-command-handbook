@@ -1,5 +1,7 @@
 # `iresyn`
 
+[English](../../en/commands/iresyn.md)
+
 在结构哈希网络上运行 Ivy 组合重综合。可切换层级保护并对照规模与深度。
 
 ## 何时用

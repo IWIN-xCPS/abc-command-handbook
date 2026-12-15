@@ -1,5 +1,7 @@
 # `compress2`
 
+[简体中文](../../zh/commands/compress2.md)
+
 Follow the ten passes of `resyn2` with `-l` on every pass, relaxing level constraints to allow more opportunities for AND reduction.
 
 ## When to use

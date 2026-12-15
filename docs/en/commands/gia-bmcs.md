@@ -1,5 +1,7 @@
 # `&bmcs`
 
+[简体中文](../../zh/commands/gia-bmcs.md)
+
 Search sequential frames for failing outputs. Limit conflicts or parallel solvers, with at most four solvers in this build.
 
 ## When to use

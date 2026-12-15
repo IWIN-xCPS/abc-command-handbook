@@ -1,5 +1,7 @@
 # `&status`
 
+[简体中文](../../zh/commands/gia-status.md)
+
 Report the status of the current GIA miter. Inspect unresolved outputs before selecting a proof engine.
 
 ## When to use

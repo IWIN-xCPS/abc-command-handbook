@@ -1,5 +1,7 @@
 # `write_ntk`
 
+[简体中文](../../zh/commands/write_ntk.md)
+
 Dump nodes and fanins in ABC's text representation to trace internal identifiers.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `print_fanio`
 
+[简体中文](../../zh/commands/print_fanio.md)
+
 Report fanin and fanout distributions to identify wide nodes or widely shared signals.
 
 ## When to use

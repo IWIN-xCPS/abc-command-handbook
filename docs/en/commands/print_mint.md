@@ -1,5 +1,7 @@
 # `print_mint`
 
+[简体中文](../../zh/commands/print_mint.md)
+
 Count satisfying assignments of each local BDD node function. Collapse first to examine complete output functions.
 
 ## When to use

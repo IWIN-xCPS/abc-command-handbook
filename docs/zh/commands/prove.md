@@ -1,5 +1,7 @@
 # `prove`
 
+[English](../../en/commands/prove.md)
+
 交替使用 SAT 求解、逻辑改写和等价节点合并，判断单输出组合网络能否输出 1。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&profile`
 
+[English](../../en/commands/gia-profile.md)
+
 统计与反图中常见的门结构。选择 NPN 分类时需要预先映射到最多三输入的 LUT。
 
 ## 何时用

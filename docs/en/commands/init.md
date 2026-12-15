@@ -1,5 +1,7 @@
 # `init`
 
+[简体中文](../../zh/commands/init.md)
+
 Reset latch initialization uniformly or with a bit string whose length matches the latch count.
 
 ## When to use

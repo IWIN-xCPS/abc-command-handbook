@@ -1,5 +1,7 @@
 # `cexsave`
 
+[简体中文](../../zh/commands/cexsave.md)
+
 Copy the current sequential counterexample to a separate slot for later loading or merging.
 
 ## When to use

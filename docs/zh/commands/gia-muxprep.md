@@ -1,5 +1,7 @@
 # `&muxprep`
 
+[English](../../en/commands/gia-muxprep.md)
+
 在不增加与反图深度的前提下整理译码选择树、优先级链和比较逻辑，为后续映射准备结构。
 
 ## 何时用

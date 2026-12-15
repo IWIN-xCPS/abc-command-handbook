@@ -1,5 +1,7 @@
 # `resub`
 
+[简体中文](../../zh/commands/resub.md)
+
 Find signals that the circuit already computes nearby. Reuse one directly or combine them with a few new AND nodes to replace the target logic.
 
 ## When to use

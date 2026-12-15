@@ -1,5 +1,7 @@
 # `set`
 
+[简体中文](../../zh/commands/set.md)
+
 Assign a session parameter.
 
 ## When to use

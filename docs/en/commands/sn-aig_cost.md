@@ -1,5 +1,7 @@
 # `@aig_cost`
 
+[简体中文](../../zh/commands/sn-aig_cost.md)
+
 Estimate local hashed AND counts and levels per module with extra area weights for registers and memory bits. The design stays unchanged.
 
 ## When to use

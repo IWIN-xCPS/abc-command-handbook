@@ -1,5 +1,7 @@
 # `blif2aig`
 
+[简体中文](../../zh/commands/blif2aig.md)
+
 Resolve unknown initialization, hash the loaded network and normalize to a zero initial state. Load the BLIF file before invoking this alias.
 
 ## When to use

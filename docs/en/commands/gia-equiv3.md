@@ -1,5 +1,7 @@
 # `&equiv3`
 
+[简体中文](../../zh/commands/gia-equiv3.md)
+
 Filter sequential equivalence conjectures with rarity-based simulation. Adjust sample size and restart interval.
 
 ## When to use

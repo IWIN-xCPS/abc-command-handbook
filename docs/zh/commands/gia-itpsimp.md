@@ -1,5 +1,7 @@
 # `&itpsimp`
 
+[English](../../en/commands/gia-itpsimp.md)
+
 利用无扇出锥内不会影响可观察结果的输入情形简化普通与反图。先去掉结构选择等扩展表示。
 
 ## 何时用

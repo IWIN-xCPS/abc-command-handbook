@@ -1,5 +1,7 @@
 # `mfsmap`
 
+[English](../../en/commands/mfsmap.md)
+
 在已映射单元网络中利用无关条件优化。默认以初始 GENLIB 模块延迟为界降低面积。
 
 ## 何时用

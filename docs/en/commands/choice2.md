@@ -1,5 +1,7 @@
 # `choice2`
 
+[简体中文](../../zh/commands/choice2.md)
+
 Capture the input, balanced graph and successive resynthesis results to offer the mapper more equivalent structures.
 
 ## When to use

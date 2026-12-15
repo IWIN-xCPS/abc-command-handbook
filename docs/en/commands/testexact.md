@@ -1,5 +1,7 @@
 # `testexact`
 
+[简体中文](../../zh/commands/testexact.md)
+
 Run the built-in check on an exact-synthesis solution file to inspect a saved candidate implementation.
 
 ## When to use

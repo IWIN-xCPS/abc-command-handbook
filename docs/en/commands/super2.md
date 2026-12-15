@@ -1,5 +1,7 @@
 # `super2`
 
+[简体中文](../../zh/commands/super2.md)
+
 Generate small supergates using only two-input ANDs and inverters to study depth and input-width limits.
 
 ## When to use

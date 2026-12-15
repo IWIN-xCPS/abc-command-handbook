@@ -1,5 +1,7 @@
 # `cubeenum`
 
+[简体中文](../../zh/commands/cubeenum.md)
+
 Enumerate configurations reachable from the starting arrangement of a 2×2×2 puzzle cube to study state-space traversal.
 
 ## When to use

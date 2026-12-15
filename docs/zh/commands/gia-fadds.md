@@ -1,5 +1,7 @@
 # `&fadds`
 
+[English](../../en/commands/gia-fadds.md)
+
 检测全加器链并用白盒表示，便于后续流程保留进位结构。
 
 ## 何时用

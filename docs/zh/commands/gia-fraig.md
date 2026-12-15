@@ -1,5 +1,7 @@
 # `&fraig`
 
+[English](../../en/commands/gia-fraig.md)
+
 对 GIA 结合仿真与 SAT 检查组合等价节点。增大冲突预算可在较难的局部比较上投入更多搜索。
 
 ## 何时用

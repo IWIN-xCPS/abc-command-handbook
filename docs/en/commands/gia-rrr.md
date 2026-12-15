@@ -1,5 +1,7 @@
 # `&rrr`
 
+[简体中文](../../zh/commands/gia-rrr.md)
+
 Combine redundancy removal with resubstitution and optionally split the search into partitions or restarts.
 
 ## When to use

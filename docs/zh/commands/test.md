@@ -1,5 +1,7 @@
 # `test`
 
+[English](../../en/commands/test.md)
+
 供开发者临时试验内部算法的入口。
 
 ## 何时用

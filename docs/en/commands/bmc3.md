@@ -1,5 +1,7 @@
 # `bmc3`
 
+[简体中文](../../zh/commands/bmc3.md)
+
 Unroll dynamically and solve by frame, with support for tracking counterexamples across outputs. Fold separate constraints into the property first.
 
 ## When to use

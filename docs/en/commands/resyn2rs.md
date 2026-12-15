@@ -1,5 +1,7 @@
 # `resyn2rs`
 
+[简体中文](../../zh/commands/resyn2rs.md)
+
 Insert eight resubstitution passes among the ten steps of `resyn2` to find reusable signals over progressively larger local regions.
 
 ## When to use

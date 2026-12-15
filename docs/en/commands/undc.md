@@ -1,5 +1,7 @@
 # `undc`
 
+[简体中文](../../zh/commands/undc.md)
+
 Represent unspecified register initial values with free inputs so verification can choose them explicitly.
 
 ## When to use

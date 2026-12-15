@@ -1,5 +1,7 @@
 # `outdec`
 
+[简体中文](../../zh/commands/outdec.md)
+
 Decompose the first AIG output using prime implicants. This implementation supports terms with one or two literals.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sw_`
 
+[English](../../en/commands/gia-sw_.md)
+
 先 `&put`，再清扫并重新结构哈希，最后取回图。若普通工作区仍是 AIG，经典 `sweep` 会拒绝执行。
 
 ## 何时用

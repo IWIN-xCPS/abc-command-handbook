@@ -1,5 +1,7 @@
 # `&speedup`
 
+[简体中文](../../zh/commands/gia-speedup.md)
+
 Use critical paths in a LUT mapping to generate alternative AIG structures. The example needs &put and &get -s so that &if accepts the choice representation.
 
 ## When to use

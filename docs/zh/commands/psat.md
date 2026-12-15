@@ -1,5 +1,7 @@
 # `psat`
 
+[English](../../en/commands/psat.md)
+
 把组合 AIG 的满足性问题按分区处理，便于试验分区规模对求解的影响。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `varmin`
 
+[English](../../en/commands/varmin.md)
+
 测试如何从差异矩阵中选择更少的支撑变量。
 
 ## 何时用

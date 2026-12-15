@@ -1,5 +1,7 @@
 # `%blastmem`
 
+[简体中文](../../zh/commands/word-blastmem.md)
+
 Expand memory access ports to study how address selection and data updates affect the word-level network.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&sim_print`
 
+[简体中文](../../zh/commands/gia-sim_print.md)
+
 Profile stored simulation patterns. The handler calls Gia_ManSimProfile despite a reference to file output in the help.
 
 ## When to use

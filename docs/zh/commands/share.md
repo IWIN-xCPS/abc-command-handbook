@@ -1,5 +1,7 @@
 # `share`
 
+[English](../../en/commands/share.md)
+
 把 AIG 重组为多输入节点，转为积之和并提取共同因子，随后用 `resyn2` 整理结构。
 
 ## 何时用

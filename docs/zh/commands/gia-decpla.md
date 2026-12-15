@@ -1,5 +1,7 @@
 # `&decpla`
 
+[English](../../en/commands/gia-decpla.md)
+
 对明确标注 `.type fr` 的 PLA 进行分解和校验。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&topand`
 
+[简体中文](../../zh/commands/gia-topand.md)
+
 Decompose the top AND structure of a combinational miter to inspect smaller property components.
 
 ## When to use

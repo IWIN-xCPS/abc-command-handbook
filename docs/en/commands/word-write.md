@@ -1,5 +1,7 @@
 # `%write`
 
+[简体中文](../../zh/commands/word-write.md)
+
 Export the word-level design. A .ndr suffix selects the NDR writer. Other names take the Verilog path.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `retime`
 
+[简体中文](../../zh/commands/retime.md)
+
 Move registers using a selected mode to optimize delay or register count. Check cycle-by-cycle behavior afterward.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&glucose`
 
+[简体中文](../../zh/commands/gia-glucose.md)
+
 Solve DIMACS CNF with Glucose or use the current GIA when no file is given.
 
 ## When to use

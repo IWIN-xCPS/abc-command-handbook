@@ -1,5 +1,7 @@
 # `%collapse`
 
+[English](../../en/commands/word-collapse.md)
+
 把已保存的层次设计折叠为 AIG。
 
 ## 何时用

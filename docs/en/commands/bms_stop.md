@@ -1,5 +1,7 @@
 # `bms_stop`
 
+[简体中文](../../zh/commands/bms_stop.md)
+
 Stop the optimum-network manager. Supply an output filename on shutdown to preserve entries.
 
 ## When to use

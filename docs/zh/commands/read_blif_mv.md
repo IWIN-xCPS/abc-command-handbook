@@ -1,5 +1,7 @@
 # `read_blif_mv`
 
+[English](../../en/commands/read_blif_mv.md)
+
 读入多值 BLIF。先核对变量取值域与编码，再比较转换后的二值网络。
 
 ## 何时用

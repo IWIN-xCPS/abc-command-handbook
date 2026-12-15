@@ -1,5 +1,7 @@
 # `&mulfind3`
 
+[简体中文](../../zh/commands/gia-mulfind3.md)
+
 A placeholder for multiplier detection. It currently performs no search.
 
 ## When to use

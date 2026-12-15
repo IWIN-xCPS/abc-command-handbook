@@ -1,5 +1,7 @@
 # `genpop`
 
+[English](../../en/commands/genpop.md)
+
 用计数型 LUT 构造级联网络，研究输入中 1 的个数如何分阶段编码。
 
 ## 何时用

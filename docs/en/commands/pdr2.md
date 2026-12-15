@@ -1,5 +1,7 @@
 # `pdr2`
 
+[简体中文](../../zh/commands/pdr2.md)
+
 Check sequential safety with an alternative property-directed reachability engine. Start with a time limit before tuning induction and generalization.
 
 ## When to use

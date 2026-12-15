@@ -1,5 +1,7 @@
 # `&reveng`
 
+[English](../../en/commands/gia-reveng.md)
+
 用仿真比较当前图与 AIGER 文件的结构相似性，辅助定位对应信号。相似度不能证明等价。
 
 ## 何时用

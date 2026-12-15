@@ -1,5 +1,7 @@
 # `@write`
 
+[简体中文](../../zh/commands/sn-write.md)
+
 Select binary SN or Verilog-family output by suffix. Verilog output can preserve unique signal and instance names.
 
 ## When to use

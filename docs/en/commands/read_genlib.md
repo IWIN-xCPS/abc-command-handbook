@@ -1,5 +1,7 @@
 # `read_genlib`
 
+[简体中文](../../zh/commands/read_genlib.md)
+
 Load gate functions, areas and pin delays from a GENLIB file for standard-cell mapping.
 
 ## When to use

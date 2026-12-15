@@ -1,5 +1,7 @@
 # `@map_cell`
 
+[简体中文](../../zh/commands/sn-map_cell.md)
+
 Map reachable module definitions individually with NF while preserving hierarchy, state and macro boundaries. Check the target library with `@read_lib` first.
 
 ## When to use

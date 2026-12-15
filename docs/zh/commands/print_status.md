@@ -1,5 +1,7 @@
 # `print_status`
 
+[English](../../en/commands/print_status.md)
+
 查看最近一次验证的结果，以及是否找到了反例。
 
 ## 何时用

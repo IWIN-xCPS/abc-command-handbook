@@ -1,5 +1,7 @@
 # `glitch`
 
+[简体中文](../../zh/commands/glitch.md)
+
 Estimate transitions due to glitches beyond ordinary switching by random simulation. The assumed input activity affects this estimate.
 
 ## When to use

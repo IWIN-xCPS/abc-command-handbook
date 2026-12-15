@@ -1,5 +1,7 @@
 # `&struct`
 
+[简体中文](../../zh/commands/gia-struct.md)
+
 Inspect decomposition structures in a current LUT cover. Build the mapping first.
 
 ## When to use

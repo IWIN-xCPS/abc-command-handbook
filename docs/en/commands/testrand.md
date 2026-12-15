@@ -1,5 +1,7 @@
 # `testrand`
 
+[简体中文](../../zh/commands/testrand.md)
+
 Generate hexadecimal truth tables in batches.
 
 ## When to use

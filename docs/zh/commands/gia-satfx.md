@@ -1,5 +1,7 @@
 # `&satfx`
 
+[English](../../en/commands/gia-satfx.md)
+
 利用 SAT 选择多个逻辑函数可复用的因子。每轮提取量和迭代次数是两个独立控制量。
 
 ## 何时用

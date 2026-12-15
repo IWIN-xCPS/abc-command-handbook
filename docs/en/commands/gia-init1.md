@@ -1,5 +1,7 @@
 # `&init1`
 
+[简体中文](../../zh/commands/gia-init1.md)
+
 Complement both sides of registers initialized to one. Use `&read -s` on an ordinary AIGER file with nonzero initialization to preserve the initial-value vector.
 
 ## When to use

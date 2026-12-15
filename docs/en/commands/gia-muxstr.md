@@ -1,5 +1,7 @@
 # `&muxstr`
 
+[简体中文](../../zh/commands/gia-muxstr.md)
+
 Group cofactors on inputs shared by several outputs and rebuild selection logic when the groups allow a smaller control encoding. Without a useful grouping the command can report a failed transformation.
 
 ## When to use

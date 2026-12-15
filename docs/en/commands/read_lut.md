@@ -1,5 +1,7 @@
 # `read_lut`
 
+[简体中文](../../zh/commands/read_lut.md)
+
 Load one or more LUT libraries into successive slots, replacing previous models. Check the active library with `print_lut`.
 
 ## When to use

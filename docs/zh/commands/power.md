@@ -1,5 +1,7 @@
 # `power`
 
+[English](../../en/commands/power.md)
+
 结合 Liberty 模型和跨帧开关活动估计功耗。前缀帧可用于让电路先运行一段时间。
 
 ## 何时用

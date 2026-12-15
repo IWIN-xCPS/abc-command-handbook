@@ -1,5 +1,7 @@
 # `write_blif_mv`
 
+[简体中文](../../zh/commands/write_blif_mv.md)
+
 Export BLIF-MV for interchange with tools that handle multivalued netlists.
 
 ## When to use

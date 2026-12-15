@@ -1,5 +1,7 @@
 # `espresso`
 
+[简体中文](../../zh/commands/espresso.md)
+
 Minimize two-level logic with Espresso on a PLA file. Inspect the resulting cover for merged input patterns.
 
 ## When to use

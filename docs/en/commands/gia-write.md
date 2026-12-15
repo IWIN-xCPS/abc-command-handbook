@@ -1,5 +1,7 @@
 # `&write`
 
+[简体中文](../../zh/commands/gia-write.md)
+
 Write the current GIA to a file in AIGER by default, with Verilog, MiniAIG and MiniLUT alternatives.
 
 ## When to use

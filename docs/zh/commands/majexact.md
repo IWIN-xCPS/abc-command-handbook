@@ -1,5 +1,7 @@
 # `majexact`
 
+[English](../../en/commands/majexact.md)
+
 用指定数量的三输入多数门实现奇数输入的多数函数。
 
 ## 何时用

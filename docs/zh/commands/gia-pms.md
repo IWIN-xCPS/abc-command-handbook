@@ -1,5 +1,7 @@
 # `&pms`
 
+[English](../../en/commands/gia-pms.md)
+
 按比较电路各输出是否已化成常零汇总状态。其余输出均标成 sat，命令本身没有重新做 SAT 证明。
 
 ## 何时用

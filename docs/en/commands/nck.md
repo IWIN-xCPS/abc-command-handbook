@@ -1,5 +1,7 @@
 # `nck`
 
+[简体中文](../../zh/commands/nck.md)
+
 Build combinational signals for stabilization analysis. Some paths read k from standard input, so check interaction requirements before batching.
 
 ## When to use

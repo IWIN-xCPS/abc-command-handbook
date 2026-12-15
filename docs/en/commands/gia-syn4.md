@@ -1,5 +1,7 @@
 # `&syn4`
 
+[简体中文](../../zh/commands/gia-syn4.md)
+
 Invoke the fourth AIG synthesis path. Compare both graph size and a fixed-K mapping against &syn3.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&flow3`
 
+[简体中文](../../zh/commands/gia-flow3.md)
+
 Run integrated synthesis and mapping with `mfs2` enabled by default. Load a LUT library with `read_lut` before selecting library mode.
 
 ## When to use

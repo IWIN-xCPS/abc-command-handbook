@@ -1,5 +1,7 @@
 # `write_bblif`
 
+[English](../../en/commands/write_bblif.md)
+
 将网络编码为二进制 BLIF。需要人工查看时可另存一份文本 BLIF。
 
 ## 何时用

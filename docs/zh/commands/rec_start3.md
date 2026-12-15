@@ -1,5 +1,7 @@
 # `rec_start3`
 
+[English](../../en/commands/rec_start3.md)
+
 启动 AIG 子图记录。
 
 ## 何时用

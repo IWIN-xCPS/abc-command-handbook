@@ -1,5 +1,7 @@
 # `&write_truth`
 
+[English](../../en/commands/gia-write_truth.md)
+
 逐输出导出 GIA 真值表。比较两个文件时先对齐输入次序、位序及进制。
 
 ## 何时用

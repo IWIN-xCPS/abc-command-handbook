@@ -1,5 +1,7 @@
 # `rewire`
 
+[English](../../en/commands/rewire.md)
+
 在普通工作区通过改接和共享项提取重组逻辑。默认 AIG 模式需先执行 `strash`，可用 `-R 1` 保持原层数上限。
 
 ## 何时用

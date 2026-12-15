@@ -1,5 +1,7 @@
 # `&resyn3`
 
+[English](../../en/commands/gia-resyn3.md)
+
 在 GIA 上交替执行平衡、重写与重构，用层次信息约束局部替换。
 
 ## 何时用

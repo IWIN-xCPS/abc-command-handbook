@@ -1,5 +1,7 @@
 # `&retime`
 
+[English](../../en/commands/gia-retime.md)
+
 前向移动寄存器穿过组合逻辑，以迭代上限控制重定时过程。只适用于已有寄存器的图。
 
 ## 何时用

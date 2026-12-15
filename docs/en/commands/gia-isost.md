@@ -1,5 +1,7 @@
 # `&isost`
 
+[简体中文](../../zh/commands/gia-isost.md)
+
 Use the structural hashing path to reduce isomorphic combinational output cones. Compare the grouping with `&isonpn`.
 
 ## When to use

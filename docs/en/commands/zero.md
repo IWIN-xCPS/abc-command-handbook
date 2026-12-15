@@ -1,5 +1,7 @@
 # `zero`
 
+[简体中文](../../zh/commands/zero.md)
+
 Adjust register polarity for zero initialization before using solvers that require an all-zero starting state.
 
 ## When to use

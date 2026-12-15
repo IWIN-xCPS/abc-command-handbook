@@ -1,5 +1,7 @@
 # `balance`
 
+[English](../../en/commands/balance.md)
+
 把串得太深的与门重新配对，尽量让更多计算并行完成。结果是一个新的与反相器图（AIG），它会替换当前网络。
 
 ![四输入与的三层串联和两层平衡树](../figures/balance.svg)

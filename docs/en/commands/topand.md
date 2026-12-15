@@ -1,5 +1,7 @@
 # `topand`
 
+[简体中文](../../zh/commands/topand.md)
+
 Split a single-output combinational miter along its top AND structure. The output must have an uncomplemented AND driver.
 
 ## When to use

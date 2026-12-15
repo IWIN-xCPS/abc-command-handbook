@@ -1,5 +1,7 @@
 # `@map_srl`
 
+[English](../../en/commands/sn-map_srl.md)
+
 识别具有移位寄存器行为的存储结构，提取成 SRL 行为原语以保留移位语义。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `read_scl`
 
+[English](../../en/commands/read_scl.md)
+
 读取事先提取的 SCL 库并恢复映射用的门模型，便于复用已经解析过的 Liberty 数据。
 
 ## 何时用

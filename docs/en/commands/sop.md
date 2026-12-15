@@ -1,5 +1,7 @@
 # `sop`
 
+[简体中文](../../zh/commands/sop.md)
+
 Convert local node functions to sums of products for cube inspection or further splitting of large nodes.
 
 ## When to use

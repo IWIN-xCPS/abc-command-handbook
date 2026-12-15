@@ -1,5 +1,7 @@
 # ABC Command Handbook
 
+[简体中文](../zh/index.md)
+
 [Learning paths](paths.md) · [Glossary](glossary.md) · [Experiments](experiments.md)
 
 ## Core

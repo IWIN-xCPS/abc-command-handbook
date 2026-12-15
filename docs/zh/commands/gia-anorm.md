@@ -1,5 +1,7 @@
 # `&anorm`
 
+[English](../../en/commands/gia-anorm.md)
+
 识别并规范化加法树，为后续算术比较统一结构。未识别到时保留原图的副本。
 
 ## 何时用

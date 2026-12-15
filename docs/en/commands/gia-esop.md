@@ -1,5 +1,7 @@
 # `&esop`
 
+[简体中文](../../zh/commands/gia-esop.md)
+
 Express outputs as XORs of product terms to inspect parity-oriented logic.
 
 ## When to use

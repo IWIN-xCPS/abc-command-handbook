@@ -1,5 +1,7 @@
 # `&cexinfo`
 
+[简体中文](../../zh/commands/gia-cexinfo.md)
+
 Analyze a stored witness against the current GIA. Find a failing trace first and keep the circuit unchanged.
 
 ## When to use

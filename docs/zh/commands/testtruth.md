@@ -1,5 +1,7 @@
 # `testtruth`
 
+[English](../../en/commands/testtruth.md)
+
 对二进制真值表批次统计实现的 AND 数和层数。
 
 ## 何时用

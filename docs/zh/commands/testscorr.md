@@ -1,5 +1,7 @@
 # `testscorr`
 
+[English](../../en/commands/testscorr.md)
+
 在文件给出的时序电路上运行等价类计算，把结果写到另一文件，供离线分析。
 
 ## 何时用

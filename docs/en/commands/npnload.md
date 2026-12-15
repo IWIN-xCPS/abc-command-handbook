@@ -1,5 +1,7 @@
 # `npnload`
 
+[简体中文](../../zh/commands/npnload.md)
+
 Load a saved six-input function library for reuse in permutation and polarity classification.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&speedup`
 
+[English](../../en/commands/gia-speedup.md)
+
 从 LUT 映射识别关键路径并产生可选 AIG 结构。本例需先 &put 再 &get -s，才能将选择信息交给 &if。
 
 ## 何时用

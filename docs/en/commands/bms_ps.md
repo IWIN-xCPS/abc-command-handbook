@@ -1,5 +1,7 @@
 # `bms_ps`
 
+[简体中文](../../zh/commands/bms_ps.md)
+
 Inspect the running exact-synthesis manager’s statistics to track recorded optimum implementations.
 
 ## When to use

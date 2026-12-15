@@ -1,5 +1,7 @@
 # `&gla_shrink`
 
+[简体中文](../../zh/commands/gia-gla_shrink.md)
+
 Try to remove redundant objects from an existing gate abstraction. Check the graph and intended horizon first.
 
 ## When to use

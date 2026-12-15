@@ -1,5 +1,7 @@
 # `&exmap`
 
+[简体中文](../../zh/commands/gia-exmap.md)
+
 Search with SAT for an implementation of a hexadecimal truth table with up to six variables.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_bench`
 
+[简体中文](../../zh/commands/read_bench.md)
+
 Parse BENCH gate connectivity and check input, output and latch counts after loading.
 
 ## When to use

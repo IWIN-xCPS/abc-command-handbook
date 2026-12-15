@@ -1,5 +1,7 @@
 # `&genqbf`
 
+[English](../../en/commands/gia-genqbf.md)
+
 为归纳不变量搜索构造 QBF 比较电路。此版本限制为一帧、一个 LUT，寄存器数须足够。
 
 ## 何时用

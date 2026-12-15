@@ -1,5 +1,7 @@
 # `xsat`
 
+[English](../../en/commands/xsat.md)
+
 直接读取 DIMACS 文件并求解，适合对已导出的 CNF 单独检查可满足性。
 
 ## 何时用

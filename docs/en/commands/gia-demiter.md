@@ -1,5 +1,7 @@
 # `&demiter`
 
+[简体中文](../../zh/commands/gia-demiter.md)
+
 Separate mismatch terms in a single-output miter by looking for a top-level OR. Success depends on the structure still present.
 
 ## When to use

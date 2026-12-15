@@ -1,5 +1,7 @@
 # `read`
 
+[简体中文](../../zh/commands/read.md)
+
 Load a circuit with the reader selected by its file extension. A normal read replaces the current network. Use `-g` to put a netlist directly in ABC9’s `&` workspace.
 
 ## When to use

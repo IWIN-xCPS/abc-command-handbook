@@ -1,5 +1,7 @@
 # `show`
 
+[简体中文](../../zh/commands/show.md)
+
 Send the network to DOT and a viewer. Use write_dot to export graph data without opening a viewer.
 
 ## When to use

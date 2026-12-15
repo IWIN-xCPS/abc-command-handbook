@@ -1,5 +1,7 @@
 # `tempor`
 
+[English](../../en/commands/tempor.md)
+
 分离启动阶段与后续时序行为，便于分别检查初始化前缀和剩余性质。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `faultclasses`
 
+[English](../../en/commands/faultclasses.md)
+
 对映射网表中的故障做等价分类，减少测试时重复覆盖的目标。生成模式会写出故障表。
 
 ## 何时用

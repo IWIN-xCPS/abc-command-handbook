@@ -1,5 +1,7 @@
 # `&resub`
 
+[简体中文](../../zh/commands/gia-resub.md)
+
 Run one pass looking for existing signals that can replace local logic. Limit new nodes while preserving levels by default.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `cascade`
 
+[English](../../en/commands/cascade.md)
+
 尝试用一串相连的查找表实现输出函数。
 
 ## 何时用

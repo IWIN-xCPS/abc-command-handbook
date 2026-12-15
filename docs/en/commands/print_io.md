@@ -1,5 +1,7 @@
 # `print_io`
 
+[简体中文](../../zh/commands/print_io.md)
+
 List the current network’s ports in order or inspect the immediate neighbors of one named node.
 
 ## When to use

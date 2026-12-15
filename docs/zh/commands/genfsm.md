@@ -1,5 +1,7 @@
 # `genfsm`
 
+[English](../../en/commands/genfsm.md)
+
 按输入、输出、状态和转移行数生成随机 KISS 状态机文件，适合测试有限状态机工具。
 
 ## 何时用

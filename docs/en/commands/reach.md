@@ -1,5 +1,7 @@
 # `reach`
 
+[简体中文](../../zh/commands/reach.md)
+
 Represent state sets with BDDs and explore reachability to check whether a sequential miter can signal failure.
 
 ## When to use

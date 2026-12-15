@@ -1,5 +1,7 @@
 # `&itpsimp`
 
+[简体中文](../../zh/commands/gia-itpsimp.md)
+
 Simplify a plain AIG using conditions under which changes inside a fanout-free cone are unobservable. Remove extensions such as choices first.
 
 ## When to use

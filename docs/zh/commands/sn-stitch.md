@@ -1,5 +1,7 @@
 # `@stitch`
 
+[English](../../en/commands/sn-stitch.md)
+
 在组合证明图上重接 LOOP 边界，保留状态和宏单元切口。若重接导致可观察的组合环则拒绝。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&reduce`
 
+[English](../../en/commands/gia-reduce.md)
+
 利用图上已有的等价类合并冗余节点。只有已经可靠建立的关系才适合用于规约。
 
 ## 何时用

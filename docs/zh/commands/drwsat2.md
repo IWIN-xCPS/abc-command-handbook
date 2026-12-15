@@ -1,5 +1,7 @@
 # `drwsat2`
 
+[English](../../en/commands/drwsat2.md)
+
 先结构哈希，再交替执行 DAR 重写、因式分解与平衡，中途用低冲突预算的 `ifraig` 合并信号。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&dc3old`
 
+[English](../../en/commands/gia-dc3old.md)
+
 在平衡步骤之间依次用六输入和四输入的 `&jf` 处理逻辑。展开别名可逐轮观察变化。
 
 ## 何时用

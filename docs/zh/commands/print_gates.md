@@ -1,5 +1,7 @@
 # `print_gates`
 
+[English](../../en/commands/print_gates.md)
+
 统计网络中的门类型及使用数量。映射后可据此检查哪些库单元占比高。
 
 ## 何时用

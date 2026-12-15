@@ -1,5 +1,7 @@
 # `print_xcut`
 
+[English](../../en/commands/print_xcut.md)
+
 计算遍历网络时跨越已处理与未处理部分的截面规模，用于估计中间需要保留的信号量。
 
 ## 何时用

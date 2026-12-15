@@ -1,5 +1,7 @@
 # `&reshape`
 
+[English](../../en/commands/gia-reshape.md)
+
 尝试通过重代入重新组织逻辑，复用已有信号。
 
 ## 何时用

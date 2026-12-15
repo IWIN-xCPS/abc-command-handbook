@@ -1,5 +1,7 @@
 # `abcrc`
 
+[English](../../en/commands/abcrc.md)
+
 重新查找并执行 abc.rc。
 
 ## 何时用

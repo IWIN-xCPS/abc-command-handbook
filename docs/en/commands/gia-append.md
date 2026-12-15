@@ -1,5 +1,7 @@
 # `&append`
 
+[简体中文](../../zh/commands/gia-append.md)
+
 Append another AIGER design with separate inputs and outputs by default. Check port correspondence before sharing inputs.
 
 ## When to use

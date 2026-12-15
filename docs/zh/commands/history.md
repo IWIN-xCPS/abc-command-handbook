@@ -1,5 +1,7 @@
 # `history`
 
+[English](../../en/commands/history.md)
+
 查看最近输入的命令，按行数或子串缩小范围。适合确认交互实验的执行次序。
 
 ## 何时用

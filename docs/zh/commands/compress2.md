@@ -1,5 +1,7 @@
 # `compress2`
 
+[English](../../en/commands/compress2.md)
+
 按 `resyn2` 的顺序执行十轮组合优化，每轮都用 `-l` 放宽层级要求，为减少 AND 数提供更多选择。
 
 ## 何时用

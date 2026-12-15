@@ -1,5 +1,7 @@
 # `resyn2rs`
 
+[English](../../en/commands/resyn2rs.md)
+
 在 `resyn2` 的十个步骤间插入八次重代入，逐步扩大局部搜索范围，尝试复用已有信号。
 
 ## 何时用

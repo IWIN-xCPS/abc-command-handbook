@@ -1,5 +1,7 @@
 # `orchestrate`
 
+[简体中文](../../zh/commands/orchestrate.md)
+
 Coordinate rewriting, refactoring and resubstitution on local AIG candidates to compare gains from different transformations.
 
 ## When to use

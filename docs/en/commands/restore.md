@@ -1,5 +1,7 @@
 # `restore`
 
+[简体中文](../../zh/commands/restore.md)
+
 Recover a network copy from the `backup` slot to compare alternative passes from the same starting design.
 
 ## When to use

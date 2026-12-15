@@ -1,5 +1,7 @@
 # `minisimp`
 
+[简体中文](../../zh/commands/minisimp.md)
+
 Originally intended to simplify a CNF formula before solving it.
 
 ## When to use

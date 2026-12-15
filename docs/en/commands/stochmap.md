@@ -1,5 +1,7 @@
 # `stochmap`
 
+[简体中文](../../zh/commands/stochmap.md)
+
 Apply a supplied synthesis script to random partitions of a mapped network. Use a trusted script and bound concurrency and time.
 
 ## When to use

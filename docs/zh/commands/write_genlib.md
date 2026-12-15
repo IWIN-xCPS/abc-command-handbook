@@ -1,5 +1,7 @@
 # `write_genlib`
 
+[English](../../en/commands/write_genlib.md)
+
 导出当前 GENLIB 库，可只选最小面积门。`-g` 改写为 Verilog，适合检查门的逻辑函数。
 
 ## 何时用

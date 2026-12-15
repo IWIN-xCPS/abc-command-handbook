@@ -1,5 +1,7 @@
 # `espresso`
 
+[English](../../en/commands/espresso.md)
+
 把 PLA 文件交给 Espresso 做双层逻辑最小化，从输出覆盖表观察哪些输入模式能合并。
 
 ## 何时用

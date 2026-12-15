@@ -1,5 +1,7 @@
 # `aig`
 
+[简体中文](../../zh/commands/aig.md)
+
 Convert each node’s local function to an AIG while keeping node boundaries. Use `strash` for network-wide structural hashing.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `write_smv`
 
+[简体中文](../../zh/commands/write_smv.md)
+
 Write the network in SMV form for model checking. Check the state boundary and output definitions before use.
 
 ## When to use

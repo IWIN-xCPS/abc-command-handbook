@@ -1,5 +1,7 @@
 # `&ps`
 
+[English](../../en/commands/gia-ps.md)
+
 显示当前 GIA 的节点数、深度以及已有的映射信息。
 
 ## 何时用

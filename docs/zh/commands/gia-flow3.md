@@ -1,5 +1,7 @@
 # `&flow3`
 
+[English](../../en/commands/gia-flow3.md)
+
 执行默认启用 `mfs2` 的综合映射流程。选择使用 LUT 库时须先用 `read_lut` 载入。
 
 ## 何时用

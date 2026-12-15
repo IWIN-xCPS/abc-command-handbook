@@ -1,5 +1,7 @@
 # `help`
 
+[简体中文](../../zh/commands/help.md)
+
 Browse ABC commands by task to find the operation you need.
 
 ## When to use

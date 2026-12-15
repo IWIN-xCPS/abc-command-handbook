@@ -1,5 +1,7 @@
 # `minsize`
 
+[简体中文](../../zh/commands/minsize.md)
+
 Set every mapped gate to the smallest size in its class to establish a common sizing baseline before checking critical paths.
 
 ## When to use

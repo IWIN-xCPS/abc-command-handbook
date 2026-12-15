@@ -1,5 +1,7 @@
 # `&status`
 
+[English](../../en/commands/gia-status.md)
+
 报告当前 GIA 差异电路的输出状态。核对未决输出，再选择适合的证明引擎。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&sopb`
 
+[简体中文](../../zh/commands/gia-sopb.md)
+
 Balance logic paths using sums of products. Inspect depth around local two-level expressions.
 
 ## When to use

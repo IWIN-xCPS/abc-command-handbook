@@ -1,5 +1,7 @@
 # `&saveaig`
 
+[简体中文](../../zh/commands/gia-saveaig.md)
+
 Copy the current AIG into in-memory storage for &loadaig. Export a file before the session ends for persistent storage.
 
 ## When to use

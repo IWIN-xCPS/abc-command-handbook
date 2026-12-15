@@ -1,5 +1,7 @@
 # `&srm2`
 
+[简体中文](../../zh/commands/gia-srm2.md)
+
 Retain cross-partition correspondences in a graph with established classes and derive a reduced model for the two sides.
 
 ## When to use

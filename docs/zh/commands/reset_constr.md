@@ -1,5 +1,7 @@
 # `reset_constr`
 
+[English](../../en/commands/reset_constr.md)
+
 清除会话的当前时序约束管理器，以便换一组约束重新分析。无需提供帮助中列出的文件名。
 
 ## 何时用

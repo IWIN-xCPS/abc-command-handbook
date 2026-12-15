@@ -1,5 +1,7 @@
 # `capo`
 
+[简体中文](../../zh/commands/capo.md)
+
 Send the design to the external Capo placer. Check the local installation and intermediate-file requirements first.
 
 ## When to use

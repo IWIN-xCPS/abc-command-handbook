@@ -1,5 +1,7 @@
 # `&force`
 
+[English](../../en/commands/gia-force.md)
+
 通过 FORCE 迭代调整图对象的一维排列，研究连接跨度随次序的变化。
 
 ## 何时用

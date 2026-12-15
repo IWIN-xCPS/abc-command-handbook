@@ -1,5 +1,7 @@
 # `&write_truth`
 
+[简体中文](../../zh/commands/gia-write_truth.md)
+
 Export truth tables of GIA outputs. Align input order, bit order and radix when comparing files.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_super`
 
+[简体中文](../../zh/commands/read_super.md)
+
 Load precomputed supergate matches after reading the base GENLIB cells that form their gate trees.
 
 ## When to use

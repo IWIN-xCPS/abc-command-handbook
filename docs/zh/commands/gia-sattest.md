@@ -1,5 +1,7 @@
 # `&sattest`
 
+[English](../../en/commands/gia-sattest.md)
+
 测试按需加载 CNF 的过程。这个入口用于观察约束加载行为。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `rec_collect3`
 
+[简体中文](../../zh/commands/rec_collect3.md)
+
 Record selected functions and input arrivals from a six-input LMS library. Start with `-r` and supply a filename without switches to export.
 
 ## When to use

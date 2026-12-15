@@ -1,5 +1,7 @@
 # `minisat`
 
+[English](../../en/commands/minisat.md)
+
 从 ABC 调用 MiniSat，判断一组布尔约束能否同时成立。
 
 ## 何时用

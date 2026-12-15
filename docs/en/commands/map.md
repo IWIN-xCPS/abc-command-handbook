@@ -1,5 +1,7 @@
 # `map`
 
+[简体中文](../../zh/commands/map.md)
+
 Implement the current network’s combinational logic with standard cells and estimate delay and area using the library model.
 
 ![Two cascaded AND2 cells versus one AND3 in the teaching library](../figures/map.svg)

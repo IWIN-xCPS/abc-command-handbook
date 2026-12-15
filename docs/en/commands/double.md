@@ -1,5 +1,7 @@
 # `double`
 
+[简体中文](../../zh/commands/double.md)
+
 Place two parallel copies of an SOP circuit in one network for experiments requiring duplicate logic.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `print_genlib`
 
+[English](../../en/commands/print_genlib.md)
+
 列出当前 GENLIB 库的门，核对映射前可用的函数和代价。`-s` 可缩短输出。
 
 ## 何时用

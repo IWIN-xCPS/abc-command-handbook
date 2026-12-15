@@ -1,5 +1,7 @@
 # `irw`
 
+[简体中文](../../zh/commands/irw.md)
+
 Rewrite a combinational AIG with Ivy. Allow zero-gain replacements to change the structure available to later passes.
 
 ## When to use

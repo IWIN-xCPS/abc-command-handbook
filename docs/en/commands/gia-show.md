@@ -1,5 +1,7 @@
 # `&show`
 
+[简体中文](../../zh/commands/gia-show.md)
+
 Draw the current GIA in an external viewer. Use a small graph or mapped region to inspect connectivity.
 
 ## When to use

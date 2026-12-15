@@ -1,5 +1,7 @@
 # `write_box`
 
+[简体中文](../../zh/commands/write_box.md)
+
 Save the current box library separately so another session can restore the block boundary models.
 
 ## When to use

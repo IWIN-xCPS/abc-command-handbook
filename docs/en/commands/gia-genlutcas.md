@@ -1,5 +1,7 @@
 # `&genlutcas`
 
+[简体中文](../../zh/commands/gia-genlutcas.md)
+
 Construct a miter for LUT cascade synthesis.
 
 ## When to use

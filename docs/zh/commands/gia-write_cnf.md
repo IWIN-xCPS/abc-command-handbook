@@ -1,5 +1,7 @@
 # `&write_cnf`
 
+[English](../../en/commands/gia-write_cnf.md)
+
 导出 GIA 的合取范式约束。检查输出约束方式后再交给 SAT 求解器。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `nodedup`
 
+[English](../../en/commands/nodedup.md)
+
 复制高扇出内部节点来分摊负载，观察扇出降低与逻辑数量增加之间的取舍。
 
 ## 何时用

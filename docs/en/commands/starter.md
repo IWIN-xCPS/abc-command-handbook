@@ -1,5 +1,7 @@
 # `starter`
 
+[简体中文](../../zh/commands/starter.md)
+
 Run command lines from a file with a chosen concurrency limit.
 
 ## When to use

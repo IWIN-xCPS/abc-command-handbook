@@ -1,5 +1,7 @@
 # `&mulmatch`
 
+[English](../../en/commands/gia-mulmatch.md)
+
 为无符号等宽乘法器生成参考实现并替换当前图。输入应先列 A 再列 B，各操作数和结果均为低位在前。
 
 ## 何时用

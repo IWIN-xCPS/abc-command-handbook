@@ -1,5 +1,7 @@
 # `&lcorr`
 
+[English](../../en/commands/gia-lcorr.md)
+
 寻找在合法时序行为中保持等价的寄存器，先削减状态表示再做性质验证。
 
 ## 何时用

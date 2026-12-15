@@ -1,5 +1,7 @@
 # `history`
 
+[简体中文](../../zh/commands/history.md)
+
 Inspect recent commands by count or substring to reconstruct the order of an interactive experiment.
 
 ## When to use

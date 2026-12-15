@@ -1,5 +1,7 @@
 # `twoexact2`
 
+[English](../../en/commands/twoexact2.md)
+
 从真值表或当前网络构造二输入门综合问题，成功时用找到的实现更新当前网络。
 
 ## 何时用

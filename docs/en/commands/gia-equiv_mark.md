@@ -1,5 +1,7 @@
 # `&equiv_mark`
 
+[简体中文](../../zh/commands/gia-equiv_mark.md)
+
 Mark equivalences from an external miter produced by `&srm -s` and at least partially solved.
 
 ## When to use

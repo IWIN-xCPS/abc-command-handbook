@@ -1,5 +1,7 @@
 # `&sat`
 
+[简体中文](../../zh/commands/gia-sat.md)
+
 Check whether each combinational GIA output can be asserted. Use this for a miter with multiple mismatch outputs.
 
 ## When to use

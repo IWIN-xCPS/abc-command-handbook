@@ -1,5 +1,7 @@
 # Controlled experiments
 
+[简体中文](../zh/experiments.md)
+
 What changes when you try a different command on the same circuit? Start with `shared` and see how `rewrite` reduces five AND nodes to three. Switch circuits to see whether the same optimization helps there.
 
 ## Pick a question

@@ -1,5 +1,7 @@
 # `speedup`
 
+[简体中文](../../zh/commands/speedup.md)
+
 Add alternatives near critical paths of a LUT network and return a choice AIG. Remap to assess any delay improvement.
 
 ## When to use

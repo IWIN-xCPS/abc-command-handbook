@@ -1,5 +1,7 @@
 # `&extract`
 
+[简体中文](../../zh/commands/gia-extract.md)
+
 Extract reusable subexpressions from XOR-rich combinational logic to avoid repeated computation.
 
 ## When to use

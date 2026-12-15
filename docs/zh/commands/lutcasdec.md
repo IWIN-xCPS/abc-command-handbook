@@ -1,5 +1,7 @@
 # `lutcasdec`
 
+[English](../../en/commands/lutcasdec.md)
+
 将单输出 AIG 分解成有限级 LUT 级联。可控制级间直连轨道数和共享变量数量。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `fx2`
 
+[简体中文](../../zh/commands/fx2.md)
+
 Use accelerated unate divisor extraction on an SOP network. Keep the cube-pair budget fixed when comparing with `fx`.
 
 ## When to use

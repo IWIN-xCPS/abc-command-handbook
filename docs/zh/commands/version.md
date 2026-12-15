@@ -1,5 +1,7 @@
 # `version`
 
+[English](../../en/commands/version.md)
+
 打印当前 ABC 的版本字符串。
 
 ## 何时用

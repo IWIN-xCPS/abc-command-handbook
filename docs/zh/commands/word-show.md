@@ -1,5 +1,7 @@
 # `%show`
 
+[English](../../en/commands/word-show.md)
+
 用外部图形工具查看字级网络的结构，可在位展开前检查数据流。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `pa_stats`
 
+[简体中文](../../zh/commands/pa_stats.md)
+
 Report estimated half-perimeter wirelength and density overflow to assess wiring and crowding after restructuring.
 
 ## When to use

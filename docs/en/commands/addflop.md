@@ -1,5 +1,7 @@
 # `addflop`
 
+[简体中文](../../zh/commands/addflop.md)
+
 Add a dummy register to a register-free AIG to exercise flows that require sequential input.
 
 ## When to use

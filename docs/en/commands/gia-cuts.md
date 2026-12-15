@@ -1,5 +1,7 @@
 # `&cuts`
 
+[简体中文](../../zh/commands/gia-cuts.md)
+
 Enumerate small cuts per node with separate limits on leaves and cuts retained. Local truth tables can be computed alongside them.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `supercl`
 
+[English](../../en/commands/supercl.md)
+
 为同一段逻辑准备多种等价结构，让 LUT 映射器有更多划分方式可以选。
 
 ## 何时用

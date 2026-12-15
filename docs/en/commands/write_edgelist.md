@@ -1,5 +1,7 @@
 # `write_edgelist`
 
+[简体中文](../../zh/commands/write_edgelist.md)
+
 Export connections as an edge list for degree or reachability analyses.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `g2p`
 
+[简体中文](../../zh/commands/g2p.md)
+
 Derive a network from an existing gate abstraction, write `2.aig` and run PDR. Check abstraction data and the fixed filename first.
 
 ## When to use

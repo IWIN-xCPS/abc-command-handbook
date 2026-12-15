@@ -1,5 +1,7 @@
 # `inv_ps`
 
+[English](../../en/commands/inv_ps.md)
+
 汇总归纳不变式的规模，适合在 inv_min 前后比较子句与文字数量。
 
 ## 何时用

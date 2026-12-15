@@ -1,5 +1,7 @@
 # `@map_dff`
 
+[简体中文](../../zh/commands/sn-map_dff.md)
+
 Before flip-flop binding, fold provably constant registers, merge duplicate registers and sweep unobservable logic.
 
 ## When to use

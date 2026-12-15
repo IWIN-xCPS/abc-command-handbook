@@ -1,5 +1,7 @@
 # `bmc`
 
+[简体中文](../../zh/commands/bmc.md)
+
 Unroll a sequential circuit for a specified number of frames and use SAT to find a bad output within that horizon.
 
 ## When to use

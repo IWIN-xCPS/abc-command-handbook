@@ -1,5 +1,7 @@
 # `read_cnf`
 
+[简体中文](../../zh/commands/read_cnf.md)
+
 Build a logic network from a CNF file. Invoke a solver separately for satisfiability.
 
 ## When to use

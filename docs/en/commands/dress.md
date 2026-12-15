@@ -1,5 +1,7 @@
 # `dress`
 
+[简体中文](../../zh/commands/dress.md)
+
 Transfer matching internal names from a reference file to the current logic network to trace signals across optimizations.
 
 ## When to use

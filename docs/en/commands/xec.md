@@ -1,5 +1,7 @@
 # `xec`
 
+[简体中文](../../zh/commands/xec.md)
+
 Check combinational equivalence with unknown X values.
 
 ## When to use

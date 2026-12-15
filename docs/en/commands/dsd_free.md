@@ -1,5 +1,7 @@
 # `dsd_free`
 
+[简体中文](../../zh/commands/dsd_free.md)
+
 Release the active DSD manager. Save the accumulated structures first if they must survive the session.
 
 ## When to use

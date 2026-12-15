@@ -1,5 +1,7 @@
 # `&glucose2`
 
+[English](../../en/commands/gia-glucose2.md)
+
 用第二套 Glucose 接口求解 CNF 或当前 GIA。
 
 ## 何时用

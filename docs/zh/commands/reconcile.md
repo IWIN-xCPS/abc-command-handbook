@@ -1,5 +1,7 @@
 # `reconcile`
 
+[English](../../en/commands/reconcile.md)
+
 把输入重参数化模型上的反例映射回原始设计。
 
 ## 何时用

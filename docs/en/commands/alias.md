@@ -1,5 +1,7 @@
 # `alias`
 
+[简体中文](../../zh/commands/alias.md)
+
 List, inspect or define aliases. Query resyn2 to see which optimization passes a script actually requests.
 
 ## When to use

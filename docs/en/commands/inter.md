@@ -1,5 +1,7 @@
 # `inter`
 
+[简体中文](../../zh/commands/inter.md)
+
 Build an interpolant covering the on-set and avoiding the off-set. With no files the current network and its complement form the pair.
 
 ## When to use

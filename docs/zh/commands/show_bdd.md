@@ -1,5 +1,7 @@
 # `show_bdd`
 
+[English](../../en/commands/show_bdd.md)
+
 将输出函数的全局二元决策图交给外部程序显示。先在小输入集上验证变量顺序。
 
 ## 何时用

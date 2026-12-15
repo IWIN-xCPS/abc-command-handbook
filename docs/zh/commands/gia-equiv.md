@@ -1,5 +1,7 @@
 # `&equiv`
 
+[English](../../en/commands/gia-equiv.md)
+
 按仿真响应把可能等价的信号分组。相同样本响应仍需后续证明才能安全合并。
 
 ## 何时用

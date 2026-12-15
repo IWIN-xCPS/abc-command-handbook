@@ -1,5 +1,7 @@
 # `&syn3`
 
+[简体中文](../../zh/commands/gia-syn3.md)
+
 Build a new graph with Gia_ManAigSyn3. Compare its AND count and depth with &syn2 from identical starting logic.
 
 ## When to use

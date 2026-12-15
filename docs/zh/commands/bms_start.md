@@ -1,5 +1,7 @@
 # `bms_start`
 
+[English](../../en/commands/bms_start.md)
+
 启动记录最优网络的管理器，可从已有记录文件恢复条目。
 
 ## 何时用

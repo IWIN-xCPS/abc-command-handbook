@@ -1,5 +1,7 @@
 # `&fx_`
 
+[简体中文](../../zh/commands/gia-fx_.md)
+
 Pass through the ordinary workspace for sweeping, SOP conversion and factor extraction, then retrieve the hashed result. The sweep step requires a logic network.
 
 ## When to use

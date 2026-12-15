@@ -1,5 +1,7 @@
 # `addpi`
 
+[简体中文](../../zh/commands/addpi.md)
+
 Supply a dummy input when the network has no primary inputs. Existing input interfaces stay unchanged.
 
 ## When to use

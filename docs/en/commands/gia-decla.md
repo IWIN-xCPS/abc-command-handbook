@@ -1,5 +1,7 @@
 # `&decla`
 
+[简体中文](../../zh/commands/gia-decla.md)
+
 Recognize and remove carry-lookahead structures to simplify subsequent analysis of arithmetic logic as adder trees.
 
 ## When to use

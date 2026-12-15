@@ -1,5 +1,7 @@
 # `%gen`
 
+[English](../../en/commands/word-gen.md)
+
 用紧凑的 mini-Verilog 字符串生成测试设计。
 
 ## 何时用

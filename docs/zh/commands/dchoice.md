@@ -1,5 +1,7 @@
 # `dchoice`
 
+[English](../../en/commands/dchoice.md)
+
 通过分区求解计算结构选择。可限制检查层级和 SAT 冲突开销，再交给支持选择的映射器。
 
 ## 何时用

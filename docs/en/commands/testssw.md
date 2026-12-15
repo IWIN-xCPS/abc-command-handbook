@@ -1,5 +1,7 @@
 # `testssw`
 
+[简体中文](../../zh/commands/testssw.md)
+
 Start a sequential sweeping test from a file to compare induction depths on a fixed input.
 
 ## When to use

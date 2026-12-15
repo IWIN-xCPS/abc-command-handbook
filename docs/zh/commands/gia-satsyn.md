@@ -1,5 +1,7 @@
 # `&satsyn`
 
+[English](../../en/commands/gia-satsyn.md)
+
 尝试用 SAT 求解器为电路中的一小块逻辑寻找替代实现。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `addinit`
 
+[简体中文](../../zh/commands/addinit.md)
+
 Load the matching `.init` file, handle unspecified initial values, hash the circuit and normalize initialization to zero. Prepare both `controller.blif` and `controller.init` for the example.
 
 ## When to use

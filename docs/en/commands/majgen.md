@@ -1,5 +1,7 @@
 # `majgen`
 
+[简体中文](../../zh/commands/majgen.md)
+
 Enumerate majority networks up to a variable bound.
 
 ## When to use

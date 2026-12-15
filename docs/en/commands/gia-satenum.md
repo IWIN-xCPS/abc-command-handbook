@@ -1,5 +1,7 @@
 # `&satenum`
 
+[简体中文](../../zh/commands/gia-satenum.md)
+
 Enumerate solutions of a combinational miter. Budget time or conflicts for functions with many satisfying assignments.
 
 ## When to use

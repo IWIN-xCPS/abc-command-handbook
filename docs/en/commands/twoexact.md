@@ -1,5 +1,7 @@
 # `twoexact`
 
+[简体中文](../../zh/commands/twoexact.md)
+
 Synthesize a function exactly with two-input gates. Optional structural guidance restricts the search.
 
 ## When to use

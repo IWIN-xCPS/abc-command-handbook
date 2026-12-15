@@ -1,5 +1,7 @@
 # `aig`
 
+[English](../../en/commands/aig.md)
+
 把各个逻辑节点的局部函数转成 AIG，保留节点边界。若要全网结构哈希，请用 `strash`。
 
 ## 何时用

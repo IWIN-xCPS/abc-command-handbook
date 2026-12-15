@@ -1,5 +1,7 @@
 # `&drw`
 
+[简体中文](../../zh/commands/gia-drw.md)
+
 Use one cut per node for a fast rewrite. Check node savings with the default level constraint enabled.
 
 ## When to use

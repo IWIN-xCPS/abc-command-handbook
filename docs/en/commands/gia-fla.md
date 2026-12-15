@@ -1,5 +1,7 @@
 # `&fla`
 
+[简体中文](../../zh/commands/gia-fla.md)
+
 Combine register abstraction with PDR2 to check bad outputs. Normalize initialization to zero and handle separate constraint outputs first.
 
 ## When to use

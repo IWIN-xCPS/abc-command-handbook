@@ -1,5 +1,7 @@
 # `iso`
 
+[简体中文](../../zh/commands/iso.md)
+
 Compare sequential cones of influence and remove structurally isomorphic outputs to reduce the property count.
 
 ## When to use

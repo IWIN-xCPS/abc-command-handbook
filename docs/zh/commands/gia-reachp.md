@@ -1,5 +1,7 @@
 # `&reachp`
 
+[English](../../en/commands/gia-reachp.md)
+
 将状态转移逻辑分区后计算 BDD 可达集。小图可用 `-N 1` 避免默认分区过细。
 
 ## 何时用

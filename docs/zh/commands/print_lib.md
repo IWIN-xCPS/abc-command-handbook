@@ -1,5 +1,7 @@
 # `print_lib`
 
+[English](../../en/commands/print_lib.md)
+
 查看当前 Liberty 库的单元分类。`-i` 只列单输入类别，便于核对反相器和缓冲器的驱动选项。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `resyn3`
 
+[English](../../en/commands/resyn3.md)
+
 在多轮平衡之间执行不同割大小的重代入，后半程用 `rsz` 放宽收益门槛。
 
 ## 何时用

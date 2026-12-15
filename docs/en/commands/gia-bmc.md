@@ -1,5 +1,7 @@
 # `&bmc`
 
+[简体中文](../../zh/commands/gia-bmc.md)
+
 Unroll a bounded number of frames to find an input sequence violating a property. Inspect the stored witness after a hit.
 
 ## When to use

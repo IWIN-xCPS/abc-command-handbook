@@ -1,5 +1,7 @@
 # `addinit`
 
+[English](../../en/commands/addinit.md)
+
 读入同名的 `.init` 初始化文件，处理无关初值、结构哈希并统一为零初始状态。示例需同时准备 `controller.blif` 与 `controller.init`。
 
 ## 何时用

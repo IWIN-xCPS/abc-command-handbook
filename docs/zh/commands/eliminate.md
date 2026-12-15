@@ -1,5 +1,7 @@
 # `eliminate`
 
+[English](../../en/commands/eliminate.md)
+
 把内部节点函数代入扇出节点以减少逻辑层次。控制代入后的支撑规模可限制局部函数膨胀。
 
 ## 何时用

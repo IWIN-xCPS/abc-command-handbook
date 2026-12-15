@@ -1,5 +1,7 @@
 # `time`
 
+[简体中文](../../zh/commands/time.md)
+
 Report elapsed time since the last timing call. Clear the timer immediately before the flow of interest.
 
 ## When to use

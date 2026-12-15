@@ -1,5 +1,7 @@
 # `&read_cblif`
 
+[English](../../en/commands/gia-read_cblif.md)
+
 将 CBLIF 层次折叠成一张与反图。
 
 ## 何时用

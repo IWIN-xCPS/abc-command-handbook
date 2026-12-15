@@ -1,5 +1,7 @@
 # `echo`
 
+[简体中文](../../zh/commands/echo.md)
+
 Print a progress marker.
 
 ## When to use

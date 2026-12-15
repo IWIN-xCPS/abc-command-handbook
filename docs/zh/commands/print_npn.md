@@ -1,5 +1,7 @@
 # `print_npn`
 
+[English](../../en/commands/print_npn.md)
+
 枚举给定十六进制真值表的 NPN 等价成员，观察变量置换和极性变化。
 
 ## 何时用

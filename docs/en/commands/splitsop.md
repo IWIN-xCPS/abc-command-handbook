@@ -1,5 +1,7 @@
 # `splitsop`
 
+[简体中文](../../zh/commands/splitsop.md)
+
 Split SOP nodes exceeding a product-term limit into smaller nodes and inspect changes in local size and depth.
 
 ## When to use

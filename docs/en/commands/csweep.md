@@ -1,5 +1,7 @@
 # `csweep`
 
+[简体中文](../../zh/commands/csweep.md)
+
 Sweep a structurally hashed network using local cuts. Bound cut inputs and candidate cuts per node independently.
 
 ## When to use

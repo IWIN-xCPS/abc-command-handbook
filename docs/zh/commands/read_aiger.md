@@ -1,5 +1,7 @@
 # `read_aiger`
 
+[English](../../en/commands/read_aiger.md)
+
 从二进制 AIGER 文件恢复与反相器图、输入输出和寄存器，放入普通工作区。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&sif`
 
+[简体中文](../../zh/commands/gia-sif.md)
+
 Run the SIF mapping path on a GIA. Compare it with &if under matching device constraints.
 
 ## When to use

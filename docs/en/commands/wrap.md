@@ -1,5 +1,7 @@
 # `wrap`
 
+[简体中文](../../zh/commands/wrap.md)
+
 Wrap input lines as C print statements in a separate file.
 
 ## When to use

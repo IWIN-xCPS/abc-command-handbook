@@ -1,5 +1,7 @@
 # `fraig_clean`
 
+[English](../../en/commands/fraig_clean.md)
+
 清空专供 FRAIG 合并使用的内部网络快照。确认后续无需恢复这些候选再执行。
 
 ## 何时用

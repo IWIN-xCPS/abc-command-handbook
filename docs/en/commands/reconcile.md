@@ -1,5 +1,7 @@
 # `reconcile`
 
+[简体中文](../../zh/commands/reconcile.md)
+
 Map a counterexample from an input-reparameterized model back to the original design.
 
 ## When to use

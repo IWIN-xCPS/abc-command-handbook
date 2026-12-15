@@ -1,5 +1,7 @@
 # `rec_filter3`
 
+[简体中文](../../zh/commands/rec_filter3.md)
+
 Inspect or tune exact late-input filtering and the winning-structure cache for a loaded LMS library. `-v` reports status without changing mode.
 
 ## When to use

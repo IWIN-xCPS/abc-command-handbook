@@ -1,5 +1,7 @@
 # `show_cut`
 
+[English](../../en/commands/show_cut.md)
+
 绘制指定节点周围的割，观察哪些边界信号足以决定根节点。
 
 ## 何时用

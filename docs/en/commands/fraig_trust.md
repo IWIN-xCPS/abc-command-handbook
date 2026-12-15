@@ -1,5 +1,7 @@
 # `fraig_trust`
 
+[简体中文](../../zh/commands/fraig_trust.md)
+
 Reconstruct an AIG from an SOP network encoding choices. Check provenance because the encoded alternatives are assumed equivalent.
 
 ## When to use

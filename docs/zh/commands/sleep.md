@@ -1,5 +1,7 @@
 # `sleep`
 
+[English](../../en/commands/sleep.md)
+
 暂停执行指定秒数。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&popart`
 
+[English](../../en/commands/gia-popart.md)
+
 选择枢轴信号对主输出分组，并记录组别。`-m` 可把最大分组提取为当前网络。
 
 ## 何时用

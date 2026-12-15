@@ -1,5 +1,7 @@
 # `&dg`
 
+[English](../../en/commands/gia-dg.md)
+
 将多输出逻辑转成决策图结构。默认取当前 GIA，使用 `-f` 时从 IWLS 格式文件学习。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `@partition`
 
+[English](../../en/commands/sn-partition.md)
+
 将模块内工作量拆为无环分块，并复查实际面积上限。不可再分的超限模块会保留并报告。
 
 ## 何时用

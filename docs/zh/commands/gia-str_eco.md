@@ -1,5 +1,7 @@
 # `&str_eco`
 
+[English](../../en/commands/gia-str_eco.md)
+
 基于 SAT 扫描给当前实现应用补丁，再构造差异电路核对结果。此入口检查一个位置参数。
 
 ## 何时用

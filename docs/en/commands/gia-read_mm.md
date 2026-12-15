@@ -1,5 +1,7 @@
 # `&read_mm`
 
+[简体中文](../../zh/commands/gia-read_mm.md)
+
 Read a mapped network and convert it to GIA. The unprefixed read_mm targets the ordinary network.
 
 ## When to use

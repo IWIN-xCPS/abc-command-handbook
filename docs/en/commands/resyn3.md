@@ -1,5 +1,7 @@
 # `resyn3`
 
+[简体中文](../../zh/commands/resyn3.md)
+
 Interleave balancing and resubstitution at several cut sizes. Later `rsz` passes relax the gain threshold.
 
 ## When to use

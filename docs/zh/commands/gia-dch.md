@@ -1,5 +1,7 @@
 # `&dch`
 
+[English](../../en/commands/gia-dch.md)
+
 在 ABC9 的 GIA 图中寻找等价结构。默认保留备选实现供映射器选择，`-e` 则直接合并等价节点。
 
 ![两个等价实现供映射器选择](../figures/gia-dch.svg)

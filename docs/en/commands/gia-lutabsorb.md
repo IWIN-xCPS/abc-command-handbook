@@ -1,5 +1,7 @@
 # `&lutabsorb`
 
+[简体中文](../../zh/commands/gia-lutabsorb.md)
+
 Try folding a shared LUT into every consuming LUT. The shared node can disappear only if every merged function fits the target width.
 
 ## When to use

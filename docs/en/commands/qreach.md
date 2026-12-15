@@ -1,5 +1,7 @@
 # `qreach`
 
+[简体中文](../../zh/commands/qreach.md)
+
 Iterate image computations on a combinational transition relation to derive unreachable states. Supply paired present- and next-state variables.
 
 ## When to use

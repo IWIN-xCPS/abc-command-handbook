@@ -1,5 +1,7 @@
 # `&gen_hie`
 
+[简体中文](../../zh/commands/gia-gen_hie.md)
+
 Connect up to 16 AIGER modules in hierarchical Verilog. Each stage must supply enough outputs for the next stage’s inputs.
 
 ## When to use

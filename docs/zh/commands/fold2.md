@@ -1,5 +1,7 @@
 # `fold2`
 
+[English](../../en/commands/fold2.md)
+
 通过另一条实现将约束输出折入时序 AIG。帮助首行误写成 `fold`，实际命令为 `fold2`。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `read_fins`
 
+[English](../../en/commands/read_fins.md)
+
 为现有网络读入扇入信息，更新网络的 vFins 数据。先载入对应网表。
 
 ## 何时用

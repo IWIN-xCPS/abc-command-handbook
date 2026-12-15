@@ -1,5 +1,7 @@
 # `%print`
 
+[简体中文](../../zh/commands/word-print.md)
+
 Inspect module and instance statistics for a loaded hierarchy.
 
 ## When to use

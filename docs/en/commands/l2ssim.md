@@ -1,5 +1,7 @@
 # `l2ssim`
 
+[简体中文](../../zh/commands/l2ssim.md)
+
 Run the simulation-oriented liveness-to-safety transformation. First ensure the design’s liveness and fairness outputs are recognized.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `minisat`
 
+[简体中文](../../zh/commands/minisat.md)
+
 Invoke MiniSat from ABC to check whether a set of Boolean constraints can hold at the same time.
 
 ## When to use

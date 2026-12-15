@@ -1,5 +1,7 @@
 # `drf`
 
+[简体中文](../../zh/commands/drf.md)
+
 Factor local truth tables in the current AIG and compare the actual node costs of the old and new implementations.
 
 ## When to use

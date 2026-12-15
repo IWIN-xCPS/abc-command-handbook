@@ -1,5 +1,7 @@
 # `lutpack`
 
+[English](../../en/commands/lutpack.md)
+
 对映射后的 LUT 网络做局部重写，控制替换区域大小和允许增加的层级。
 
 ## 何时用

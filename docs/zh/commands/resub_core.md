@@ -1,5 +1,7 @@
 # `resub_core`
 
+[English](../../en/commands/resub_core.md)
+
 对单个重代入实例进行多轮搜索。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `isat`
 
+[简体中文](../../zh/commands/isat.md)
+
 Use Ivy to try proving a miter constantly zero. A conflict budget limits the search for an asserted mismatch.
 
 ## When to use

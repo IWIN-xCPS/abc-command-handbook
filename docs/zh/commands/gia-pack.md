@@ -1,5 +1,7 @@
 # `&pack`
 
+[English](../../en/commands/gia-pack.md)
+
 在已有 LUT 覆盖上按块容量分组，分别给直连和经布线的连接计时。仅处理最多六输入的 LUT。
 
 ## 何时用

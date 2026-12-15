@@ -1,5 +1,7 @@
 # `&abs`
 
+[简体中文](../../zh/commands/gia-abs.md)
+
 Use incremental SAT to select registers to keep within a depth bound. Add `-d` to replace the current GIA with the abstraction.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&prodadd`
 
+[English](../../en/commands/gia-prodadd.md)
+
 按两个操作数的位宽分别生成部分积和加法树的 AIGER 文件，可独立研究乘法器的两个阶段。
 
 ## 何时用

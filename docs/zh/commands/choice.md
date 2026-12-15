@@ -1,5 +1,7 @@
 # `choice`
 
+[English](../../en/commands/choice.md)
+
 保存初始图、`resyn` 后的图和继续执行 `resyn2` 后的图，再合并等价结构供映射选择。
 
 ## 何时用

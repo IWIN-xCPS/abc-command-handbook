@@ -1,5 +1,7 @@
 # `&bmci`
 
+[English](../../en/commands/gia-bmci.md)
+
 在已有初始状态分类数组的时序 GIA 上试验有界检查，可切换三值仿真。
 
 ## 何时用

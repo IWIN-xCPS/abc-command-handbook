@@ -1,5 +1,7 @@
 # `&synch2`
 
+[English](../../en/commands/gia-synch2.md)
+
 通过多种综合结果构造结构选择，允许后续映射器利用不同的局部边界。
 
 ## 何时用

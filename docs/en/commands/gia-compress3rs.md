@@ -1,5 +1,7 @@
 # `&compress3rs`
 
+[简体中文](../../zh/commands/gia-compress3rs.md)
+
 Compress the GIA by repeated rewriting with depth growth allowed. Compare both AND count and maximum level.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `senseinput`
 
+[简体中文](../../zh/commands/senseinput.md)
+
 Check how outputs respond to input changes under a constraint. Supply a combinational AIG with at least two outputs.
 
 ## When to use

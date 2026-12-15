@@ -1,5 +1,7 @@
 # `@put`
 
+[English](../../en/commands/sn-put.md)
+
 将先前通过 `@blast` 提取的模块逻辑回填到 SN 设计。先确认保存的模块边界与当前结果仍兼容。
 
 ## 何时用

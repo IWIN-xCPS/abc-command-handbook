@@ -1,5 +1,7 @@
 # `read_box`
 
+[简体中文](../../zh/commands/read_box.md)
+
 Load box definitions for timing and mapping across block boundaries. Select the extended reader for the extended format.
 
 ## When to use

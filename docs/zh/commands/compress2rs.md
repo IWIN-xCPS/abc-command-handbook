@@ -1,5 +1,7 @@
 # `compress2rs`
 
+[English](../../en/commands/compress2rs.md)
+
 在压缩脚本中穿插从六叶到十二叶的重代入搜索，允许用额外深度换取共享。
 
 ## 何时用

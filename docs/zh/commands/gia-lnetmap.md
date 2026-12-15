@@ -1,5 +1,7 @@
 # `&lnetmap`
 
+[English](../../en/commands/gia-lnetmap.md)
+
 按输出分组试验 LNet 的专用 LUT 映射。返回的逻辑网络写到普通工作区，可用 `print_stats` 查看。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `print_kmap`
 
+[English](../../en/commands/print_kmap.md)
+
 把节点真值表按卡诺图排列，观察哪些相邻输入组合可合并。
 
 ## 何时用

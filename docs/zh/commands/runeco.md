@@ -1,5 +1,7 @@
 # `runeco`
 
+[English](../../en/commands/runeco.md)
+
 依据实现、规格和候选信号权重计算 ECO 补丁函数。该接口面向 2017 ICCAD 竞赛数据格式。
 
 ## 何时用

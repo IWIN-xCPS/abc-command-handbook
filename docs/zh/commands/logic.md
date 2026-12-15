@@ -1,5 +1,7 @@
 # `logic`
 
+[English](../../en/commands/logic.md)
+
 把结构哈希后的 AIG 转成以积之和表示节点函数的逻辑网络，供要求 SOP 输入的命令使用。
 
 ## 何时用

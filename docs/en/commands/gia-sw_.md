@@ -1,5 +1,7 @@
 # `&sw_`
 
+[简体中文](../../zh/commands/gia-sw_.md)
+
 Transfer with `&put`, sweep, hash and retrieve the graph. Classical `sweep` will reject the ordinary workspace if it still holds an AIG.
 
 ## When to use

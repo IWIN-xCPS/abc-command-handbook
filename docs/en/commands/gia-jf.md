@@ -1,5 +1,7 @@
 # `&jf`
 
+[简体中文](../../zh/commands/gia-jf.md)
+
 Use JF cut mapping for LUTs with up to eight inputs. It favors area by default and rejects barrier buffers.
 
 ## When to use

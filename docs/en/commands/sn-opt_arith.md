@@ -1,5 +1,7 @@
 # `@opt_arith`
 
+[简体中文](../../zh/commands/sn-opt_arith.md)
+
 Fuse carry inputs and compress word-level add/subtract trees. Preview candidates with `-n` without changing the design or GIA.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `rungen`
 
+[English](../../en/commands/rungen.md)
+
 对一组随机布尔函数执行给定脚本，用固定种子和相同输入规模比较流程。
 
 ## 何时用

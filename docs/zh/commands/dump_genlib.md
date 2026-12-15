@@ -1,5 +1,7 @@
 # `dump_genlib`
 
+[English](../../en/commands/dump_genlib.md)
+
 从当前 SCL 库按转换时间和增益模型派生 GENLIB 文件，便于复用简化门代价。
 
 ## 何时用

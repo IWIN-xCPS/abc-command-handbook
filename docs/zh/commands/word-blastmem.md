@@ -1,5 +1,7 @@
 # `%blastmem`
 
+[English](../../en/commands/word-blastmem.md)
+
 展开存储器读写端口，便于检查地址选择和数据更新对字级网络规模的影响。
 
 ## 何时用

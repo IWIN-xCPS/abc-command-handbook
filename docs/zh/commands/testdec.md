@@ -1,5 +1,7 @@
 # `testdec`
 
+[English](../../en/commands/testdec.md)
+
 在同一批真值表上测试布尔分解算法。`-A 1` 对不可冗余积之和做代数因式分解。
 
 ## 何时用

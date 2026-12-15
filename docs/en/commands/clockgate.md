@@ -1,5 +1,7 @@
 # `clockgate`
 
+[简体中文](../../zh/commands/clockgate.md)
+
 Derive clock gating where register updates are unobservable at outputs. An optional care network restricts the analysis.
 
 ## When to use

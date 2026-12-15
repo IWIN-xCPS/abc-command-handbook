@@ -1,5 +1,7 @@
 # `&eslim2`
 
+[简体中文](../../zh/commands/gia-eslim2.md)
+
 Search intensively for local replacements under a default depth bound. Nonzero iteration counts select conflict budgets.
 
 ## When to use

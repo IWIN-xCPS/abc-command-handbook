@@ -1,5 +1,7 @@
 # `&sresub`
 
+[English](../../en/commands/gia-sresub.md)
+
 以归纳和可观测无关条件检查时序重代入。输入应为不带盒子、缓冲或选择的普通 GIA。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `print_supp`
 
+[简体中文](../../zh/commands/print_supp.md)
+
 Inspect the inputs supporting each combinational output. Distinguish reachability in the graph from functional dependence.
 
 ## When to use

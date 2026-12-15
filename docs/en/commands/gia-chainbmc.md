@@ -1,5 +1,7 @@
 # `&chainbmc`
 
+[简体中文](../../zh/commands/gia-chainbmc.md)
+
 Chain bounded searches and track which outputs still lack a failing trace. A sequential input is required.
 
 ## When to use

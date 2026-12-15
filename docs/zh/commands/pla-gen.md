@@ -1,5 +1,7 @@
 # `|gen`
 
+[English](../../en/commands/pla-gen.md)
+
 生成随机或专用的乘积项覆盖表，在 PLA 工作区观察乘积项数和文字数。
 
 ## 何时用

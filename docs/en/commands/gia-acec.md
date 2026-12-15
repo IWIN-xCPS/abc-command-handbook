@@ -1,5 +1,7 @@
 # `&acec`
 
+[简体中文](../../zh/commands/gia-acec.md)
+
 Check combinational equivalence of arithmetic circuits. With one filename, the current GIA supplies the other side.
 
 ## When to use

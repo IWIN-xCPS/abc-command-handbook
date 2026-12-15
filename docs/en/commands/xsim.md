@@ -1,5 +1,7 @@
 # `xsim`
 
+[简体中文](../../zh/commands/xsim.md)
+
 Simulate a sequential AIG with 0, 1 and unknown X to track uncertainty from inputs or state.
 
 ## When to use

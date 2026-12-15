@@ -1,5 +1,7 @@
 # `show_cut`
 
+[简体中文](../../zh/commands/show_cut.md)
+
 Draw the cut around a named node to inspect which boundary signals determine its value.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `read_fins`
 
+[简体中文](../../zh/commands/read_fins.md)
+
 Read fanin data into the existing network's vFins field. Load the matching network first.
 
 ## When to use

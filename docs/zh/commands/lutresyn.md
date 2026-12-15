@@ -1,5 +1,7 @@
 # `lutresyn`
 
+[English](../../en/commands/lutresyn.md)
+
 重新实现内部节点没有外部用户的 LUT 锥，尝试用更少 LUT 实现相同函数。
 
 ## 何时用

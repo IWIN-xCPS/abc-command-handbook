@@ -1,5 +1,7 @@
 # `test`
 
+[简体中文](../../zh/commands/test.md)
+
 A placeholder for trying internal algorithms during development.
 
 ## When to use

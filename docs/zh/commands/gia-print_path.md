@@ -1,5 +1,7 @@
 # `&print_path`
 
+[English](../../en/commands/gia-print_path.md)
+
 按时序端点类别列出最长组合路径，区分输入到寄存器、寄存器之间和输出路径。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&equiv_filter`
 
+[English](../../en/commands/gia-equiv_filter.md)
+
 剔除已被反例否定的推测归约关系。
 
 ## 何时用

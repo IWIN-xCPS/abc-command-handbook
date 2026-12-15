@@ -1,5 +1,7 @@
 # `rec_add3`
 
+[简体中文](../../zh/commands/rec_add3.md)
+
 Collect subgraphs from local AIG cuts into an active LMS recorder. Repeat at different optimization stages.
 
 ## When to use

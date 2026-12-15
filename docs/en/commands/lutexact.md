@@ -1,5 +1,7 @@
 # `lutexact`
 
+[简体中文](../../zh/commands/lutexact.md)
+
 Search for a LUT network implementing a truth table under fixed size and width.
 
 ## When to use

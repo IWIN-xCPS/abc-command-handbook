@@ -1,5 +1,7 @@
 # `print_cone`
 
+[简体中文](../../zh/commands/print_cone.md)
+
 Inspect output cones across time frames on a sequential design to trace state dependencies.
 
 ## When to use

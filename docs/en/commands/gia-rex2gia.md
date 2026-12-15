@@ -1,5 +1,7 @@
 # `&rex2gia`
 
+[简体中文](../../zh/commands/gia-rex2gia.md)
+
 Compile a regular expression into a sequential AIG whose input symbols drive automaton transitions.
 
 ## When to use

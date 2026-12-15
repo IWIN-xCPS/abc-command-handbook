@@ -6,6 +6,7 @@ from reference import (ROOT, CORE, ADVANCED, index, guide, notes, aliases, HANDL
                        BASE, data, records, build, state, help_flags, extended, results,
                        FRONTENDS, SYNTAX, VALUE_TYPE, usage, USAGE)
 from sources import extract
+from languages import switch
 from reference_runs import check as safe_recipe, verify_result, select
 
 SECTIONS={
@@ -159,7 +160,9 @@ def verify(src):
         directory=ROOT/'docs'/lang/'commands'
         assert {p.name for p in directory.glob('*.md')}==expected
         for page in (directory.parent).glob('*.md'):
-            check_links(page,page.read_text(encoding='utf8'),src,cache)
+            source=page.read_text(encoding='utf8')
+            assert source.split('\n\n')[1]==switch(lang,page.name),page
+            check_links(page,source,src,cache)
     counts=Counter()
     for n,r in index.items():
         k=r['id']
@@ -191,11 +194,29 @@ def verify(src):
             code=BLOCK.findall(s)
             assert code==[v for _,v in sorted(testcases.get(k,{}).items())],f
             if state(n)=='conditional':assert guide[n]['code'] in s,f
+            alternate=switch(lang,f.name,True)
+            assert s.split('\n\n')[1]==alternate,f
+            links.remove(LINK.search(alternate)[1])
             pairs.append((links,letters,code))
         assert pairs[0]==pairs[1],n
         counts.update({'pages':1,'examples':len(code),'option_rows':len(letters),'source_links':sum(l.startswith(BASE) for l in links)})
-    for f in [ROOT/'README.md',ROOT/'CONTRIBUTING.md',*(ROOT/'reports').glob('*.md')]:
+    for f in [*ROOT.glob('*.md'),*(ROOT/'reports').glob('*.md')]:
         check_links(f,f.read_text(encoding='utf8'),src,cache)
+    for name in ('README','CONTRIBUTING','reports/coverage','reports/reproduction','reports/inventory'):
+        english=ROOT/(name+'.md')
+        chinese=ROOT/(name+('.zh.md' if name=='reports/inventory' else '.zh-CN.md'))
+        en=english.read_text(encoding='utf8')
+        zh=chinese.read_text(encoding='utf8')
+        assert '[简体中文]('+chinese.name+')' in en and '[English]('+english.name+')' in zh
+        assert BLOCK.findall(en)==BLOCK.findall(zh)
+        assert not re.search(r'[\u4e00-\u9fff]',en.replace('[简体中文]','').replace('**中文**','')),english
+        if name=='README':
+            assert len(BLOCK.findall(en))==1
+            for text,language in ((en,'en'),(zh,'zh')):
+                assert f'(docs/{language}/index.md)' in text
+                assert f'(docs/assets/pilot-{language}.svg)' in text
+                assert '| `pilot` | 20 / 7 | 20 / 4 | 21 / 4 |' in (
+                    ROOT/'docs'/language/'commands'/'balance.md').read_text(encoding='utf8')
     for k,total in [('experiments',105),('tutorials',64)]:
         d=data(k+'.json')
         assert len(d['runs'])==len(set((r['design'],r['case']) for r in d['runs']))==total

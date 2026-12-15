@@ -1,5 +1,7 @@
 # `logicpush`
 
+[English](../../en/commands/logicpush.md)
+
 在逻辑网络中移动局部计算以减小原有分解对后续映射的影响，用 `-K` 设置目标 LUT 宽度。
 
 ## 何时用

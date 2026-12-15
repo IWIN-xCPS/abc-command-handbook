@@ -1,5 +1,7 @@
 # `netexact`
 
+[简体中文](../../zh/commands/netexact.md)
+
 Use a configuration string to constrain joint synthesis of truth tables with equal input counts and explore sharing across outputs.
 
 ## When to use

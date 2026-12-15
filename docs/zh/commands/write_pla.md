@@ -1,5 +1,7 @@
 # `write_pla`
 
+[English](../../en/commands/write_pla.md)
+
 导出两级乘积项覆盖表。先折叠多级网络再观察表示规模的变化。
 
 ## 何时用

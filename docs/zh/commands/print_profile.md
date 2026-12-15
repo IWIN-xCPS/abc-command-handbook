@@ -1,5 +1,7 @@
 # `print_profile`
 
+[English](../../en/commands/print_profile.md)
+
 打印当前 GENLIB 库中使用计数大于零的门。普通映射的实例清单请看 `print_gates`。
 
 ## 何时用

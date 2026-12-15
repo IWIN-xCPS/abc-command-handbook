@@ -1,5 +1,7 @@
 # `strash`
 
+[简体中文](../../zh/commands/strash.md)
+
 Convert the combinational logic of the current network into an AND-inverter graph (AIG). AND gates with the same inputs and edge polarities share one node.
 
 ## When to use

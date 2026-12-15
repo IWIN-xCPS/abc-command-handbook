@@ -1,5 +1,7 @@
 # `@collapse`
 
+[English](../../en/commands/sn-collapse.md)
+
 展开用户模块层次，同时保留已映射的工艺原语，方便在单层网络中查看单元分布。
 
 ## 何时用

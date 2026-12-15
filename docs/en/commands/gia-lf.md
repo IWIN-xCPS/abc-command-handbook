@@ -1,5 +1,7 @@
 # `&lf`
 
+[简体中文](../../zh/commands/gia-lf.md)
+
 Map with LF using estimated shared area and actual reference costs. Try cut splitting or additional mux candidates to assess the change.
 
 ## When to use

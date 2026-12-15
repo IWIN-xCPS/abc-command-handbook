@@ -1,5 +1,7 @@
 # `supercl`
 
+[简体中文](../../zh/commands/supercl.md)
+
 Prepare alternative logic structures so the LUT mapper has more ways to partition a circuit.
 
 ## When to use

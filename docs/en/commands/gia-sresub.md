@@ -1,5 +1,7 @@
 # `&sresub`
 
+[简体中文](../../zh/commands/gia-sresub.md)
+
 Check sequential resubstitution using induction and observability don't-cares. Supply a plain GIA without boxes, buffers or choices.
 
 ## When to use

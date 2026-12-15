@@ -1,5 +1,7 @@
 # `resyn`
 
+[简体中文](../../zh/commands/resyn.md)
+
 Alternate balancing and local rewriting in a six-step `abc.rc` alias for a compact optimization baseline.
 
 ## When to use

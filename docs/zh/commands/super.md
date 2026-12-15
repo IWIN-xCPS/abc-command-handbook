@@ -1,5 +1,7 @@
 # `super`
 
+[English](../../en/commands/super.md)
+
 从指定 GENLIB 枚举有界的门树并预计算超级门库。
 
 ## 何时用

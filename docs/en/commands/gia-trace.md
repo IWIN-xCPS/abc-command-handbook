@@ -1,5 +1,7 @@
 # `&trace`
 
+[简体中文](../../zh/commands/gia-trace.md)
+
 Intended to trace a mapped circuit’s critical path. It currently prints no path and writes no path file.
 
 ## When to use

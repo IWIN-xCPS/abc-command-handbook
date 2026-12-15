@@ -1,5 +1,7 @@
 # `&pipe`
 
+[简体中文](../../zh/commands/gia-pipe.md)
+
 Insert pipeline registers into a combinational graph to limit AIG levels between stages. Outputs gain cycle latency.
 
 ## When to use

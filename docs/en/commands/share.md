@@ -1,5 +1,7 @@
 # `share`
 
+[简体中文](../../zh/commands/share.md)
+
 Regroup the AIG into multi-input nodes, convert to SOP, extract common factors and finish with `resyn2`.
 
 ## When to use

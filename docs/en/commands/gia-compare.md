@@ -1,5 +1,7 @@
 # `&compare`
 
+[简体中文](../../zh/commands/gia-compare.md)
+
 Compare the structure of two AIG files. Use the default report to locate structural differences and enable functional comparison separately.
 
 ## When to use

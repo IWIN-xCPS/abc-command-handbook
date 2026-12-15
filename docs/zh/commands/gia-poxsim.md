@@ -1,5 +1,7 @@
 # `&poxsim`
 
+[English](../../en/commands/gia-poxsim.md)
+
 在多输出时序比较电路上跨帧传播未知值 X，检查哪些输出仍受未确定信号影响。
 
 ## 何时用

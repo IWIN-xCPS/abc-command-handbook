@@ -1,5 +1,7 @@
 # `runeco`
 
+[简体中文](../../zh/commands/runeco.md)
+
 Compute ECO patch functions from implementation, specification and signal weights in the 2017 ICCAD contest format.
 
 ## When to use

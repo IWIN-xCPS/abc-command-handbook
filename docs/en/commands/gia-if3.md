@@ -1,5 +1,7 @@
 # `&if3`
 
+[简体中文](../../zh/commands/gia-if3.md)
+
 Recover LUT area under a delay constraint using alternatives that are equivalent by construction and resynthesis targeted at LUTs.
 
 ## When to use

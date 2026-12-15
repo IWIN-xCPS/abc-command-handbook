@@ -1,5 +1,7 @@
 # `&wlut`
 
+[简体中文](../../zh/commands/gia-wlut.md)
+
 Export the current LUT cover as binary data. Keep its matching graph to interpret the node IDs.
 
 ## When to use

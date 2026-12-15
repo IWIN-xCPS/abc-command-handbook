@@ -1,5 +1,7 @@
 # `symfun`
 
+[简体中文](../../zh/commands/symfun.md)
+
 Define a symmetric function by input Hamming weight.
 
 ## When to use

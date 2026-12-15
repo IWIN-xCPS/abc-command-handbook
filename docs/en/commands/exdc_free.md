@@ -1,5 +1,7 @@
 # `exdc_free`
 
+[简体中文](../../zh/commands/exdc_free.md)
+
 Remove the external don’t-care network to resume checks over the full input space.
 
 ## When to use

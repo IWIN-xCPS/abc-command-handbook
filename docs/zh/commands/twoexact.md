@@ -1,5 +1,7 @@
 # `twoexact`
 
+[English](../../en/commands/twoexact.md)
+
 使用二输入门精确实现给定函数，可提供结构提示以限制搜索范围。
 
 ## 何时用

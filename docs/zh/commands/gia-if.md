@@ -1,5 +1,7 @@
 # `&if`
 
+[English](../../en/commands/gia-if.md)
+
 `&if` 把电路划分成一组查找表（LUT）。例如，`&if -K 4` 让每张表最多接收 4 个输入。用 `&ps` 就能看到用了多少张表、最长路径经过几层。
 
 ![用两个三输入 LUT 实现四输入与](../figures/gia-if.svg)

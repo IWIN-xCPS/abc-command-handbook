@@ -1,5 +1,7 @@
 # `muxes`
 
+[English](../../en/commands/muxes.md)
+
 将局部 BDD 的变量分支实现成多路选择器，观察决策图如何对应硬件。
 
 ## 何时用

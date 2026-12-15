@@ -1,5 +1,7 @@
 # `@status`
 
+[简体中文](../../zh/commands/sn-status.md)
+
 Compare the SN revision, saved extraction boundary and current GIA to check eligibility for `@put` or `@put -n`.
 
 ## When to use

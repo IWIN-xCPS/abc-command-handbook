@@ -1,5 +1,7 @@
 # `&pack`
 
+[简体中文](../../zh/commands/gia-pack.md)
+
 Group an existing LUT cover into capacity-limited blocks using separate direct and routed delays. LUTs must have at most six inputs.
 
 ## When to use

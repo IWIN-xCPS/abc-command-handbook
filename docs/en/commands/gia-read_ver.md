@@ -1,5 +1,7 @@
 # `&read_ver`
 
+[简体中文](../../zh/commands/gia-read_ver.md)
+
 Read a hierarchical Verilog netlist and flatten module boundaries into a GIA for structural designs.
 
 ## When to use

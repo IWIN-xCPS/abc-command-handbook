@@ -1,5 +1,7 @@
 # `zero`
 
+[English](../../en/commands/zero.md)
+
 调整时序 AIG 的状态极性以使用全零初态，便于交给要求零初始化的求解器。
 
 ## 何时用

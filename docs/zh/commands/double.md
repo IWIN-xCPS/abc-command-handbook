@@ -1,5 +1,7 @@
 # `double`
 
+[English](../../en/commands/double.md)
+
 在一个网络内并排放置两份 SOP 电路，便于构造双副本实验。
 
 ## 何时用

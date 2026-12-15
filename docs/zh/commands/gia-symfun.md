@@ -1,5 +1,7 @@
 # `&symfun`
 
+[English](../../en/commands/gia-symfun.md)
+
 根据输入中 1 的个数生成对称函数。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `amap`
 
+[简体中文](../../zh/commands/amap.md)
+
 Select cells with AMAP, favoring area by default. Adjust the area-delay tradeoff and control XOR and mux matching independently.
 
 ## When to use

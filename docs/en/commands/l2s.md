@@ -1,5 +1,7 @@
 # `l2s`
 
+[简体中文](../../zh/commands/l2s.md)
+
 Capture potential loops using extra input and shadow registers, converting liveness violations into safety targets.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&dc2`
 
+[简体中文](../../zh/commands/gia-dc2.md)
+
 Run several rounds of balancing, rewriting and refactoring on the GIA to produce a new AND-inverter graph.
 
 ## When to use

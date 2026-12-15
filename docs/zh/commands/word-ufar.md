@@ -1,5 +1,7 @@
 # `%ufar`
 
+[English](../../en/commands/word-ufar.md)
+
 在现有字级设计上运行 UFAR 验证流程，用未解释函数抽象运算。空工作区会在解析选项之前返回。
 
 ## 何时用

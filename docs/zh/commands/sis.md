@@ -1,5 +1,7 @@
 # `sis`
 
+[English](../../en/commands/sis.md)
+
 将网络经 BLIF 交给外部 SIS 执行命令再读回。需要可信的本地 SIS 安装。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&put`
 
+[English](../../en/commands/gia-put.md)
+
 从 GIA 重建并替换 ABC 的普通当前网络，让后续普通命令使用 `&` 工作区里的结果。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `casexact`
 
+[English](../../en/commands/casexact.md)
+
 精确搜索单轨 LUT 级联，每级只向后传递一个结果。
 
 ## 何时用

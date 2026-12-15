@@ -1,5 +1,7 @@
 # `read_mm`
 
+[English](../../en/commands/read_mm.md)
+
 从映射文件恢复普通网络，同时清除之前的验证状态。
 
 ## 何时用

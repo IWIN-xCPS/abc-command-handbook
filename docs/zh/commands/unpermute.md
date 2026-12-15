@@ -1,5 +1,7 @@
 # `unpermute`
 
+[English](../../en/commands/unpermute.md)
+
 恢复最近一次置换前的输入、输出和寄存器顺序，便于与原始设计按位置比对。
 
 ## 何时用

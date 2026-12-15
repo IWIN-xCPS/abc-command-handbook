@@ -1,5 +1,7 @@
 # `unbuffer`
 
+[简体中文](../../zh/commands/unbuffer.md)
+
 Collapse buffer trees in a mapped network. Inverter removal also needs to track input polarity.
 
 ## When to use

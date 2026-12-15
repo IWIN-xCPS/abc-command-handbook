@@ -1,5 +1,7 @@
 # `write_dot`
 
+[简体中文](../../zh/commands/write_dot.md)
+
 Export Graphviz DOT to draw small circuits outside ABC.
 
 ## When to use

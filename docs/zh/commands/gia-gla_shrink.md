@@ -1,5 +1,7 @@
 # `&gla_shrink`
 
+[English](../../en/commands/gia-gla_shrink.md)
+
 尝试删除现有门级抽象表中的冗余对象。先核对抽象图和计划验证的帧数。
 
 ## 何时用

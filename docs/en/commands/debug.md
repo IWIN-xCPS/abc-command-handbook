@@ -1,5 +1,7 @@
 # `debug`
 
+[简体中文](../../zh/commands/debug.md)
+
 Run automated debugging with the built-in retiming check to isolate a smaller logic network that reproduces a retiming issue.
 
 ## When to use

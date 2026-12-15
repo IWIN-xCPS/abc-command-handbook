@@ -1,5 +1,7 @@
 # `&lcorr`
 
+[简体中文](../../zh/commands/gia-lcorr.md)
+
 Find registers that remain equivalent during legal sequential behavior and reduce the state representation before property checking.
 
 ## When to use

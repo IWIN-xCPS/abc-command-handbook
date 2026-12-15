@@ -1,5 +1,7 @@
 # `&cofs`
 
+[简体中文](../../zh/commands/gia-cofs.md)
+
 Generate cofactors over selected variables. With the decomposition order known, `-u` recombines them using multiplexers.
 
 ## When to use

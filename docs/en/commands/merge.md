@@ -1,5 +1,7 @@
 # `merge`
 
+[简体中文](../../zh/commands/merge.md)
+
 Find LUT pairs meeting topology, support and fanout limits to assess packing opportunities.
 
 ## When to use

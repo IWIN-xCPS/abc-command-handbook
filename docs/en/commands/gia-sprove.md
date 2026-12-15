@@ -1,5 +1,7 @@
 # `&sprove`
 
+[简体中文](../../zh/commands/gia-sprove.md)
+
 Coordinate sequential checking strategies when one engine has exhausted its budget without a decision.
 
 ## When to use

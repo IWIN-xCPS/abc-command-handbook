@@ -1,5 +1,7 @@
 # `extwin`
 
+[简体中文](../../zh/commands/extwin.md)
+
 Extract a local window around an object ID and radius in a sequential AIG for separate optimization or verification.
 
 ## When to use

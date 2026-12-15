@@ -1,5 +1,7 @@
 # `cut`
 
+[English](../../en/commands/cut.md)
+
 枚举 AIG 中叶节点数量受限的可行割，用于分析哪些逻辑锥可由单个 LUT 覆盖。
 
 ## 何时用

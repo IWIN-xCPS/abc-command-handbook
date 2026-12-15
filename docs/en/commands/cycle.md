@@ -1,5 +1,7 @@
 # `cycle`
 
+[简体中文](../../zh/commands/cycle.md)
+
 Simulate several cycles and use the resulting state as the new initialization. AIG inputs default to random binary values. Use `-x` for unknowns.
 
 ## When to use

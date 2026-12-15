@@ -1,5 +1,7 @@
 # `&add1hot`
 
+[English](../../en/commands/gia-add1hot.md)
+
 把独热约束追加为输出。时序电路约束寄存器，组合电路改为约束主输入。
 
 ## 何时用

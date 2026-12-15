@@ -1,5 +1,7 @@
 # `@stitch`
 
+[简体中文](../../zh/commands/sn-stitch.md)
+
 Reconnect LOOP boundaries on the combinational proof graph while keeping state and macro cuts. Observable cycles prevent stitching.
 
 ## When to use

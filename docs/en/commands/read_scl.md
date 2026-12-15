@@ -1,5 +1,7 @@
 # `read_scl`
 
+[简体中文](../../zh/commands/read_scl.md)
+
 Load an extracted SCL library and restore its mapping model to reuse previously parsed Liberty data.
 
 ## When to use

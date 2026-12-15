@@ -1,5 +1,7 @@
 # `casexact`
 
+[简体中文](../../zh/commands/casexact.md)
+
 Search for a single-rail LUT cascade in which each stage passes one result forward.
 
 ## When to use

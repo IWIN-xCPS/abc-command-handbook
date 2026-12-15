@@ -1,5 +1,7 @@
 # `unset`
 
+[简体中文](../../zh/commands/unset.md)
+
 Remove a session parameter binding. Set it again before replaying scripts that depend on it.
 
 ## When to use

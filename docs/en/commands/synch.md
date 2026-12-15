@@ -1,5 +1,7 @@
 # `synch`
 
+[简体中文](../../zh/commands/synch.md)
+
 Find and apply an input sequence that synchronizes possible initial states of a sequential network.
 
 ## When to use

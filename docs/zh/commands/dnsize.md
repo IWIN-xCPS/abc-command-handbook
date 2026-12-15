@@ -1,5 +1,7 @@
 # `dnsize`
 
+[English](../../en/commands/dnsize.md)
+
 在时序允许的位置换用较小驱动规格的同类单元。用 `stime` 复核缩小后的时序余量。
 
 ## 何时用

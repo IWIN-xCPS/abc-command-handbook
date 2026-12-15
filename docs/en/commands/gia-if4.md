@@ -1,5 +1,7 @@
 # `&if4`
 
+[简体中文](../../zh/commands/gia-if4.md)
+
 Consider shared control functions and arithmetic covers during mapping. Compare with `&if3` to see whether mux and arithmetic logic use fewer LUTs.
 
 ## When to use

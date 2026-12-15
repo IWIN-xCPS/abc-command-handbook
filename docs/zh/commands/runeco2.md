@@ -1,5 +1,7 @@
 # `runeco2`
 
+[English](../../en/commands/runeco2.md)
+
 生成并形式验证组合 ECO 补丁。
 
 ## 何时用

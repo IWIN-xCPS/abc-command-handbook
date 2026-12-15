@@ -1,5 +1,7 @@
 # `&chainbmc`
 
+[English](../../en/commands/gia-chainbmc.md)
+
 把多轮有界搜索串联起来，跟踪还有哪些输出没有失败轨迹。需要含寄存器的输入。
 
 ## 何时用

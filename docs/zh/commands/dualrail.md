@@ -1,5 +1,7 @@
 # `dualrail`
 
+[English](../../en/commands/dualrail.md)
+
 用双轨编码表示逻辑值，构造可检查输出是否为未知值 X 的 miter。
 
 ## 何时用

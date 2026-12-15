@@ -1,5 +1,7 @@
 # `print_box`
 
+[English](../../en/commands/print_box.md)
+
 查看已加载的盒库，核对复杂模块边界及其时序模型是否与设计匹配。
 
 ## 何时用

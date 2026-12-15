@@ -1,5 +1,7 @@
 # `print_exdc`
 
+[English](../../en/commands/print_exdc.md)
+
 查看附着在当前网络上的外部无关条件及其规模，帮助界定等价检查中忽略的输入情形。
 
 ## 何时用

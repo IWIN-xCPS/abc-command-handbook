@@ -1,5 +1,7 @@
 # `pipe`
 
+[简体中文](../../zh/commands/pipe.md)
+
 Insert register stages at every input of a combinational logic network. Account for the added latency when comparing outputs.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `rd_inv`
 
+[简体中文](../../zh/commands/rd_inv.md)
+
 Redistribute inversions using polarity relationships of self-dual and self-anti-dual functions in an AIG. Recheck combinational equivalence afterward.
 
 ## When to use

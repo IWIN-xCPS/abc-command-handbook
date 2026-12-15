@@ -1,5 +1,7 @@
 # `&gla_refine`
 
+[简体中文](../../zh/commands/gia-gla_refine.md)
+
 Refine the gate abstraction against the current trace.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `print_box`
 
+[简体中文](../../zh/commands/print_box.md)
+
 Inspect the loaded box library to check complex block interfaces and timing models against the design.
 
 ## When to use

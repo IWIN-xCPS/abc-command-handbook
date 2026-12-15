@@ -1,5 +1,7 @@
 # `rec_merge3`
 
+[English](../../en/commands/rec_merge3.md)
+
 把另一个 AIGER 库并入当前 LMS 记录，合并后可先检查统计再决定是否导出。
 
 ## 何时用

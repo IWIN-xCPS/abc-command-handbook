@@ -1,5 +1,7 @@
 # `&window`
 
+[English](../../en/commands/gia-window.md)
+
 从指定的节点编号构造局部窗口。先核对本次 GIA 中的对象编号，重建图后编号可能改变。
 
 ## 何时用

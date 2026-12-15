@@ -1,5 +1,7 @@
 # `csweep`
 
+[English](../../en/commands/csweep.md)
+
 利用局部割扫描结构哈希网络。分别限制每个割的输入数和每个节点的候选割数。
 
 ## 何时用

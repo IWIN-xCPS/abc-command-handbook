@@ -1,5 +1,7 @@
 # `capo`
 
+[English](../../en/commands/capo.md)
+
 把当前设计交给外部 Capo 做布局。先核实本地安装以及接口所需的中间文件。
 
 ## 何时用

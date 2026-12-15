@@ -1,5 +1,7 @@
 # `ind`
 
+[简体中文](../../zh/commands/ind.md)
+
 Check the inductive step of k-induction. Establish the initial cycles separately to prove safety from reset.
 
 ## When to use

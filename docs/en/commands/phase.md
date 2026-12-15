@@ -1,5 +1,7 @@
 # `phase`
 
+[简体中文](../../zh/commands/phase.md)
+
 Abstract periodic phases of a sequential graph. Use `-c` to translate a trace from the transformed graph to the original time scale.
 
 ## When to use

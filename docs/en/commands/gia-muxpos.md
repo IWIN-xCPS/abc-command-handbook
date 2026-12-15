@@ -1,5 +1,7 @@
 # `&muxpos`
 
+[简体中文](../../zh/commands/gia-muxpos.md)
+
 Add primary outputs that expose mux structures and keep those signals observable through synthesis. Account for the extra ports before comparison.
 
 ## When to use

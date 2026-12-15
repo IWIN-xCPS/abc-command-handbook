@@ -1,5 +1,7 @@
 # `miter2`
 
+[简体中文](../../zh/commands/miter2.md)
+
 Construct a specialized miter using internal node names from a file. Start with a BLIF logic network retaining those names.
 
 ## When to use

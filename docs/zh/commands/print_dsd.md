@@ -1,5 +1,7 @@
 # `print_dsd`
 
+[English](../../en/commands/print_dsd.md)
+
 查看单输出函数的不交支撑分解。先用小函数判断哪些变量能分组，再尝试按层取余因子。
 
 ## 何时用

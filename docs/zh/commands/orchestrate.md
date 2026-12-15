@@ -1,5 +1,7 @@
 # `orchestrate`
 
+[English](../../en/commands/orchestrate.md)
+
 在同一 AIG 的局部候选上协调重写、因式分解和重代入，比较不同变换能带来的收益。
 
 ## 何时用

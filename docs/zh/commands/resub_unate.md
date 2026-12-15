@@ -1,5 +1,7 @@
 # `resub_unate`
 
+[English](../../en/commands/resub_unate.md)
+
 利用单调性求解一个重代入实例，可分别限制结果节点数和需要考虑的双极性除子数。
 
 ## 何时用

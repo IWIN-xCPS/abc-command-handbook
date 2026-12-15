@@ -1,5 +1,7 @@
 # `&mfs3`
 
+[简体中文](../../zh/commands/gia-mfs3.md)
+
 Reuse a circuit SAT solver to resubstitute LUT inputs within a bounded observability window. LUTs with nine to fifteen inputs stay in place, and larger LUTs prevent the pass from running.
 
 ## When to use

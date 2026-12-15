@@ -1,5 +1,7 @@
 # `reset_constr`
 
+[简体中文](../../zh/commands/reset_constr.md)
+
 Clear the active timing constraint manager before a new constraint set. No filename is needed despite the usage text.
 
 ## When to use

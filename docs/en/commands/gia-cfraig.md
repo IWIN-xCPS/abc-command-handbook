@@ -1,5 +1,7 @@
 # `&cfraig`
 
+[简体中文](../../zh/commands/gia-cfraig.md)
+
 Sweep with SAT under the allowed inputs. The final outputs encode constraints that hold when zero.
 
 ## When to use

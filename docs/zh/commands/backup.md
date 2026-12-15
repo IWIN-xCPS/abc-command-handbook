@@ -1,5 +1,7 @@
 # `backup`
 
+[English](../../en/commands/backup.md)
+
 复制当前网络到单独的备份槽，便于实验后用 `restore` 取回。再次备份会覆盖前一份。
 
 ## 何时用

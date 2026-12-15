@@ -1,5 +1,7 @@
 # `@opt_mux`
 
+[简体中文](../../zh/commands/sn-opt_mux.md)
+
 Share repeated data alternatives in mux cones feeding registers to reduce duplicate selection logic.
 
 ## When to use

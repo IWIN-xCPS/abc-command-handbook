@@ -1,5 +1,7 @@
 # `%memabs2`
 
+[简体中文](../../zh/commands/word-memabs2.md)
+
 Build an abstract memory representation and update the word-level network before inspecting its size or blasting it into bits.
 
 ## When to use

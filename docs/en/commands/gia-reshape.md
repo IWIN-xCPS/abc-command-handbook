@@ -1,5 +1,7 @@
 # `&reshape`
 
+[简体中文](../../zh/commands/gia-reshape.md)
+
 Try to reorganize logic by reusing existing signals through resubstitution.
 
 ## When to use

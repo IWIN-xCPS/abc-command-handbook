@@ -1,5 +1,7 @@
 # `&slice`
 
+[English](../../en/commands/gia-slice.md)
+
 按支持集规模截取图靠近输入的一部分，隔离仅依赖少量原始输入的逻辑。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `fraig_restore`
 
+[简体中文](../../zh/commands/fraig_restore.md)
+
 Combine stored AIG snapshots and use functional equivalence to recover alternative structures as choices in the current network.
 
 ## When to use

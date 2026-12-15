@@ -1,5 +1,7 @@
 # `&mprove`
 
+[简体中文](../../zh/commands/gia-mprove.md)
+
 Schedule several engines across sequential properties and keep per-output status and counterexamples. A timeout on one output need not leave others undecided.
 
 ## When to use

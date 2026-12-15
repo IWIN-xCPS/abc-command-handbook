@@ -1,5 +1,7 @@
 # `stochmap`
 
+[English](../../en/commands/stochmap.md)
+
 把已映射网络拆成随机分区，对每个分区应用给定综合脚本。先限制并发度和时间，使用可信脚本。
 
 ## 何时用

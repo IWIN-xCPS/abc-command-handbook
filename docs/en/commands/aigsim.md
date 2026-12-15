@@ -1,5 +1,7 @@
 # `aigsim`
 
+[简体中文](../../zh/commands/aigsim.md)
+
 Simulate two combinational AIG files with an optional input mask. Agreement proves equal functions only when every relevant assignment is covered.
 
 ## When to use

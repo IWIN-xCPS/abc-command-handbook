@@ -1,5 +1,7 @@
 # `&gen`
 
+[English](../../en/commands/gia-gen.md)
+
 原本用于生成分层的 LUT 网络。
 
 ## 何时用

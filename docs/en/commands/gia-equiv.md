@@ -1,5 +1,7 @@
 # `&equiv`
 
+[简体中文](../../zh/commands/gia-equiv.md)
+
 Group signals with matching simulation responses as potential equivalents. Prove candidates before merging them.
 
 ## When to use

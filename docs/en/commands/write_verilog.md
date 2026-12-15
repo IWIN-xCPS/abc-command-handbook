@@ -1,5 +1,7 @@
 # `write_verilog`
 
+[简体中文](../../zh/commands/write_verilog.md)
+
 Export the current network as Verilog expressions, mapped cells or LUT instances of a chosen width.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `sgen`
 
+[简体中文](../../zh/commands/sgen.md)
+
 Exercise the experimental script generator. Start with a small command count and a few iterations to inspect the result.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `bmc`
 
+[English](../../en/commands/bmc.md)
+
 把时序电路展开到指定帧数，用 SAT 在这段时间内寻找坏输出。
 
 ## 何时用

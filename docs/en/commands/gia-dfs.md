@@ -1,5 +1,7 @@
 # `&dfs`
 
+[简体中文](../../zh/commands/gia-dfs.md)
+
 Reorder graph objects by depth-first traversal. Preserve any records keyed by old node IDs before reordering.
 
 ## When to use

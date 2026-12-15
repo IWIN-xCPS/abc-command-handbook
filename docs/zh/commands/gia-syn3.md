@@ -1,5 +1,7 @@
 # `&syn3`
 
+[English](../../en/commands/gia-syn3.md)
+
 用 Gia_ManAigSyn3 生成新的优化图。在相同初始结构上与 &syn2 比较与节点数量和层级。
 
 ## 何时用

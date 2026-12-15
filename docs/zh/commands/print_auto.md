@@ -1,5 +1,7 @@
 # `print_auto`
 
+[English](../../en/commands/print_auto.md)
+
 查找使输出函数保持不变的输入异或平移。可用两输入异或函数观察同时翻转两个输入的效果。
 
 ## 何时用

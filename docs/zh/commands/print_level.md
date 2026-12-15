@@ -1,5 +1,7 @@
 # `print_level`
 
+[English](../../en/commands/print_level.md)
+
 按逻辑深度统计组合输出，定位最深的输出，或查询单个节点的逻辑锥。
 
 ## 何时用

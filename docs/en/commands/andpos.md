@@ -1,5 +1,7 @@
 # `andpos`
 
+[简体中文](../../zh/commands/andpos.md)
+
 Conjoin the primary outputs of a combinational AIG. A subsequent SAT query requires all original outputs to hold together.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `care_set`
 
+[简体中文](../../zh/commands/care_set.md)
+
 Load a care condition identifying input regions where behavior must be preserved. Verify input correspondence between the designs.
 
 ## When to use

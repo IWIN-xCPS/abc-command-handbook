@@ -1,5 +1,7 @@
 # `&genlutcas`
 
+[English](../../en/commands/gia-genlutcas.md)
+
 构造 LUT 级联综合所需的比较电路。
 
 ## 何时用

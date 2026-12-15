@@ -1,5 +1,7 @@
 # `strash`
 
+[English](../../en/commands/strash.md)
+
 把当前网络的组合逻辑转换成与反相器图（AIG），让输入和极性都相同的与门共享一个节点。
 
 ## 何时用

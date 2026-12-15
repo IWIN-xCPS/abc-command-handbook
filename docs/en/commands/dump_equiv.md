@@ -1,5 +1,7 @@
 # `dump_equiv`
 
+[简体中文](../../zh/commands/dump_equiv.md)
+
 Compare internal signals in two BLIF files and write cross-network equivalence classes to trace differently named logic.
 
 ## When to use

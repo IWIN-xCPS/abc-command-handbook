@@ -1,5 +1,7 @@
 # `dsd_filter`
 
+[English](../../en/commands/dsd_filter.md)
+
 清理或筛选已加载 DSD 管理器中的匹配标记。在换用不同目标单元前先清除旧匹配。
 
 ## 何时用

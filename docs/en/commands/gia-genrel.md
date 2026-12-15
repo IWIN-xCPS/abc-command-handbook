@@ -1,5 +1,7 @@
 # `&genrel`
 
+[简体中文](../../zh/commands/gia-genrel.md)
+
 Enumerate feasible assignments for specified window input and output node IDs and write the Boolean relation for local synthesis.
 
 ## When to use

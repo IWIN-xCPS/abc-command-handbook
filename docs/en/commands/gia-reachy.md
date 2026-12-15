@@ -1,5 +1,7 @@
 # `&reachy`
 
+[简体中文](../../zh/commands/gia-reachy.md)
+
 Check sequential properties with an alternative nonlinear BDD reachability engine. Compare its node budget and convergence with `&reachn`.
 
 ## When to use

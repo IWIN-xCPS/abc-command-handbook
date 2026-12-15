@@ -1,5 +1,7 @@
 # `&false`
 
+[简体中文](../../zh/commands/gia-false.md)
+
 Check whether logic conditions can sensitize long paths and try to eliminate false paths. Bound the slack range and runtime.
 
 ## When to use

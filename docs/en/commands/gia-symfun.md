@@ -1,5 +1,7 @@
 # `&symfun`
 
+[简体中文](../../zh/commands/gia-symfun.md)
+
 Construct symmetric functions based on input population count.
 
 ## When to use

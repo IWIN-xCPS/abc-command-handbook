@@ -1,5 +1,7 @@
 # `fxch`
 
+[简体中文](../../zh/commands/fxch.md)
+
 Use cube hashing to find shared divisors. Bound the number extracted and compare nodes and literals.
 
 ## When to use

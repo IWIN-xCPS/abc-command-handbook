@@ -1,5 +1,7 @@
 # `blockpo`
 
+[简体中文](../../zh/commands/blockpo.md)
+
 Gate outputs with a startup delay chain to hold them low for the first frames. The help’s “true” conflicts with the implemented gating.
 
 ## When to use

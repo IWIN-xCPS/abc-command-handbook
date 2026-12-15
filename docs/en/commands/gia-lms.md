@@ -1,5 +1,7 @@
 # `&lms`
 
+[简体中文](../../zh/commands/gia-lms.md)
+
 Reduce GIA depth with local alternatives and recover area using sharing estimates. Use `-D` to stop at a target depth.
 
 ## When to use

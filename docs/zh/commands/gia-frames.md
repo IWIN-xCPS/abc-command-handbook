@@ -1,5 +1,7 @@
 # `&frames`
 
+[English](../../en/commands/gia-frames.md)
+
 把连续时帧展开为组合逻辑。选择是否初始化寄存器会改变第一帧允许的状态。
 
 ## 何时用

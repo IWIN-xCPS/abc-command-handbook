@@ -1,5 +1,7 @@
 # `superc`
 
+[English](../../en/commands/superc.md)
+
 给结构哈希 AIG 引入基于超级门的等价实现，让后续映射有更多结构可选。
 
 ## 何时用

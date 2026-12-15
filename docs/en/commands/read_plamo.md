@@ -1,5 +1,7 @@
 # `read_plamo`
 
+[简体中文](../../zh/commands/read_plamo.md)
+
 Read a multi-output PLA with input products shared across output columns.
 
 ## When to use

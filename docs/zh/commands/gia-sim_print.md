@@ -1,5 +1,7 @@
 # `&sim_print`
 
+[English](../../en/commands/gia-sim_print.md)
+
 对已保存的仿真向量做统计。尽管帮助提到写文件，该处理函数调用的是 Gia_ManSimProfile。
 
 ## 何时用

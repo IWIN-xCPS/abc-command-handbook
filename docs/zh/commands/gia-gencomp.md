@@ -1,5 +1,7 @@
 # `&gencomp`
 
+[English](../../en/commands/gia-gencomp.md)
+
 生成判断两个操作数是否满足 `a > b` 的电路。
 
 ## 何时用

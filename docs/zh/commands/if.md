@@ -1,5 +1,7 @@
 # `if`
 
+[English](../../en/commands/if.md)
+
 将当前网络划分为适合 FPGA 查找表（LUT）的逻辑节点，便于比较不同输入宽度下的节点数与逻辑深度。
 
 ![adder8 在不同 LUT 宽度和面积目标下的节点数和层数](../figures/if.svg)

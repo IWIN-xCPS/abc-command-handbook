@@ -1,5 +1,7 @@
 # `&sim_gen`
 
+[English](../../en/commands/gia-sim_gen.md)
+
 为组合 GIA 生成成组的输入仿真位。每个 64 位字并行存放 64 组赋值的同一输入。
 
 ## 何时用

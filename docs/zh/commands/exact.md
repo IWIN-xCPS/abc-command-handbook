@@ -1,5 +1,7 @@
 # `exact`
 
+[English](../../en/commands/exact.md)
+
 给出十六进制真值表，用 SAT 从小门数开始搜索实现。
 
 ## 何时用

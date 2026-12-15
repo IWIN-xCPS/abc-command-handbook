@@ -1,5 +1,7 @@
 # `&funtrace`
 
+[English](../../en/commands/gia-funtrace.md)
+
 查找指定十六进制真值表对应的局部函数，也可从 AIG 文件导入要跟踪的函数集。
 
 ## 何时用

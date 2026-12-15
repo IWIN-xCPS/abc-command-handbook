@@ -1,5 +1,7 @@
 # `trace`
 
+[English](../../en/commands/trace.md)
+
 沿 LUT 网络传播延迟并定位关键路径。比较不同映射时应固定单位延迟或 LUT 库模型。
 
 ## 何时用

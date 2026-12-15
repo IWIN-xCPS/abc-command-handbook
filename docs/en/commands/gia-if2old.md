@@ -1,5 +1,7 @@
 # `&if2old`
 
+[简体中文](../../zh/commands/gia-if2old.md)
+
 An older mapping command for partitioning logic into lookup tables.
 
 ## When to use

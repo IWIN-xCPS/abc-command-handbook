@@ -1,5 +1,7 @@
 # `&rewire2`
 
+[简体中文](../../zh/commands/gia-rewire2.md)
+
 Stop rewiring after a specified run of non-improving iterations. An external care set must match the graph’s combinational interface.
 
 ## When to use

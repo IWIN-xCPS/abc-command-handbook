@@ -1,5 +1,7 @@
 # `trace`
 
+[简体中文](../../zh/commands/trace.md)
+
 Trace delays through a LUT network to locate critical paths. Keep the unit-delay or LUT-library model consistent across mappings.
 
 ## When to use

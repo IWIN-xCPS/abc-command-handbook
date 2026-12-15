@@ -1,5 +1,7 @@
 # `&retime`
 
+[简体中文](../../zh/commands/gia-retime.md)
+
 Retime registers forward through combinational logic under an iteration limit. The graph must already contain registers.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `@map_dsp`
 
+[English](../../en/commands/sn-map_dsp.md)
+
 将适用的乘法运算交给 UltraScale+ DSP 原语，检查哪些运算能利用专用算术资源。
 
 ## 何时用

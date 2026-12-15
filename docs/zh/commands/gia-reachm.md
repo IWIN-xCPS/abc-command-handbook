@@ -1,5 +1,7 @@
 # `&reachm`
 
+[English](../../en/commands/gia-reachm.md)
+
 用依赖矩阵组织 BDD 可达性计算，迭代求后继状态并检查是否到达坏状态。
 
 ## 何时用

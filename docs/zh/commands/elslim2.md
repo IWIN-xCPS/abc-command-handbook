@@ -1,5 +1,7 @@
 # `elslim2`
 
+[English](../../en/commands/elslim2.md)
+
 在深度约束下强化 LUT 局部综合。可设 2 到 6 个扇入并调整每个窗口的迭代预算。
 
 ## 何时用

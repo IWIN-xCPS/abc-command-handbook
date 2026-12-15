@@ -1,5 +1,7 @@
 # `&undo`
 
+[English](../../en/commands/gia-undo.md)
+
 撤回上一次 GIA 图变换。普通网络的版本回退由 undo 处理。
 
 ## 何时用

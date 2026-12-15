@@ -1,5 +1,7 @@
 # `write_aiger_cex`
 
+[English](../../en/commands/write_aiger_cex.md)
+
 将当前保存的反例写为 AIGER 见证，供其他验证工具重放。
 
 ## 何时用

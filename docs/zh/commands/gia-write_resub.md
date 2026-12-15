@@ -1,5 +1,7 @@
 # `&write_resub`
 
+[English](../../en/commands/gia-write_resub.md)
+
 将图写成重代入工具使用的描述，便于独立研究可替换节点与候选信号。这个例子还会写出同名 .sol 文件。
 
 ## 何时用

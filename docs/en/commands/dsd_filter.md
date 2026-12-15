@@ -1,5 +1,7 @@
 # `dsd_filter`
 
+[简体中文](../../zh/commands/dsd_filter.md)
+
 Filter or clear marks in a loaded DSD manager. Clear old matches before switching target cells.
 
 ## When to use

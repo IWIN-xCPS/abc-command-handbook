@@ -1,5 +1,7 @@
 # `&lms2`
 
+[简体中文](../../zh/commands/gia-lms2.md)
+
 Iterate over weighted cuts at critical roots until depth stops improving. Bound percentage node growth per pass with `-A`.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `addbuffs`
 
+[English](../../en/commands/addbuffs.md)
+
 在逻辑网络插入缓冲器以平衡组合输入到输出的路径。比较插入前后的 `nd` 可估计额外节点开销。
 
 ## 何时用

@@ -1,5 +1,7 @@
 # `&back_reach`
 
+[简体中文](../../zh/commands/gia-back_reach.md)
+
 Search predecessors of bad states by cofactoring the circuit. Supply a graph with one primary output.
 
 ## When to use

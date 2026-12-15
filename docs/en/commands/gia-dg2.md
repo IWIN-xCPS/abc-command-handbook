@@ -1,5 +1,7 @@
 # `&dg2`
 
+[简体中文](../../zh/commands/gia-dg2.md)
+
 Learn a multi-output circuit from combinational functions with up to 16 inputs. Quality mode adds `&dc3` and favors shallower area ties.
 
 ## When to use

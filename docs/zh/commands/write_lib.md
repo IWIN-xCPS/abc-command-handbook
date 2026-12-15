@@ -1,5 +1,7 @@
 # `write_lib`
 
+[English](../../en/commands/write_lib.md)
+
 将内存中的 Liberty 库重新序列化为文本，便于检查 ABC 读入并保留的单元信息。
 
 ## 何时用

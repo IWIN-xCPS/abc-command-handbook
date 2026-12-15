@@ -1,5 +1,7 @@
 # `buffer`
 
+[简体中文](../../zh/commands/buffer.md)
+
 Resize cells and insert buffers using Liberty delay and load information. Bound fanout to control large driver trees.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `exdc_get`
 
+[简体中文](../../zh/commands/exdc_get.md)
+
 Promote the attached external don’t-care circuit to the current network to inspect excluded inputs.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&bcore`
 
+[简体中文](../../zh/commands/gia-bcore.md)
+
 Extract an UNSAT core for one output at one bounded frame. Both indices start at zero and a satisfiable instance has no such core.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `choice`
 
+[简体中文](../../zh/commands/choice.md)
+
 Save the initial graph, the result of `resyn` and the subsequent `resyn2` result, then combine equivalent structures as mapping choices.
 
 ## When to use

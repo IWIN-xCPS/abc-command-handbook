@@ -1,5 +1,7 @@
 # `dsd_load`
 
+[English](../../en/commands/dsd_load.md)
+
 从已有文件恢复 DSD 管理器，供结构匹配或筛选。
 
 ## 何时用

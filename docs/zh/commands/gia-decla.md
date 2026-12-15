@@ -1,5 +1,7 @@
 # `&decla`
 
+[English](../../en/commands/gia-decla.md)
+
 识别并去除超前进位加法结构，方便后续按加法树分析算术逻辑。
 
 ## 何时用

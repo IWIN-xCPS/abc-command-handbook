@@ -1,5 +1,7 @@
 # `write_lib`
 
+[简体中文](../../zh/commands/write_lib.md)
+
 Serialize the in-memory Liberty library as text to inspect the cell information retained by ABC.
 
 ## When to use

@@ -1,5 +1,7 @@
 # `&rexwalk`
 
+[简体中文](../../zh/commands/gia-rexwalk.md)
+
 Simulate walks through a regular-expression automaton. Control steps and repetitions to inspect possible symbol paths.
 
 ## When to use

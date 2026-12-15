@@ -1,5 +1,7 @@
 # `lutmin`
 
+[English](../../en/commands/lutmin.md)
+
 从全局 BDD 折叠出发做分解，以减少 FPGA 所需 LUT 数。实现支持四到六输入 LUT。
 
 ## 何时用

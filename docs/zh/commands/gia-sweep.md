@@ -1,5 +1,7 @@
 # `&sweep`
 
+[English](../../en/commands/gia-sweep.md)
+
 通过 SAT 扫描合并已证明等价的节点。输入带盒子时会采用相应的专门路径。
 
 ## 何时用

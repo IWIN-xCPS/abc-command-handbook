@@ -1,5 +1,7 @@
 # `dsd_free`
 
+[English](../../en/commands/dsd_free.md)
+
 释放当前 DSD 管理器的内存。若仍需保留收集到的结构，先保存到文件。
 
 ## 何时用

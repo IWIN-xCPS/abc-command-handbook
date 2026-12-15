@@ -1,5 +1,7 @@
 # `&deepsyn`
 
+[English](../../en/commands/gia-deepsyn.md)
+
 通过多轮综合寻找规模更小的图。可限制总时间和连续无改善的轮数，部分模式还依赖 LMS 库。
 
 ## 何时用

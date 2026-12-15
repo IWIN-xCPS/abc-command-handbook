@@ -1,5 +1,7 @@
 # `&write_mm`
 
+[简体中文](../../zh/commands/gia-write_mm.md)
+
 Convert a cell-mapped GIA into a network and write a mapped file. A LUT cover alone does not supply the required cells.
 
 ## When to use

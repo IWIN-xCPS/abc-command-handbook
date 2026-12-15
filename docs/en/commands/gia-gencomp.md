@@ -1,5 +1,7 @@
 # `&gencomp`
 
+[简体中文](../../zh/commands/gia-gencomp.md)
+
 Generate a circuit testing `a > b` at a chosen width.
 
 ## When to use

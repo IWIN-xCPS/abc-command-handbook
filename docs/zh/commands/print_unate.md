@@ -1,5 +1,7 @@
 # `print_unate`
 
+[English](../../en/commands/print_unate.md)
+
 检查输出对各输入的单调性。若同一输入在不同条件下能让输出上升或下降，它就不是单调变量。
 
 ## 何时用

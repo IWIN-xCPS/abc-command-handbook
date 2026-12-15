@@ -1,5 +1,7 @@
 # `&setregnum`
 
+[English](../../en/commands/gia-setregnum.md)
+
 把末尾若干对输入输出解释为寄存器边界。只有端口已经按此约定排列时才应手动指定。
 
 ## 何时用

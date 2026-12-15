@@ -1,5 +1,7 @@
 # `%collapse`
 
+[简体中文](../../zh/commands/word-collapse.md)
+
 Collapse a stored hierarchical design into an AIG.
 
 ## When to use

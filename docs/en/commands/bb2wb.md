@@ -1,5 +1,7 @@
 # `bb2wb`
 
+[简体中文](../../zh/commands/bb2wb.md)
+
 Replace black boxes with AND-based white boxes for connectivity experiments.
 
 ## When to use

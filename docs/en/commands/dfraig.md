@@ -1,5 +1,7 @@
 # `dfraig`
 
+[简体中文](../../zh/commands/dfraig.md)
+
 Perform functional reduction with DAR on an ordinary AIG. Retain equivalent alternatives or explicitly opt into speculative reduction.
 
 ## When to use
