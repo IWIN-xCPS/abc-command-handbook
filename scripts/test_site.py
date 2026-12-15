@@ -33,6 +33,33 @@ def check(browser):
     p.locator('#query').fill('&if -K 4')
     p.locator('#query').press('Enter')
     p.wait_for_function("key==='gia-if'")
+    def check_directory():
+        assert p.evaluate("""()=>{
+          const groups=[...nav.querySelectorAll('#list details')];
+          const links=[...nav.querySelectorAll('#list [data-cmd]')];
+          const ids=new Set(links.map(a=>a.dataset.cmd));
+          return groups.length===new Set(D.items.map(r=>r.group)).size &&
+            links.length===keys.size && ids.size===keys.size &&
+            links.every(a=>keys.has(a.dataset.cmd)&&linkKey(a)===a.dataset.cmd &&
+              keys.get(a.dataset.cmd).group===a.closest('details').querySelector('summary').title) &&
+            groups.every(g=>Number(g.querySelector('summary small').textContent)===g.querySelectorAll('a').length)
+        }""")
+    check_directory()
+    p.locator('#showCore').click()
+    assert p.evaluate("""()=>[...nav.querySelectorAll('#list [data-cmd]')].map(a=>a.dataset.cmd).join()===D.core.join()""")
+    p.locator('#showAll').click()
+    check_directory()
+    p.locator('#search').fill('a')
+    assert p.evaluate("match('a').length>32 && match('a').length===nav.querySelectorAll('#list [data-cmd]').length")
+    p.locator('#search').fill('')
+    p.locator('#list summary[title="Word level"]').click()
+    p.locator('#list [data-cmd="word-read"]').click()
+    p.wait_for_function("key==='word-read'")
+    assert p.locator('#list details[open] a[aria-current="page"]').count()==1
+    p.locator('#lang').click()
+    check_directory()
+    p.locator('#lang').click()
+    go('gia-if')
     for expected in ('zh-CN','en'):
         p.locator('#lang').click()
         p.reload()

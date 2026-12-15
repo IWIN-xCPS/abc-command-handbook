@@ -121,6 +121,23 @@ article:focus,h1[tabindex]:focus,h2[tabindex]:focus,h3[tabindex]:focus{outline:n
  .flagTable .initial::before{content:attr(data-heading) ' · '}
  .flagTable .noValue{display:none}
 }
+/* Keep the directory controls and the current group accessible in long lists. */
+nav{padding-top:0;scroll-padding-top:calc(var(--pinned,175px) + 48px)}
+.navTop{padding-top:38px;box-shadow:none}
+@media(max-width:760px){.navTop{padding-top:18px}}
+#scope:not([hidden]){display:flex;gap:3px;padding:3px;margin:6px 1px;background:var(--soft);border-radius:8px}
+#scope button{flex:1;padding:5px 0;line-height:1.5;font-size:13px;font-weight:600;color:var(--sub);border-radius:6px}
+#scope button[aria-pressed=true]{background:var(--paper);box-shadow:0 0 0 1px var(--line);color:var(--accent)}
+#list summary{display:flex;align-items:center;gap:8px;padding:9px 6px;font-size:14px;font-weight:550;line-height:1.4;color:var(--ink);background:var(--paper);cursor:pointer;border-radius:5px}
+#list summary::-webkit-details-marker{display:none}
+#list summary::before{content:"";width:6px;height:6px;flex:none;border:solid var(--sub);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:0 3px}
+#list details[open]>summary{position:sticky;top:var(--pinned,175px);z-index:2;color:var(--accent);box-shadow:0 1px 0 var(--line)}
+#list details[open]>summary::before{transform:rotate(135deg);border-color:var(--accent)}
+#list summary small{margin-left:auto;font:12px var(--mono)}
+#list summary:hover,#scope button:hover{background:var(--tint)}
+#list summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+#list details a{padding-left:22px;padding-right:7px}
+#list details a.deep:before{left:10px}
 /*HOME-CSS*/
 </style>
 <button class="skip" id="skip"></button>
@@ -130,7 +147,7 @@ article:focus,h1[tabindex]:focus,h2[tabindex]:focus,h3[tabindex]:focus{outline:n
 <a id="topIndex" href="#index"></a><a id="topPaths" class="long" href="#paths"></a><a id="topLab" class="long" href="#lab"></a><a class="long" id="topStart" href="#start"></a><button id="theme"></button><button id="lang"></button>
 </div></header>
 <div id="shade" hidden></div>
-<div class="grid"><nav id="navigation"><div class="navTop"><input id="search" type="search" autocomplete="off" spellcheck="false" aria-controls="list" aria-keyshortcuts="/"><div id="resources"></div></div><div id="list"></div><div id="hint"></div></nav>
+<div class="grid"><nav id="navigation"><div class="navTop"><input id="search" type="search" autocomplete="off" spellcheck="false" aria-controls="list" aria-keyshortcuts="/"><div id="resources"></div><div id="scope" role="group"><button id="showAll"></button><button id="showCore"></button></div></div><div id="list"></div><div id="hint"></div></nav>
 <article tabindex="-1" role="main"></article><aside></aside></div>
 <script>
 const D=/*CATALOG*/;
@@ -246,30 +263,76 @@ function match(q){
  return D.items.filter(r=>r.id===target||preferred.includes(r.id)||parts.every(p=>corpus.get(r.id).includes(p)))
   .map(r=>[r,score(r)]).sort(([a,i],[b,j])=>i-j||core.has(b.id)-core.has(a.id)||a.name.length-b.name.length).map(([r])=>r)
 }
+const presetNames=new Set(D.aliases.filter(a=>a.kind==='preset').map(a=>a.name));
+const groupLabels={
+ 'Abstraction':'抽象','Basic':'基础命令','Choicing':'结构选择','DSD manager':'DSD 管理',
+ 'Exact synthesis':'精确综合','FPGA mapping':'FPGA 映射','Fraiging':'功能归并','I/O':'读写',
+ 'Liveness':'活性验证','New AIG':'新 AIG','New word level':'新字级命令','Physical synthesis':'物理综合',
+ 'Printing':'信息输出','SC mapping':'SC 映射','SCL mapping':'SCL 映射','Scripts':'脚本',
+ 'Sequential':'时序逻辑','Synthesis':'逻辑综合','Two-level':'两级逻辑','Various':'其他',
+ 'Verification':'验证','Word level':'字级命令'
+};
+const commandGroups=[...new Set(D.items.map(r=>r.group))].sort().map(group=>[
+ group,D.items.filter(r=>r.group===group).sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true}))
+]);
+let coreOnly=false,menuStamp='';
+$('#showAll').onclick=()=>{coreOnly=false;menu();nav.scrollTop=0;revealCurrent()};
+$('#showCore').onclick=()=>{coreOnly=true;menu();nav.scrollTop=0;revealCurrent()};
+new ResizeObserver(()=>{
+ nav.style.setProperty('--pinned',$('.navTop').offsetHeight+'px')
+}).observe($('.navTop'));
+function revealCurrent(){
+ const active=$('#list a.current');
+ if(!active||search.value.trim()||!nav.clientHeight)return;
+ const top=nav.getBoundingClientRect().top;
+ const pos=active.getBoundingClientRect().top-top;
+ const inset=$('.navTop').offsetHeight+(active.closest('details')?.querySelector('summary').offsetHeight||0)+10;
+ if(pos<inset||pos+active.offsetHeight>nav.clientHeight-10)nav.scrollTop+=pos-inset-20
+}
 function menu(){
- const query=search.value.trim(),rows=match(query);
- const section=(name,items,full=false)=>'<p>'+(full?'<button id="all">'+esc(name)+'</button>':esc(name))+'</p>'+items.map(r=>{
-  const token=queryTokens(query)[0],names=r.other_names.split(' ');
-  const short=names.includes(token)?token:names.find(a=>!D.aliases.some(b=>b.name===a&&b.kind==='preset'))||'';
-  return '<a href="#'+r.id+'" '+(key===r.id?'aria-current="page" ':'')+'class="'+(key===r.id?'current ':'')+(r.tier==='A'?'deep':'')+'" title="'+esc(r.name+' · '+label(r.verification))+'">'+esc(r.name)+'<small>'+esc(short)+'</small></a>'
- }).join('');
- let links='';
- if(query){
-  links=unresolvedNotice(query)+section(t('展开全部结果','All results')+' · '+rows.length,rows.slice(0,32),true);
-  if(!rows.length)links+='<p>'+t('可尝试命令前缀，例如 &amp;if 或 %read。','Try a command prefix such as &amp;if or %read.')+'</p>'
- }
- else{
-  if(keys.has(key)&&!core.has(key)){
-   const r=keys.get(key),near=rows.filter(x=>x.group===r.group&&x.id!==key).slice(0,4);
-   links=section(r.group,[r,...near]);
+ const query=search.value.trim(),list=$('#list');
+ const scope=query?'search':coreOnly?'core':'all';
+ const stamp=JSON.stringify([scope,query,zh]);
+ if(stamp!==menuStamp){
+  menuStamp=stamp;
+  const token=queryTokens(query)[0];
+  const rows=items=>items.map(r=>{
+   const names=r.other_names.split(' ');
+   const short=names.includes(token)?token:names.find(a=>!presetNames.has(a))||'';
+   return `<a href="#${r.id}" data-cmd="${r.id}" class="${r.tier==='A'?'deep':''}" title="${esc(r.name+' · '+label(r.verification))}">${esc(r.name)}<small>${esc(short)}</small></a>`
+  }).join('');
+  $('#resources').innerHTML='<a href="#paths">'+t('学习路线','Paths')+'</a><a href="#glossary">'+t('术语','Glossary')+'</a><a href="#index">'+t('索引','Index')+'</a>';
+  $('#hint').innerHTML='<div class="legend">'+t('图解与对照实验','Illustrated guides')+'</div>'+extras();
+  $('#scope').hidden=!!query;
+  $('#scope').setAttribute('aria-label',t('命令范围','Command list'));
+  $('#showAll').textContent=t('全部 ','All ')+keys.size;
+  $('#showCore').textContent=t('常用 ','Core ')+D.core.length;
+  $('#showAll').setAttribute('aria-pressed',String(!coreOnly));
+  $('#showCore').setAttribute('aria-pressed',String(coreOnly));
+  if(query){
+   const found=match(query);
+   list.innerHTML=unresolvedNotice(query)+`<p><button id="all">${t('在索引中查看','View in index')} · ${found.length}</button></p>`+rows(found);
+   if(!found.length)list.insertAdjacentHTML('beforeend','<p>'+t('可尝试命令前缀，例如 &amp;if 或 %read。','Try a command prefix such as &amp;if or %read.')+'</p>');
+   $('#all').onclick=()=>openIndex(query)
+  }else if(coreOnly){
+   const sections=[['逻辑优化','Synthesis',0,16],['读写与统计','Files and statistics',16,27],['结构选择与映射','Choices and mapping',27,42],['验证','Verification',42,D.core.length]];
+   list.innerHTML=sections.map(([cn,en,a,b])=>`<p>${t(cn,en)}</p>`+rows(D.core.slice(a,b).map(k=>keys.get(k)))).join('')
+  }else{
+   list.innerHTML=commandGroups.map(([name,items])=>{
+    const title=zh?groupLabels[name]||name:name;
+    return `<details><summary title="${esc(name)}"><span>${esc(title)}</span><small>${items.length}</small></summary>${rows(items)}</details>`
+   }).join('');
   }
-  const sections=[['逻辑优化','Synthesis',0,16],['读写与统计','Files and statistics',16,27],['结构选择与映射','Choices and mapping',27,42],['验证','Verification',42,50]];
-  for(let [cn,en,start,end] of sections)links+=section(t(cn,en),D.core.slice(start,end).map(k=>keys.get(k)));
  }
- $('#list').innerHTML=links;
- $('#resources').innerHTML='<a href="#paths">'+t('学习路线','Paths')+'</a><a href="#glossary">'+t('术语','Glossary')+'</a><a href="#index">'+t('全部','All')+' 827</a>';
- $('#hint').innerHTML='<div class="legend">'+t('图解与对照实验','Illustrated guides')+'</div>'+extras();
- if($('#all'))$('#all').onclick=()=>openIndex(query);
+ const old=list.querySelector('[aria-current]');
+ if(old){old.removeAttribute('aria-current');old.classList.remove('current')}
+ const current=keys.has(key)?list.querySelector(`[data-cmd="${key}"]`):null;
+ if(current){
+  current.classList.add('current');
+  current.setAttribute('aria-current','page');
+  const section=current.closest('details');
+  if(section)section.open=true
+ }
 }
 function openIndex(query){
  q=query;
@@ -426,7 +489,7 @@ function drawer(open,returnFocus=false){
  $('#hamb').setAttribute('aria-expanded',String(visible));
  art.inert=visible;
  if(open){
-  if(search.value)nav.scrollTop=0;
+  if(search.value)nav.scrollTop=0;else revealCurrent();
   search.focus({preventScroll:true});search.select()
  }else if(returnFocus)$('#hamb').focus({preventScroll:true})
 }
@@ -472,7 +535,10 @@ function render(target){
  if(observer)observer.disconnect();
  let h=typeof target==='string'?target:pageKey();
  if(!route(h)){try{h=decodeURIComponent(h)}catch{}}
+ const priorKey=key;
  key=route(h);
+ if(priorKey!==key&&keys.has(key)&&!core.has(key))coreOnly=false;
+ if(priorKey!==key&&!keys.has(key))nav.scrollTop=0;
  if(!key){q=h;key='index'}
  drawer(false);document.documentElement.lang=zh?'zh-CN':'en';
  $('#skip').textContent=t('跳到正文','Skip to content');
@@ -534,8 +600,7 @@ function render(target){
  if(target?.type==='hashchange')art.focus({preventScroll:true});
  window.scrollTo(0,0);
  if(key==='paths'&&h.startsWith('paths/'))focusSection(art.querySelectorAll('h2')[Number(h.slice(6))-1]);
- const active=$('#list a.current');
- if(active&&!search.value.trim()&&(active.offsetTop>nav.scrollTop+nav.clientHeight-90||active.offsetTop<nav.scrollTop+60))nav.scrollTop=Math.max(0,active.offsetTop-140);
+ revealCurrent();
 }
 $('#lang').onclick=()=>{
  const anchors='h2, h3.experiment, .sample, .lab, .flagTable tbody tr, #results tbody tr, details.capture';
@@ -579,7 +644,7 @@ document.addEventListener('keydown',e=>{
   return
  }
  if(!['ArrowDown','ArrowUp'].includes(e.key))return;
- const links=[...nav.querySelectorAll('#list a')];
+ const links=[...nav.querySelectorAll('#list summary,#list a')].filter(a=>!a.matches('details:not([open]) a'));
  if(e.target!==search&&!links.includes(e.target))return;
  e.preventDefault();
  const next=e.target===search?(e.key==='ArrowDown'?0:links.length-1):links.indexOf(e.target)+(e.key==='ArrowDown'?1:-1);

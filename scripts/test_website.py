@@ -132,6 +132,8 @@ def browse(browser):
     p.reload()
     at('read')
     assert p.locator('article h2').first.inner_text()=='何时用'
+    assert p.locator('#list [data-cmd]').count()==827
+    assert p.locator('#list [data-cmd="word-read"]').get_attribute('href')==BASE+'commands/word-read.html'
     p.locator('#search').fill('rw -z')
     p.locator('#search').press('Enter')
     at('rewrite')
