@@ -1,4 +1,4 @@
-"""Exercise the README and option semantics with a trusted local ABC executable."""
+"""Exercise the handbook example and option semantics with a trusted local ABC executable."""
 from pathlib import Path
 import argparse
 import re
@@ -28,7 +28,7 @@ def check(exe):
             assert all(output),files
             return '\n'.join(l for l in text.splitlines() if 'ABC command line "' not in l),output
 
-    snippet=(ROOT/'README.md').read_text(encoding='utf8').split('\x60\x60\x60abc\n',1)[1].split('\n\x60\x60\x60')[0]
+    snippet=(ROOT/'reports/reproduction.md').read_text(encoding='utf8').split('\x60\x60\x60abc\n',1)[1].split('\n\x60\x60\x60')[0]
     assert snippet.splitlines()==[PILOT,'strash','print_stats','balance','print_stats','cec examples/pilot.blif']
     log,_=invoke(snippet,interactive=True)
     assert re.findall(r'and\s*=\s*(\d+)\s+lev\s*=\s*(\d+)',log)==[('20','7'),('20','4')]
@@ -56,7 +56,7 @@ def check(exe):
     for flags,expected in [('-d -d','d'),('-d -n','n'),('-n -d','d')]:
         log,_=invoke('sop '+flags+' -h',help_text=True)
         assert re.findall(r'-([dn])\s+.*?\[default = yes\]',log)==[expected]
-    print('README and option controls passed for &write_truth, &sat3, &divide, bdd and sop.')
+    print('Handbook example and option controls passed for &write_truth, &sat3, &divide, bdd and sop.')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

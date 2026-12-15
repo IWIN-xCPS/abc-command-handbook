@@ -2,7 +2,20 @@
 
 [English](reproduction.md)
 
-**只想运行第一段代码？** 已有 Berkeley ABC 时，直接用手册附带的 `abc.rc` 和 `examples/`，按 [README](../README.zh-CN.md) 的首次运行步骤操作。仅阅读 HTML 时，无需在本机编译 ABC 或安装 Python。
+## 运行手册示例
+
+安装 Berkeley ABC 后，在手册根目录启动 `abc -s`，在 ABC 提示符后粘贴以下命令。示例使用手册附带的 [pilot.blif](../examples/pilot.blif)。
+
+```abc
+read examples/pilot.blif
+strash
+print_stats
+balance
+print_stats
+cec examples/pilot.blif
+```
+
+在这个电路上，ABC 两次都报告 `and = 20`，`lev` 从 7 变为 4。最后的 `cec` 应显示 `Networks are equivalent.`。各项数值的含义见 [`balance` 的对照实验](../docs/zh/commands/balance.md#对照实验)。
 
 ## 准备 ABC
 

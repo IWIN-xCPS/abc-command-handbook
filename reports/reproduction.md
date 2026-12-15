@@ -2,7 +2,20 @@
 
 [简体中文](reproduction.zh-CN.md)
 
-**Trying your first command?** If you have Berkeley ABC, use the packaged `abc.rc` and `examples/` and follow the [first run](../README.md). Reading the HTML file requires no local ABC build or Python installation.
+## Run a handbook example
+
+With Berkeley ABC installed, start `abc -s` in the handbook root and paste the following lines at the ABC prompt. The input is [pilot.blif](../examples/pilot.blif).
+
+```abc
+read examples/pilot.blif
+strash
+print_stats
+balance
+print_stats
+cec examples/pilot.blif
+```
+
+For this circuit, ABC reports `and = 20` both times and `lev` changes from 7 to 4. The final `cec` check should print `Networks are equivalent.` See the [`balance` guide](../docs/en/commands/balance.md#controlled-comparison) for help interpreting the measurements.
 
 ## Set up ABC
 

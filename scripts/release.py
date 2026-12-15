@@ -5,7 +5,7 @@ from sources import ROOT
 from preview import build
 
 TOP=('README.zh-CN.md','CONTRIBUTING.zh-CN.md',
-     'docs/assets/pilot-en.svg','docs/assets/pilot-zh.svg',
+     'docs/assets/reader-en.png','docs/assets/reader-zh.png',
      'reports/coverage.zh-CN.md','reports/reproduction.zh-CN.md','reports/inventory.md',
      'reports/coverage.md','reports/inventory.zh.md','reports/reproduction.md',
      'README.md','CONTRIBUTING.md','LICENSE','ABC-COPYRIGHT.txt','abc.rc','requirements.txt',
@@ -37,8 +37,23 @@ def content():
     for name in files():
         path=ROOT/name
         assert path.resolve().is_relative_to(ROOT.resolve()) and not path.is_symlink(),name
-        value=path.read_bytes().replace(b'\r\n',b'\n')
-        scan(name,value.decode('utf8'))
+        value=path.read_bytes()
+        if name.endswith('.png'):
+            # Browser captures contain only image data. Reject metadata and trailing bytes.
+            if not value.startswith(b'\x89PNG\r\n\x1a\n'):
+                raise ValueError(f'Invalid screenshot in {name}')
+            pos=8
+            while pos<len(value):
+                kind=value[pos+4:pos+8]
+                if kind not in (b'IHDR',b'IDAT',b'IEND'):
+                    raise ValueError(f'Unexpected PNG chunk in {name}')
+                pos+=int.from_bytes(value[pos:pos+4],'big')+12
+                if kind==b'IEND':break
+            if pos!=len(value) or value[-8:-4]!=b'IEND':
+                raise ValueError(f'Incomplete screenshot in {name}')
+        else:
+            value=value.replace(b'\r\n',b'\n')
+            scan(name,value.decode('utf8'))
         yield name,value
 
 def pack(dest):

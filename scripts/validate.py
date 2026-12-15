@@ -210,13 +210,16 @@ def verify(src):
         assert '[简体中文]('+chinese.name+')' in en and '[English]('+english.name+')' in zh
         assert BLOCK.findall(en)==BLOCK.findall(zh)
         assert not re.search(r'[\u4e00-\u9fff]',en.replace('[简体中文]','').replace('**中文**','')),english
+        if name=='reports/reproduction':
+            assert BLOCK.findall(en)
         if name=='README':
-            assert len(BLOCK.findall(en))==1
             for text,language in ((en,'en'),(zh,'zh')):
                 assert f'(docs/{language}/index.md)' in text
-                assert f'(docs/assets/pilot-{language}.svg)' in text
-                assert '| `pilot` | 20 / 7 | 20 / 4 | 21 / 4 |' in (
-                    ROOT/'docs'/language/'commands'/'balance.md').read_text(encoding='utf8')
+                assert f'(docs/assets/reader-{language}.png)](docs/{language}/commands/gia-if.md)' in text
+                for page,anchor in re.findall(r'\]\(([^)#]+\.md)#([^)]+)\)',text):
+                    headings=(ROOT/page).read_text(encoding='utf8').splitlines()
+                    assert any(line.lstrip('# ').lower().replace(' ','-')==anchor
+                               for line in headings if line.startswith('#')), (page,anchor)
     for k,total in [('experiments',105),('tutorials',64)]:
         d=data(k+'.json')
         assert len(d['runs'])==len(set((r['design'],r['case']) for r in d['runs']))==total

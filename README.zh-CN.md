@@ -1,33 +1,22 @@
 # ABC 命令手册
 
-**[命令索引](docs/zh/index.md)** · [学习路线](docs/zh/paths.md) · [对照实验](docs/zh/experiments.md) · [术语表](docs/zh/glossary.md) · [English](README.md)
+这本手册收录了 **827 个 [Berkeley ABC](https://github.com/berkeley-abc/abc) 命令**。读逻辑综合或形式验证脚本时，可以直接用脚本里的一行查命令、看参数、读懂输出。
 
-用 [Berkeley ABC](https://github.com/berkeley-abc/abc) 做逻辑综合与形式验证时，可以在这里查命令、看电路发生了什么变化，并学会验证结果。
+**[命令索引](docs/zh/index.md)** · [学习路线](docs/zh/paths.md) · [术语表](docs/zh/glossary.md) · [对照实验](docs/zh/experiments.md) · [离线阅读](#离线阅读) · [English](README.md)
 
-**827 个命令条目** · **644 个实测示例** · **169 组对照实验**
+## 脚本里这一行是什么意思？
 
-## 不增加逻辑门，能缩短最长路径吗？
+把 `&if -K 4` 粘贴到离线阅读器的搜索框，按回车，或直接打开 [`&if` 手册页](docs/zh/commands/gia-if.md)。查阅手册无需安装 ABC。
 
-在 [`pilot.blif`](examples/pilot.blif) 上，[`balance`](docs/zh/commands/balance.md) 将最长路径从 **7 层降到 4 层**，AND 节点数保持在 20 个。加上 `-d` 允许复制节点后，多用了一个 AND 节点，路径没有进一步缩短。
+[![在离线阅读器中搜索整行命令，打开 &if 手册页，查看四输入查找表图解、参数、易错点和源码入口。](docs/assets/reader-zh.png)](docs/zh/commands/gia-if.md)
 
-![同一电路经 strash 后有 7 层、20 个 AND 节点。balance 得到 4 层、20 个 AND 节点。balance -d 得到 4 层、21 个与节点。](docs/assets/pilot-zh.svg)
+| 遇到的问题 | 去哪里查 |
+| --- | --- |
+| `&` 能省略吗？ | 看[何时用](docs/zh/commands/gia-if.md#何时用)，先确认电路在哪个工作区。`&if` 读取 GIA 图，[`if`](docs/zh/commands/if.md) 读取普通工作区的当前网络。 |
+| `-K 4` 限制了什么？ | 查[参数表](docs/zh/commands/gia-if.md#参数)，它限定了每张查找表（LUT）的输入上限。在阅读器里切换 `K = 3` 和 `K = 4`，可以看到同一个表达式如何划分成查找表。 |
+| `&ps` 为什么打印了两个深度？ | 对照[快速上手](docs/zh/commands/gia-if.md#快速上手)读输出。第一个 `lev` 表示底层逻辑图的深度，`Mapping` 行里的 `lev` 才是查找表的层数。 |
 
-### 在 ABC 中试一试
-
-[准备好 ABC](reports/reproduction.zh-CN.md) 后，在包含 `examples/` 的目录启动 `abc -s`。看到 ABC 提示符后，粘贴这六行命令。
-
-```abc
-read examples/pilot.blif
-strash
-print_stats
-balance
-print_stats
-cec examples/pilot.blif
-```
-
-比较两次 [`print_stats`](docs/zh/commands/print_stats.md) 输出中的 `and` 和 `lev`。最后的 [`cec`](docs/zh/commands/cec.md) 应显示 `Networks are equivalent.`，说明新旧电路在所有输入下的输出都相同。
-
-要复现图中第三行，请重新开始，把 `balance` 换成 `balance -d`。也可以查看[五个电路的对照结果](docs/zh/commands/balance.md#对照实验)。
+**遇到缩写怎么办？** 搜索 `rwz` 会打开 [`rewrite`](docs/zh/commands/rewrite.md#何时用)。手册附带的 [`abc.rc`](abc.rc) 把它定义为 `rewrite -z`。[参数表](docs/zh/commands/rewrite.md#参数)解释了为什么即使节点数不变，重写仍可能对后续优化有帮助。
 
 ## 按任务找命令
 
@@ -39,11 +28,9 @@ cec examples/pilot.blif
 | 将逻辑映射到 FPGA 查找表 | [`if`](docs/zh/commands/if.md) · [`&if`](docs/zh/commands/gia-if.md) |
 | 验证等价性或寻找反例 | [`cec`](docs/zh/commands/cec.md) · [`sat`](docs/zh/commands/sat.md) · [`pdr`](docs/zh/commands/pdr.md) |
 
-**读脚本时留意前缀。** `if` 映射普通工作区的网络，`&if` 映射 GIA 图。`&if -h` 会执行映射，想查帮助时可以直接阅读[参数表](docs/zh/commands/gia-if.md#参数)。
-
 ## 离线阅读
 
-如果拿到的是独立网页或 `ABC-Handbook.zip` 发行包，直接打开 `ABC-Handbook.html`。首次打开默认显示英文，点 **中文** 即可切换。试着搜索 `rw -z`、`&if -K 4` 或“反例”。在“运行示例”中可下载配套电路。
+如果拿到的是独立网页或 `ABC-Handbook.zip` 发行包，直接打开 `ABC-Handbook.html`。首次打开默认显示英文，点 **中文** 即可切换。在“运行示例”中可下载配套电路。
 
 克隆仓库或下载 GitHub 源码后，可以直接阅读 [Markdown 手册](docs/zh/index.md)。若要生成带搜索功能的离线网页，在仓库根目录用 Python 3.12 运行以下命令。
 
@@ -56,7 +43,7 @@ python scripts/preview.py site/index.html
 
 ## 覆盖范围与贡献
 
-[查看命令目录](data/catalog.csv)或[了解统计口径](reports/coverage.zh-CN.md)。827 个条目中，594 个配有实测示例，215 个需要额外输入或准备，18 个仅作说明。手册对应 [ABC 564d3abc](https://github.com/berkeley-abc/abc/tree/564d3abc8d9b6d68d37e4a588318a4a951d14708)。
+[查看命令目录](data/catalog.csv)或[了解统计口径](reports/coverage.zh-CN.md)。827 个条目中，594 个配有共 644 个实测示例，215 个需要额外输入或准备，18 个仅作说明。手册对应 [ABC 564d3abc](https://github.com/berkeley-abc/abc/tree/564d3abc8d9b6d68d37e4a588318a4a951d14708)。
 
 遇到参数行为与说明不符时，可先[核对运行记录](reports/reproduction.zh-CN.md)，再按[贡献指南](CONTRIBUTING.zh-CN.md)提交修正。
 
