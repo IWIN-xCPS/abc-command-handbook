@@ -4,6 +4,8 @@
 
 Inspect the inputs supporting each combinational output. Distinguish reachability in the graph from functional dependence.
 
+![Output function → Check input dependence → Supporting input set](../figures/print_supp.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

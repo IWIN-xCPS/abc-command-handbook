@@ -4,6 +4,8 @@
 
 Express outputs as XORs of product terms to inspect parity-oriented logic.
 
+![Boolean function → Form product terms → XOR the terms](../figures/gia-esop.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

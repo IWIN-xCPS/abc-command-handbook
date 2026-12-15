@@ -4,6 +4,8 @@
 
 Rebalance logic through disjoint-support decomposition for a target LUT size. For local processing choose either a level or a timing window.
 
+![Target LUT size → Decompose disjoint supports → Rebalance logic for LUTs](../figures/gia-dsdb.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

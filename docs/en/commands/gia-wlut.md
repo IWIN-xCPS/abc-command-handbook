@@ -4,6 +4,8 @@
 
 Export the current LUT cover as binary data. Keep its matching graph to interpret the node IDs.
 
+![LUT cover on current GIA → Encode node references → Binary mapping file](../figures/gia-wlut.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

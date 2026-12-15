@@ -4,6 +4,8 @@
 
 Generate random or specialized products in the PLA workspace and inspect cube and literal counts.
 
+![Three input variables → Generate three full cubes → Nine input literals](../figures/pla-gen.svg)
+
 ## When to use
 
 Generate a small example when you want to try PLA commands without an input file.

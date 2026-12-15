@@ -4,6 +4,8 @@
 
 Expand word operators into bit-level logic. Inspect individual bits and AND nodes in the GIA workspace.
 
+![Word AND → Split into bit pairs → AND nodes in GIA](../figures/word-blast.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

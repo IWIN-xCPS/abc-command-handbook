@@ -4,6 +4,8 @@
 
 把另一个 AIGER 库并入当前 LMS 记录，合并后可先检查统计再决定是否导出。
 
+![另一份 AIGER 库 → 核对输入数 → 并入当前 LMS 库](../figures/rec_merge3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md)

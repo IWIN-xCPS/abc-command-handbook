@@ -4,6 +4,8 @@
 
 Iterate over weighted cuts at critical roots until depth stops improving. Bound percentage node growth per pass with `-A`.
 
+![Critical roots → Evaluate weighted cuts → Track depth and node growth](../figures/gia-lms2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Restore a network from ABC's binary AIG format. Use the AIGER reader for AIGER files.
 
+![Binary BAF file → Decode ABC AIG format → Restored network](../figures/read_baf.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`write_baf`](write_baf.md)

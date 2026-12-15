@@ -4,6 +4,8 @@
 
 在已有 LUT 映射上试验结构化 LUT 实现。需要当前 LUT 库来评估候选。四输入 LUT 打包需要最大输入数为 7 或 10 的库。
 
+![映射后的图与 LUT 库 → 尝试结构化 LUT → 评估打包选择](../figures/gia-iff.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lut`](read_lut.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md)

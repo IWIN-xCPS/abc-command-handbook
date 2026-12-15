@@ -4,6 +4,8 @@
 
 Inspect the running exact-synthesis manager’s statistics to track recorded optimum implementations.
 
+![Exact synthesis manager → Count solver calls → SAT, UNSAT, UNDEF](../figures/bms_ps.svg)
+
 ## When to use
 
 Before running the example · [`bms_start`](bms_start.md)

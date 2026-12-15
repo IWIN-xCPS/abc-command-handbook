@@ -4,6 +4,8 @@
 
 Follow the ten passes of `resyn2` with `-l` on every pass, relaxing level constraints to allow more opportunities for AND reduction.
 
+![b → rw → rf → b → rw → rwz → b → rfz → rwz → b · Each of these ten passes takes -l to relax level constraints. Compare AND count and depth together to see the tradeoff.](../figures/compress2.svg)
+
 ## When to use
 
 Compare `compress2` with [`resyn2`](resyn2.md) when AIG size matters and extra depth is acceptable. Start with the latter for a tight depth budget. Both scripts require `abc.rc`.

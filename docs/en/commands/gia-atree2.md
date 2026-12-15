@@ -4,6 +4,8 @@
 
 Profile XORs, adders and regions grouped by bit weight. Export JSON to compare recognition across design revisions.
 
+![Arithmetic network → Group by bit weight → XOR and adder counts](../figures/gia-atree2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

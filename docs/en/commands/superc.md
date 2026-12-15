@@ -4,6 +4,8 @@
 
 Expose equivalent supergate implementations on a hashed AIG to broaden the structural alternatives for later mapping.
 
+![Hashed AIG → Find equivalent supergates → Choices for mapping](../figures/superc.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read_super`](read_super.md) → [`read`](read.md) → [`strash`](strash.md)

@@ -4,6 +4,8 @@
 
 Use the Liberty library to report mapped gate sizes and compare the distribution before and after resizing.
 
+![Mapped gates → Look up Liberty sizes → Drive strength distribution](../figures/print_gs.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Compare the current LUT mapping with the session's best result and update the first slot if selected. Retrieve it with &load.
 
+![Current LUT mapping → Compare against the best → Update if preferred](../figures/gia-save.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

@@ -4,6 +4,8 @@
 
 Optimize truth tables with bounded supports and grouped outputs. Inspect how care conditions affect the available changes.
 
+![Grouped output functions → Restrict to valid inputs → Optimize small truth tables](../figures/gia-ttopt.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

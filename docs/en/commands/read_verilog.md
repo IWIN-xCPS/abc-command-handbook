@@ -4,6 +4,8 @@
 
 Read ABC’s supported structural Verilog subset into the regular workspace using the selected top module.
 
+![and.v → Parse assign y = a & b → One AND driving y · The top module gate2 has two inputs and one output. Compare it with and.blif using cec.](../figures/read_verilog.svg)
+
 ## When to use
 
 Use this for simple gate-level netlists, continuous assignments, or checking regular [`write_verilog`](write_verilog.md) output. The standard alias is `rv`.

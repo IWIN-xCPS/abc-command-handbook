@@ -4,6 +4,8 @@
 
 Encode the AIG’s attainable output combinations as one node to study which output patterns can occur together.
 
+![AIG input assignments → Collect possible outputs → One node encoding the range](../figures/range.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

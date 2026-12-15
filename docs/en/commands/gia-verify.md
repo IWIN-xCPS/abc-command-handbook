@@ -4,6 +4,8 @@
 
 Check a combinational design against a reference file. Verify interface and timing information when boxes are present.
 
+![Current GIA and reference → Align interfaces and boxes → Check combinational behavior](../figures/gia-verify.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

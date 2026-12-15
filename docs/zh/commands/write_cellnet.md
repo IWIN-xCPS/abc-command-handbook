@@ -4,6 +4,8 @@
 
 提取单元和网络连接信息，供后续布局或连接分析使用。
 
+![网表 → 提取单元与连线 → 布局输入文件](../figures/write_cellnet.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Try removing pipeline flops to obtain a combinational graph. Verify the pipeline assumptions before using it in a comparison.
 
+![Pipeline stages → Try removing stage registers → Inspect combinational logic](../figures/gia-unpipe.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

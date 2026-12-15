@@ -4,6 +4,8 @@
 
 Model enables by adding a register feedback selection path that holds state. Removal mode targets existing enable structures.
 
+![New data D and state Q → Enable selects D or Q → Load data or hold state](../figures/gia-enable.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

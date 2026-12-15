@@ -4,6 +4,8 @@
 
 Group combinational outputs by functional isomorphism under input negation, permutation and output negation. Polarity can differ within a class.
 
+![Output functions → Permute and negate inputs → Group up to output negation](../figures/gia-isonpn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

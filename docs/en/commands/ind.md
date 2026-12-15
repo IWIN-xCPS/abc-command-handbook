@@ -4,6 +4,8 @@
 
 Check the inductive step of k-induction. Establish the initial cycles separately to prove safety from reset.
 
+![Assume k safe cycles → Check the next cycle → Base case still needed](../figures/ind.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

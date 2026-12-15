@@ -4,6 +4,8 @@
 
 Restore the previously saved network. Check its statistics after the rollback. Files already written remain on disk.
 
+![Current design → Roll back one saved step → Written files stay on disk](../figures/undo.svg)
+
 ## When to use
 
 Before running the example · [`set`](set.md) → [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md)

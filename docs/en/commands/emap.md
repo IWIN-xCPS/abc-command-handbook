@@ -4,6 +4,8 @@
 
 Structurally map a hashed AIG with GENLIB, considering suitable multi-output gates when available.
 
+![Hashed AIG → Match GENLIB structures → Single or multi-output cells](../figures/emap.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md)

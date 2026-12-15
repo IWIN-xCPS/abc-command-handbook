@@ -4,6 +4,8 @@
 
 Compute sequential equivalences from a design file and write the results to a separate file for offline analysis.
 
+![Sequential design file → Compute equivalent signals → Save classes to a file](../figures/testscorr.svg)
+
 ## When to use
 
 Save sequential equivalence classes for analysis in a later step.

@@ -4,6 +4,8 @@
 
 Factor local truth tables in the current AIG and compare the actual node costs of the old and new implementations.
 
+![Collect removable cone → Factor f and its complement → Compare new AND costs · Factoring ab ∨ ac into a∧(b∨c) saves one AND if both product terms can be removed and no other sharing changes.](../figures/drf.svg)
+
 ## When to use
 
 Use [`strash`](strash.md) to build a structurally hashed AIG. If small library cuts in [`drw`](drw.md) have stopped saving nodes, try the larger cuts available to `drf`. Start with defaults, then test the effects of relaxing the gain requirement and extending the boundary separately.

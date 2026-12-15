@@ -4,6 +4,8 @@
 
 取回 `save` 选出的最佳映射网络。该槽与普通 `backup` 备份分开。
 
+![save 保留的最佳候选 → 取回映射网络 → 当前映射设计](../figures/load.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`save`](save.md)

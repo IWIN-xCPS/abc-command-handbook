@@ -4,6 +4,8 @@
 
 Construct a specialized miter using internal node names from a file. Start with a BLIF logic network retaining those names.
 
+![BLIF internal nodes → Match names from file → Specialized miter](../figures/miter2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

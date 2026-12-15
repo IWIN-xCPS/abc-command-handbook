@@ -4,6 +4,8 @@
 
 在附近寻找已经算好的信号，用它们直接替代目标节点，或只补少数几个与节点来实现相同功能。
 
+![目标 (a∧b) ∨ (a∧c) → 复用已有 t = b∨c → 只需新增 a∧t · 若 t 已存在，只需新增一个与节点。实际节省多少取决于旧节点中有多少可以删除。](../figures/resub.svg)
+
 ## 何时用
 
 多个输出共用一些中间条件时，试试重替代（resubstitution）。[`refactor`](refactor.md) 从局部函数提取公因子，`resub` 则优先寻找电路里可复用的信号。当前网络必须是经过 [`strash`](strash.md) 的 AIG，且不含结构选择（choice）节点。加载 `abc.rc` 后，`rs` 等于 `resub`，`rsz` 等于 `resub -z`。

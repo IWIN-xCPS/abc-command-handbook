@@ -4,6 +4,8 @@
 
 Run a verification command per group of property outputs. This build can exit abnormally when a group yields a counterexample, so the example uses a safe circuit.
 
+![Property outputs → Group by property → Verify one group at a time · A group with a counterexample can cause this build to exit unexpectedly.](../figures/gia-gprove.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

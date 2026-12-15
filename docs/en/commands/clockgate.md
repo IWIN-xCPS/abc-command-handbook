@@ -4,6 +4,8 @@
 
 Derive clock gating where register updates are unobservable at outputs. An optional care network restricts the analysis.
 
+![Next state equals current → Update has no effect → Clock may be gated](../figures/clockgate.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

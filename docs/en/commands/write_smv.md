@@ -4,6 +4,8 @@
 
 Write the network in SMV form for model checking. Check the state boundary and output definitions before use.
 
+![Sequential network → Encode state updates → SMV model](../figures/write_smv.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

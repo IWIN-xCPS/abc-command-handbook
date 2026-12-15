@@ -4,6 +4,8 @@
 
 Call the third sequential correspondence engine directly. Control its effort with the induction depth and per-node conflict bound.
 
+![Logic across frames → Engine 3 with frame budget → Verified correspondences](../figures/gia-scorr3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

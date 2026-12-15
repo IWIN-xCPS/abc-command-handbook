@@ -4,6 +4,8 @@
 
 折叠已映射网络中的缓冲树。选用反相器移除模式时还需要保留输入极性信息。
 
+![带缓冲的网络 → 折叠缓冲树 → 驱动门直接连接负载](../figures/unbuffer.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

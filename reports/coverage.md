@@ -17,6 +17,9 @@ The [catalog](../data/catalog.csv) records example verification separately from 
 | Unresolved RC definitions | 8 |
 | In depth / standard / quick | 11 / 732 / 84 |
 | Tested / conditional / limited | 594 / 215 / 18 |
+| Illustrated / interactive subset | 797 / 50 |
+
+786 commands have three-step diagrams, including 39 with switchable examples. Another 11 have interactive experiments. Small circuits illustrate the underlying idea. For measured results, see the recorded examples. The 30 text-only entries include simple session commands and handlers without a reliable result. See the `skip` rows in [ABC9](../data/visual-abc9.tsv), [synthesis and verification](../data/visual-algorithms.tsv) and [interfaces](../data/visual-interfaces.tsv) for individual reasons.
 
 The scope follows the pinned Windows build and its configuration. The prefixes `&`, `%`, `@` and `|` distinguish workspaces. Built-in aliases share a page based on registration and handler identity. Presets retain their arguments and independent scripts retain their expansions. The [migration map](../data/migration.csv) records legacy paths and blob identifiers.
 

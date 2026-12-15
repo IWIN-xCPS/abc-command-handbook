@@ -4,6 +4,8 @@
 
 Build a local window supported by the listed node IDs. Recheck object numbers after rebuilding the graph.
 
+![Selected node IDs → Set local window boundaries → Extract neighborhood](../figures/gia-window.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

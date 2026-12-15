@@ -4,6 +4,8 @@
 
 Use Ivy to structurally hash a sequential network. Compare register and AND counts before and after.
 
+![Sequential network → Ivy structural hashing → Track latches and ANDs](../figures/istrash.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

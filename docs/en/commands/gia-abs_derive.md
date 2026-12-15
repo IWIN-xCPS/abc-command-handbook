@@ -4,6 +4,8 @@
 
 Build a circuit from the register map. Omitted state bits can become free inputs, allowing additional behaviors.
 
+![Two state bits → Keep register 1 only → One bit + one free input](../figures/gia-abs_derive.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md)

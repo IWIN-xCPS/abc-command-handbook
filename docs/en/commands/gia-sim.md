@@ -4,6 +4,8 @@
 
 Simulate a sequential miter over several random frames. Existing equivalence candidates can be refined from the results.
 
+![Random input sequences → Simulate consecutive frames → Watch miter outputs](../figures/gia-sim.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

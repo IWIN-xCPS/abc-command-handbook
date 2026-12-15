@@ -4,6 +4,8 @@
 
 Separate mismatch terms in a single-output miter by looking for a top-level OR. Success depends on the structure still present.
 
+![Single miter output → Split top-level OR → Separate mismatch terms](../figures/gia-demiter.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md) → [`miter`](miter.md) → [`&get`](gia-get.md)

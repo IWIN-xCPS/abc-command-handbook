@@ -4,6 +4,8 @@
 
 Query a trusted external plugin and register its commands under a chosen section.
 
+![External plugin → Query command names → Register under one group](../figures/load_plugin.svg)
+
 ## When to use
 
 Loading executes the plugin program.

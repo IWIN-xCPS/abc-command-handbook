@@ -4,6 +4,8 @@
 
 在积之和表达式中找出多处重复的除子，抽成新节点以减少文字总数。
 
+![abc、abd、abe → 提取公因式 x = ab → xc、xd、xe](../figures/fx.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`sop`](sop.md)

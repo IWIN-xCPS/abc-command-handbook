@@ -4,6 +4,8 @@
 
 Prepare decoded mux trees, priority chains and comparisons for mapping while guarding AIG depth.
 
+![Decoders and mux chains → Reshape within AIG depth → Prepare mapping candidates](../figures/gia-muxprep.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

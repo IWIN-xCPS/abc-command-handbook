@@ -4,6 +4,8 @@
 
 Write the regular workspace AIG as binary AIGER, optionally retaining port names.
 
+![Balanced AIG → Include symbols with -s → optimized.aig · Retaining port names lets cec match input and output signals to the original BLIF by name.](../figures/write_aiger.svg)
+
 ## When to use
 
 Use this after [`strash`](strash.md) or optimization to save a graph. Prefer `-s` for later name-based comparison with the source. The standard alias is `wa`.

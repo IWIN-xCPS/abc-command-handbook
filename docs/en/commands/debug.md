@@ -4,6 +4,8 @@
 
 Run automated debugging with the built-in retiming check to isolate a smaller logic network that reproduces a retiming issue.
 
+![Logic network → Shrink and retry retiming → Smaller failure case](../figures/debug.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

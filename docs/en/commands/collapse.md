@@ -4,6 +4,8 @@
 
 Build global output BDDs and collapse the network. Bound live BDD nodes to control memory on functions with large support.
 
+![Multilevel network → Build global BDDs → One function per output](../figures/collapse.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

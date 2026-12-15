@@ -4,6 +4,8 @@
 
 用仿真比较当前图与 AIGER 文件的结构相似性，辅助定位对应信号。相似度不能证明等价。
 
+![当前图与 AIGER 电路 → 对照仿真轨迹 → 可能对应的信号](../figures/gia-reveng.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md) → [`&b`](gia-b.md)

@@ -4,6 +4,8 @@
 
 Build structural choices from fast synthesis snapshots. Two snapshots use optimized graphs and a third includes the input.
 
+![Synthesis snapshots → Match equivalent nodes → Selectable implementations](../figures/gia-dch2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

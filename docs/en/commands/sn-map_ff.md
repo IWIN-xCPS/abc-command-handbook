@@ -4,6 +4,8 @@
 
 Match native flip-flop and latch bits to library cells. Use `-i` for a survey. The `-d` option discards explicit initialization and can change behavior.
 
+![Flip-flops and latches → Match bit semantics → Bound library cells](../figures/sn-map_ff.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md) → [`@read_lib`](sn-read_lib.md)

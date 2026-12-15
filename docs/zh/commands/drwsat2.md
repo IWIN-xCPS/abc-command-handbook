@@ -4,6 +4,8 @@
 
 先结构哈希，再交替执行 DAR 重写、因式分解与平衡，中途用低冲突预算的 `ifraig` 合并信号。
 
+![哈希后用 DAR 优化 → 用 ifraig -C 20 合并信号 → 继续执行 DAR 优化](../figures/drwsat2.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 根据组合图中的仿真数据尝试重代入。先生成向量，参数字母以处理函数识别的 -N 为准。
 
+![仿真向量 → 比较内部信号响应 → 尝试重代入](../figures/gia-simrsb.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

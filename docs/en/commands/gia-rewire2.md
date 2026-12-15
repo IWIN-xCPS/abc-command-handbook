@@ -4,6 +4,8 @@
 
 Stop rewiring after a specified run of non-improving iterations. An external care set must match the graph’s combinational interface.
 
+![Candidate rewiring → Evaluate each change → Stop after stalled rounds](../figures/gia-rewire2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Use equivalence classes for forward retiming of a sequential logic network and inspect how far register boundaries can move.
 
+![Register equivalence classes → Move forward across fanout → May need more registers](../figures/cretime.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

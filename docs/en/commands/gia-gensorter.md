@@ -4,6 +4,8 @@
 
 Generate a pairwise sorting network.
 
+![Unordered inputs → Compare and swap in pairs → Sorted outputs](../figures/gia-gensorter.svg)
+
 ## When to use
 
 `-K` is the base-two logarithm of the input count, so 3 gives eight inputs.

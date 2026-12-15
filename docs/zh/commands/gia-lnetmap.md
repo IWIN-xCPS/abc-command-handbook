@@ -4,6 +4,8 @@
 
 按输出分组试验 LNet 的专用 LUT 映射。返回的逻辑网络写到普通工作区，可用 `print_stats` 查看。
 
+![分组后的 GIA 输出 → 用 LNet 做 LUT 映射 → 普通工作区网络](../figures/gia-lnetmap.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

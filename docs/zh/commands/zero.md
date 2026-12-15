@@ -4,6 +4,8 @@
 
 调整时序 AIG 的状态极性以使用全零初态，便于交给要求零初始化的求解器。
 
+![q 初值为一 → 改存初值为零的 ¬q → 读取与更新两侧都反相](../figures/zero.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`init`](init.md)

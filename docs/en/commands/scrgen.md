@@ -4,6 +4,8 @@
 
 Generate an ABC batch script for a directory of inputs.
 
+![Directory of designs → Generate commands per input → ABC batch script](../figures/scrgen.svg)
+
 ## When to use
 
 Inspect its commands and output paths before sourcing it.

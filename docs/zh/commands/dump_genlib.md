@@ -4,6 +4,8 @@
 
 从当前 SCL 库按转换时间和增益模型派生 GENLIB 文件，便于复用简化门代价。
 
+![SCL 时序表 → 按转换时间与增益建模 → 简化的 GENLIB 文件](../figures/dump_genlib.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md)

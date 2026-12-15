@@ -4,6 +4,8 @@
 
 Build an odd-input majority function from a chosen number of three-input majority gates.
 
+![Three input bits 0,1,1 → MAJ(0,1,1) → Two ones give output 1](../figures/majexact.svg)
+
 ## When to use
 
 Set input count and gate count separately.

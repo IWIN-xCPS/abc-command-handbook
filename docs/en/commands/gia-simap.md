@@ -4,6 +4,8 @@
 
 Install the simple cell library and search for an AIG mapping of bounded size using an external `kadical` solver. Prepare a compatible solver executable first.
 
+![Simple cell library → Set mapping size bound → Search with external kadical](../figures/gia-simap.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

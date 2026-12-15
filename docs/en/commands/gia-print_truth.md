@@ -4,6 +4,8 @@
 
 Display output truth tables in hexadecimal to check small functions by hand. The entire graph must have at most six combinational inputs.
 
+![Up to 6 inputs → Evaluate output functions → Hex truth tables](../figures/gia-print_truth.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

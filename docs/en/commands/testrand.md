@@ -4,6 +4,8 @@
 
 Generate hexadecimal truth tables in batches.
 
+![Six variables → 64 bits per truth table → 16 hex digits per function](../figures/testrand.svg)
+
 ## When to use
 
 Keep the requested positive minterms within the number of possible input assignments.

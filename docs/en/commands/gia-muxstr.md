@@ -4,6 +4,8 @@
 
 Group cofactors on inputs shared by several outputs and rebuild selection logic when the groups allow a smaller control encoding. Without a useful grouping the command can report a failed transformation.
 
+![Shared control inputs → Group related cofactors → Recode if simpler](../figures/gia-muxstr.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

@@ -4,6 +4,8 @@
 
 Run SAT3 on a GIA. The `-s` flag extracts one cone per output. Splitting is the only parsed setting forwarded to the solver.
 
+![Multiple GIA outputs → -s isolates each cone → Independent SAT3 queries](../figures/gia-sat3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

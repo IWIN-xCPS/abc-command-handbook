@@ -4,6 +4,8 @@
 
 Read a supported Verilog, SMT or NDR design into the word-level workspace and retain operations and widths for analysis.
 
+![Verilog, SMT or NDR → Keep operators and widths → Word-level workspace](../figures/word-read.svg)
+
 ## When to use
 
 Use it to keep operations such as addition and multiplication visible for word-level analysis.

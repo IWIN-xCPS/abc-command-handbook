@@ -4,6 +4,8 @@
 
 依据已有门级表生成抽象 GIA。可用 `&ps` 对照保留的逻辑和新增的自由输入。
 
+![门级抽象表 → 替换省略的逻辑 → 带自由输入的抽象 GIA](../figures/gia-gla_derive.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md) → [`&fla_gla`](gia-fla_gla.md)

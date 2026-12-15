@@ -4,6 +4,8 @@
 
 Rename files on disk in a selected directory.
 
+![Directory contents → Filter by extension → Renamed files on disk](../figures/renamefiles.svg)
+
 ## When to use
 
 Work in a disposable copy and check the extension filter first.

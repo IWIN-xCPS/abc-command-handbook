@@ -4,6 +4,8 @@
 
 Cofactor a property output on a subset of its support to check separate cases under different assignments.
 
+![Property support → Fix selected variables → Separate property cases](../figures/gia-posplit.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

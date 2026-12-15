@@ -4,6 +4,8 @@
 
 Split a combinational proof into cases. One counterexample refutes equivalence. A proof must cover all cases.
 
+![Equivalence question → Prove each case separately → One failure refutes equality](../figures/gia-splitprove.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

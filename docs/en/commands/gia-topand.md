@@ -4,6 +4,8 @@
 
 Decompose the top AND structure of a combinational miter to inspect smaller property components.
 
+![Combinational miter → Decompose top-level AND → Inspect smaller terms](../figures/gia-topand.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

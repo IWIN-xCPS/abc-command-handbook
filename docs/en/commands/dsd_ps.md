@@ -4,6 +4,8 @@
 
 Inspect DSD manager statistics and select structures by occurrence count or support size.
 
+![Stored DSD records → Count prime nodes → Count structures using them](../figures/dsd_ps.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

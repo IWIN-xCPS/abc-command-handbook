@@ -4,6 +4,8 @@
 
 Retime registers only when clock, reset, set and enable controls match, avoiding incompatible control boundaries.
 
+![Register boundaries → Match clock and controls → Move compatible registers](../figures/sn-retime.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

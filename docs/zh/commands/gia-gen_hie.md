@@ -4,6 +4,8 @@
 
 把 AIGER 模块连接成分层 Verilog，最多接受 16 个文件。前一模块输出数至少要达到下一模块输入数。
 
+![AIGER 模块 → 按端口逐级连接 → 分层 Verilog](../figures/gia-gen_hie.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

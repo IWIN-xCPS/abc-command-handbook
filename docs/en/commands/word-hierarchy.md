@@ -4,6 +4,8 @@
 
 Mark a module so a later hierarchy pass can treat its instances as black boxes.
 
+![Named module → Mark its instances → Black-box candidates](../figures/word-hierarchy.svg)
+
 ## When to use
 
 Use it to preserve selected module boundaries while flattening the surrounding logic.

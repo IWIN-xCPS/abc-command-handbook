@@ -4,6 +4,8 @@
 
 Prepare alternative logic structures so the LUT mapper has more ways to partition a circuit.
 
+![LUT width 4, cut limit 8 → Check candidate levels → Process aborts in this case](../figures/supercl.svg)
+
 ## When to use
 
 For a related task, see [`if`](if.md).

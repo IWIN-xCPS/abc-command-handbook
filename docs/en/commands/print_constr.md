@@ -4,6 +4,8 @@
 
 Print timing constraints from the active constraint manager. Despite the usage text, printing needs no filename.
 
+![Constraint manager → Read active settings → Timing constraints](../figures/print_constr.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

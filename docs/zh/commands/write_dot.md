@@ -4,6 +4,8 @@
 
 导出 Graphviz DOT 图，便于在 ABC 外部绘制小电路的连接关系。
 
+![电路图 → 写出节点和边 → Graphviz 的 DOT 文件](../figures/write_dot.svg)
+
 ## 何时用
 
 本例在普通工作区的与反相图（AIG）上操作。

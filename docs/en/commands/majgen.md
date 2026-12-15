@@ -4,6 +4,8 @@
 
 Enumerate majority networks up to a variable bound.
 
+![Variable limit -N → Enumerate majority networks → Optional function dump](../figures/majgen.svg)
+
 ## When to use
 
 Optionally dump generated functions for offline analysis.

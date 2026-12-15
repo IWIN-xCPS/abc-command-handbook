@@ -4,6 +4,8 @@
 
 Apply a script to a set of random Boolean functions. Fix seed and input size to compare flows.
 
+![Seed and input count → Draw random functions → Apply script to each](../figures/rungen.svg)
+
 ## When to use
 
 Use the same set of random functions to compare two scripts.

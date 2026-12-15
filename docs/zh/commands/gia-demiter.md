@@ -4,6 +4,8 @@
 
 从单输出比较电路拆出差异项，默认尝试分解顶层 OR。结果取决于输入保留的结构。
 
+![单个比较输出 → 拆分顶层或门 → 分离差异项](../figures/gia-demiter.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md) → [`miter`](miter.md) → [`&get`](gia-get.md)

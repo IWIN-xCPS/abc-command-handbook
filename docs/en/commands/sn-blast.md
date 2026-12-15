@@ -4,6 +4,8 @@
 
 Flatten a selected SN module into a GIA. Check the extraction boundary with `@status` before reinserting optimized logic.
 
+![Selected SN module → Extract at its boundary → Flat GIA](../figures/sn-blast.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

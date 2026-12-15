@@ -4,6 +4,8 @@
 
 Merge another AIGER library into active LMS storage and inspect statistics before exporting.
 
+![Additional AIGER library → Match the input count → Merge into active LMS store](../figures/rec_merge3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md)

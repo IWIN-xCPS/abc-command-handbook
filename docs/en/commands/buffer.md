@@ -4,6 +4,8 @@
 
 Resize cells and insert buffers using Liberty delay and load information. Bound fanout to control large driver trees.
 
+![High fanout driver → Check Liberty loads → Sized buffer tree](../figures/buffer.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

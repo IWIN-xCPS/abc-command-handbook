@@ -4,6 +4,8 @@
 
 Visualize the word-level data flow with external graph tools before expanding individual bits.
 
+![Word operators → Plot dependencies → External graph viewer](../figures/word-show.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

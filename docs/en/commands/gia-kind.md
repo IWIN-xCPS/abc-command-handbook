@@ -4,6 +4,8 @@
 
 Try bounded k-induction from zero-initialized registers. A frame limit can leave the property undecided if induction does not close.
 
+![Zero initial state → Check first k steps → Attempt induction](../figures/gia-kind.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

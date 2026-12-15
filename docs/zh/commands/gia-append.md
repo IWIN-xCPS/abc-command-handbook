@@ -4,6 +4,8 @@
 
 把另一份 AIGER 电路并入当前图。默认各有输入和输出，选择共享输入时需核对接口。
 
+![当前图与 AIGER 文件 → 默认各用各的输入 → 合并输出列表](../figures/gia-append.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

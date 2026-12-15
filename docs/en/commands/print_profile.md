@@ -4,6 +4,8 @@
 
 Print positive gate counts from the active GENLIB profile. See `print_gates` for the actual mapped instance histogram.
 
+![GENLIB profile → Filter counts above zero → Gates with recorded usage](../figures/print_profile.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read_profile`](read_profile.md)

@@ -4,6 +4,8 @@
 
 Restructure a combinational AIG adaptively using placement geometry. Vary the initial movement step and compare estimated wirelength.
 
+![Placed combinational AIG → Move and restructure → Estimate wirelength](../figures/agr.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

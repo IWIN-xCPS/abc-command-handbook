@@ -4,6 +4,8 @@
 
 Map adders and subtractors meeting a minimum width to UltraScale+ CARRY4 chains. Narrower operations remain for other mapping passes.
 
+![Wide add or subtract → Check minimum width → CARRY4 chain](../figures/sn-map_add.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

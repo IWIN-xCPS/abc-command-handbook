@@ -4,6 +4,8 @@
 
 调用外部 sn 前端读取 Verilog 或 SystemVerilog，并可指定顶层模块。
 
+![Verilog 或 SV → 外部 sn 前端 → SN 层次设计](../figures/sn-slang.svg)
+
 ## 何时用
 
 运行前确认前端可用。

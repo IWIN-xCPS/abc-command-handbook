@@ -4,6 +4,8 @@
 
 Before flip-flop binding, fold provably constant registers, merge duplicate registers and sweep unobservable logic.
 
+![Register bank → Fold constants and copies → Sweep unobservable logic](../figures/sn-map_dff.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

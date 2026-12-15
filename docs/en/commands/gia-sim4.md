@@ -4,6 +4,8 @@
 
 Combine rarity simulation with bounded searches from reachable states. Supply a plain zero-initialized AIG without constraints or boxes.
 
+![Zero starting state → Simulate rare states → Bounded search from there](../figures/gia-sim4.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

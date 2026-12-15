@@ -4,6 +4,8 @@
 
 Generate an adder at a chosen operand width.
 
+![Operand width n → Add two n-bit operands → Adder circuit](../figures/gia-genadder.svg)
+
 ## When to use
 
 Compare the default ripple carry depth with alternative prefix structures.

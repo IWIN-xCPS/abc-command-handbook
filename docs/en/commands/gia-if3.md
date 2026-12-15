@@ -4,6 +4,8 @@
 
 Recover LUT area under a delay constraint using alternatives that are equivalent by construction and resynthesis targeted at LUTs.
 
+![Delay target → Resynthesize LUT candidates → Recover area within delay](../figures/gia-if3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

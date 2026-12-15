@@ -23,9 +23,15 @@
 | 离线版与多页网站 | `scripts/preview.py`、`scripts/website.py` |
 | 浏览器测试 | `scripts/test_site.py`、`scripts/test_website.py` |
 
-`*.tsv` 的 5 列依次为名称、主题、示例、中英文摘要。`!` 表示未实测的条件示例，`-` 表示该版不提供可执行示例。其他示例必须在 `data/evidence/reference.json` 有记录。短式代码由 `scripts/reference_runs.py` 展开。原理说明每行依次为名称、中文和英文，用波浪号分隔。修改后运行 `python scripts/reference.py`。
+`data/reference/` 下命令清单 TSV 的 5 列依次为名称、主题、示例、中英文摘要。`!` 表示未实测的条件示例，`-` 表示该版不提供可执行示例。其他示例必须在 `data/evidence/reference.json` 有记录。短式代码由 `scripts/reference_runs.py` 展开。原理说明每行依次为名称、中文和英文，用波浪号分隔。修改后运行 `python scripts/reference.py`。
 
-图解页的对照实验表也由脚本生成。要更新这部分，先核对实验数据，再按对应生成器运行 `python scripts/illustrations.py` 和 `python scripts/comparisons.py --write`，或 `python scripts/tutorial_pages.py`。修改学习路线后，逐节从新会话重放，确认两种语言的代码、输入路径和结果一致。
+### 更新图解
+
+修改 `data/visual-*.tsv` 时，每行用制表符分隔命令 ID、图解类型、英文步骤、中文步骤、英文图注、中文图注。三步之间用 `|` 分隔，无图注时填 `-`。没有合适图解的条目标为 `skip`，留空两列步骤，写明两种语言的理由。
+
+在 `data/diagram-art.tsv` 里为每个步骤选一个 `scripts/sketches*.py` 中的图元。核心命令的两个示例放在 `data/diagram-cases.tsv`，对应的图形在 `scripts/sketches_cases.py`。用 `python scripts/diagrams.py --write` 更新两种语言的 SVG 和手册引用，再检查桌面、窄屏和深色主题下的效果。修改数值前请核对对应示例的输出。
+
+11 个交互实验使用独立的图解与对照表。要更新这部分，先核对实验数据，再按对应生成器运行 `python scripts/illustrations.py` 和 `python scripts/comparisons.py --write`，或 `python scripts/tutorial_pages.py`。修改学习路线后，逐节从新会话重放，确认两种语言的代码、输入路径和结果一致。
 
 当帮助与程序行为冲突时，先跟踪参数从解析到算法调用的过程。用 [option-effects.csv](data/reference/option-effects.csv) 区分未使用的局部设置、跨函数共享状态和不可达分支。对照示例应能区分开启与关闭两种行为。更新 [outcomes.csv](data/reference/outcomes.csv) 时，逐项核对预期输出、统计、求解结论和文件路径。不要直接用新日志覆盖验收条件。
 

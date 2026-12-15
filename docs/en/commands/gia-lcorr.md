@@ -4,6 +4,8 @@
 
 Find registers that remain equivalent during legal sequential behavior and reduce the state representation before property checking.
 
+![Registers on legal traces → Prove state correspondence → Reduce the state vector](../figures/gia-lcorr.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

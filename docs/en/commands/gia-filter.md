@@ -4,6 +4,8 @@
 
 Filter existing equivalence classes by partition membership.
 
+![Equivalence classes → Check partition membership → Filtered classes](../figures/gia-filter.svg)
+
 ## When to use
 
 With two parts, discard classes confined to one side.

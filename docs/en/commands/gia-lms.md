@@ -4,6 +4,8 @@
 
 Reduce GIA depth with local alternatives and recover area using sharing estimates. Use `-D` to stop at a target depth.
 
+![Local alternatives → Target shorter paths → Recover area via sharing](../figures/gia-lms.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

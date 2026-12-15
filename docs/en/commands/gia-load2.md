@@ -4,6 +4,8 @@
 
 Move the `&save2` snapshot into the current GIA and clear that slot. Save again before attempting another restore.
 
+![Snapshot from &save2 → Move into current GIA → Second slot now empty](../figures/gia-load2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`&save2`](gia-save2.md)

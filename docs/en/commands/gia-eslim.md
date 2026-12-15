@@ -4,6 +4,8 @@
 
 Improve local circuits with SAT-based exact synthesis. Mode 1 bounds both exported AIG size and depth.
 
+![Local subcircuit → Encode exact synthesis → Seek a smaller AIG with SAT](../figures/gia-eslim.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

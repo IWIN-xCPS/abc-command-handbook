@@ -4,6 +4,8 @@
 
 Reconstruct an AIG from an SOP network encoding choices. Check provenance because the encoded alternatives are assumed equivalent.
 
+![Choice-encoded SOP → Trust encoded equivalence → Reconstruct AIG choices](../figures/fraig_trust.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 Search for an implementation of a hexadecimal truth table under fixed input count, gate width and node budget.
 
+![Three-input AND → First gate computes a∧c → Second combines with b](../figures/allexact.svg)
+
 ## When to use
 
 Use `-e` to enumerate solutions.

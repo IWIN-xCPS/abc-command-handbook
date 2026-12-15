@@ -4,6 +4,8 @@
 
 Use the external sn frontend to read Verilog or SystemVerilog with an optional top module.
 
+![Verilog / SystemVerilog → External sn frontend → SN hierarchy](../figures/sn-slang.svg)
+
 ## When to use
 
 Check frontend availability first.

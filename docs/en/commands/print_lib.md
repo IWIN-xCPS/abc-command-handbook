@@ -4,6 +4,8 @@
 
 Inspect cell classes in the current Liberty library. Use `-i` to list only single-input classes when checking inverter and buffer drive options.
 
+![Liberty cells → Group by function → Drive choices per class](../figures/print_lib.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md)

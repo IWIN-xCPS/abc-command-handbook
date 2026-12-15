@@ -4,6 +4,8 @@
 
 用半形式化搜索细分当前的候选等价类。先用 `&equiv -s` 建立时序候选，再用反例排除错误配对。
 
+![&equiv -s 的候选类 → 半形式化搜索区分轨迹 → 拆分已否定的配对](../figures/gia-semi.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

@@ -4,6 +4,8 @@
 
 Export the current GIA as Verilog, or use `-l` to export its LUT mapping. Restoring hierarchy with `-S` requires the corresponding network in the ordinary workspace.
 
+![Current graph or LUT cover → Select mapped logic with -l → Verilog netlist](../figures/gia-write_ver.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

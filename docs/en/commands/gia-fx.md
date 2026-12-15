@@ -4,6 +4,8 @@
 
 Use classical fast extraction to find common factors in a LUT-mapped GIA. Run `&if` first if mapping is absent.
 
+![Mapped LUT functions → Extract common factors → Reuse shared terms](../figures/gia-fx.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

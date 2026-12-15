@@ -4,6 +4,8 @@
 
 Supply hexadecimal truth tables to search by SAT from a small gate count.
 
+![Hex table 8 → SAT with one gate → y = a∧b](../figures/exact.svg)
+
 ## When to use
 
 A resource-limited inconclusive result cannot certify optimality.

@@ -4,6 +4,8 @@
 
 先读入层次 Verilog 网表，再展开模块边界得到 GIA。用于已结构化的设计。
 
+![结构化 Verilog → 展开模块实例 → 构建 GIA 逻辑](../figures/gia-read_ver.svg)
+
 ## 何时用
 
 网表包含多层模块，想在 GIA 中查看展开后的逻辑时使用。

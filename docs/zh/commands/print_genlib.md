@@ -4,6 +4,8 @@
 
 列出当前 GENLIB 库的门，核对映射前可用的函数和代价。`-s` 可缩短输出。
 
+![当前 GENLIB 库 → 列出可用门 → 逻辑函数与代价](../figures/print_genlib.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md)

@@ -3,6 +3,7 @@ import argparse, html, io
 from reference_runs import REF,entries
 from options import *
 from languages import add_switch
+from diagrams import insert
 from option_effects import correction, UNUSED
 from sources import batch,tier,ADVANCED,PIN
 BASE='https://github.com/berkeley-abc/abc/blob/'+PIN+'/'
@@ -238,6 +239,15 @@ def page(n,lang):
         if out:
             block=out[:6] if len(out)<=6 else out[:3]+['…']+out[-2:]
             p.append(t('输出示例','Example output')+'\n\n```text\n'+'\n'.join(l if len(l)<190 else l[:185]+'…' for l in block)+'\n```')
+    elif n=='read_fins':
+        p.append(t('在当前目录创建 `faults.txt`，写入下面两行。','Create `faults.txt` in the working directory with these two lines.'))
+        p.append('```text\n1 a SA0\n2 b SA1\n```')
+        p.append(t('在 ABC 中读取电路和故障列表。','Read the design and the fault list in ABC.'))
+        p.append('```text\n'+r['code']+'\n```')
+        p.append(t('检查输出中是否有 `Finished reading 2 lines`。对映射后的网络，也可用 [`faultclasses -g`](faultclasses.md) 生成匹配的列表。',
+                   'Look for `Finished reading 2 lines`. For a mapped network, [`faultclasses -g`](faultclasses.md) can generate a matching list.'))
+        warn='旧列表会在读取前被清除。确认对象名与当前网络一致，并检查实际读入的行数。'
+        warn_en='ABC discards the old list before reading the new one. Check the object names against the current network and verify the reported line count.'
     elif state(n)=='conditional':
         p.append(t('**用法示意**　请按你的设计和输入文件调整。','**Example syntax** · Adapt the inputs to your design.'))
         p.append('```text\n'+r['code']+'\n```')
@@ -251,7 +261,7 @@ def page(n,lang):
     p.append(t('## 工作原理','## How it works'))
     if details:p.append(details)
     if is_script:p.append('```text\n'+aliases[n]['expansion'].replace('; ','\n')+'\n```')
-    elif n not in BACKENDS and n not in {'|test','&mulfind3'} and t(why,why_en) not in p:p.append(t(why,why_en))
+    elif n not in BACKENDS and n not in {'|test','&mulfind3','read_fins'} and t(why,why_en) not in p:p.append(t(why,why_en))
     p.append(t('## 参数','## Options'))
     if synopsis and not is_script and state(n)!='limited':
         p.append('```text\n'+synopsis+'\n```')
@@ -292,6 +302,8 @@ def page(n,lang):
         sources.extend([url(t('参数解析','Option parser'),path,parser),url(t('参数处理','Option handling'),path,apply)])
     if n=='help':
         sources.append(url('`CmdCommandPrint`','src/base/cmd/cmdUtils.c',599))
+    if n=='read_fins':
+        sources.append(url('`Io_ReadFins`','src/base/abci/abcDetect.c',164))
     if n in BACKENDS:
         sources.append(url(t('后端与限制','Backend and limitations'),*BACKENDS[n]))
     p.append(' · '.join(sources))
@@ -305,7 +317,7 @@ def page(n,lang):
     related=[k for k in dict.fromkeys(steps+group.split()+context) if k in index and k!=n]
     if n in {'|merge','|test'} and 'espresso' not in related:related.insert(0,'espresso')
     p.append(' · '.join([link(k) for k in related]+[t('[术语表](../glossary.md)','[Glossary](../glossary.md)')]))
-    return add_switch('\n\n'.join(p)+'\n',lang,ir['id']+'.md',True)
+    return insert(add_switch('\n\n'.join(p)+'\n',lang,ir['id']+'.md',True), ir['id'], lang)
 
 def build(check):
     updated=0

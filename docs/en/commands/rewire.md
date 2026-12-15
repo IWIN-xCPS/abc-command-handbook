@@ -4,6 +4,8 @@
 
 Restructure ordinary-network logic by reconnecting signals and extracting shared terms. Run `strash` first for default AIG mode and use `-R 1` to preserve the depth bound.
 
+![Hashed AIG → Reconnect shared terms → Depth bounded with -R 1](../figures/rewire.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

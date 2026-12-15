@@ -4,6 +4,8 @@
 
 用筛选法重新排列节点局部 BDD 的变量顺序，尝试减少决策图节点数量。
 
+![局部 BDD 变量次序 → 逐个试移变量 → 比较 BDD 规模](../figures/reorder.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`bdd`](bdd.md)

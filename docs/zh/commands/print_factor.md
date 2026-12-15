@@ -4,6 +4,8 @@
 
 打印逻辑节点的因式分解式。对比展开的乘积项与提取公因子后的表达式。
 
+![ab + ac → 提取公因子 a → a(b + c)](../figures/print_factor.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

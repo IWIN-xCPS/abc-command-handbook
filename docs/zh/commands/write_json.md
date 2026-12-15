@@ -4,6 +4,8 @@
 
 写出会话保存的 JSON 对象。先用 read_json 装入数据，普通网表需要对应的网表写出器。
 
+![会话中的 JSON 对象 → 序列化已存数据 → JSON 文档](../figures/write_json.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_json`](read_json.md)

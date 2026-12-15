@@ -4,6 +4,8 @@
 
 Enumerate sequential cuts with Ivy. Vary the leaf limit to inspect the local scope available for sequential rewriting.
 
+![Register boundaries → Enumerate Ivy cuts → Count trivial cuts separately](../figures/icut.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

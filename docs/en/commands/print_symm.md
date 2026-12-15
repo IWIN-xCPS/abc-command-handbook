@@ -4,6 +4,8 @@
 
 Find input variables whose exchange preserves an output function, useful for checking symmetric operators and interchangeable pins.
 
+![f(a,b) = a ∧ b → Exchange a and b → f(b,a) = f(a,b)](../figures/print_symm.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md)

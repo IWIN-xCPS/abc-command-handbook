@@ -4,6 +4,8 @@
 
 Explore structured LUT implementations starting from a mapped GIA. The experiment requires a current LUT library. Packing four-input LUTs needs a library with a maximum size of seven or ten.
 
+![Mapped GIA and LUT library → Try structured LUTs → Evaluate packing choices](../figures/gia-iff.svg)
+
 ## When to use
 
 Before running the example · [`read_lut`](read_lut.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md)

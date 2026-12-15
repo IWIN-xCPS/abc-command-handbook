@@ -4,6 +4,8 @@
 
 Load timing constraints for a standard-cell design. The new format binds constraints by port names, so load the design first.
 
+![Timing constraint file → Bind by port name → Constraints on the design](../figures/read_constr.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Read a PLA file into the dedicated two-level cover manager.
 
+![PLA input file → Parse product terms → Dedicated PLA workspace](../figures/pla-read.svg)
+
 ## When to use
 
 Use read_pla when an ordinary logic network is needed.

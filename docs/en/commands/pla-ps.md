@@ -4,6 +4,8 @@
 
 Report input and output counts, cubes and literals in the PLA workspace to measure cover compression.
 
+![PLA cover → Count product terms → Separate input/output literals](../figures/pla-ps.svg)
+
 ## When to use
 
 Before running the example · [`|read`](pla-read.md)

@@ -4,6 +4,8 @@
 
 Flatten user hierarchy while preserving mapped technology primitives to inspect cell distribution in a flat design.
 
+![Nested modules → Keep mapped primitives → Flat cell network](../figures/sn-collapse.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

@@ -4,6 +4,8 @@
 
 读入同名的 `.init` 初始化文件，处理无关初值、结构哈希并统一为零初始状态。示例需同时准备 `controller.blif` 与 `controller.init`。
 
+![同名 .init 文件 → 处理未知初值 → 哈希并归一化为零初态](../figures/addinit.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

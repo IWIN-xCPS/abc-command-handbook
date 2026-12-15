@@ -4,6 +4,8 @@
 
 Count satisfying assignments of each local BDD node function. Collapse first to examine complete output functions.
 
+![Local BDD → Count assignments to 1 → Minterms per node](../figures/print_mint.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`bdd`](bdd.md)

@@ -4,6 +4,8 @@
 
 Map to single-output cells, considering repeated pin connections for cut widths of at least five and arithmetic matches at six.
 
+![Single-output cells → Try repeated pins at K ≥ 5 → Match wider cuts](../figures/gia-nf4.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

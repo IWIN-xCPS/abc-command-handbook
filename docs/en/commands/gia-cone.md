@@ -4,6 +4,8 @@
 
 Extract cones for a range of outputs, keeping their structural input support by default. Use the smaller graph to inspect those outputs.
 
+![Output range → Trace fanins backwards → Cone with supporting inputs](../figures/gia-cone.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

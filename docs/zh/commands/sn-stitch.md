@@ -4,6 +4,8 @@
 
 在组合证明图上重接 LOOP 边界，保留状态和宏单元切口。若重接导致可观察的组合环则拒绝。
 
+![证明图 → 重接 LOOP 切口 → 拒绝可观察的环](../figures/sn-stitch.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md) → [`@blast`](sn-blast.md)

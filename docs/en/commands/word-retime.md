@@ -4,6 +4,8 @@
 
 Try relocating register boundaries in an NDR design.
 
+![NDR data path → Try moving registers → New boundary if feasible](../figures/word-retime.svg)
+
 ## When to use
 
 Use the same treatment of I/O delays when comparing paths.

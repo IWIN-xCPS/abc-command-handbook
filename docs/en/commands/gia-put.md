@@ -4,6 +4,8 @@
 
 Rebuild and replace ABC’s current network from the GIA so ordinary commands see the result of `&` operations.
 
+![Balanced GIA from &b → Rebuild the ABC network → Inspect with print_stats · With &get -n before &b, pilot.blif retains the output names match, mux and parity after &put.](../figures/gia-put.svg)
+
 ## When to use
 
 Run this after [`&b`](gia-b.md), [`&if`](gia-if.md) or [`&nf`](gia-nf.md) to inspect their results with [`print_stats`](print_stats.md). To inspect GIA directly use [`&ps`](gia-ps.md).

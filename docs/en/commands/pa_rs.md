@@ -4,6 +4,8 @@
 
 Use placement in resubstitution over eight-input cuts, reusing existing signals with up to two new nodes per replacement.
 
+![8-input cut → Reuse nearby signals → At most two new nodes](../figures/pa_rs.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

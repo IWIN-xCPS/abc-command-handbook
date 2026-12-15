@@ -4,6 +4,8 @@
 
 Construct a miter for LUT cascade synthesis.
 
+![Target function → Model a LUT cascade → Miter for synthesis](../figures/gia-genlutcas.svg)
+
 ## When to use
 
 The inputs must exceed one LUT’s capacity and still fit the full cascade.

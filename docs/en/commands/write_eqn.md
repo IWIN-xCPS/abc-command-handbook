@@ -4,6 +4,8 @@
 
 Write logic functions as equations for manual inspection of intermediate signals.
 
+![Node functions → Name intermediate signals → Equation text](../figures/write_eqn.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

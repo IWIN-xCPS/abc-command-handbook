@@ -4,6 +4,8 @@
 
 Balance logic paths using sums of products. Inspect depth around local two-level expressions.
 
+![Sum of products → Factor and balance terms → Inspect local depth](../figures/gia-sopb.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

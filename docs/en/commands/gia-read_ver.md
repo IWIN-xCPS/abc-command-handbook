@@ -4,6 +4,8 @@
 
 Read a hierarchical Verilog netlist and flatten module boundaries into a GIA for structural designs.
 
+![Structural Verilog → Flatten module instances → Build GIA logic](../figures/gia-read_ver.svg)
+
 ## When to use
 
 Inspect the flattened logic of a hierarchical Verilog netlist in GIA.

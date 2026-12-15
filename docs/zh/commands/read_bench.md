@@ -4,6 +4,8 @@
 
 解析 BENCH 门级连接关系，载入后核对输入、输出和锁存器数量。
 
+![BENCH 门级描述 → 连接门与锁存器 → 带端口名的网络](../figures/read_bench.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`write_bench`](write_bench.md)

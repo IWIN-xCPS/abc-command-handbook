@@ -4,6 +4,8 @@
 
 Optimize an AIG by iteratively reconnecting logic and extracting shared terms. Bound both iterations and time on a first trial.
 
+![AIG connections → Rewire local logic → Extract shared terms](../figures/gia-rewire.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Find assignments asserting each miter output and write them to a file. Simulation and SAT search can be controlled separately.
 
+![Miter outputs → Search for output = 1 → Write witness assignments](../figures/gia-gencex.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

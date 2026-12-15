@@ -4,6 +4,8 @@
 
 Fold separate constraints into a sequential property so later checks can analyze bad outputs on admissible traces.
 
+![Three outputs → Fold in one constraint → Two constrained targets](../figures/fold.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`addflop`](addflop.md) → [`constr`](constr.md)

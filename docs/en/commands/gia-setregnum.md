@@ -4,6 +4,8 @@
 
 Interpret trailing input and output pairs as register boundaries. Use only when the interface already follows that convention.
 
+![Last N input/output pairs → Interpret as Q and D ports → N register boundaries](../figures/gia-setregnum.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

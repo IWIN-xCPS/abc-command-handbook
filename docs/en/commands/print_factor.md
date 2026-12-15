@@ -4,6 +4,8 @@
 
 Print factored expressions for logic nodes. Compare a sum of products with the expression after common factors are pulled out.
 
+![ab + ac → Factor out a → a(b + c)](../figures/print_factor.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

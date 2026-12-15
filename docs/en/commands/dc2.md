@@ -4,6 +4,8 @@
 
 Run rewriting, refactoring and balancing on the current structurally hashed AIG and inspect the cumulative effect of several optimization passes.
 
+![Rewrite, refactor, balance → Rewrite then RewriteZ → RefactorZ then RewriteZ · By default seven passes share one evolving graph. Z allows a change that saves no nodes but may expose a useful factor for a later pass.](../figures/dc2.svg)
+
 ## When to use
 
 After [`strash`](strash.md), start with `dc2 -v` for a quick combinational optimization run. Use [`drw`](drw.md) to tune the rewrite search or [`drf`](drf.md) to set the refactoring cut size independently.

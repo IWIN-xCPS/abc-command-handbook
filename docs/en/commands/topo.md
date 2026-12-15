@@ -4,6 +4,8 @@
 
 Rebuild the logic network by depth-first traversal so each internal node follows its dependencies in topological order.
 
+![Network dependencies → Depth-first rebuild → Fanins before users](../figures/topo.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

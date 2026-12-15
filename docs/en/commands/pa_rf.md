@@ -4,6 +4,8 @@
 
 Refactor local logic using existing placement, with limits of ten inputs per node and sixteen per cone.
 
+![Placed logic cone → Refactor using positions → New local decomposition](../figures/pa_rf.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

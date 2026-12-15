@@ -4,6 +4,8 @@
 
 Split local module workloads into acyclic blocks and verify measured area limits. Indivisible oversized modules are retained and reported.
 
+![Local module logic → Form acyclic blocks → Check area limits](../figures/sn-partition.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

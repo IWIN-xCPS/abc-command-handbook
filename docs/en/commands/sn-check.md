@@ -4,6 +4,8 @@
 
 Check structural consistency across the whole SN design after hierarchy changes or module reinsertion. Verify functionality separately.
 
+![SN hierarchy → Check connections → Structural consistency](../figures/sn-check.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

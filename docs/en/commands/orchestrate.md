@@ -4,6 +4,8 @@
 
 Coordinate rewriting, refactoring and resubstitution on local AIG candidates to compare gains from different transformations.
 
+![One AIG region → Compare three transforms → Select by local gain](../figures/orchestrate.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

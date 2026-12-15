@@ -4,6 +4,8 @@
 
 Report node count, depth and available mapping information for the current GIA.
 
+![pilot.blif after &get -n → Inspect with &ps -x → 20 ANDs · 7 levels · In lev = 7 (5.33), 7 is the maximum depth and 5.33 is the mean across outputs.](../figures/gia-ps.svg)
+
 ## When to use
 
 Run this after [`&get`](gia-get.md) or between two `&` optimization steps. Ordinary [`print_stats`](print_stats.md) reads a different workspace.

@@ -4,6 +4,8 @@
 
 Compute structural choices by partitioned solving. Limit levels and SAT conflicts before using a choice-aware mapper.
 
+![Partitioned AIG → Check equivalence by SAT → Choices for mapping](../figures/dchoice.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

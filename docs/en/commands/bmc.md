@@ -4,6 +4,8 @@
 
 Unroll a sequential circuit for a specified number of frames and use SAT to find a bad output within that horizon.
 
+![Frame 0 · qr = 00 → Frame 1 · qr = 10 → Frame 2 · qr = 11 · In the example q takes en and r takes the old q. Two high inputs make q∧r true in frame 2. A shorter clean prefix cannot prove safety.](../figures/bmc.svg)
+
 ## When to use
 
 Use bounded model checking (BMC) for a short counterexample when a bug may appear soon after reset. For an unbounded safety proof, see [`pdr`](pdr.md).

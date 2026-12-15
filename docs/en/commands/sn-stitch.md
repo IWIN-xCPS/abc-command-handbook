@@ -4,6 +4,8 @@
 
 Reconnect LOOP boundaries on the combinational proof graph while keeping state and macro cuts. Observable cycles prevent stitching.
 
+![Proof graph → Rejoin LOOP cuts → Reject observable cycles](../figures/sn-stitch.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md) → [`@blast`](sn-blast.md)

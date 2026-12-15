@@ -4,6 +4,8 @@
 
 Load precomputed supergate matches after reading the base GENLIB cells that form their gate trees.
 
+![Supergate library → Link base GENLIB gates → Precomputed matches](../figures/read_super.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md)

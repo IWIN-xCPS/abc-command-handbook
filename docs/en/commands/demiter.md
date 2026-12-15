@@ -4,6 +4,8 @@
 
 Try to separate a sequential comparison circuit into its two sides. Use `-d` when paired outputs have yet to be XORed.
 
+![Sequential miter → Separate compared logic → Two sides if recoverable](../figures/demiter.svg)
+
 ## When to use
 
 Before running the example · [`miter`](miter.md)

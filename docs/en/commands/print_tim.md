@@ -4,6 +4,8 @@
 
 Inspect the timing manager attached to the GIA. Verbose mode also reports box-copy information.
 
+![GIA → Attached timing manager → Box copies with -v](../figures/print_tim.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

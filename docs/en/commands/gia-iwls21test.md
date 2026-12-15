@@ -4,6 +4,8 @@
 
 Evaluate a classifier on IWLS 2021 contest data.
 
+![IWLS 2021 samples → Simulate classifier → Compare predicted labels](../figures/gia-iwls21test.svg)
+
 ## When to use
 
 Supply a combinational design with ten outputs, optionally passing the AIGER file alongside the data.

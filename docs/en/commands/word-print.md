@@ -4,6 +4,8 @@
 
 Inspect module and instance statistics for a loaded hierarchy.
 
+![Loaded hierarchy → Group by module → Instance counts](../figures/word-print.svg)
+
 ## When to use
 
 Use %ps to examine a flat word-level network.

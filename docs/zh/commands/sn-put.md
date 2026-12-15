@@ -4,6 +4,8 @@
 
 将先前通过 `@blast` 提取的模块逻辑回填到 SN 设计。先确认保存的模块边界与当前结果仍兼容。
 
+![优化后的 GIA → 匹配保存的边界 → 回填 SN 模块](../figures/sn-put.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md) → [`@blast`](sn-blast.md) → [`@status`](sn-status.md)

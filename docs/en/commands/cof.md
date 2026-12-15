@@ -4,6 +4,8 @@
 
 Fix an input or logic node to 0 or 1 to study the remaining circuit under that assignment.
 
+![f(x,y) = x ∧ y → Fix x = 1 → f(1,y) = y](../figures/cof.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

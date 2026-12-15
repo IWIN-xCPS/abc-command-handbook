@@ -4,6 +4,8 @@
 
 Trace a critical path in a standard-cell network. Map with a library first, then optionally constrain the output and input names. The example has no complete timing constraints. Its large negative slack is a sentinel.
 
+![Mapped endpoint → Follow critical fanins → Gate delays along path](../figures/print_delay.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

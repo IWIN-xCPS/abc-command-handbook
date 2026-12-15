@@ -4,6 +4,8 @@
 
 从当前 AIG 的局部割中收集子图，追加到已启动的 LMS 记录器。可在不同优化阶段重复采集。
 
+![尝试 97 个 AIG 子图 → 筛掉 20 个与 48 个同构项 → LMS 库新增 29 个](../figures/rec_add3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md)

@@ -4,6 +4,8 @@
 
 Add primary outputs that expose mux structures and keep those signals observable through synthesis. Account for the extra ports before comparison.
 
+![Internal mux signals → Expose on new outputs → Keep signals observable](../figures/gia-muxpos.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Search for replacement mappings in windows of an existing LUT cover using SAT. Compare LUT count and levels after remapping.
 
+![Window of mapped LUTs → Search new cover by SAT → Compare LUT count and depth](../figures/gia-satlut.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

@@ -4,6 +4,8 @@
 
 清空专供 FRAIG 合并使用的内部网络快照。确认后续无需恢复这些候选再执行。
 
+![已保存的 AIG 副本 → 清空 FRAIG 快照库 → 当前网络仍可用](../figures/fraig_clean.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`fraig_store`](fraig_store.md)

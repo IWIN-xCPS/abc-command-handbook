@@ -4,6 +4,8 @@
 
 Consider shared control functions and arithmetic covers during mapping. Compare with `&if3` to see whether mux and arithmetic logic use fewer LUTs.
 
+![Shared control and adders → Consider specialized covers → Inspect LUT count](../figures/gia-if4.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

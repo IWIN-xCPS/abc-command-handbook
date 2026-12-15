@@ -4,6 +4,8 @@
 
 Select the largest size in each mapped gate class as one endpoint for drive-strength experiments.
 
+![Mapped gates → Find largest in each class → Maximum drive sizes](../figures/maxsize.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Convert a sequential network into a combinational relation of allowed state transitions. Primary inputs are quantified out by default.
 
+![Current state and inputs → Quantify out inputs → Relation R(state, next)](../figures/qrel.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

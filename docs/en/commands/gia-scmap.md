@@ -4,6 +4,8 @@
 
 Map to standard cells using a shared cover that accounts for buffering and gate sizing.
 
+![Candidate cell covers → Weigh buffering and sizing → Choose a shared cover](../figures/gia-scmap.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

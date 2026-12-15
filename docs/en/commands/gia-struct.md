@@ -4,6 +4,8 @@
 
 Inspect decomposition structures in a current LUT cover. Build the mapping first.
 
+![Current LUT cover → Examine local decompositions → Identify structures in use](../figures/gia-struct.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

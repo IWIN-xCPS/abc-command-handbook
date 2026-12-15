@@ -4,6 +4,8 @@
 
 按组合差异电路顶层的与结构做分解，观察性质目标能否拆成更小的部分。
 
+![组合比较电路 → 分解顶层与结构 → 检查较小的分项](../figures/gia-topand.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

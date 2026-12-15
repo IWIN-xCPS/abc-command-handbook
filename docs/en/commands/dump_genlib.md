@@ -4,6 +4,8 @@
 
 Derive a GENLIB file from the current SCL library using slew and gain settings to reuse a simplified gate cost model.
 
+![SCL timing tables → Apply slew and gain → Simplified GENLIB file](../figures/dump_genlib.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md)

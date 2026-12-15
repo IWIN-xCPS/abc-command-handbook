@@ -4,6 +4,8 @@
 
 Search for positive three-input majority networks for monotone functions.
 
+![Hex table E8 → Search monotone networks → One MAJ gate suffices](../figures/majexact2.svg)
+
 ## When to use
 
 The hexadecimal table `E8` represents three-input majority.

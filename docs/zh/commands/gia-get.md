@@ -4,6 +4,8 @@
 
 将 ABC 当前网络转换到 `&` 命令使用的 GIA 工作区，替换其中原有的图。
 
+![普通工作区 · 14 个节点 → 转成与门和带极性的边 → GIA · 20 个与门 · 以 pilot.blif 为例，print_stats 仍显示原网络。用 &ps 查看刚转换得到的 GIA。](../figures/gia-get.svg)
+
 ## 何时用
 
 普通 [`read`](read.md) 之后要试 [`&b`](gia-b.md) 或 [`&if`](gia-if.md)，先执行 `&get`。若随后要按端口名比较结果，建议用 `&get -n`。从 AIGER 文件直接读入 GIA 可用 [`&read`](gia-read.md)。

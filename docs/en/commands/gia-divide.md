@@ -4,6 +4,8 @@
 
 Split at a logic level and write two AIG files. The backend asserts exactly two parts. A zero level selects the midpoint automatically.
 
+![Layered GIA → Cut at one logic level → Two AIG files](../figures/gia-divide.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

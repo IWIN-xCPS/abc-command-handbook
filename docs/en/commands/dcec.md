@@ -4,6 +4,8 @@
 
 Use the DAR combinational equivalence checker on two designs, or select `-m` for an existing difference circuit.
 
+![Shared input 10 → AND = 0, OR = 1 → Witness of inequivalence](../figures/dcec.svg)
+
 ## When to use
 
 Try it as a second combinational equivalence check alongside `cec`.

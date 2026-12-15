@@ -4,6 +4,8 @@
 
 Load a care condition identifying input regions where behavior must be preserved. Verify input correspondence between the designs.
 
+![Care condition file → Align input signals → Region to preserve](../figures/care_set.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

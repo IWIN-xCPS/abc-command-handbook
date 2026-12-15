@@ -4,6 +4,8 @@
 
 结合节点位置做重代入，在八输入割上尝试复用现有信号，每次最多新增两个节点。
 
+![八输入割 → 结合位置复用信号 → 最多新增两个节点](../figures/pa_rs.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

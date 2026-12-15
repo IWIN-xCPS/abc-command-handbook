@@ -4,6 +4,8 @@
 
 Use rarity-guided sequential simulation to explore register combinations that ordinary random vectors seldom reach.
 
+![Sampled register states → Prioritize rare combinations → Explore new trajectories](../figures/gia-sim3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

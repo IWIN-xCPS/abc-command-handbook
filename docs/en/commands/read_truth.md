@@ -4,6 +4,8 @@
 
 Construct nodes from truth tables. Hexadecimal 8 has bits 1000 and encodes a two-input AND.
 
+![Hex digit 8 → Truth bits 1000 → Two-input AND](../figures/read_truth.svg)
+
 ## When to use
 
 Build a small circuit directly from its truth table without writing a netlist.

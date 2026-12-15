@@ -4,6 +4,8 @@
 
 Find repeated terms in multi-input XOR or AND logic so several branches can share one computation.
 
+![Repeated AND or XOR terms → Compute once → Reuse across branches](../figures/extract.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

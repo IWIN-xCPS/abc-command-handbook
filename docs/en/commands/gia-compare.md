@@ -4,6 +4,8 @@
 
 Compare the structure of two AIG files. Use the default report to locate structural differences and enable functional comparison separately.
 
+![Two AIG files → Match graph structure → Structural differences](../figures/gia-compare.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

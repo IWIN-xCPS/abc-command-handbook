@@ -4,6 +4,8 @@
 
 Use Ivy sequential AIG rewriting to seek replacements in register-related logic. Follow with a sequential equivalence check.
 
+![Register-related logic → Ivy sequential rewriting → Check with SEC afterward](../figures/irws.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

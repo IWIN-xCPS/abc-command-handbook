@@ -4,6 +4,8 @@
 
 Reset latch initialization uniformly or with a bit string whose length matches the latch count.
 
+![Two latches → Apply -S 01 in latch order → q₀ = 0 and q₁ = 1](../figures/init.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

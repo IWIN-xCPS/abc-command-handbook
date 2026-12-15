@@ -4,6 +4,8 @@
 
 Convert an AIG back to logic, resolve unknown initialization, then rehash and normalize the initial state to zero.
 
+![AIG back to logic → Resolve unknowns and rehash → All-zero initial state](../figures/fix_aig.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Use simulation to propose equivalent nodes in a structurally hashed AIG, then use SAT to prove which signals can merge.
 
+![Equal simulation patterns → SAT searches for a mismatch → Split on a witness · With a = 0, a∧(b∨c) and a∧b agree. Input 101 separates them. Merging requires proof that no such difference exists.](../figures/ifraig.svg)
+
 ## When to use
 
 Try `ifraig` if different structures still compute the same function after [`strash`](strash.md). For a direct comparison of two combinational designs, use [`cec`](cec.md). The `ifraig` command replaces the current network with the reduced graph.

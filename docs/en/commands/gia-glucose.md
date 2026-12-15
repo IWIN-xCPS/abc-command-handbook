@@ -4,6 +4,8 @@
 
 Solve DIMACS CNF with Glucose or use the current GIA when no file is given.
 
+![DIMACS CNF or GIA → Run Glucose → Inspect SAT status](../figures/gia-glucose.svg)
+
 ## When to use
 
 Limit conflicts or request CNF output.

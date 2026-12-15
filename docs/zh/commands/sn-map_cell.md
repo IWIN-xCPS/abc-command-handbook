@@ -4,6 +4,8 @@
 
 用 NF 对可达模块定义分别进行标准单元映射，保留层次和状态、宏单元边界。目标库须先由 `@read_lib` 核验。
 
+![可达模块 → 按模块定义运行 NF → 层次化单元网表](../figures/sn-map_cell.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md) → [`@read_lib`](sn-read_lib.md)

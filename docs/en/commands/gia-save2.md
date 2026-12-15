@@ -4,6 +4,8 @@
 
 Maintain a second best-mapping slot. Pair with &save to keep results selected under different objectives.
 
+![Current LUT cover → Check the second record → Update if preferred](../figures/gia-save2.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

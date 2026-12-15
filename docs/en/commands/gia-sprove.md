@@ -4,6 +4,8 @@
 
 Coordinate sequential checking strategies when one engine has exhausted its budget without a decision.
 
+![Sequential property → Coordinate proof strategies → Inspect combined outcome](../figures/gia-sprove.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

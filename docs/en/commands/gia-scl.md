@@ -4,6 +4,8 @@
 
 Perform structural sequential cleanup. Inspect register counts and output cones to see which logic remains.
 
+![Sequential graph → Prune unused structures → Recount registers](../figures/gia-scl.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

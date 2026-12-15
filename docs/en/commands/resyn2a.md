@@ -4,6 +4,8 @@
 
 Alternate balancing and rewriting across eight passes, allowing zero gain later. Compare with `resyn2` to assess refactoring.
 
+![Four balances → Interleave four rewrites → Later rewrites allow ties](../figures/resyn2a.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

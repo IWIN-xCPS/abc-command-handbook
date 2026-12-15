@@ -4,6 +4,8 @@
 
 Combine redundancy removal with resubstitution and optionally split the search into partitions or restarts.
 
+![Search partitions → Remove redundant logic → Reuse existing signals](../figures/gia-rrr.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

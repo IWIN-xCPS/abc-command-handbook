@@ -4,6 +4,8 @@
 
 检视差异电路各输出当前可判定的状态。仍未化简的输出需要另行求解。
 
+![差异电路输出 → 检查化简后的值 → 已确定或仍需求解](../figures/print_miter.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md)

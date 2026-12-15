@@ -4,6 +4,8 @@
 
 Gate outputs with a startup delay chain to hold them low for the first frames. The help’s “true” conflicts with the implemented gating.
 
+![-F 2 starts at 00 → Shift in 1 twice → Outputs open at frame 2](../figures/blockpo.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

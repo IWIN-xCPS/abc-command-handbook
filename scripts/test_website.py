@@ -44,14 +44,23 @@ def check_files():
     for url in re.findall(r'(?:href|src)="([^"]+)"',home):
         if not url.startswith('https://'):
             assert valid_link(ROOT,url),url
+    illustrated=0
     for page in paths:
         body=page.read_text(encoding='utf8')
         assert f'commands/{page.name}"' in home,page
         assert '<title>'+names[page.stem]+' · ' in unescape(body),page
         assert body.count('<h2>')==6 and '<meta name="description"' in body,page
+        source=Path(__file__).resolve().parents[1]/'docs/en/figures'/(page.stem+'.svg')
+        if source.is_file():
+            illustrated+=1
+            assert f'src="../{source.name}"' in body,page
+            assert (ROOT/source.name).read_text(encoding='utf8')==source.read_text(encoding='utf8'),page
+        else:
+            assert '<img ' not in body,page
         for url in re.findall(r'(?:href|src)="([^"]+)"',body):
             if url.startswith('https://'):continue
             assert valid_link(page.parent,url),(page,url)
+    assert illustrated==797,illustrated
     sitemap=ROOT/'sitemap.xml'
     if sitemap.exists():
         urls={x.text for x in ElementTree.parse(sitemap).iterfind('.//{*}loc')}
@@ -74,6 +83,8 @@ def static_reader(browser):
     assert p.locator('#index:target').is_visible()
     p.locator('.command-list a[href$="/rewrite.html"]').click()
     assert p.locator('article h1').inner_text()=='rewrite'
+    p.goto((ROOT/'commands/strash.html').as_uri())
+    assert p.locator('article img[src$="/strash.svg"]').evaluate('el=>el.complete&&el.naturalWidth>0')
     p.close()
     print('Static command navigation and glossary passed with JavaScript disabled.')
 

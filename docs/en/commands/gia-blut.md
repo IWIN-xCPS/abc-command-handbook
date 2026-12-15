@@ -4,6 +4,8 @@
 
 Rebalance logic for a target LUT input capacity. Remap before comparing LUT counts and depth.
 
+![Target LUT capacity → Reshape logic levels → Remap to measure depth](../figures/gia-blut.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

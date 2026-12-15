@@ -4,6 +4,8 @@
 
 Copy the best graph saved by `&save` into the current GIA with its mapping, allowing repeated trials from the same result.
 
+![Best graph from &save → Copy graph and mapping → Reusable working copy](../figures/gia-load.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`&save`](gia-save.md)

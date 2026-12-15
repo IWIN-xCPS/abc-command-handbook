@@ -4,6 +4,8 @@
 
 按库中可匹配的标准单元引导候选选择。`-t` 还会预处理接常量或重复接线的引脚。
 
+![库中的可用单元 → 用 -t 预处理绑脚 → 匹配候选引脚接法](../figures/gia-nf2.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

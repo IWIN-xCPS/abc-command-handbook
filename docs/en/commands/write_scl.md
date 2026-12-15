@@ -4,6 +4,8 @@
 
 Save parsed Liberty data as an SCL library file for later restoration with `read_scl`.
 
+![Parsed Liberty model → Store extracted data → SCL file for read_scl](../figures/write_scl.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md)

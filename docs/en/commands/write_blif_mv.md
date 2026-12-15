@@ -4,6 +4,8 @@
 
 Export BLIF-MV for interchange with tools that handle multivalued netlists.
 
+![Network functions → Encode multivalued logic → BLIF-MV netlist](../figures/write_blif_mv.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

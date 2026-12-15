@@ -4,6 +4,8 @@
 
 Split SOP nodes exceeding a product-term limit into smaller nodes and inspect changes in local size and depth.
 
+![Large SOP node → Limit products per node → Several smaller nodes](../figures/splitsop.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`collapse`](collapse.md) → [`sop`](sop.md)

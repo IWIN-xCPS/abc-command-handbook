@@ -4,6 +4,8 @@
 
 将附属的外部无关项电路取出作为当前网络，便于单独检查哪些输入被排除。
 
+![附属无关项网络 → 提取掩码逻辑 → 掩码成为当前网络](../figures/exdc_get.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

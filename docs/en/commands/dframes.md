@@ -4,6 +4,8 @@
 
 Unroll and simplify sequential logic with a chosen prefix length. Use `-i` to initialize the first frame from the design.
 
+![Initial state with -i → Unroll with prefix frames → Simplified frame logic](../figures/dframes.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Report long combinational paths by sequential endpoint category, separating input-to-register, register-to-register and output paths.
 
+![Sequential endpoints → Group by start and end → Longest paths by type](../figures/gia-print_path.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

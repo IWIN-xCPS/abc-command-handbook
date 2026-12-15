@@ -4,6 +4,8 @@
 
 Merge nodes proved equivalent by SAT sweeping. Graphs with boxes use a dedicated path.
 
+![GIA with or without boxes → SAT sweep candidate pairs → Merge proven equivalents](../figures/gia-sweep.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

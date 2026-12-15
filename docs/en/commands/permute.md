@@ -4,6 +4,8 @@
 
 Randomly permute interfaces or nodes using a fixed seed for repeatability. Restore correspondence before positional comparison.
 
+![Original port indices → Shuffle with fixed seed → Same counts, new ordering](../figures/permute.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

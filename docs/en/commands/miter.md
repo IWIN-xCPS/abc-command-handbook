@@ -4,6 +4,8 @@
 
 Build a circuit whose output flags a difference between two designs, ready for a solver to find a distinguishing input.
 
+![Shared inputs a=1, b=0 → AND = 0, OR = 1 → XOR = 1, mismatch · For implication mode (-i), a violation needs AND = 1 and OR = 0. No input pair can produce that result.](../figures/miter.svg)
+
 ## When to use
 
 Use this to isolate differing outputs, test a one-way implication, or send a comparison to [`sat`](sat.md) or [`write_cnf`](write_cnf.md). For a direct combinational comparison, use [`cec`](cec.md).

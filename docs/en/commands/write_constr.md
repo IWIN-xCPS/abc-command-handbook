@@ -4,6 +4,8 @@
 
 Export active timing constraints to a `.constr` file for reuse in a later run.
 
+![Active timing constraints → Serialize settings → Reusable .constr file](../figures/write_constr.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

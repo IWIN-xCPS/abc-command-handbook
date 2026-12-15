@@ -4,6 +4,8 @@
 
 Construct symmetric functions based on input population count.
 
+![Input bit vector → Count the ones → Output depends on count](../figures/gia-symfun.svg)
+
 ## When to use
 
 A three-input majority asserts when at least two bits are high.

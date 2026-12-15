@@ -4,6 +4,8 @@
 
 Compute a static combinational input order or read an explicit order from a file to guide later BDD construction.
 
+![Combinational inputs → Compute or load ordering → Variable order for BDDs](../figures/order.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

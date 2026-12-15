@@ -4,6 +4,8 @@
 
 Substitute module instances in a hierarchy to compare implementations with matching interfaces.
 
+![Module instance → Match replacement ports → New implementation](../figures/word-graft.svg)
+
 ## When to use
 
 Check widths and port order first.

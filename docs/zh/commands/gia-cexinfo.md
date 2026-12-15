@@ -4,6 +4,8 @@
 
 结合当前 GIA 分析已保存的反例。先运行能找到失败轨迹的验证命令，期间不要更换电路。
 
+![已保存的反例 → 在原 GIA 上追踪 → 查看失败行为](../figures/gia-cexinfo.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&bmc`](gia-bmc.md)

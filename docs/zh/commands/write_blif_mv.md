@@ -4,6 +4,8 @@
 
 将网络导出为 BLIF-MV，便于与多值网表处理工具交换数据。
 
+![网络函数 → 编码多值逻辑 → BLIF-MV 网表](../figures/write_blif_mv.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

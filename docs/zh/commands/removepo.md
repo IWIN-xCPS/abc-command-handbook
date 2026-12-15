@@ -4,6 +4,8 @@
 
 按从零开始的编号移除已固定为常量的输出。默认检查常量 0，`-z` 改查常量 1。
 
+![第 i 个输出 → 默认查常零，-z 查常一 → 匹配时删除该输出](../figures/removepo.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`zeropo`](zeropo.md)

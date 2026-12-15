@@ -4,6 +4,8 @@
 
 Assign short names to word-level objects for compact output. Keep the original design for signal-level debugging.
 
+![Original signal names → Assign compact IDs → Shorter exported names](../figures/word-short_names.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

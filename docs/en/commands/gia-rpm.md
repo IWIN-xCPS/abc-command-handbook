@@ -4,6 +4,8 @@
 
 Check range equivalence at cuts to seek a smaller structural parameterization of the inputs before verification.
 
+![Values reachable at a cut → Check range equivalence → Seek fewer parameters](../figures/gia-rpm.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Simulate a sequential miter using a chosen random seed for repeatability. Multi-output mode can keep searching after finding one failure.
 
+![Seeded simulation → Favor rare register groups → Search for more failures](../figures/sim3.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

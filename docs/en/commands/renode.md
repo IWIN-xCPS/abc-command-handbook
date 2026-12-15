@@ -4,6 +4,8 @@
 
 Group an AIG into larger logic nodes by selecting cuts. Optimize for either SOP cube count or BDD size.
 
+![AIG cuts → Score alternative cuts → Larger logic nodes](../figures/renode.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

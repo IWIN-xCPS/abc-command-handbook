@@ -4,6 +4,8 @@
 
 Add alternatives near critical paths of a LUT network and return a choice AIG. Remap to assess any delay improvement.
 
+![Critical LUT paths → Add structural choices → Remap to compare delay](../figures/speedup.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

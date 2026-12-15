@@ -4,6 +4,8 @@
 
 Append combinational logic to the current AIG, reusing named inputs and adding outputs so both sets of functions can be observed.
 
+![Two combinational designs → Share inputs by name → Both sets of outputs](../figures/append.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

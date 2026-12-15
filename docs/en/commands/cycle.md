@@ -4,6 +4,8 @@
 
 Simulate several cycles and use the resulting state as the new initialization. AIG inputs default to random binary values. Use `-x` for unknowns.
 
+![Current state → Simulate several cycles → Use final state as reset](../figures/cycle.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

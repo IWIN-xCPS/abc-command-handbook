@@ -4,6 +4,8 @@
 
 Pass through the ordinary workspace for sweeping, SOP conversion and factor extraction, then retrieve the hashed result. The sweep step requires a logic network.
 
+![&put mapped GIA → Sweep and extract SOP terms → Hash and retrieve with &get](../figures/gia-fx_.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

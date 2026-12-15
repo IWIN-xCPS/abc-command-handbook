@@ -4,6 +4,8 @@
 
 Encode a six-input LMS library as compact C initializer data for a build that embeds the library.
 
+![Six-input LMS library → Pack subgraph data → C initializer for embedding](../figures/rec_embed3.svg)
+
 ## When to use
 
 This revision also accepts the undocumented `-d` to export the built-in library.

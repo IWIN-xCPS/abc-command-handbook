@@ -4,6 +4,8 @@
 
 Turn a PLA cover into logic.
 
+![PLA rows → Combine product terms → Logic functions](../figures/read_pla.svg)
+
 ## When to use
 
 Check whether the listed products describe the on-set, off-set or don't-care set.

@@ -4,6 +4,8 @@
 
 Read solver status from a verification log produced by write_status to transfer a result between sessions.
 
+![Log from write_status → Recover verification data → Session solver status](../figures/read_status.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md) → [`write_status`](write_status.md)

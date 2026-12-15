@@ -4,6 +4,8 @@
 
 把当前网络导出为 Verilog，可以输出逻辑表达式、映射单元或给定宽度的 LUT 实例。
 
+![当前网络 → 选择 Verilog 表示 → 表达式、单元或 LUT · 执行 if -K 4 后，用 write_verilog -K 4 输出四输入 LUT 实例。写出后当前网络保留。](../figures/write_verilog.svg)
+
 ## 何时用
 
 想交给 HDL 工具检查网表，或要查看每个 LUT 的真值表和接线时使用。普通表达式选默认写法，明确要求 LUT 实例时使用 `-K`。标准简写为 `wv`。

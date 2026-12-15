@@ -4,6 +4,8 @@
 
 根据 Liberty 时序模型做静态时序分析，用来检查映射或调整尺寸后的关键路径。
 
+![映射后的单元 → 按 Liberty 传播延迟 → 关键路径时序](../figures/stime.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 将共用的门表扩展成逐帧抽象。入口还会检查会话记录的帧数，仅给 `-F` 可能仍无法转换。
 
+![统一的门级保留表 → 按已知帧数展开 → 每帧一份保留表](../figures/gia-gla_vta.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&gla`](gia-gla.md)

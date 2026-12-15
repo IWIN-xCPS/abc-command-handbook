@@ -4,6 +4,8 @@
 
 Convert the combinational logic of the current network into an AND-inverter graph (AIG). AND gates with the same inputs and edge polarities share one node.
 
+![a∧b and b∧a → Hash ordered fanin pairs → One shared AND node · The key includes edge polarity. Both orders share one node, but a∧¬b needs a different key.](../figures/strash.svg)
+
 ## When to use
 
 After loading BLIF with [`read`](read.md), run `strash` to prepare for [`rewrite`](rewrite.md), [`refactor`](refactor.md) or [`resub`](resub.md). It replaces the current network in the regular workspace. The standard `abc.rc` defines the shorthand `st`.

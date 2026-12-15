@@ -4,6 +4,8 @@
 
 Profile recurring gate structures in an AIG. NPN classification requires a prior mapping to LUTs with at most three inputs.
 
+![AIG logic → Classify gate structures → Pattern frequencies](../figures/gia-profile.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

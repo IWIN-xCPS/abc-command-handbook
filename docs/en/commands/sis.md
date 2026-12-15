@@ -4,6 +4,8 @@
 
 Send a BLIF network to an external SIS command and reload the result. Use a trusted local SIS installation.
 
+![BLIF network → Run external SIS command → Reload result into ABC](../figures/sis.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 Recover hierarchical boundaries in the current implementation by SAT sweeping. Load the implementation into GIA first and supply a specification with boundary buffers.
 
+![Spec boundary buffers → SAT sweep implementation → Locate matching boundaries](../figures/gia-brecover.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

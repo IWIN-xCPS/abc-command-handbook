@@ -4,6 +4,8 @@
 
 Enumerate feasible assignments for specified window input and output node IDs and write the Boolean relation for local synthesis.
 
+![Window boundary nodes → Enumerate feasible values → Write a Boolean relation](../figures/gia-genrel.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

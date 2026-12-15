@@ -4,6 +4,8 @@
 
 Simulate two combinational AIG files with an optional input mask. Agreement proves equal functions only when every relevant assignment is covered.
 
+![Two AIGs + input mask → Apply identical patterns → Compare sampled outputs](../figures/aigsim.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`write_aiger`](write_aiger.md)

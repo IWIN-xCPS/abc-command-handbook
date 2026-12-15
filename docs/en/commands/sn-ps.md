@@ -4,6 +4,8 @@
 
 Inspect SN size by module. Use `-d` for elaborated object types and widths or `-a` for physical cell counts and Liberty area.
 
+![SN modules → Choose detail level → -d widths or -a area](../figures/sn-ps.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

@@ -4,6 +4,8 @@
 
 Recognize and remove carry-lookahead structures to simplify subsequent analysis of arithmetic logic as adder trees.
 
+![Adder logic → Remove carry lookahead → Inspect the adder tree](../figures/gia-decla.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

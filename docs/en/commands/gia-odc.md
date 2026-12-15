@@ -4,6 +4,8 @@
 
 Force the node to zero and one, then negate the combined output difference. A one marks an unobservable change in this revision, opposite to the polarity described by help.
 
+![Force node to 0 and 1 → Compare affected outputs → 1 means no visible change](../figures/gia-odc.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

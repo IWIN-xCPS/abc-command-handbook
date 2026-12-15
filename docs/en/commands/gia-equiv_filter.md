@@ -4,6 +4,8 @@
 
 Discard disproved speculative reductions.
 
+![Speculative reductions → Apply counterexamples → Remove disproved relations](../figures/gia-equiv_filter.svg)
+
 ## When to use
 
 The session must already hold the indices of refuted SRM outputs.

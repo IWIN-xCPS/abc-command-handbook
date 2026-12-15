@@ -4,6 +4,8 @@
 
 Map priority cuts directly on the GIA and recover LUT area. With structural choices, the defaults retain four nontrivial cuts and remove irrelevant variables.
 
+![GIA nodes → Rank priority cuts → Recover LUT area](../figures/gia-if2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

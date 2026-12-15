@@ -4,6 +4,8 @@
 
 Enumerate the NPN class of a hexadecimal truth table under permutations and input or output complementation.
 
+![Hex truth table → Permute and invert → NPN class members](../figures/print_npn.svg)
+
 ## When to use
 
 Use it to see which truth tables you can obtain by reordering inputs or inverting signals.

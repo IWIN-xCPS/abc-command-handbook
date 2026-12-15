@@ -4,6 +4,8 @@
 
 从 JSONC 网表构造网络，先检查库和单元名称是否匹配。
 
+![JSONC 网表 → 查找库单元 → 逻辑网络](../figures/read_jsonc.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_jsonc`](write_jsonc.md)

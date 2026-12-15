@@ -4,6 +4,8 @@
 
 Locate local functions matching a hexadecimal truth table or import a target function set from an AIG file.
 
+![Target truth table → Compare local functions → Locate matching cones](../figures/gia-funtrace.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

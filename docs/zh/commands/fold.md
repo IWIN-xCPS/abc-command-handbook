@@ -4,6 +4,8 @@
 
 将单独列出的约束折入时序性质，使后续检查能在约束有效的轨迹上分析坏输出。
 
+![三个输出 → 折入其中一个约束 → 剩下两个受约束目标](../figures/fold.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`addflop`](addflop.md) → [`constr`](constr.md)

@@ -4,6 +4,8 @@
 
 Import binary BLIF and pair it with write_bblif to test a network round trip.
 
+![Binary BLIF → Decode logic records → Network for write_bblif](../figures/read_bblif.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`write_bblif`](write_bblif.md)

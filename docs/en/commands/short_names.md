@@ -4,6 +4,8 @@
 
 Shorten input, output and latch names. Keep port names with `-k` if later checks match them by name.
 
+![Ports and latch names → Assign short names → -k preserves port names](../figures/short_names.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Search backward for a single-rail LUT cascade without SAT.
 
+![Four-input AND → r₀ = x₃∧x₂ → r₁ = x₁∧x₀∧r₀](../figures/lutcasdec2.svg)
+
 ## When to use
 
 A timed-out search cannot rule out a feasible cascade.

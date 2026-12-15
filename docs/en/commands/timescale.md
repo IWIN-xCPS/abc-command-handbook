@@ -4,6 +4,8 @@
 
 Rescale timing information already on the ordinary network. The design needs an attached timing manager.
 
+![Existing timing data → Apply scale factor → Rescaled times](../figures/timescale.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

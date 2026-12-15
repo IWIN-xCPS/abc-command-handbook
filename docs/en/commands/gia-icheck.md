@@ -4,6 +4,8 @@
 
 Run a specialized induction check over a selected number of frames and search for a smaller sufficient set of next-state functions.
 
+![Bounded transition frames → Select next-state functions → Check the induction step](../figures/gia-icheck.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

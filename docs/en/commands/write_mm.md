@@ -4,6 +4,8 @@
 
 Save the mapped ordinary network for reloading with read_mm.
 
+![Mapped ordinary network → Preserve cell structure → File for read_mm](../figures/write_mm.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

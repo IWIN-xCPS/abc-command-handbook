@@ -4,6 +4,8 @@
 
 Rehash the GIA to share nodes with identical inputs and polarities. Select how to handle explicit multiplexers.
 
+![Matching fanin signals → Hash including polarities → One shared AND node](../figures/gia-st.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

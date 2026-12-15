@@ -4,6 +4,8 @@
 
 Find parameter values that force one combinational output high for every assignment of the remaining inputs. The first P primary inputs are parameters.
 
+![First P inputs as parameters → Test all other inputs → Seek ∃p ∀x f(p,x) = 1](../figures/gia-qbf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 从 `&save` 保存的最佳图复制出当前 GIA，连同已有映射一起恢复，方便从同一结果重试。
 
+![由 &save 保存的最佳图 → 复制图及映射 → 可重复恢复的工作副本](../figures/gia-load.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`&save`](gia-save.md)

@@ -4,6 +4,8 @@
 
 Run three rewrites with relaxed level limits. The last two allow zero gain to change the structure available to later searches.
 
+![Rewrite with relaxed levels → Allow zero gain twice → Inspect final depth](../figures/src_rw.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

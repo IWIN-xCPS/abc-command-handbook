@@ -4,6 +4,8 @@
 
 Recover area structurally after cell mapping. With `-R` at least 2 the search can consider local two-cell decompositions.
 
+![Cell mapping → Try two cells with -R 2 → Recover area structurally](../figures/gia-nf3.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

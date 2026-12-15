@@ -4,6 +4,8 @@
 
 Attach external don’t-cares from a file. Marked inputs may permit implementation differences, so verify the mask first.
 
+![External mask file → Attach to current design → Excluded input patterns](../figures/exdc_set.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

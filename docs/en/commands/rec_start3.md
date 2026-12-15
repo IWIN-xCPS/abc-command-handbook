@@ -4,6 +4,8 @@
 
 Start recording AIG subgraphs.
 
+![Choose subgraph input limit → Start or reopen LMS storage → Ready for rec_add3](../figures/rec_start3.svg)
+
 ## When to use
 
 Omit the filename for fresh storage or load an existing AIGER library.

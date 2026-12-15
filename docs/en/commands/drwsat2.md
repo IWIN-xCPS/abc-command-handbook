@@ -4,6 +4,8 @@
 
 Hash first, alternate DAR rewriting, refactoring and balancing, and merge signals midway with a low-conflict `ifraig` pass.
 
+![Hash and optimize with DAR → Merge via ifraig -C 20 → Continue DAR passes](../figures/drwsat2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

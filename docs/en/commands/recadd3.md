@@ -4,6 +4,8 @@
 
 Sample subgraphs across hashing, balancing, compression and mapping stages. Start `rec_start3` before this script.
 
+![Active recorder → Sample six synthesis stages → Accumulate LMS alternatives](../figures/recadd3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md) → [`read`](read.md)

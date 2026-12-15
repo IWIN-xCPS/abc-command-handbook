@@ -4,6 +4,8 @@
 
 将适用的乘法运算交给 UltraScale+ DSP 原语，检查哪些运算能利用专用算术资源。
 
+![乘法器 → 检查 DSP 适用条件 → UltraScale+ DSP 单元](../figures/sn-map_dsp.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md)

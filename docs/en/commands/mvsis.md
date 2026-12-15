@@ -4,6 +4,8 @@
 
 Exchange the network with an external MVSIS process through BLIF and invoke its command. Use a trusted local installation.
 
+![Current network → Exchange BLIF with MVSIS → Reload processed network](../figures/mvsis.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

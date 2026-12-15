@@ -4,6 +4,8 @@
 
 Clean dangling logic, propagate constants and bypass removable buffers and inverters in a logic network.
 
+![x = a∧0 → Propagate x = 0 → y = b∨x becomes b · Once y can use b directly, x can disappear if it has no remaining users. Sweep applies these simplifications across the logic network.](../figures/sweep.svg)
+
 ## When to use
 
 Run `sweep` (alias `sw`) after [`read`](read.md) and before [`strash`](strash.md). For just the logic unreachable from outputs, try [`cleanup`](cleanup.md). To merge functionally equivalent nodes in an already hashed AIG, try [`ifraig`](ifraig.md).

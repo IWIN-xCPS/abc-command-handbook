@@ -4,6 +4,8 @@
 
 Compare internal signals in two BLIF files and write cross-network equivalence classes to trace differently named logic.
 
+![Two BLIF networks → Match internal functions → Equivalence classes on disk](../figures/dump_equiv.svg)
+
 ## When to use
 
 Trace equivalent internal logic when signal names have changed.

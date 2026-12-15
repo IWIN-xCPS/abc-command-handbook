@@ -4,6 +4,8 @@
 
 Alternate memory abstraction and counterexample checks to reduce the amount of stored state represented explicitly during verification.
 
+![Memory state → Abstract storage → Check counterexample](../figures/word-memabs.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

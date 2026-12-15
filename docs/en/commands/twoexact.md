@@ -4,6 +4,8 @@
 
 Synthesize a function exactly with two-input gates. Optional structural guidance restricts the search.
 
+![Four-input AND → u = a∧b, v = c∧d → Third gate computes u∧v](../figures/twoexact.svg)
+
 ## When to use
 
 Look for a small implementation of a given function using two-input gates.

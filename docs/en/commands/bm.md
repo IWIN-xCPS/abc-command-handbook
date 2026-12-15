@@ -4,6 +4,8 @@
 
 Check whether two networks match under port permutations.
 
+![a∧¬b versus b∧¬a → Swap inputs a and b → Functions now match](../figures/bm.svg)
+
 ## When to use
 
 The input-only mode `-P` triggered an assertion in this build when comparing a simple AND with an OR.

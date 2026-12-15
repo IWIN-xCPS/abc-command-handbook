@@ -4,6 +4,8 @@
 
 沿用当前寄存器初态分类做进一步的多帧实验，用新结果替换原分类。
 
+![已保存的初态分类 → 跨多个时帧扩展 → 更新寄存器分类](../figures/gia-maxi.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&inse`](gia-inse.md)

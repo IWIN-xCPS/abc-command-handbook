@@ -4,6 +4,8 @@
 
 Connect up to 16 AIGER modules in hierarchical Verilog. Each stage must supply enough outputs for the next stage’s inputs.
 
+![AIGER modules → Connect stages by port → Hierarchical Verilog](../figures/gia-gen_hie.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

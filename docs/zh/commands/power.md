@@ -4,6 +4,8 @@
 
 结合 Liberty 模型和跨帧开关活动估计功耗。前缀帧可用于让电路先运行一段时间。
 
+![前缀帧预热 → 统计开关活动 → 用 Liberty 估算功耗](../figures/power.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

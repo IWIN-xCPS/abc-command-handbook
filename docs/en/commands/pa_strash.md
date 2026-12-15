@@ -4,6 +4,8 @@
 
 Convert a placed cell network into a hashed AIG whose new nodes inherit the centers of their source cells.
 
+![Placed cells → Hash AND nodes → Inherit cell centers](../figures/pa_strash.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`pa_place`](pa_place.md)

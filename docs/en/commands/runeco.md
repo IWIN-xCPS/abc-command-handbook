@@ -4,6 +4,8 @@
 
 Compute ECO patch functions from implementation, specification and signal weights in the 2017 ICCAD contest format.
 
+![Design, spec, net weights → Choose taps by cost → ECO patch functions](../figures/runeco.svg)
+
 ## When to use
 
 Look for a local patch given the original implementation, a revised specification and candidate signal costs.

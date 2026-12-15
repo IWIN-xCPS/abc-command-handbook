@@ -4,6 +4,8 @@
 
 对两个组合 AIG 文件做仿真，可按掩码选择输入。只有覆盖全部相关赋值时，仿真一致才足以证明函数相同。
 
+![两个 AIG 与输入掩码 → 施加相同输入模式 → 比较采样输出](../figures/aigsim.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`write_aiger`](write_aiger.md)

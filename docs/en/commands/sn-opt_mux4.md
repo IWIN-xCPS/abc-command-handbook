@@ -4,6 +4,8 @@
 
 Balance mux trees and compress triplets for four-input LUTs before mapping selection logic.
 
+![Mux tree → Balance and group triples → Logic for 4-input LUTs](../figures/sn-opt_mux4.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

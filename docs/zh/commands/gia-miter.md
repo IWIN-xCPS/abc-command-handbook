@@ -4,6 +4,8 @@
 
 将当前 GIA 与另一份 AIGER 的对应输出逐对比较，构建差异电路。接下来还需证明差异输出能否为 1。
 
+![GIA 与 AIGER 电路 → 对应输出异或 → 待验证的比较电路](../figures/gia-miter.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

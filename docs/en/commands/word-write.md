@@ -4,6 +4,8 @@
 
 Export the word-level design. A .ndr suffix selects the NDR writer. Other names take the Verilog path.
 
+![Word network → Check filename suffix → .ndr → NDR, else Verilog](../figures/word-write.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

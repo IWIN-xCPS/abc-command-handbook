@@ -4,6 +4,8 @@
 
 Alternate rewriting and resubstitution while increasing the cut bound from 6 to 12. Compare with `src_rw` to assess the added resubstitution passes.
 
+![Rewrite then resubstitute → Grow cut limit from 6 to 12 → Compare with src_rw](../figures/src_rws.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

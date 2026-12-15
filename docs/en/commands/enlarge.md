@@ -4,6 +4,8 @@
 
 Enlarge a verification target with states that can reach it within several steps, changing the starting set for reachability analysis.
 
+![Original target set → Add bounded predecessors → Expanded reachability target](../figures/enlarge.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Trace delays through a LUT network to locate critical paths. Keep the unit-delay or LUT-library model consistent across mappings.
 
+![LUT delay model → Propagate arrival times → Trace critical paths](../figures/trace.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 将 GIG 文件中的设计读入 GIA 工作区。
 
+![GIG 设计 → 解析电路图 → GIA 工作区](../figures/gia-read_gig.svg)
+
 ## 何时用
 
 读取后用 &ps 核对接口和规模。

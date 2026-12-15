@@ -4,6 +4,8 @@
 
 Replay a counterexample to refine candidate sequential equivalences. Check that both the candidate data and a counterexample exist first, since this revision can crash without a trace.
 
+![Saved counterexample → Replay on signal classes → Split diverging candidates](../figures/gia-resim.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md) → [`&int2`](gia-int2.md) → [`print_status`](print_status.md)

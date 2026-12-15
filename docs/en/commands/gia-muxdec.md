@@ -4,6 +4,8 @@
 
 Restructure functions into six-variable cofactors and mux trees. The command accepts 7 to 26 combinational inputs and truth-table cost grows quickly with width.
 
+![7 to 26 inputs → Form six-variable cofactors → Select through a mux tree](../figures/gia-muxdec.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

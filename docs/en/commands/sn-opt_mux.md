@@ -4,6 +4,8 @@
 
 Share repeated data alternatives in mux cones feeding registers to reduce duplicate selection logic.
 
+![Muxes feeding registers → Share repeated inputs → Reduced selection logic](../figures/sn-opt_mux.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

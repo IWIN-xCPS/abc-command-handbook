@@ -4,6 +4,8 @@
 
 Map GIA combinational logic into a loaded standard-cell library and record the selected gates and pin connections on the graph.
 
+![GIA and cell library → Match cuts to cells → Bind gates and pins · With teaching.genlib, pilot.blif maps to 15 cells. After &put, print_stats reports area 21.50 and delay 4.90.](../figures/gia-nf.svg)
+
 ## When to use
 
 Use this after optimization in the `&` workspace to compare cell area and delay. Load gates with [`read_genlib`](read_genlib.md). For the ordinary network try [`map`](map.md). For FPGA lookup tables (LUTs) use [`&if`](gia-if.md).

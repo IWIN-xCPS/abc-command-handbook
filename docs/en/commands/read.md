@@ -2,7 +2,9 @@
 
 [简体中文](../../zh/commands/read.md)
 
-Load a circuit with the reader selected by its file extension. A normal read replaces the current network. Use `-g` to put a netlist directly in ABC9’s `&` workspace.
+Load a circuit with the reader selected by its file extension. A normal read replaces the current network. To copy the example into ABC9’s `&` workspace, use `strash` followed by `&get`. Direct import with `-g` requires a compatible netlist.
+
+![pilot.blif → Dispatch by suffix → Current network · In the default workspace, print_stats shows 10 inputs, 3 outputs and no latches. For this BLIF, run strash and then &get to copy it into GIA.](../figures/read.svg)
 
 ## When to use
 

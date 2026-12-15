@@ -4,6 +4,8 @@
 
 Optimize and remap LUTs with SAT, aiming by default to reduce count without increasing LUT depth. Unmapped inputs get an initial cover first.
 
+![Initial LUT mapping → Optimize and remap by SAT → Save LUTs within depth bound](../figures/gia-mfs2.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

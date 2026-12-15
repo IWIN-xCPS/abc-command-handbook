@@ -4,6 +4,8 @@
 
 Bind existing SOP nodes individually to matching library gates. Use it when node boundaries are fixed and only cell bindings are missing.
 
+![Fixed SOP nodes → Match each function → One gate per matched node](../figures/attach.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md)

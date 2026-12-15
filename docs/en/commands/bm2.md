@@ -4,6 +4,8 @@
 
 Look for input and output permutations that align two networks. First check that the respective port counts agree.
 
+![Compare port counts → Search I/O permutations → Corresponding port pairs](../figures/bm2.svg)
+
 ## When to use
 
 Try it when two netlists have different port orders and the correspondence is unknown.

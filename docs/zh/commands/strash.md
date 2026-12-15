@@ -4,6 +4,8 @@
 
 把当前网络的组合逻辑转换成与反相器图（AIG），让输入和极性都相同的与门共享一个节点。
 
+![a∧b 与 b∧a → 将扇入对排序后做哈希 → 共用一个与节点 · 哈希键包含边的极性。交换输入次序仍能共享节点，但 a∧¬b 的键不同。](../figures/strash.svg)
+
 ## 何时用
 
 用 [`read`](read.md) 读入 BLIF 后，如果计划运行 [`rewrite`](rewrite.md)、[`refactor`](refactor.md) 或 [`resub`](resub.md)，先执行 `strash`。它在普通工作区替换当前网络，标准 `abc.rc` 将它缩写为 `st`。

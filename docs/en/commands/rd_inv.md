@@ -4,6 +4,8 @@
 
 Redistribute inversions using polarity relationships of self-dual and self-anti-dual functions in an AIG. Recheck combinational equivalence afterward.
 
+![Self-dual f → Invert all inputs → f(¬x) = ¬f(x)](../figures/rd_inv.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

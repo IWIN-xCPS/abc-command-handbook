@@ -4,6 +4,8 @@
 
 查看当前 LMS 库中已记录的 AIG 子图统计，用于判断新增样本是否扩展了库。
 
+![LMS 记录库 → 示例含 29 个子图 → 对应 23 个函数类](../figures/rec_ps3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md) → [`rec_add3`](rec_add3.md)

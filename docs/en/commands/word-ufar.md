@@ -4,6 +4,8 @@
 
 Run UFAR verification with uninterpreted functions on a loaded word-level design. An empty workspace returns before option parsing.
 
+![Word operations → Uninterpreted functions → UFAR verification](../figures/word-ufar.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

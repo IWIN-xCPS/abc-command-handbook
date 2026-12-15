@@ -4,6 +4,8 @@
 
 Run experimental word-level memory analysis or simulation. Inspect the selected branch before using a test result.
 
+![Word-level memory → Choose test branch → Analysis or simulation](../figures/word-test.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

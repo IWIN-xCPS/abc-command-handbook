@@ -4,6 +4,8 @@
 
 Send the network to DOT and a viewer. Use write_dot to export graph data without opening a viewer.
 
+![Network nodes → Generate DOT graph → External circuit view](../figures/show.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

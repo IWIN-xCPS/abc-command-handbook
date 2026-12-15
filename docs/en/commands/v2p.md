@@ -4,6 +4,8 @@
 
 Convert an existing variable-timeframe abstraction to gate-level form, write `1.aig` and run PDR. Check the abstraction state and fixed output filename first.
 
+![Timeframe abstraction → Convert to gates, save 1.aig → PDR on the derived network](../figures/v2p.svg)
+
 ## When to use
 
 Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias v2p` to inspect this sequence.

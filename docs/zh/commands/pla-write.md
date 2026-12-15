@@ -4,6 +4,8 @@
 
 把 PLA 工作区的乘积项写出到指定文件。显式给出 .pla 文件名便于识别格式。
 
+![PLA 工作区 → 写出乘积项 → 生成 .pla 文件](../figures/pla-write.svg)
+
 ## 何时用
 
 示例准备步骤 · [`|read`](pla-read.md)

@@ -4,6 +4,8 @@
 
 从验证日志恢复求解状态，配合 write_status 在会话间传递结果。
 
+![write_status 日志 → 恢复验证数据 → 会话求解状态](../figures/read_status.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md) → [`write_status`](write_status.md)

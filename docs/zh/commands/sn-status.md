@@ -4,6 +4,8 @@
 
 对照 SN 版本、上次提取边界和当前 GIA，判断能否用 `@put` 或 `@put -n` 安全回填模块。
 
+![SN 版本与 GIA → 检查保存的边界 → 能否用 @put 回填](../figures/sn-status.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md) → [`@blast`](sn-blast.md)

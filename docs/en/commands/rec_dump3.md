@@ -4,6 +4,8 @@
 
 Write recorded subgraphs as an AIGER library or request text or binary truth tables when only functions are needed.
 
+![Recorded subgraphs → Normalize implementations → AIGER or truth tables](../figures/rec_dump3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md) → [`rec_add3`](rec_add3.md)

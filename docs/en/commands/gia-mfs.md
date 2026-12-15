@@ -4,6 +4,8 @@
 
 Use local don’t-cares to remove LUT inputs or replace dependencies in an existing cover. Check for LUT mapping with `&ps` first.
 
+![Mapped LUT inputs → Exploit local don't-cares → Drop or replace inputs](../figures/gia-mfs.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

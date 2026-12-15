@@ -4,6 +4,8 @@
 
 Copy combinational port names by position from the ordinary network to the GIA. Counts are checked, so verify the ordering separately.
 
+![Ordinary ABC port names → Match ports by position → GIA port names](../figures/gia-move_names.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

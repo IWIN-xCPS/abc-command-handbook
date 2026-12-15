@@ -4,6 +4,8 @@
 
 Generate an adder tree from bit counts per column, write `out.blif` and load it as the current network.
 
+![Bit counts per column → Build an adder tree → Write and reload out.blif](../figures/genat.svg)
+
 ## When to use
 
 Generate an adder tree when you know how many bits must be summed in each column.

@@ -4,6 +4,8 @@
 
 Export the current network as BLIF text for inspection, reloading or another logic tool.
 
+![Balanced network → Encode nodes as BLIF → balanced.blif · Compare pilot.blif with balanced.blif using cec. Their logic depths differ but all three outputs agree.](../figures/write_blif.svg)
+
 ## When to use
 
 Use this to save optimized logic or inspect functions after LUT mapping. To retain AND nodes and complemented edges, see [`write_aiger`](write_aiger.md). The standard alias is `wl`.

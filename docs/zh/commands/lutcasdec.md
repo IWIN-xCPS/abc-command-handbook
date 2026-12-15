@@ -4,6 +4,8 @@
 
 将单输出 AIG 分解成有限级 LUT 级联。可控制级间直连轨道数和共享变量数量。
 
+![单输出 AIG → 限定 M 级、每级 K 个引脚 → 通过级间信号连接 LUT](../figures/lutcasdec.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`cone`](cone.md) → [`strash`](strash.md)

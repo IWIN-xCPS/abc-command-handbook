@@ -4,6 +4,8 @@
 
 Expand the AIG into an algebraic polynomial to inspect arithmetic terms and signs. Signed interpretation is optional.
 
+![AIG and sign convention → Expand algebraically → Polynomial terms](../figures/gia-polyn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

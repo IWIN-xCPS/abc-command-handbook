@@ -4,6 +4,8 @@
 
 Transfer input, output and latch names from another network. Matching counts permit pairing, but verify bit order too.
 
+![Reference port names → Pair interfaces in order → Renamed ports and latches](../figures/move_names.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

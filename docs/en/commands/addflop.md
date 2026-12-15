@@ -4,6 +4,8 @@
 
 Add a dummy register to a register-free AIG to exercise flows that require sequential input.
 
+![Combinational AIG → Add a dummy register → Sequential test case](../figures/addflop.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

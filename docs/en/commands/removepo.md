@@ -4,6 +4,8 @@
 
 Remove a constant output by zero-based index. The default tests for constant 0 and `-z` selects constant 1.
 
+![Output at index i → Check for 0 (or 1 with -z) → Remove matching output](../figures/removepo.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`zeropo`](zeropo.md)

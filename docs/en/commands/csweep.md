@@ -4,6 +4,8 @@
 
 Sweep a structurally hashed network using local cuts. Bound cut inputs and candidate cuts per node independently.
 
+![Hashed AIG → Enumerate K-leaf cuts → Sweep local cones](../figures/csweep.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

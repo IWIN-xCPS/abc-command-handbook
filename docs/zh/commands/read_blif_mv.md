@@ -4,6 +4,8 @@
 
 读入多值 BLIF。先核对变量取值域与编码，再比较转换后的二值网络。
 
+![BLIF-MV 变量 → 编码多值取值域 → 二值逻辑网络](../figures/read_blif_mv.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`write_blif_mv`](write_blif_mv.md)

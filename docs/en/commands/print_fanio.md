@@ -4,6 +4,8 @@
 
 Report fanin and fanout distributions to identify wide nodes or widely shared signals.
 
+![Network nodes → Count incoming/outgoing arcs → Fanin and fanout histograms](../figures/print_fanio.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

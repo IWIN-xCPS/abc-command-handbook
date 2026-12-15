@@ -4,6 +4,8 @@
 
 在已映射网络中试用互补极性的门实现来节省面积。优化后应另查路径延迟。
 
+![已映射逻辑 → 尝试互补极性的门 → 比较映射面积](../figures/phase_map.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

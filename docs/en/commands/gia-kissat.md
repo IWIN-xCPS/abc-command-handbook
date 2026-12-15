@@ -4,6 +4,8 @@
 
 The current GIA uses Kissat’s integrated API by default. A DIMACS filename instead selects the external Kissat executable.
 
+![GIA or DIMACS file → Internal or external Kissat → Read the SAT verdict](../figures/gia-kissat.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

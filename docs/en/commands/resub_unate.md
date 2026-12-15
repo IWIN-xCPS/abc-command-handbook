@@ -4,6 +4,8 @@
 
 Use unateness to solve a resubstitution instance with separate limits on result nodes and binate divisors considered.
 
+![Reusable input signals → Screen binate divisors → Seek a bounded-size result](../figures/resub_unate.svg)
+
 ## When to use
 
 Try narrowing a resubstitution search when you can exploit monotonicity.

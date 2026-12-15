@@ -4,6 +4,8 @@
 
 Build a QBF miter for inductive invariant search. This revision supports one frame and one LUT with enough register inputs.
 
+![One transition frame → One LUT for an invariant → QBF miter for induction](../figures/gia-genqbf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Export a network as a set of Bookshelf placement files. Even a single AND gate can cause the exporter to abort.
 
+![Placement network → Try Bookshelf export → May abort even for one AND](../figures/write_book.svg)
+
 ## When to use
 
 Use this entry to identify the shared filename prefix in a placement script. Save your design and inspect any export in a separate directory.

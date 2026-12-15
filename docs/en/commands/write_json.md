@@ -4,6 +4,8 @@
 
 Serialize the JSON objects stored by read_json. Use a netlist writer for the ordinary logic network.
 
+![Session JSON objects → Serialize stored data → JSON document](../figures/write_json.svg)
+
 ## When to use
 
 Before running the example · [`read_json`](read_json.md)

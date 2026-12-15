@@ -4,6 +4,8 @@
 
 Collapse buffer trees in a mapped network. Inverter removal also needs to track input polarity.
 
+![Buffered network → Collapse buffer trees → Direct driver connections](../figures/unbuffer.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

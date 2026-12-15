@@ -4,6 +4,8 @@
 
 Collect subgraphs from local AIG cuts into an active LMS recorder. Repeat at different optimization stages.
 
+![97 AIG subgraphs → Reject 20, skip 48 isomorphs → 29 additions to LMS](../figures/rec_add3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md)

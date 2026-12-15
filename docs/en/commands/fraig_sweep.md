@@ -4,6 +4,8 @@
 
 Sweep a logic network for functionally equivalent signals. For a hashed input, use an AIG reduction command.
 
+![Logic network → Find equivalent signals → Share common functions](../figures/fraig_sweep.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

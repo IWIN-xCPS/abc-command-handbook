@@ -4,6 +4,8 @@
 
 Derive choices from alternative synthesis results so a later mapper can use different local boundaries.
 
+![Alternative synthesis runs → Gather structural choices → Offer new cut boundaries](../figures/gia-synch2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

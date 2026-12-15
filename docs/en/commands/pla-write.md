@@ -4,6 +4,8 @@
 
 Write the PLA workspace's products to a file. Give it an explicit .pla name to identify the format.
 
+![PLA workspace → Serialize product terms → Output .pla file](../figures/pla-write.svg)
+
 ## When to use
 
 Before running the example · [`|read`](pla-read.md)

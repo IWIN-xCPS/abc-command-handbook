@@ -4,6 +4,8 @@
 
 移除附在当前网络上的外部无关项，便于恢复按完整输入空间检查的流程。
 
+![带外部无关项的设计 → 移除外部掩码 → 恢复完整输入空间](../figures/exdc_free.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

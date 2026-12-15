@@ -4,6 +4,8 @@
 
 查看由 `read_cell` 加载的 IF 单元库，确认当前可供匹配的单元描述。
 
+![IF 单元库条目 → 查看输入引脚数 → 核对列出的延迟值](../figures/print_cell.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_cell`](read_cell.md)

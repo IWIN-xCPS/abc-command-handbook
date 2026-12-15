@@ -4,6 +4,8 @@
 
 Normalize recognized adder trees before arithmetic comparison. If recognition fails, the resulting graph is a copy of the input.
 
+![Arithmetic GIA → Identify adder trees → Normalize matching regions](../figures/gia-anorm.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

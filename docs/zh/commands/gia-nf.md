@@ -4,6 +4,8 @@
 
 把 GIA 的组合逻辑映射到已加载的标准单元库，在图中记录选中的门和引脚连接。
 
+![GIA 与标准单元库 → 将割匹配到单元 → 绑定门和引脚 · 用 teaching.genlib 映射 pilot.blif 得到 15 个单元。执行 &put 后，print_stats 显示面积 21.50、延迟 4.90。](../figures/gia-nf.svg)
+
 ## 何时用
 
 已经在 `&` 工作区完成优化，想比较门面积与延迟时用。先用 [`read_genlib`](read_genlib.md) 加载门库。普通当前网络可试 [`map`](map.md)，FPGA 查找表（LUT）目标用 [`&if`](gia-if.md)。

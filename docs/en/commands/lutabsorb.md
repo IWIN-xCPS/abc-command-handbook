@@ -4,6 +4,8 @@
 
 Absorb a shared LUT into its fanouts only when every resulting function fits the target LUT size.
 
+![x = a∧b, f(x,c,d,e) → Expand to a,b,c,d,e → Five inputs exceed K = 4](../figures/lutabsorb.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

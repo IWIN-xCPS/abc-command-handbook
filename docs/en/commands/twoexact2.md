@@ -4,6 +4,8 @@
 
 Build a two-input-gate synthesis problem from a truth table or current network and install the implementation on success.
 
+![Truth table or network → Search two-input gates → Install solution on success](../figures/twoexact2.svg)
+
 ## When to use
 
 Use this search when you want the new two-input implementation to become the current network.

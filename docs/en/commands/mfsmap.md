@@ -4,6 +4,8 @@
 
 Exploit don’t-cares in a cell-mapped network. The default reduces area under the initial GENLIB block-delay bound.
 
+![Cell-mapped network → Exploit don't-cares → Trade area under delay cap](../figures/mfsmap.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 保存当前实现供稍后合并。优化前后各保存一次，再用 `fraig_restore` 同时利用两种结构。
 
+![当前实现 → 检查接口 → 快照供 fraig_restore 使用](../figures/fraig_store.svg)
+
 ## 何时用
 
 本例在普通工作区的与反相图（AIG）上操作。

@@ -4,6 +4,8 @@
 
 查看附着在当前网络上的外部无关条件及其规模，帮助界定等价检查中忽略的输入情形。
 
+![当前网络 → 检查外部无关条件 → 附属网络规模](../figures/print_exdc.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

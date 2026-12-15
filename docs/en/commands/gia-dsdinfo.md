@@ -4,6 +4,8 @@
 
 Inspect disjoint-support relationships for one input. The matrix path requires a single-output graph, so extract the target cone first.
 
+![Single-output cone → Select one input → Inspect support relations](../figures/gia-dsdinfo.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&cone`](gia-cone.md)

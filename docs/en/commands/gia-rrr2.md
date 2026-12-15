@@ -4,6 +4,8 @@
 
 Try redundancy removal and resubstitution with the built-in SAT path. This build accepts one worker and can retain final polishing that grows neither area nor depth.
 
+![Single SAT worker → Test removals and reuse → Check both area and depth](../figures/gia-rrr2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Derive a fresh factored expression from a local truth table and try to implement the same function with fewer AND nodes.
 
+![(a∧b) ∨ (a∧c) → Factor out a → a ∧ (b∨c) · In isolation the AIG needs two ANDs instead of three. Shared branches may have to stay for other outputs.](../figures/refactor.svg)
+
 ## When to use
 
 Try `refactor` when several branches repeat a condition or when the four-input scope of [`rewrite`](rewrite.md) is too small. It requires a structurally hashed AIG with no choice nodes. Run [`strash`](strash.md) to create one. With `abc.rc` loaded, `rf` expands to `refactor` and `rfz` to `refactor -z`.

@@ -4,6 +4,8 @@
 
 Inspect the loaded box library to check complex block interfaces and timing models against the design.
 
+![Box delay table → Output row × input column → Arc delay or missing arc](../figures/print_box.svg)
+
 ## When to use
 
 Before running the example · [`read_box`](read_box.md)

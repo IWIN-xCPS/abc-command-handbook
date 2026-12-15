@@ -4,6 +4,8 @@
 
 Check whether logic conditions can sensitize long paths and try to eliminate false paths. Bound the slack range and runtime.
 
+![Long paths → Test path sensitization → Try to remove false paths](../figures/gia-false.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

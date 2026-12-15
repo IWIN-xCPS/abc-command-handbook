@@ -4,6 +4,8 @@
 
 Interpret the ordinary network as a candidate invariant.
 
+![Ordinary network → Interpret logic as clauses → Candidate invariant](../figures/inv_put.svg)
+
 ## When to use
 
 Match its variables to state bits and check inductiveness.

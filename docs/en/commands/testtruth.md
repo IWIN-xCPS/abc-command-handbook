@@ -4,6 +4,8 @@
 
 Report AND counts and levels for a binary batch of truth tables.
 
+![Binary truth tables → Build logic for each → AND counts and levels](../figures/testtruth.svg)
+
 ## When to use
 
 Supply enough functions because the implementation prints the first five entries.

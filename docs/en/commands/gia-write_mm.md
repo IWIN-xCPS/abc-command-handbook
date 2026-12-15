@@ -4,6 +4,8 @@
 
 Convert a cell-mapped GIA into a network and write a mapped file. A LUT cover alone does not supply the required cells.
 
+![Cell-mapped GIA → Rebuild cell network → Mapped file](../figures/gia-write_mm.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&nf`](gia-nf.md)

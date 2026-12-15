@@ -4,6 +4,8 @@
 
 Extract interpolants from unsatisfiable unrollings to approximate reachable states and prove safety.
 
+![UNSAT unrolling → Separate prefix from error → Approximate reachable states](../figures/int.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

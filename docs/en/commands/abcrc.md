@@ -4,6 +4,8 @@
 
 Search for and execute abc.rc again.
 
+![Locate abc.rc → Execute commands again → Updated session settings](../figures/abcrc.svg)
+
 ## When to use
 
 Check the working directory and its parents when standard aliases are missing.

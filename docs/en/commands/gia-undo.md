@@ -4,6 +4,8 @@
 
 Reverse the previous GIA transformation. Use undo for the ordinary network's history.
 
+![Previous GIA → Apply a graph transformation → Undo in GIA only](../figures/gia-undo.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&b`](gia-b.md)

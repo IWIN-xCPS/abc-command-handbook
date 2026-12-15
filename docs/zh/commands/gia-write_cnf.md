@@ -4,6 +4,8 @@
 
 导出 GIA 的合取范式约束。检查输出约束方式后再交给 SAT 求解器。
 
+![GIA 输出 → 编码约束 → 供 SAT 求解的 CNF](../figures/gia-write_cnf.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

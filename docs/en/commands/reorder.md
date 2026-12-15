@@ -4,6 +4,8 @@
 
 Reorder local BDD variables by sifting to try to reduce decision-diagram size.
 
+![Local BDD order → Sift variables → Compare BDD sizes](../figures/reorder.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`bdd`](bdd.md)

@@ -4,6 +4,8 @@
 
 Partition transition logic before computing BDD reachability. For small designs, `-N 1` avoids excessive splitting with the default setting.
 
+![Transition logic → Partition the relation → Compute BDD reachable set](../figures/gia-reachp.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

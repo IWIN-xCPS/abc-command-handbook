@@ -4,6 +4,8 @@
 
 Export a BENCH gate description. Check inversions and constants when reading it back.
 
+![Logic network → Describe gate connections → BENCH netlist](../figures/write_bench.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

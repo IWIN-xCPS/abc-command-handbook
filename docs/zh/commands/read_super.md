@@ -4,6 +4,8 @@
 
 加载预计算的超级门匹配库。先读入构成这些门树的基础 GENLIB 库。
 
+![超级门库 → 关联基础 GENLIB 门 → 预计算的匹配项](../figures/read_super.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md)

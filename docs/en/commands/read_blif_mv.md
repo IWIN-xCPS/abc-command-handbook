@@ -4,6 +4,8 @@
 
 Import multivalued BLIF. Check variable domains and encodings before comparing the resulting binary network.
 
+![BLIF-MV variables → Encode value domains → Binary logic network](../figures/read_blif_mv.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`write_blif_mv`](write_blif_mv.md)

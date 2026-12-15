@@ -4,6 +4,8 @@
 
 Check a proposed solution against a resubstitution instance.
 
+![Instance + proposed solution → Check resubstitution → Accept or reject solution](../figures/resub_check.svg)
+
 ## When to use
 
 A problem name ending in `pla` selects the PLA-specific checker.

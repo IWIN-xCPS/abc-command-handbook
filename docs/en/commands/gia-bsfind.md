@@ -4,6 +4,8 @@
 
 Use simulation and refinement to select a bound set for multi-output decomposition and identify inputs to group in a LUT.
 
+![Multi-output function → Refine sets by simulation → Bound variables for a LUT](../figures/gia-bsfind.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

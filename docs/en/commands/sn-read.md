@@ -4,6 +4,8 @@
 
 Load a binary SN design into the hierarchical workspace.
 
+![Binary SN file → Load module definitions → SN hierarchy](../figures/sn-read.svg)
+
 ## When to use
 
 Inspect its modules and top level before mapping individual partitions.

@@ -4,6 +4,8 @@
 
 从 ABC 的 BAF 二进制表示恢复网络。与 AIGER 交换时应改用对应的读写器。
 
+![二进制 BAF 文件 → 解码 ABC 的 AIG 格式 → 恢复网络](../figures/read_baf.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`write_baf`](write_baf.md)

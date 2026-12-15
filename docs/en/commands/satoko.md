@@ -4,6 +4,8 @@
 
 Read a DIMACS file and invoke Satoko directly to check an existing CNF independently of the current network.
 
+![DIMACS clause 2 0 → x₂ must be true → 1 -2 0 then forces x₁](../figures/satoko.svg)
+
 ## When to use
 
 Use it to check whether the constraints in an existing DIMACS CNF file have a solution.

@@ -4,6 +4,8 @@
 
 Build a new graph with Gia_ManAigSyn3. Compare its AND count and depth with &syn2 from identical starting logic.
 
+![Same starting AIG → Use third synthesis engine → Compare AND count and depth](../figures/gia-syn3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

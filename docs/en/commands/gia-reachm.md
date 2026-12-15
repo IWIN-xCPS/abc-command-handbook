@@ -4,6 +4,8 @@
 
 Organize BDD reachability by a dependency matrix, iterating successor sets and testing for bad states.
 
+![Dependency matrix → Compute BDD successors → Check for bad states](../figures/gia-reachm.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

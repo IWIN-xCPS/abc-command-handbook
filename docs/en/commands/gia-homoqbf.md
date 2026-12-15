@@ -4,6 +4,8 @@
 
 Build a QBF miter for an encoding problem with a chosen LUT count and size for subsequent quantified solving.
 
+![LUT count and width → Encode candidate functions → QBF miter for solving](../figures/gia-homoqbf.svg)
+
 ## When to use
 
 Prepare a quantified check of whether a given LUT budget can realize the encoding.

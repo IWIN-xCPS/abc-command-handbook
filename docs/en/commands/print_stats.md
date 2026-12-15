@@ -4,6 +4,8 @@
 
 Inspect the size and depth of ABC’s current network, with fields that depend on its representation.
 
+![SOP or AIG → Count by representation → nd or and, plus lev · On pilot.blif, strash converts 14 SOP nodes to 20 two-input ANDs. The depth stays at seven levels.](../figures/print_stats.svg)
+
 ## When to use
 
 Check after reading, optimizing and mapping. Identify the counting unit before comparing runs. Use [`&ps`](gia-ps.md) for the GIA in the `&` workspace.

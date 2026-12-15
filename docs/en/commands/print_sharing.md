@@ -4,6 +4,8 @@
 
 Count shared nodes in transitive fanin cones of combinational outputs. Optimizing cones independently may duplicate that logic.
 
+![Output cones → Intersect fanin sets → Shared node counts](../figures/print_sharing.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

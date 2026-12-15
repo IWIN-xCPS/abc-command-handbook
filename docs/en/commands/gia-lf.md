@@ -4,6 +4,8 @@
 
 Map with LF using estimated shared area and actual reference costs. Try cut splitting or additional mux candidates to assess the change.
 
+![Candidate LUT cuts → Estimate shared area → Reprice by reference count](../figures/gia-lf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

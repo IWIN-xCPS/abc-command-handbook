@@ -4,6 +4,8 @@
 
 Insert buffers to balance combinational input-to-output paths in a logic network. Compare `nd` before and after for the node overhead.
 
+![Short path a→y → Add buffer stages → Match longer path](../figures/addbuffs.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 Generate a circuit testing `a > b` at a chosen width.
 
+![Operands a and b → Compare their magnitudes → 1 exactly when a › b](../figures/gia-gencomp.svg)
+
 ## When to use
 
 Options include signed comparison and interleaved inputs.

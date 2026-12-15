@@ -4,6 +4,8 @@
 
 Represent state sets with BDDs and explore reachability to check whether a sequential miter can signal failure.
 
+![Initial states as a BDD → Explore successor states → Check for miter failure](../figures/reach.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

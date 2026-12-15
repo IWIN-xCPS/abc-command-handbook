@@ -4,6 +4,8 @@
 
 Export the current GENLIB library, optionally selecting minimum-area gates. Use `-g` for Verilog to inspect gate functions.
 
+![Active GENLIB → Select gates for export → GENLIB or Verilog with -g](../figures/write_genlib.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md)

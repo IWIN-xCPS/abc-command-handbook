@@ -4,6 +4,8 @@
 
 构造覆盖一集且避开零集的插值电路。省略文件时，默认把当前网络和它的补集配成两侧。
 
+![一集与零集 → 覆盖一集且避开零集 → 插值函数](../figures/inter.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`write_blif`](write_blif.md)

@@ -4,6 +4,8 @@
 
 Split a CNF problem by randomized variable selection and solve the cases. Compare seeds to study how the search changes.
 
+![CNF clauses → Pick a random split variable → Solve the two polarities](../figures/gia-splitsat.svg)
+
 ## When to use
 
 For a difficult SAT instance, try fixing a few variables to split the search into smaller problems.

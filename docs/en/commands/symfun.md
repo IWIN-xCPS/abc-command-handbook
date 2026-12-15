@@ -4,6 +4,8 @@
 
 Define a symmetric function by input Hamming weight.
 
+![Three inputs → Weights 0,1,2,3 → 1110 describes NAND](../figures/symfun.svg)
+
 ## When to use
 
 For example, `000111` is true when at least three of five inputs are true.

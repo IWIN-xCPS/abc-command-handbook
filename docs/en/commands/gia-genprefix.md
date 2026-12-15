@@ -4,6 +4,8 @@
 
 Search for a shallow prefix adder.
 
+![Adder bit positions → Search prefix structures → Shallow carry logic](../figures/gia-genprefix.svg)
+
 ## When to use
 
 At fixed width, vary the fanout bound to study depth and sharing.

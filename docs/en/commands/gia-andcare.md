@@ -4,6 +4,8 @@
 
 Intended to mask each output with a care set. Verify the result carefully because this revision reads the second fanin of a care output.
 
+![Output y and care set C → Intended mask y ∧ C → Verify mask wiring · This revision reads the second fanin of the care output. Check the result before using it.](../figures/gia-andcare.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

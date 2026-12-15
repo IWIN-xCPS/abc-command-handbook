@@ -4,6 +4,8 @@
 
 Search for a smaller graph across synthesis rounds. Limit time and consecutive unproductive rounds. Some modes also require an LMS library.
 
+![Starting graph → Explore synthesis sequences → Track best size so far](../figures/gia-deepsyn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

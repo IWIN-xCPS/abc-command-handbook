@@ -4,6 +4,8 @@
 
 Fold constraint outputs into a sequential AIG through an alternative implementation. The help synopsis prints `fold` for the command `fold2`.
 
+![Sequential AIG → Fold tagged constraints → Property includes conditions](../figures/fold2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

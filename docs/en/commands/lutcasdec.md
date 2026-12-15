@@ -4,6 +4,8 @@
 
 Decompose a single-output AIG into a bounded number of LUT stages. Tune direct rails and shared variables between stages.
 
+![Single-output AIG → Budget M stages of K pins → Link LUTs with rails](../figures/lutcasdec.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`cone`](cone.md) → [`strash`](strash.md)

@@ -4,6 +4,8 @@
 
 Capture the input, balanced graph and successive resynthesis results to offer the mapper more equivalent structures.
 
+![Capture initial and balanced → Add resynthesis snapshots → Merge five snapshots](../figures/choice2.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

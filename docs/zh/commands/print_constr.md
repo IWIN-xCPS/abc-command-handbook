@@ -4,6 +4,8 @@
 
 将当前约束管理器中的时序约束写到终端。尽管帮助列出文件参数，打印本身无需文件名。
 
+![约束管理器 → 读取当前设置 → 时序约束清单](../figures/print_constr.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

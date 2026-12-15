@@ -4,6 +4,8 @@
 
 Inspect or tune exact late-input filtering and the winning-structure cache for a loaded LMS library. `-v` reports status without changing mode.
 
+![Late input arrivals → Filter or reuse cached winner → Inspect cache hits with -v](../figures/rec_filter3.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

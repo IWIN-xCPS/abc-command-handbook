@@ -4,6 +4,8 @@
 
 Group an existing LUT cover into capacity-limited blocks using separate direct and routed delays. LUTs must have at most six inputs.
 
+![LUTs of up to 6 inputs → Pack into bounded blocks → Time direct and routed links](../figures/gia-pack.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

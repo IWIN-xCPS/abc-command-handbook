@@ -4,6 +4,8 @@
 
 Find LUT pairs meeting topology, support and fanout limits to assess packing opportunities.
 
+![Individual LUTs → Test support and fanout → Candidate LUT pairs](../figures/merge.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

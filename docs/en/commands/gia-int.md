@@ -4,6 +4,8 @@
 
 Approximate reachable states with interpolants to check one safety property. Fold separate constraints into the circuit first, then inspect status or a counterexample.
 
+![Single safety property → Approximate reachable states → Check proof or witness](../figures/gia-int.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

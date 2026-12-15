@@ -4,6 +4,8 @@
 
 Export a two-level product cover. Collapse a multilevel network first and inspect the resulting size.
 
+![Two-level network → List product terms → PLA cover table](../figures/write_pla.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`collapse`](collapse.md)

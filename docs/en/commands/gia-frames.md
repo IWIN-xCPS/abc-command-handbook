@@ -4,6 +4,8 @@
 
 Unroll consecutive frames into combinational logic. Register initialization controls the states allowed in the first frame.
 
+![Initial register values → Link consecutive frames → Combinational expansion](../figures/gia-frames.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

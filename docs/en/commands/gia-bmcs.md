@@ -4,6 +4,8 @@
 
 Search sequential frames for failing outputs. Limit conflicts or parallel solvers, with at most four solvers in this build.
 
+![Sequential graph → Solve successive frames → Identify failing outputs](../figures/gia-bmcs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Slice off the input-side region of a graph by support size to isolate logic that depends on few inputs.
 
+![Input-side logic → Limit support set size → Extract low-support region](../figures/gia-slice.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

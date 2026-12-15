@@ -4,6 +4,8 @@
 
 Exercise on-demand CNF loading to inspect how constraints enter the solver.
 
+![Pending constraints → Load clauses on demand → Observe solver inputs](../figures/gia-sattest.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

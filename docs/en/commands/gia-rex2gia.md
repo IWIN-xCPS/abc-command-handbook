@@ -4,6 +4,8 @@
 
 Compile a regular expression into a sequential AIG whose input symbols drive automaton transitions.
 
+![Regular expression → Encode symbol transitions → Sequential AIG automaton](../figures/gia-rex2gia.svg)
+
 ## When to use
 
 Build a sequential circuit that recognizes input sequences matching an expression.

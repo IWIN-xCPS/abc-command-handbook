@@ -4,6 +4,8 @@
 
 Keep the first P inputs as parameters and cofactor the rest. OR the cofactors for existential quantification or AND them for universal quantification.
 
+![Keep parameters p → Cofactor f(p,x) over x → OR for ∃, AND for ∀](../figures/gia-qvar.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

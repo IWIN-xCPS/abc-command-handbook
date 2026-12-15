@@ -4,6 +4,8 @@
 
 从 `backup` 槽取回网络副本，适合在同一初始设计上重复比较不同优化。
 
+![backup 保存的网络 → 取回备份副本 → 恢复为当前网络](../figures/restore.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`backup`](backup.md) → [`balance`](balance.md)

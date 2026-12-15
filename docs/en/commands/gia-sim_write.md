@@ -4,6 +4,8 @@
 
 Export simulation data. Choose between inputs and outputs and select a matrix orientation for the consumer.
 
+![Input or output samples → Optionally transpose matrix → Write vector file](../figures/gia-sim_write.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

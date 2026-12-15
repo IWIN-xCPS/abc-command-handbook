@@ -4,6 +4,8 @@
 
 Unroll dynamically and solve by frame, with support for tracking counterexamples across outputs. Fold separate constraints into the property first.
 
+![Unroll dynamically → Solve by output and frame → Optionally keep each trace](../figures/bmc3.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

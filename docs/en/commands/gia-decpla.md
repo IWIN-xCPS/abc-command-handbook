@@ -4,6 +4,8 @@
 
 Decompose and verify an explicit `.type fr` PLA.
 
+![PLA with .type fr → Decompose on and off sets → Check the decomposition](../figures/gia-decpla.svg)
+
 ## When to use
 
 Multiple attempts prefer fewer ANDs, with depth breaking ties.

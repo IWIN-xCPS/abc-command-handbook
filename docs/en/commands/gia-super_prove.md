@@ -4,6 +4,8 @@
 
 Combine simplification, proof and abstraction engines for difficult properties. Confirm the property outputs and initial states before budgeting effort.
 
+![Verification target → Simplify and abstract → Apply proof engines](../figures/gia-super_prove.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 从内部保存槽复制反例到当前会话，便于再次分析此前找到的轨迹。
 
+![已保存的反例 → 复制到当前槽位 → 原反例仍可再次载入](../figures/cexload.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`bmc`](bmc.md) → [`cexsave`](cexsave.md)

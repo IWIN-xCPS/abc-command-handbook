@@ -4,6 +4,8 @@
 
 Evaluate LUT clusters or cascades from existing node boundaries. Maximum fanin must fit the library and wire delay must stay below its pin-plus-wire delays.
 
+![LUTs + wire delays → Evaluate clusters → Identify critical outputs](../figures/ifif.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

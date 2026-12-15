@@ -4,6 +4,8 @@
 
 Write the solver's counterexample to a file to reproduce the first output mismatch.
 
+![Solver counterexample → Write input values → Witness for replay](../figures/write_cex.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md)

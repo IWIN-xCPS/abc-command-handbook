@@ -4,6 +4,8 @@
 
 Enumerate self-avoiding paths on a square grid.
 
+![Square grid → Never revisit a vertex → Count self-avoiding paths](../figures/pathenum.svg)
+
 ## When to use
 
 Start small to observe how enumeration cost grows.

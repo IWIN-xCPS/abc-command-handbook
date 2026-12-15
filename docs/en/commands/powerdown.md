@@ -4,6 +4,8 @@
 
 Use switching probability and critical-path bounds to derive a choice AIG from a LUT network for later power-aware mapping.
 
+![High-activity LUT wires → Add low-activity choices → Remap to check power](../figures/powerdown.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

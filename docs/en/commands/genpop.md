@@ -4,6 +4,8 @@
 
 Construct a cascade of population-count LUTs to study how stages encode the number of asserted inputs.
 
+![10 input bits → Count ones in LUT stages → 11 possible counts (0–10)](../figures/genpop.svg)
+
 ## When to use
 
 See how a population counter combines partial counts to count the input bits set to one.

@@ -4,6 +4,8 @@
 
 Combine word-level abstraction with property-directed reachability. Identify the property output before selecting operators to abstract.
 
+![Property output → Abstract operators → PDR reachability check](../figures/word-pdra.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

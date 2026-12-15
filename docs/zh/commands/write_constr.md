@@ -4,6 +4,8 @@
 
 将当前约束管理器中的时序设置导出到 `.constr` 文件，保留可重新读入的约束快照。
 
+![现有时序约束 → 写出约束设置 → 可复用的 .constr 文件](../figures/write_constr.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

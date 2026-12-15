@@ -4,6 +4,8 @@
 
 Close the recording session and release subgraph storage. Run `rec_dump3` first to keep the results.
 
+![Export with rec_dump3 first → Stop the recorder → Release subgraph storage](../figures/rec_stop3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md)

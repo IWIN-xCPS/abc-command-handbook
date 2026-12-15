@@ -23,9 +23,15 @@ Use the `id` in [`catalog.csv`](data/catalog.csv) for filenames. Core entries ha
 | Offline and multi-page builds | `scripts/preview.py`, `scripts/website.py` |
 | Browser checks | `scripts/test_site.py`, `scripts/test_website.py` |
 
-Each TSV row stores name, topic, recipe, Chinese lead and English lead. Prefix a conditional recipe with `!` or use `-` for a restricted entry. Other recipes need a matching record. The notes files use tilde-separated name, Chinese and English fields. Regenerate reference pages with `python scripts/reference.py`.
+Each command row in the reference TSVs stores name, topic, recipe, Chinese lead and English lead. Prefix a conditional recipe with `!` or use `-` for a restricted entry. Other recipes need a matching record. The notes files use tilde-separated name, Chinese and English fields. Regenerate reference pages with `python scripts/reference.py`.
 
-Illustrated pages contain generated comparison sections. After reviewing the evidence, refresh the relevant set with `python scripts/illustrations.py` and `python scripts/comparisons.py --write`, or with `python scripts/tutorial_pages.py`. For learning paths, replay each section in a fresh session and compare the code, input paths and results between languages.
+### Update a diagram
+
+Each row in `data/visual-*.tsv` has six tab-separated fields for the command ID, diagram type, English steps, Chinese steps and the two captions in the same order. Separate three steps with `|`. Use `-` for empty captions. For a text-only entry, set the type to `skip`, leave both step fields empty and explain the omission in both languages.
+
+Choose three drawings from `scripts/sketches*.py` in `data/diagram-art.tsv`. Paired examples live in `data/diagram-cases.tsv` with matching drawings in `scripts/sketches_cases.py`. Run `python scripts/diagrams.py --write` to refresh the SVGs and Markdown in both languages. Review the wide, narrow and dark layouts. Check any measured values against the corresponding output.
+
+The 11 interactive experiments have separate figures and comparison tables. After reviewing the evidence, refresh the relevant set with `python scripts/illustrations.py` and `python scripts/comparisons.py --write`, or with `python scripts/tutorial_pages.py`. For learning paths, replay each section in a fresh session and compare the code, input paths and results between languages.
 
 Trace a flag to the operation that consumes it. Record unused settings, shared state and unreachable branches separately. Use a control case that can distinguish the two behaviors. Review the expected output, statistics, verdicts and file paths independently before accepting a new capture.
 

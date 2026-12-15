@@ -4,6 +4,8 @@
 
 只将当前门库使用记录中计数为正的条目写入文件。尚未加载使用记录时文件可能为空。
 
+![门库使用记录 → 保留正计数 → 门使用统计文件](../figures/write_profile.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read_profile`](read_profile.md)

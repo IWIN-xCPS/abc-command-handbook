@@ -4,6 +4,8 @@
 
 Profile stored simulation patterns. The handler calls Gia_ManSimProfile despite a reference to file output in the help.
 
+![Stored simulation vectors → Profile patterns → Read vector statistics](../figures/gia-sim_print.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

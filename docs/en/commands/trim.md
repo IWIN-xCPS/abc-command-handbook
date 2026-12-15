@@ -4,6 +4,8 @@
 
 Remove constant outputs and unused inputs. Port counts and indices can change after trimming.
 
+![Network ports → Drop constants and idle pins → Smaller port list](../figures/trim.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`zeropo`](zeropo.md)

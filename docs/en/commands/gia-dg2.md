@@ -4,6 +4,8 @@
 
 Learn a multi-output circuit from combinational functions with up to 16 inputs. Quality mode adds `&dc3` and favors shallower area ties.
 
+![Up to 16 inputs → Learn decision structure → Multi-output circuit](../figures/gia-dg2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

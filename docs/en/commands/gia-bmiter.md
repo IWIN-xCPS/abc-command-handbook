@@ -4,6 +4,8 @@
 
 Build a boundary miter for the current specification and an implementation. Check boundary port correspondence before running it.
 
+![Spec and implementation → Pair boundary signals → Boundary miter](../figures/gia-bmiter.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

@@ -4,6 +4,8 @@
 
 将网络按 BAF 写出。此版本帮助首句误写为 BLIF，处理函数实际选择 IO_FILE_BAF。
 
+![当前网络 → 选择 IO_FILE_BAF → 二进制 BAF 文件](../figures/write_baf.svg)
+
 ## 何时用
 
 本例在普通工作区的与反相图（AIG）上操作。

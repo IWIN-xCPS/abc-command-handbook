@@ -4,6 +4,8 @@
 
 Enumerate node cuts to detect multiplier structures. Vary `-C` to see how the cut budget affects recognition.
 
+![AIG nodes → Enumerate cuts per node → Identify multiplier patterns](../figures/gia-mulfind.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

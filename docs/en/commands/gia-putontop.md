@@ -4,6 +4,8 @@
 
 Stack AIG files into a single graph. Check that outputs of one layer match the inputs of the next.
 
+![Ordered AIG files → Wire outputs to next inputs → One stacked graph](../figures/gia-putontop.svg)
+
 ## When to use
 
 Build a larger test circuit by feeding the outputs of one stage into the next.

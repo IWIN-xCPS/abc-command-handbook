@@ -4,6 +4,8 @@
 
 Recover implicit constraints in a sequential AIG. Combine multiple targets into one output before functional extraction.
 
+![Single sequential target → Extract over one frame → Expose implicit constraints](../figures/unfold2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

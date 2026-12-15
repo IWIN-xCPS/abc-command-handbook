@@ -4,6 +4,8 @@
 
 Check sequential resubstitution using induction and observability don't-cares. Supply a plain GIA without boxes, buffers or choices.
 
+![Proposed signal reuse → Test observable differences → Check by induction](../figures/gia-sresub.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

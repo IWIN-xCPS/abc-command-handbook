@@ -4,6 +4,8 @@
 
 为排序网络生成 CNF 测试实例。
 
+![排序网络参数 → 生成排序约束子句 → CNF 测试实例](../figures/write_sorter_cnf.svg)
+
 ## 何时用
 
 用位数和断言为 1 的位数控制问题规模。该例还生成 sorter4.blif。

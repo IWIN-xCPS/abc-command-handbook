@@ -4,6 +4,8 @@
 
 Find parameters making a single-output combinational function true for every remaining input. Place parameters first in the input order.
 
+![Choose a → Require a∧b for all b → b = 0 defeats every a](../figures/qbf.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

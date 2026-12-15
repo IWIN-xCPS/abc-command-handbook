@@ -4,6 +4,8 @@
 
 Draw the current GIA in an external viewer. Use a small graph or mapped region to inspect connectivity.
 
+![Small GIA region → Open external viewer → Inspect local connections](../figures/gia-show.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

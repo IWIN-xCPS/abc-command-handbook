@@ -4,6 +4,8 @@
 
 Remove unused inputs and selected constant outputs. Check port correspondence after this interface change.
 
+![Original ports → Drop unused inputs → Trim selected constant outputs](../figures/gia-trim.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

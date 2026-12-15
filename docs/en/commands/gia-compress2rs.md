@@ -4,6 +4,8 @@
 
 Transfer the GIA to the ordinary workspace, interleave resubstitution with relaxed-level compression and retrieve the result.
 
+![&put to regular network → compress2rs with -l passes → &get back to GIA](../figures/gia-compress2rs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

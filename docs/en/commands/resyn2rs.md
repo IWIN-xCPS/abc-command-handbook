@@ -4,6 +4,8 @@
 
 Insert eight resubstitution passes among the ten steps of `resyn2` to find reusable signals over progressively larger local regions.
 
+![Resubstitute at K = 6, 8 → Expand to K = 10, 12 → Finish with rwz and balance · At each cut size the script interleaves two searches with the resyn2 passes. The first allows one new node and the second allows two.](../figures/resyn2rs.svg)
+
 ## When to use
 
 If you suspect unused sharing opportunities across outputs after [`resyn2`](resyn2.md), try `resyn2rs` or its synonym `r2rs`. For a fair comparison, start each script from the same [`strash`](strash.md) result.

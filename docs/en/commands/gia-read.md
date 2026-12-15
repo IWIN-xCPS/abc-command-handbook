@@ -4,6 +4,8 @@
 
 Read an AND-inverter graph directly into the GIA workspace, using AIGER by default.
 
+![copy.aig → Decode AIGER into GIA → Check ports with &ps · The pilot.blif round trip preserves 10 inputs and 3 outputs. A MiniAIG file needs -m even if its name ends in .aig.](../figures/gia-read.svg)
+
 ## When to use
 
 Load an existing AIGER file directly for a sequence of `&` commands. For ordinary BLIF use [`read`](read.md) then [`&get`](gia-get.md). The examples create their inputs with [`&write`](gia-write.md). Use a working copy with no files of the same names.

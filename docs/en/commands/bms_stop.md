@@ -4,6 +4,8 @@
 
 Stop the optimum-network manager. Supply an output filename on shutdown to preserve entries.
 
+![Active manager → Give a path to save entries → Release manager](../figures/bms_stop.svg)
+
 ## When to use
 
 Before running the example · [`bms_start`](bms_start.md)

@@ -4,6 +4,8 @@
 
 Use critical paths in a LUT mapping to generate alternative AIG structures. The example needs &put and &get -s so that &if accepts the choice representation.
 
+![Mapped critical paths → Build alternative AIG cones → Pass choices to remapping](../figures/gia-speedup.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

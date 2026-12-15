@@ -4,6 +4,8 @@
 
 Lower selected small arrays to registers and read multiplexers. Out-of-range reads return zero and out-of-range writes are ignored.
 
+![Small array → Split storage and reads → Registers + read mux](../figures/sn-lower_mem.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

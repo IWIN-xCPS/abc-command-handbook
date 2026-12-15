@@ -4,6 +4,8 @@
 
 Try to implement the output function as a chain of lookup tables.
 
+![Output BDD → Try chained LUTs → Return a copy of the AIG](../figures/cascade.svg)
+
 ## When to use
 
 For a related task, see [`lutcasdec2`](lutcasdec2.md).

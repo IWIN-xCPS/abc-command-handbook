@@ -4,6 +4,8 @@
 
 Build a difference circuit by comparing corresponding outputs of the GIA and another AIGER design. A separate proof determines whether a difference can reach one.
 
+![GIA and AIGER design → XOR corresponding outputs → Miter for a later proof](../figures/gia-miter.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

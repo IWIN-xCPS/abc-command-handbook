@@ -4,6 +4,8 @@
 
 把达到最小位宽的加减法器映射到 UltraScale+ 的 CARRY4 进位链，让较窄运算留给其他逻辑映射步骤。
 
+![宽位加减运算 → 检查最小位宽 → CARRY4 进位链](../figures/sn-map_add.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md)

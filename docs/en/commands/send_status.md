@@ -4,6 +4,8 @@
 
 Report the current verification status and available trace to the host in bridge mode.
 
+![Solver result and trace → Bridge session channel → Status in host process](../figures/send_status.svg)
+
 ## When to use
 
 For terminal inspection use `print_status`.

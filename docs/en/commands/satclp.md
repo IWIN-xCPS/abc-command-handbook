@@ -4,6 +4,8 @@
 
 Use SAT to collapse multilevel logic into sums of products. Bound cover size and conflicts to control expansion cost.
 
+![Multilevel functions → Find covers with SAT → SOP for each output](../figures/satclp.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

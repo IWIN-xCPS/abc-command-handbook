@@ -4,6 +4,8 @@
 
 Read a GIG design into the GIA workspace.
 
+![GIG design → Decode graph → GIA workspace](../figures/gia-read_gig.svg)
+
 ## When to use
 
 Inspect the interface and size with &ps.

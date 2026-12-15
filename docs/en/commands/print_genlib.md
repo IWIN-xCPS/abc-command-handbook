@@ -4,6 +4,8 @@
 
 List gates in the active GENLIB library to check functions and costs before mapping. Use `-s` for a compact listing.
 
+![Active GENLIB → List available gates → Functions and costs](../figures/print_genlib.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md)

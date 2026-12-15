@@ -4,6 +4,8 @@
 
 Clear mapping and packing information to remap the underlying graph. The -c switch takes a separate cell-to-LUT conversion path.
 
+![Mapped graph → Remove mapping and packing → Keep the underlying GIA](../figures/gia-unmap.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

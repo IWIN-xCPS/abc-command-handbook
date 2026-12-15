@@ -4,6 +4,8 @@
 
 Experiment with register initialization classes starting from all zeros. A new run discards any previous classification.
 
+![All-zero starting state → Classify register starts → Replace stored classes](../figures/gia-inse.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

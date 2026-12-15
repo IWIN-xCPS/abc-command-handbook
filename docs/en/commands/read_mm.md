@@ -4,6 +4,8 @@
 
 Restore the ordinary network from a mapped file, clearing the previous verification status.
 
+![Mapped file → Restore ordinary network → Prior solver status cleared](../figures/read_mm.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_mm`](write_mm.md)

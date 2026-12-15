@@ -4,6 +4,8 @@
 
 Extract reusable subexpressions from XOR-rich combinational logic to avoid repeated computation.
 
+![Repeated XOR terms → Extract shared expression → Reuse across outputs](../figures/gia-extract.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

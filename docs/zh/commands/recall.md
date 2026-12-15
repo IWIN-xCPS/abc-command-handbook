@@ -4,6 +4,8 @@
 
 根据已保存的步骤编号取回旧网络。若目标版本已超出备份范围，需要从输入重新执行。
 
+![已保存的步骤编号 → 查询网络历史 → 恢复对应的网络快照](../figures/recall.svg)
+
 ## 何时用
 
 示例准备步骤 · [`set`](set.md) → [`set`](set.md) → [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md)

@@ -4,6 +4,8 @@
 
 Write the graph in resubstitution format for separate analysis of replacement nodes and candidate signals. This example also writes a companion .sol file.
 
+![GIA graph → Encode resubstitution → Problem and .sol files](../figures/gia-write_resub.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

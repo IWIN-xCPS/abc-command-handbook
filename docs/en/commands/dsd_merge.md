@@ -4,6 +4,8 @@
 
 Merge DSD structures from another file into the current manager to filter several collections together.
 
+![Incoming DSD file → Check LUT and variable limits → Combine structure collections](../figures/dsd_merge.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

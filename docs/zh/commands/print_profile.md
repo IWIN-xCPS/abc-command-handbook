@@ -4,6 +4,8 @@
 
 打印当前 GENLIB 库中使用计数大于零的门。普通映射的实例清单请看 `print_gates`。
 
+![GENLIB 使用记录 → 筛选大于零的计数 → 有使用记录的门](../figures/print_profile.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read_profile`](read_profile.md)

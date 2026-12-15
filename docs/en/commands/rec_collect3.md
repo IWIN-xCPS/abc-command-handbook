@@ -4,6 +4,8 @@
 
 Record selected functions and input arrivals from a six-input LMS library. Start with `-r` and supply a filename without switches to export.
 
+![Six-input LMS matches → Record function and arrivals → Export samples](../figures/rec_collect3.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

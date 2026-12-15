@@ -4,6 +4,8 @@
 
 Inspect maximum fanout-free cones to estimate how much logic removing a root could release.
 
+![Root node → Stop at shared logic → Removable fanin cone](../figures/print_mffc.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Cut at registers to expose present state as inputs and next state as outputs. Use `-L` to add latches to a combinational network.
 
+![Sequential circuit → Cut at registers → State in, next state out](../figures/comb.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

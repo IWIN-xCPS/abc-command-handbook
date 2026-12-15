@@ -4,6 +4,8 @@
 
 On logic networks `cleanup` removes dangling logic. On structurally hashed AIGs it removes unused inputs and zero outputs by default and rebuilds port names.
 
+![Network type → Logic or hashed AIG? → Prune nodes or ports · On a logic network, remove nodes with no path to an output. On a hashed AIG, the defaults also target unused inputs and constant-zero outputs.](../figures/cleanup.svg)
+
 ## When to use
 
 To drop dangling logic while keeping the original interface, check that you have a logic network and run `cleanup` (alias `cl`) before [`strash`](strash.md). Once you have an AIG, use it only when interface changes are acceptable. For constant propagation or buffer removal see [`sweep`](sweep.md).

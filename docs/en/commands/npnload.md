@@ -4,6 +4,8 @@
 
 Load a saved six-input function library for reuse in permutation and polarity classification.
 
+![Saved NPN library → Read six-input functions → Reusable NPN classes](../figures/npnload.svg)
+
 ## When to use
 
 Reuse a function library organized by input order and polarity in a new session.

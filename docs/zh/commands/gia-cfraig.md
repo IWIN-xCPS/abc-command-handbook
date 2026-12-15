@@ -4,6 +4,8 @@
 
 只在约束允许的输入上做 SAT 扫描。约束位于输出末尾，值为零表示满足。
 
+![约束输出均为零 → 在合法输入下做 SAT 扫描 → 合并已证等价的节点](../figures/gia-cfraig.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&add1hot`](gia-add1hot.md)

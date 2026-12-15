@@ -4,6 +4,8 @@
 
 清理逻辑网络中的悬空节点，向后级传播常量，消去可绕过的缓冲器和反相器。
 
+![x = a∧0 → 传播常量 x = 0 → y = b∨x 化简为 b · 当 y 可以直接使用 b 时，若 x 再无其他用户，就能删除它。这类化简会沿逻辑网络继续传播。](../figures/sweep.svg)
+
 ## 何时用
 
 在 [`read`](read.md) 之后、[`strash`](strash.md) 之前运行 `sweep`（短名 `sw`）。若只想去掉输出用不到的逻辑，试 [`cleanup`](cleanup.md)。若已经转成结构哈希 AIG，想合并功能相同的节点，可用 [`ifraig`](ifraig.md)。

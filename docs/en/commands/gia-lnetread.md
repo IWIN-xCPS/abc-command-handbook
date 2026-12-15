@@ -4,6 +4,8 @@
 
 Use two files to extract simulation inputs into the second file.
 
+![Source sample file → Extract simulation inputs → Second file of vectors](../figures/gia-lnetread.svg)
+
 ## When to use
 
 The single-file path attempts to build a GIA.

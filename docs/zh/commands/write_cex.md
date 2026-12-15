@@ -4,6 +4,8 @@
 
 把求解器留下的反例写入文件，便于定位首个输出差异。
 
+![求解器反例 → 写入输入取值 → 可重放的见证](../figures/write_cex.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md)

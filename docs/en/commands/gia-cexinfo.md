@@ -4,6 +4,8 @@
 
 Analyze a stored witness against the current GIA. Find a failing trace first and keep the circuit unchanged.
 
+![Saved counterexample → Trace on the same GIA → Inspect failing behavior](../figures/gia-cexinfo.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&bmc`](gia-bmc.md)

@@ -4,6 +4,8 @@
 
 Group equivalent faults in a mapped netlist to reduce redundant test targets. Generation mode writes a fault list.
 
+![Mapped faults → Compare observable effects → Equivalent fault groups](../figures/faultclasses.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

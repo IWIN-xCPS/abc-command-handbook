@@ -4,6 +4,8 @@
 
 Run the built-in check on an exact-synthesis solution file to inspect a saved candidate implementation.
 
+![8-2-1.bool → Read target and LUT budget → Check saved implementation](../figures/testexact.svg)
+
 ## When to use
 
 Check a saved candidate before using the result of an exact synthesis run.

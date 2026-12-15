@@ -4,6 +4,8 @@
 
 Mark the registers to retain by zero-based index. Separate indices with commas and use `&abs_derive` to inspect the model.
 
+![Register indices 0,1,… → Mark selected indices → Map for &abs_derive](../figures/gia-abs_create.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

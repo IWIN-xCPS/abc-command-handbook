@@ -4,6 +4,8 @@
 
 Try folding a shared LUT into every consuming LUT. The shared node can disappear only if every merged function fits the target width.
 
+![Shared LUT → Check each merged fanout → Absorb if all fit](../figures/gia-lutabsorb.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

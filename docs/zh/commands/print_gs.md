@@ -4,6 +4,8 @@
 
 结合当前 Liberty 库统计映射结果所用的门尺寸，可对照升档、降档前后的分布。
 
+![已映射的门 → 查询 Liberty 规格 → 驱动档位分布](../figures/print_gs.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

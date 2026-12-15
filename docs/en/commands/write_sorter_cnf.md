@@ -4,6 +4,8 @@
 
 Generate a CNF test instance for a sorting network.
 
+![Sorter parameters → Generate sorting clauses → CNF test instance](../figures/write_sorter_cnf.svg)
+
 ## When to use
 
 Set the bit count and the number of bits asserted high. This example also creates sorter4.blif.

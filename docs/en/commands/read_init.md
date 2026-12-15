@@ -4,6 +4,8 @@
 
 Set register initial values from a BENCH initialization file. Match its state names to the loaded design.
 
+![BENCH initial state → Match register names → Updated initial values](../figures/read_init.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

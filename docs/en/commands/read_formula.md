@@ -4,6 +4,8 @@
 
 Create a logic network from a DSD expression. The asterisk denotes AND and the plus sign denotes XOR here.
 
+![DSD expression → * means AND, + means XOR → Expression network](../figures/read_formula.svg)
+
 ## When to use
 
 Start from a Boolean expression when you have no netlist.

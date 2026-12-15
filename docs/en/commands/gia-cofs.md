@@ -4,6 +4,8 @@
 
 Generate cofactors over selected variables. With the decomposition order known, `-u` recombines them using multiplexers.
 
+![Selected variables → Enumerate assignments → Family of cofactors](../figures/gia-cofs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

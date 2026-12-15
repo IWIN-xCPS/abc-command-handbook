@@ -4,6 +4,8 @@
 
 Register both primary inputs and outputs by default while retaining internal structure. Account for the added cycles during verification.
 
+![Input registers → Original internal logic → Output registers](../figures/gia-regio.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

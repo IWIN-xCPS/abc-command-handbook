@@ -4,6 +4,8 @@
 
 Clean redundant registers and unused logic from a sequential AIG. Compare register and node counts before and after.
 
+![Sequential AIG → Prune unused logic → Check register and AND counts](../figures/scleanup.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

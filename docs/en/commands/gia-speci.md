@@ -4,6 +4,8 @@
 
 Use speculative reduction to check candidate equivalences. First run `&equiv -s` to attach candidate relations to the sequential graph.
 
+![Candidates from &equiv -s → Reduce speculatively → Check assumed equalities](../figures/gia-speci.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

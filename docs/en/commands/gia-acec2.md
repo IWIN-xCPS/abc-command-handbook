@@ -4,6 +4,8 @@
 
 Compare combinational circuits using checked arithmetic regions. Verify bit order because ports match by index.
 
+![Bit-aligned circuits → Check arithmetic regions → Compare remaining logic](../figures/gia-acec2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

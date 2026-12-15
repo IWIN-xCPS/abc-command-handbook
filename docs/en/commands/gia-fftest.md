@@ -4,6 +4,8 @@
 
 Generate or check distinguishing test patterns for a selected fault model. Stuck-at and sequential delay faults use separate models.
 
+![Fault model → Compare faulty and good runs → Find distinguishing vectors](../figures/gia-fftest.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

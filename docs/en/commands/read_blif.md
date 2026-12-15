@@ -4,6 +4,8 @@
 
 Read a BLIF text netlist into the regular workspace as logic nodes or directly as an AIG.
 
+![pilot.blif → Read local truth tables → 14 nodes, 19 cubes · With -a, the same logic uses 20 two-input ANDs. Both representations have seven levels.](../figures/read_blif.svg)
+
 ## When to use
 
 For an ordinary `.blif` file, [`read`](read.md) is enough. Use `read_blif` to choose a parser or build an AND-inverter graph directly. The standard `abc.rc` alias is `rl`.

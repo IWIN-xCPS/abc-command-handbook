@@ -4,6 +4,8 @@
 
 Generate a test design from mini-Verilog.
 
+![Mini-Verilog string → Parse expression → Test design](../figures/word-gen.svg)
+
 ## When to use
 
 For compound expressions, export with -F and use a full Verilog front end.

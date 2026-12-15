@@ -4,6 +4,8 @@
 
 Split outputs into subfunctions on disjoint input groups. Local mode requires a logic network with BDD functions.
 
+![f = (a∧b) ∨ (c∧d) → Disjoint sets {a,b}, {c,d} → OR the two subfunctions](../figures/dsd.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

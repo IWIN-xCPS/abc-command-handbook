@@ -4,6 +4,8 @@
 
 从方程文件恢复组合逻辑，便于核对表达式和端口名。
 
+![带名称的方程 → 解析信号引用 → 组合逻辑](../figures/read_eqn.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`write_eqn`](write_eqn.md)

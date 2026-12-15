@@ -4,6 +4,8 @@
 
 Run the simulation-oriented liveness-to-safety transformation. First ensure the design’s liveness and fairness outputs are recognized.
 
+![Liveness and fairness ports → Transform with simulation → Compare added registers](../figures/l2ssim.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

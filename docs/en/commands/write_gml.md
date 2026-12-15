@@ -4,6 +4,8 @@
 
 Serialize the network as GML for node and edge analysis in graph tools.
 
+![Network graph → Encode graph structure → GML nodes and edges](../figures/write_gml.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

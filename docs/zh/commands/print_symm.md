@@ -4,6 +4,8 @@
 
 寻找交换后不改变输出函数的输入变量，适合核对对称运算和可互换引脚。
 
+![f(a,b) = a ∧ b → 交换 a 和 b → f(b,a) = f(a,b)](../figures/print_symm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md)

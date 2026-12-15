@@ -4,6 +4,8 @@
 
 Serialize the in-memory Liberty library as text to inspect the cell information retained by ABC.
 
+![In-memory Liberty → Serialize retained cells → Liberty text](../figures/write_lib.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md)

@@ -4,6 +4,8 @@
 
 Load a witness against the current design, using write_cex -a to produce the expected format. Omitting -a fails on this example.
 
+![Witness from write_cex -a → Match current design → Loaded counterexample](../figures/read_cex.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`bmc`](bmc.md) → [`write_cex`](write_cex.md)

@@ -4,6 +4,8 @@
 
 Manage verification constraints. Before tagging the last outputs with `-N`, check output order and active polarity.
 
+![Three outputs → Tag the last with -N 1 → Two targets, one constraint](../figures/constr.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

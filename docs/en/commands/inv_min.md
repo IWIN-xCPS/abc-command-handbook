@@ -4,6 +4,8 @@
 
 Try removing redundant clauses or literals from an invariant.
 
+![Invariant → Drop a clause or literal → Check reduced candidate](../figures/inv_min.svg)
+
 ## When to use
 
 Recheck the reduced result with inv_check.

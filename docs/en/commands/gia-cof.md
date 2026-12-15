@@ -4,6 +4,8 @@
 
 Fix an input to a constant and inspect the function on the remaining variables. Input numbering starts at zero.
 
+![f(x, y) → Fix x = 0 → Cofactor f(0, y)](../figures/gia-cof.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

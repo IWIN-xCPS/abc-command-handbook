@@ -4,6 +4,8 @@
 
 Reimplement LUT cones whose internal nodes have no outside users to realize the same function with fewer LUTs.
 
+![Removable LUT cone → Resynthesize its function → Compare LUT costs](../figures/lutresyn.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

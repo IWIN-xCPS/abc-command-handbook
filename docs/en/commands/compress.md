@@ -4,6 +4,8 @@
 
 Alternate balancing and rewriting in the six steps of `resyn`, relaxing level requirements with `-l` on every pass.
 
+![Six resyn passes → Relax levels with -l → Allow zero gain with rwz](../figures/compress.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Sweep with SAT under the allowed inputs. The final outputs encode constraints that hold when zero.
 
+![Constraint outputs = 0 → SAT sweep legal inputs → Merge proven equivalents](../figures/gia-cfraig.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&add1hot`](gia-add1hot.md)

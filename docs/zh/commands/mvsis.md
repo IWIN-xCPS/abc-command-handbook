@@ -4,6 +4,8 @@
 
 通过临时 BLIF 与外部 MVSIS 交换网络并调用其命令。需要本地可用且可信的 MVSIS。
 
+![当前网络 → 通过 BLIF 与 MVSIS 交换 → 读回处理后的网络](../figures/mvsis.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

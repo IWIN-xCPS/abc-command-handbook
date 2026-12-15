@@ -4,6 +4,8 @@
 
 Visualize global binary decision diagrams of output functions with an external viewer. Start small and check variable order.
 
+![Output functions → Build global BDDs → Decision graph in viewer](../figures/show_bdd.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md)

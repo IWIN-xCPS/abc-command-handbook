@@ -4,6 +4,8 @@
 
 Export a hypergraph for hMetis partitioning to study connections crossing partition boundaries.
 
+![Circuit nets → Encode hyperedges → hMetis partitioning input](../figures/write_hmetis.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

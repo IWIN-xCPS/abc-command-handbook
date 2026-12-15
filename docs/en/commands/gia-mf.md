@@ -4,6 +4,8 @@
 
 Find a LUT cover with MF priority cuts. Vary area-flow and local exact-area rounds independently to study the cost of shared logic.
 
+![MF priority cuts → Estimate area flow → Refine local exact area](../figures/gia-mf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

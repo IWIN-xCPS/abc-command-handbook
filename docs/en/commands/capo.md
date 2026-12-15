@@ -4,6 +4,8 @@
 
 Send the design to the external Capo placer. Check the local installation and intermediate-file requirements first.
 
+![Network → Prepare placement files → External Capo placer](../figures/capo.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

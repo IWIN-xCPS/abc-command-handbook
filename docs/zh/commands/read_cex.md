@@ -4,6 +4,8 @@
 
 读取与当前网络配套的反例，本例用 write_cex -a 生成匹配的见证格式，省略 -a 时回读失败。
 
+![write_cex -a 的见证 → 匹配当前设计 → 已载入的反例](../figures/read_cex.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`bmc`](bmc.md) → [`write_cex`](write_cex.md)

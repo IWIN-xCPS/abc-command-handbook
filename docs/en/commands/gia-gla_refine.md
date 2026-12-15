@@ -4,6 +4,8 @@
 
 Refine the gate abstraction against the current trace.
 
+![Current witness → Select suffix with -F → Refine gate selection](../figures/gia-gla_refine.svg)
+
 ## When to use
 
 Choose a starting frame to investigate logic the abstraction may have omitted.

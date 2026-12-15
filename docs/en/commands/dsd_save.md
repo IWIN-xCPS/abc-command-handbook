@@ -4,6 +4,8 @@
 
 Save the active DSD manager’s structures and state to a file for reuse in another session.
 
+![Active DSD structures → Encode sizes and state → DSD file for later reuse](../figures/dsd_save.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

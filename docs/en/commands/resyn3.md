@@ -4,6 +4,8 @@
 
 Interleave balancing and resubstitution at several cut sizes. Later `rsz` passes relax the gain threshold.
 
+![Balance and resubstitute → Allow zero gain with rsz → Balance after rsz -K 5](../figures/resyn3.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

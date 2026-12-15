@@ -4,6 +4,8 @@
 
 Let each time frame retain a different set of gates. This suits a single-output sequential design whose dependencies change over time.
 
+![Unroll the transition logic → Trace frame dependencies → Keep different gates per step](../figures/gia-vta.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

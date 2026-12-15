@@ -4,6 +4,8 @@
 
 Check whether two circuits implement inverse mappings.
 
+![Two candidate inverses → Compose their mappings → Check for identity](../figures/gia-icec.svg)
+
 ## When to use
 
 Verify bit order so the composed interfaces align correctly.

@@ -4,6 +4,8 @@
 
 Copy the current AIG into in-memory storage for &loadaig. Export a file before the session ends for persistent storage.
 
+![Current AIG → Copy into session memory → Restore with &loadaig](../figures/gia-saveaig.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

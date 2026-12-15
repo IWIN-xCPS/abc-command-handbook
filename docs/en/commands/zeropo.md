@@ -4,6 +4,8 @@
 
 Tie an indexed output to constant 0 while retaining its position. Use `-o` for constant 1.
 
+![Output at index i → Tie to 0 or use -o for 1 → Index i stays in place](../figures/zeropo.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

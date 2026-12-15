@@ -4,6 +4,8 @@
 
 Reinsert module logic extracted with `@blast` into the SN design. Confirm that the saved boundary still matches the current result.
 
+![Optimized GIA → Match saved boundary → Reinsert in SN module](../figures/sn-put.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md) → [`@blast`](sn-blast.md) → [`@status`](sn-status.md)

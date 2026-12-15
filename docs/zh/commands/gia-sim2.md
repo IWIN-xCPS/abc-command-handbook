@@ -4,6 +4,8 @@
 
 对两份 AIGER 施加对应的随机向量，快速寻找行为差异。相同文件可作为端口配对的对照。
 
+![两份 AIGER 电路 → 施加相同仿真向量 → 寻找响应差异](../figures/gia-sim2.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`write_aiger`](write_aiger.md)

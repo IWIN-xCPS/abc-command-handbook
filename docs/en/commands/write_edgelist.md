@@ -4,6 +4,8 @@
 
 Export connections as an edge list for degree or reachability analyses.
 
+![Network connections → List endpoint pairs → Edge list for graph tools](../figures/write_edgelist.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

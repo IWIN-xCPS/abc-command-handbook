@@ -4,6 +4,8 @@
 
 Apply k-Liveness to check repeated visits under increasing bounds. Inspect the proof status at each k.
 
+![Set visit bound k → Check repeated visits → Raise k if needed](../figures/kcs.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

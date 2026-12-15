@@ -4,6 +4,8 @@
 
 Start the manager that records optimum networks and optionally load previous entries from a file.
 
+![New or saved records → Set SAT conflict budget → Active optimum network store](../figures/bms_start.svg)
+
 ## When to use
 
 Start recording before trying several synthesis flows so you can retain good candidates.

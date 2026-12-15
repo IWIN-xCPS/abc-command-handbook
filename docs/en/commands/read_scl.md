@@ -4,6 +4,8 @@
 
 Load an extracted SCL library and restore its mapping model to reuse previously parsed Liberty data.
 
+![Extracted SCL file → Restore cell data → Reusable mapping model](../figures/read_scl.svg)
+
 ## When to use
 
 Reload a library you already converted for repeated use.

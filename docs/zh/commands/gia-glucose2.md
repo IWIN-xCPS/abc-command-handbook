@@ -4,6 +4,8 @@
 
 用第二套 Glucose 接口求解 CNF 或当前 GIA。
 
+![子句或当前逻辑图 → 调用第二套 Glucose 接口 → 查看求解结论](../figures/gia-glucose2.svg)
+
 ## 何时用
 
 可切换预处理并与 `&glucose` 对照。

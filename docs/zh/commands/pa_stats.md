@@ -4,6 +4,8 @@
 
 报告当前布局的半周长线长估计和密度溢出，便于判断结构变换是否改善连线和拥挤程度。
 
+![已布局网络 → 评估连线与拥挤 → 半周长线长与密度溢出](../figures/pa_stats.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

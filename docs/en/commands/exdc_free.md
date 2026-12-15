@@ -4,6 +4,8 @@
 
 Remove the external don’t-care network to resume checks over the full input space.
 
+![Design with EXDC → Detach external mask → Full input space](../figures/exdc_free.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

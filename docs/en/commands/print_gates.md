@@ -4,6 +4,8 @@
 
 Count gate types and instances. On a mapped design inspect which cells are used most often.
 
+![Mapped instances → Group by gate type → Count per cell type](../figures/print_gates.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

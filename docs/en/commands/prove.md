@@ -4,6 +4,8 @@
 
 Combine SAT, logic rewriting and equivalent-node merging to decide whether a single-output combinational network can produce 1.
 
+![SAT with a conflict budget → Simplify if undecided → Retry on reduced logic · For m = f ⊕ g, a satisfying input exposes a difference. UNSAT proves equality. Reaching a conflict limit alone decides neither case.](../figures/prove.svg)
+
 ## When to use
 
 Use this on a combinational [`miter`](miter.md) that may benefit from simplification if direct [`sat`](sat.md) stalls. To compare two files while keeping your current network, see [`cec`](cec.md).

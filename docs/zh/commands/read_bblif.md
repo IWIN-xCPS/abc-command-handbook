@@ -4,6 +4,8 @@
 
 读入二进制 BLIF，适合与 write_bblif 配对检查网表往返转换。
 
+![二进制 BLIF → 解码逻辑记录 → 可用 write_bblif 写回](../figures/read_bblif.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`write_bblif`](write_bblif.md)

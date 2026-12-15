@@ -4,6 +4,8 @@
 
 保存最近一次求解的状态日志。需要完整的网络和见证时还要分别导出相应文件。
 
+![最近求解状态 → 记录结果 → 供 read_status 读取的日志](../figures/write_status.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md)

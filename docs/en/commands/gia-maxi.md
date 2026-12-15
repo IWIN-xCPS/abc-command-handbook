@@ -4,6 +4,8 @@
 
 Continue a multi-frame experiment from the current register-initialization classes and replace them with the new classification.
 
+![Saved initial classes → Extend across frames → Updated register classes](../figures/gia-maxi.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&inse`](gia-inse.md)

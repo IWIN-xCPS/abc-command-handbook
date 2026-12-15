@@ -4,6 +4,8 @@
 
 Parse JSON objects and strings into session storage for write_json. The objects do not automatically become the current logic network.
 
+![JSON document → Parse objects and strings → Session object store](../figures/read_json.svg)
+
 ## When to use
 
 Import data exported by another tool in a supported JSON format.

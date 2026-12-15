@@ -4,6 +4,8 @@
 
 移除常量输出和无扇出的输入。清理后端口数量与编号可能变化。
 
+![网络端口 → 删常量输出和闲置输入 → 精简后的端口表](../figures/trim.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`zeropo`](zeropo.md)

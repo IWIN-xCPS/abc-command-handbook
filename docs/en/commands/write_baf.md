@@ -4,6 +4,8 @@
 
 Write a BAF network. The help mentions BLIF, but the handler selects IO_FILE_BAF.
 
+![Current network → Select IO_FILE_BAF → Binary BAF file](../figures/write_baf.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

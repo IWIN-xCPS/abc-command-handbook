@@ -4,6 +4,8 @@
 
 Forward arguments directly to an external solver.
 
+![Solver arguments → Search local dir then PATH → Forward arguments directly](../figures/gia-solver2.svg)
+
 ## When to use
 
 Supply the input file yourself because this command does not export the graph.

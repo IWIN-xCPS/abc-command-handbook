@@ -4,6 +4,8 @@
 
 针对一个输入检查不相交支撑分解关系。矩阵路径要求单输出图，先抽取目标输出的逻辑锥。
 
+![单输出逻辑锥 → 选定一个输入 → 查看支撑集关系](../figures/gia-dsdinfo.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&cone`](gia-cone.md)

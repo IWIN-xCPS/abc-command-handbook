@@ -4,6 +4,8 @@
 
 Collapse a stored hierarchical design into an AIG.
 
+![Module instances → Flatten hierarchy → Single AIG](../figures/word-collapse.svg)
+
 ## When to use
 
 Select the module and keep the original hierarchy statistics for comparison.

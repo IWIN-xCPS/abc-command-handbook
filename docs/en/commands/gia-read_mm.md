@@ -4,6 +4,8 @@
 
 Read a mapped network and convert it to GIA. The unprefixed read_mm targets the ordinary network.
 
+![Mapped file → Convert cell network → GIA workspace](../figures/gia-read_mm.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_mm`](write_mm.md)

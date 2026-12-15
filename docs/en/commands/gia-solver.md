@@ -4,6 +4,8 @@
 
 Pass the current GIA to an external solver via a temporary AIGER file appended as the last argument. Use only in a trusted, supported environment.
 
+![Current GIA → Write temporary AIGER → Append path to solver call](../figures/gia-solver.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

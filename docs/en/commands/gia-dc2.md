@@ -4,6 +4,8 @@
 
 Run several rounds of balancing, rewriting and refactoring on the GIA to produce a new AND-inverter graph.
 
+![7 levels · 20 ANDs → Balance, rewrite, refactor → 4 levels · 20 ANDs · On pilot.blif, &ps -x also shows the mean output depth falling from 5.33 to 3.67.](../figures/gia-dc2.svg)
+
 ## When to use
 
 Try `&dc2` to change local logic when one [`&b`](gia-b.md) pass only partly reduces depth. To keep several equivalent structures available for mapping, use [`&dch`](gia-dch.md).

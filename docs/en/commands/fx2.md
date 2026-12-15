@@ -4,6 +4,8 @@
 
 Use accelerated unate divisor extraction on an SOP network. Keep the cube-pair budget fixed when comparing with `fx`.
 
+![SOP cube pairs → Limit pairs with -P → Extract unate divisors](../figures/fx2.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`sop`](sop.md)

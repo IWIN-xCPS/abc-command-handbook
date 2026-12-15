@@ -4,6 +4,8 @@
 
 Remove stored networks from this session. Save designs you need before starting an independent experiment.
 
+![Stored networks → Clear session networks → No current design](../figures/empty.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

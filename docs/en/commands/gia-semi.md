@@ -4,6 +4,8 @@
 
 Refine candidate equivalence classes by semi-formal search. Build sequential candidates with `&equiv -s` first, then use counterexamples to eliminate incorrect pairs.
 
+![Classes from &equiv -s → Seek distinguishing traces → Separate disproved pairs](../figures/gia-semi.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

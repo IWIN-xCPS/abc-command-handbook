@@ -4,6 +4,8 @@
 
 为组合图读入仿真向量，输入数量和文件位序必须与生成向量时一致。
 
+![向量文件 → 核对输入数量与顺序 → 保存为仿真向量](../figures/gia-sim_read.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md) → [`&sim_write`](gia-sim_write.md)

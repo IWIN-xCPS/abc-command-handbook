@@ -4,6 +4,7 @@ import base64, hashlib, io, json, re, sys, zipfile
 import markdown
 from languages import for_reader
 from illustrations import assets
+from diagrams import library
 from tutorial_pages import assets as tutorial_assets
 from sources import CORE, ROOT, PIN, records
 from options import data
@@ -55,6 +56,7 @@ def catalog():
        'unresolved':records('unresolved'),'raw':[r['name'] for r in records('builtins')]}
     for f in ('pilot','core-flows','core-mapping','core-opt'):d['tests']+=data(f+'.json')
     for f in ('lab','tutorials'):d[f]=data('experiments.json' if f=='lab' else 'tutorials.json')
+    d['diagrams']=library()
     d['views']=assets(d['lab'])
     d['notices']=load('LICENSE')+'\n\n'+load('ABC-COPYRIGHT.txt')
     d['figures']=tutorial_assets(d['tutorials'])
@@ -84,7 +86,7 @@ def catalog():
 
 def template():
     s=load('scripts/view.html')
-    for tag,f in [('HOME-CSS','home.css'),('HOME-JS','home.js'),('DEPTH-CSS','depth.css'),('DEPTH-JS','depth.js'),('TUTORIAL-CSS','tutorial.css'),('TUTORIAL-JS','tutorial.js')]:
+    for tag,f in [('DIAGRAM-CSS','diagrams.css'),('DIAGRAM-JS','diagrams.js'),('HOME-CSS','home.css'),('HOME-JS','home.js'),('DEPTH-CSS','depth.css'),('DEPTH-JS','depth.js'),('TUTORIAL-CSS','tutorial.css'),('TUTORIAL-JS','tutorial.js')]:
         s=s.replace('/*'+tag+'*/',load('scripts/'+f))
     return s
 

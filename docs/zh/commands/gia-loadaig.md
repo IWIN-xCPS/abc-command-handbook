@@ -4,6 +4,8 @@
 
 复制 `&saveaig` 的图快照覆盖当前 GIA，可用来撤回一次试验性的结构变换。
 
+![由 &saveaig 保存的快照 → 复制已保存的与反图 → 覆盖当前 GIA](../figures/gia-loadaig.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&saveaig`](gia-saveaig.md) → [`&b`](gia-b.md)

@@ -4,6 +4,8 @@
 
 尝试删除现有门级抽象表中的冗余对象。先核对抽象图和计划验证的帧数。
 
+![已有门级抽象表 → 尝试移除一个对象 → 检查对象是否冗余](../figures/gia-gla_shrink.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&gla`](gia-gla.md)

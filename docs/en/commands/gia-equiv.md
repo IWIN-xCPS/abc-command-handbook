@@ -4,6 +4,8 @@
 
 Group signals with matching simulation responses as potential equivalents. Prove candidates before merging them.
 
+![Simulated signals → Group matching bit patterns → Candidates awaiting proof](../figures/gia-equiv.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

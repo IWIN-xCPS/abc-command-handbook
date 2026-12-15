@@ -4,6 +4,8 @@
 
 把当前网络写成 BLIF 文本，供后续检查、重新读入或交给其他逻辑工具。
 
+![平衡后的网络 → 以 BLIF 描述节点 → balanced.blif · 用 cec 比较 pilot.blif 与 balanced.blif。两者逻辑层数不同，三个输出的函数都相同。](../figures/write_blif.svg)
+
 ## 何时用
 
 要保存优化后的组合逻辑或查看 LUT 映射得到的局部函数时使用。若重点是保存与节点和反相边，参见 [`write_aiger`](write_aiger.md)。标准简写为 `wl`。

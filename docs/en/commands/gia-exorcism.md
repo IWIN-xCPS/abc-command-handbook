@@ -4,6 +4,8 @@
 
 Heuristically combine cubes in an exclusive sum of products and write a file. Start from the current graph or an existing ESOP file.
 
+![ESOP cubes → Combine compatible cubes → Write reduced expression](../figures/gia-exorcism.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

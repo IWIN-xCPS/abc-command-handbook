@@ -4,6 +4,8 @@
 
 Enumerate configurations reachable from the starting arrangement of a 2×2×2 puzzle cube to study state-space traversal.
 
+![Initial 2×2×2 cube → Explore legal moves → Count reachable positions](../figures/cubeenum.svg)
+
 ## When to use
 
 Explore how many more positions become reachable with one extra move.

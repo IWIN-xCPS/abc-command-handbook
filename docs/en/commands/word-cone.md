@@ -4,6 +4,8 @@
 
 Extract the logic feeding selected word-level outputs. Output numbering starts at zero.
 
+![Output k (from 0) → Trace dependencies → Word-level cone](../figures/word-cone.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

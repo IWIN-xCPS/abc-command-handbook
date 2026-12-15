@@ -4,6 +4,8 @@
 
 Encode logic values on two rails and construct a miter that can detect an unknown X at the outputs.
 
+![Two registers → Encode each on two rails → Four bits to track X](../figures/dualrail.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

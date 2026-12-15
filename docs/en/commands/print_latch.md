@@ -4,6 +4,8 @@
 
 Inspect latches and their initial states. Compare the state boundary before and after sequential transformations.
 
+![Sequential network → Inspect state elements → Counts and initial states](../figures/print_latch.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Expand a shared gate map into frame-specific selections. The handler also checks the session’s frame count, so `-F` alone may be insufficient.
 
+![One gate selection → Expand over known frames → One selection per frame](../figures/gia-gla_vta.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&gla`](gia-gla.md)

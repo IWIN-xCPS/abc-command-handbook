@@ -4,6 +4,8 @@
 
 Use simulation to locate structural correspondences and changed regions between sequential designs before formal equivalence checking.
 
+![Two sequential designs → Simulate correspondences → Localize changed regions](../figures/match.svg)
+
 ## When to use
 
 When two sequential designs differ only slightly, first locate the regions worth checking.

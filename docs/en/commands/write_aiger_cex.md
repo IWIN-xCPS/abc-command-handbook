@@ -4,6 +4,8 @@
 
 Export a stored counterexample as an AIGER witness for replay in other verification tools.
 
+![Stored counterexample → Encode witness trace → AIGER witness file](../figures/write_aiger_cex.svg)
+
 ## When to use
 
 The example starts with a bounded search for a counterexample.

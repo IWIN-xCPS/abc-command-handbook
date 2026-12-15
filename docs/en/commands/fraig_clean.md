@@ -4,6 +4,8 @@
 
 Clear the internal snapshots reserved for FRAIG merging. Use this after the stored candidates are no longer needed.
 
+![Stored AIG copies → Clear the FRAIG store → Current network survives](../figures/fraig_clean.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`fraig_store`](fraig_store.md)

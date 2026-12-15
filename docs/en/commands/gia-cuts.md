@@ -4,6 +4,8 @@
 
 Enumerate small cuts per node with separate limits on leaves and cuts retained. Local truth tables can be computed alongside them.
 
+![Node fanins → Bound the number of leaves → Retain limited cuts per node](../figures/gia-cuts.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

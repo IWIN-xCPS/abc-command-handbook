@@ -28,6 +28,14 @@
 | 将逻辑映射到 FPGA 查找表 | [`if`](docs/zh/commands/if.md) · [`&if`](docs/zh/commands/gia-if.md) |
 | 验证等价性或寻找反例 | [`cec`](docs/zh/commands/cec.md) · [`sat`](docs/zh/commands/sat.md) · [`pdr`](docs/zh/commands/pdr.md) |
 
+## 图解命令
+
+[797 个命令](reports/coverage.zh-CN.md)配有双语图解。在线版和离线版还为 50 个核心命令提供交互示例。
+
+- [`strash`](https://iwin-xcps.github.io/abc-command-handbook/commands/strash.html) · 交换输入和反转一条边，哪种情况还能共享与节点？
+- [`bmc`](https://iwin-xcps.github.io/abc-command-handbook/commands/bmc.html) · 逐帧跟踪两个寄存器，看看为什么要多查一帧才能看到反例。
+- [`&ps`](https://iwin-xcps.github.io/abc-command-handbook/commands/gia-ps.html) · 对照同一份报告里的图深度和 LUT 深度。
+
 ## 网页预览
 
 从首页按任务找命令，粘贴整行脚本，或直接进入某一节教程。按 `/` 聚焦搜索框，用方向键选择结果。可以试试“降低深度”或 `rwz`。

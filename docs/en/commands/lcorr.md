@@ -4,6 +4,8 @@
 
 Use one-step induction to identify matching register values and reduce the sequential circuit by merging proven correspondences.
 
+![Initial pair 00 → Apply en = 1 to get 10 → Reject register merge](../figures/lcorr.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

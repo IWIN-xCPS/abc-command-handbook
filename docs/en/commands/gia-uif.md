@@ -4,6 +4,8 @@
 
 Add uninterpreted-function constraints to a hierarchical graph so identical inputs to the same black box produce consistent outputs.
 
+![Two instances of one box → Compare input vectors → Same inputs ⇒ same outputs](../figures/gia-uif.svg)
+
 ## When to use
 
 Use it when two black-box instances must agree whenever their inputs match.

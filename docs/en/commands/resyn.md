@@ -4,6 +4,8 @@
 
 Alternate balancing and local rewriting in a six-step `abc.rc` alias for a compact optimization baseline.
 
+![Balance and rewrite → Zero-gain rewrite, balance → Repeat the last pair · Regrouping (a∧b)∧(c∧d) as (a∧c)∧(b∧d) still costs three ANDs in isolation. Another branch can then reuse a∧c.](../figures/resyn.svg)
+
 ## When to use
 
 If the design contains deep AND chains and possibly repeated small functions, try `resyn` and measure node count and depth independently. For a sequence that also includes refactoring, see [`resyn2`](resyn2.md).

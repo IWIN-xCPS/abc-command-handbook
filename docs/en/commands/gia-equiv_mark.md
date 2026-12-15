@@ -4,6 +4,8 @@
 
 Mark equivalences from an external miter produced by `&srm -s` and at least partially solved.
 
+![Miter from &srm -s → Read available verdicts → Mark equivalence relations](../figures/gia-equiv_mark.svg)
+
 ## When to use
 
 Transfer solver information from a comparison circuit back to the original graph.

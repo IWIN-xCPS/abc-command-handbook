@@ -4,6 +4,8 @@
 
 Inspect sequential control structure by recognizing enable, set and reset signals around registers.
 
+![Register input logic → Recognize control patterns → Enable, set and reset](../figures/gia-psig.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

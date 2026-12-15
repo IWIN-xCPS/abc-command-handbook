@@ -4,6 +4,8 @@
 
 Replace the graph with a reference for an unsigned square multiplier. Order the inputs as A then B, both operands and the product least significant bit first.
 
+![A then B, low bits first → Build unsigned A × B → Replace graph with reference](../figures/gia-mulmatch.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

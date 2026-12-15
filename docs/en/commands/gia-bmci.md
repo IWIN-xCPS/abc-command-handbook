@@ -4,6 +4,8 @@
 
 Experiment with bounded checking and optional ternary simulation on a sequential GIA with initialization classes.
 
+![Initial state classes → Explore bounded traces → Inspect failure candidates](../figures/gia-bmci.svg)
+
 ## When to use
 
 Ordinary sequential graphs may lack this array.

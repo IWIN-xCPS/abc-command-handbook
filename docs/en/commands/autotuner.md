@@ -4,6 +4,8 @@
 
 Try optimization settings against designs listed in a file.
 
+![Designs and settings → Assign trials to workers → Compare configurations](../figures/autotuner.svg)
+
 ## When to use
 
 Review the configured commands and computation budget first.

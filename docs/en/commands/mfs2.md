@@ -4,6 +4,8 @@
 
 Search for replacements using don’t-cares in a logic network. Tune local windows or use information from induction checks.
 
+![Limit window by -W and -M → Find don't-cares → Search for a replacement](../figures/mfs2.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

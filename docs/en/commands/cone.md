@@ -4,6 +4,8 @@
 
 Keep the logic needed to drive a selected signal. Extract an output’s fanin cone to isolate its behavior.
 
+![Selected signal → Trace all upstream logic → Transitive fanin cone](../figures/cone.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

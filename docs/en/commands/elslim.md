@@ -4,6 +4,8 @@
 
 Replace small regions of a LUT network with SAT-based exact synthesis. Set the permitted gate fanin before comparing area.
 
+![Small LUT window → Exact SAT synthesis → Compare replacement area](../figures/elslim.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

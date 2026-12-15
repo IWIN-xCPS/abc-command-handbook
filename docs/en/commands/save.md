@@ -4,6 +4,8 @@
 
 Compare the mapped design with the saved candidate and update the slot on improvement. Use `-a` to prioritize area.
 
+![Current mapped design → Compare with saved best → Replace only if better](../figures/save.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

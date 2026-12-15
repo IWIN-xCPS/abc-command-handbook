@@ -4,6 +4,8 @@
 
 用 Satoko 检查当前 GIA 的输出，也可直接给 DIMACS 文件。分拆模式便于定位可满足的输出。
 
+![多输出 GIA → -i 拆分求解目标 → Satoko 增量检查](../figures/gia-satoko.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

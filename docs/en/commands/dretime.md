@@ -4,6 +4,8 @@
 
 Move register boundaries in a sequential AIG to reduce register count or push registers forward. Check initial behavior afterward.
 
+![Sequential AIG → Move state boundaries → Recheck initial behavior](../figures/dretime.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

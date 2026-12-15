@@ -4,6 +4,8 @@
 
 Write the current six-input function library to a file for later sessions to read with `npnload`.
 
+![Six-input functions → Save current NPN library → File for npnload](../figures/npnsave.svg)
+
 ## When to use
 
 Save the function library before ending a session so you can load it next time.

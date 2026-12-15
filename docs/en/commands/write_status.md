@@ -4,6 +4,8 @@
 
 Save the latest solver status as a log. Export the design and witness separately when both are needed.
 
+![Latest solver status → Record result → Log for read_status](../figures/write_status.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md) → [`sat`](sat.md)

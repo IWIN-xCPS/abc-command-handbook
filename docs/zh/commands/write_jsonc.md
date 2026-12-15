@@ -4,6 +4,8 @@
 
 将已有单元映射的网络写成 JSONC 描述，适合检查单元实例与连线。
 
+![映射后的单元网络 → 输出实例与连线 → JSONC 网表](../figures/write_jsonc.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 清除会话的当前时序约束管理器，以便换一组约束重新分析。无需提供帮助中列出的文件名。
 
+![当前时序约束 → 清空约束管理器 → 可以载入新约束](../figures/reset_constr.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

@@ -4,6 +4,8 @@
 
 Parse BENCH gate connectivity and check input, output and latch counts after loading.
 
+![BENCH gate list → Connect gates and latches → Network with named ports](../figures/read_bench.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`write_bench`](write_bench.md)

@@ -4,6 +4,8 @@
 
 Derive an abstract GIA from a gate map. Inspect the retained logic and additional free inputs with `&ps`.
 
+![Gate abstraction map → Replace omitted logic → GIA with free inputs](../figures/gia-gla_derive.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md) → [`&fla_gla`](gia-fla_gla.md)

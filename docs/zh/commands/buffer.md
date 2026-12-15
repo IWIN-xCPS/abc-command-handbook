@@ -4,6 +4,8 @@
 
 依据 Liberty 延迟和负载调整单元尺寸并插入缓冲器。可指定最大扇出以控制长驱动树。
 
+![高扇出驱动门 → 核对 Liberty 负载 → 调好尺寸的缓冲树](../figures/buffer.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

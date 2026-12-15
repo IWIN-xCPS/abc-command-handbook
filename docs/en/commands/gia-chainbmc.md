@@ -4,6 +4,8 @@
 
 Chain bounded searches and track which outputs still lack a failing trace. A sequential input is required.
 
+![Unresolved outputs → Run bounded searches → Track outputs with no witness](../figures/gia-chainbmc.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

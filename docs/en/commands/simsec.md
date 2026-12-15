@@ -4,6 +4,8 @@
 
 Exploit structural similarity to check sequential equivalence when two implementations retain substantial matching logic.
 
+![Similar sequential designs → Exploit matching structure → Test sequential equivalence](../figures/simsec.svg)
+
 ## When to use
 
 Take advantage of matching internal structures when comparing two sequential designs.

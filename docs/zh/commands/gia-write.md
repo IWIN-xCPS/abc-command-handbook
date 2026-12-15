@@ -4,6 +4,8 @@
 
 把当前 GIA 写到文件，默认输出 AIGER，也可选择 Verilog、MiniAIG 或 MiniLUT。
 
+![当前 GIA → 用 -s 写出 AIGER → 文件 compact.aig · -s 省略时间戳。把 compact.aig 读回 GIA，pilot.blif 仍有 20 个与门和 7 层逻辑。](../figures/gia-write.svg)
+
 ## 何时用
 
 保存 `&` 命令的结果时直接写出，无需先做 [`&put`](gia-put.md)。检查结构可选 Verilog。以下命令会在工作目录写文件，请避开已有的同名文件。

@@ -4,6 +4,8 @@
 
 Build a GIA through the hierarchical BLIF reader and inspect the resulting size of a design with submodels.
 
+![Hierarchical BLIF → Expand submodel instances → Inspect flattened GIA](../figures/gia-read_blif.svg)
+
 ## When to use
 
 Inspect the size of a flattened BLIF design that contains submodels.

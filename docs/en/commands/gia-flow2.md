@@ -4,6 +4,8 @@
 
 Optionally balance sums of products during synthesis and inspect mapped depth at the chosen LUT size.
 
+![Sum of products → Optionally balance terms → Measure mapped LUT depth](../figures/gia-flow2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Combine stored AIG snapshots and use functional equivalence to recover alternative structures as choices in the current network.
 
+![AIG snapshots → Merge equivalent signals → AIG with choices](../figures/fraig_restore.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`fraig_store`](fraig_store.md) → [`balance`](balance.md) → [`fraig_store`](fraig_store.md)

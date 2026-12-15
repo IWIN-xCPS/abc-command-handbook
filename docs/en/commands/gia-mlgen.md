@@ -4,6 +4,8 @@
 
 Simulate a combinational GIA on random inputs to generate training and validation samples. Fix the seed to compare predictions across circuit revisions.
 
+![Random input samples → Simulate combinational GIA → Training and validation sets](../figures/gia-mlgen.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

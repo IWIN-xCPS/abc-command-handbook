@@ -4,6 +4,8 @@
 
 将当前映射设计与已保存候选比较，只在更优时更新记录。用 `-a` 优先考虑面积。
 
+![当前映射设计 → 与已存最佳结果比较 → 仅在更优时替换](../figures/save.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

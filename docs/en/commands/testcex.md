@@ -4,6 +4,8 @@
 
 Replay a trace against a graph to check which output it triggers. The default checks the GIA and `-a` selects the regular AIG.
 
+![Current counterexample → Replay on the selected graph → Check output and frame](../figures/testcex.svg)
+
 ## When to use
 
 The example starts with a bounded search for a counterexample.

@@ -4,6 +4,8 @@
 
 Strengthen k-induction with properties extracted from local cuts to exclude spurious states that obstruct proof.
 
+![Local cut functions → Add helper properties → Exclude spurious states](../figures/indcut.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

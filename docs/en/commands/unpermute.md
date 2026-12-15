@@ -4,6 +4,8 @@
 
 Restore input, output and register order from before the last permutation for positional comparison with the original.
 
+![Shuffled ports and registers → Apply stored inverse → Restore positional alignment](../figures/unpermute.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`permute`](permute.md)

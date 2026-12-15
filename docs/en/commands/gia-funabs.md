@@ -4,6 +4,8 @@
 
 Abstract a single-output combinational function by cofactor classes of selected inputs. Leave at least one input unabstracted.
 
+![Selected inputs → Classify cofactors → Abstract each class](../figures/gia-funabs.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&cone`](gia-cone.md)

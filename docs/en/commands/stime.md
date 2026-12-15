@@ -4,6 +4,8 @@
 
 Perform static timing analysis with Liberty models to check critical paths after mapping or resizing.
 
+![Mapped cells → Propagate Liberty delays → Critical path timing](../figures/stime.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

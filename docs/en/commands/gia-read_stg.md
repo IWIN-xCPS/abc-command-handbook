@@ -4,6 +4,8 @@
 
 Read a state-transition graph and build a sequential AIG with K-hot encoding, using K asserted bits per state.
 
+![State-transition graph → Use K active bits per state → Sequential AIG](../figures/gia-read_stg.svg)
+
 ## When to use
 
 Study how a state encoding affects the circuit generated from a transition graph.

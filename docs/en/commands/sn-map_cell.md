@@ -4,6 +4,8 @@
 
 Map reachable module definitions individually with NF while preserving hierarchy, state and macro boundaries. Check the target library with `@read_lib` first.
 
+![Reachable modules → Run NF per definition → Hierarchical cell design](../figures/sn-map_cell.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md) → [`@read_lib`](sn-read_lib.md)

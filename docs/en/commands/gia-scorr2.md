@@ -4,6 +4,8 @@
 
 Select a signal-correspondence engine through one entry point. This version defaults to the third engine, so record the selection.
 
+![Sequential signal pairs → Select correspondence engine → Inspect verified pairs](../figures/gia-scorr2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

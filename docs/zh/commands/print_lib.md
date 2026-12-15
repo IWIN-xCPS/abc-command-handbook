@@ -4,6 +4,8 @@
 
 查看当前 Liberty 库的单元分类。`-i` 只列单输入类别，便于核对反相器和缓冲器的驱动选项。
 
+![Liberty 单元 → 按逻辑功能分类 → 每类可用的驱动规格](../figures/print_lib.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md)

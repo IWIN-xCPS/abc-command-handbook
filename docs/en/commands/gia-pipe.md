@@ -4,6 +4,8 @@
 
 Insert pipeline registers into a combinational graph to limit AIG levels between stages. Outputs gain cycle latency.
 
+![Combinational logic → Insert registers by depth → Extra cycles of latency](../figures/gia-pipe.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

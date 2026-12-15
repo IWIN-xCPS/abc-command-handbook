@@ -4,6 +4,8 @@
 
 将 `&save2` 的第二个快照直接转为当前图，随后清空该槽。再次恢复前必须重新保存。
 
+![由 &save2 保存的快照 → 移入当前 GIA → 第二个槽随即清空](../figures/gia-load2.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`&save2`](gia-save2.md)

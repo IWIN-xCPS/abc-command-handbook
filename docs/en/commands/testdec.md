@@ -4,6 +4,8 @@
 
 Benchmark Boolean decomposition algorithms on the same truth tables. `-A 1` algebraically factors an irredundant SOP.
 
+![Same truth tables → Compare decompositions → Total AIG node counts](../figures/testdec.svg)
+
 ## When to use
 
 Before running the example · [`testrand`](testrand.md)

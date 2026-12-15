@@ -4,6 +4,8 @@
 
 Simulate a sequential AIG with 0, 1 and unknown X to track uncertainty from inputs or state.
 
+![qr = 00, AND = 0 → qr = X0, AND = 0 → qr = XX, AND = X](../figures/xsim.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

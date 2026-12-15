@@ -4,6 +4,8 @@
 
 对映射网表中的故障做等价分类，减少测试时重复覆盖的目标。生成模式会写出故障表。
 
+![映射网表中的故障 → 比较可观测影响 → 故障等价类](../figures/faultclasses.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

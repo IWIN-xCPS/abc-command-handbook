@@ -4,6 +4,8 @@
 
 Decompose the first AIG output using prime implicants. This implementation supports terms with one or two literals.
 
+![First AIG output → Find prime implicants → Terms of 1 or 2 literals](../figures/outdec.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

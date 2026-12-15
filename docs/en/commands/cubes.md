@@ -4,6 +4,8 @@
 
 Expose products and sums in local SOPs as separate nodes to inspect the cost of individual input patterns.
 
+![SOP ab + cd → Build ab and cd nodes → Feed one OR node](../figures/cubes.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

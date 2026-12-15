@@ -4,6 +4,8 @@
 
 Report elapsed time since the last timing call. Clear the timer immediately before the flow of interest.
 
+![Reset timer → Run selected commands → Read elapse and total](../figures/time.svg)
+
 ## When to use
 
 Check elapsed time around a step that seems slow.

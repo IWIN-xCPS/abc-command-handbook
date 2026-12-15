@@ -4,6 +4,8 @@
 
 给结构哈希 AIG 引入基于超级门的等价实现，让后续映射有更多结构可选。
 
+![结构哈希 AIG → 寻找等价超级门 → 供映射选择的结构](../figures/superc.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read_super`](read_super.md) → [`read`](read.md) → [`strash`](strash.md)

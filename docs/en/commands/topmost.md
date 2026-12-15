@@ -4,6 +4,8 @@
 
 Keep levels nearest the combinational AIG outputs and expose the cut boundary as new inputs.
 
+![Combinational AIG → Cut below output layers → New inputs on cut boundary](../figures/topmost.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

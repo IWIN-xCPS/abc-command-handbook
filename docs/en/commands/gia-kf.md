@@ -4,6 +4,8 @@
 
 Evaluate LUTs up to sixteen inputs wide with KF. Hold the cut budget fixed when comparing cover depth across widths.
 
+![Fixed cut budget → Vary KF width up to 16 → Compare LUT cover depth](../figures/gia-kf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

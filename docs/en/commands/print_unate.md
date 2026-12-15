@@ -4,6 +4,8 @@
 
 Check whether outputs are unate in each input. A variable that can both raise and lower an output under different conditions is binate.
 
+![A single input rises → Check output directions → Unate or binate](../figures/print_unate.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md)

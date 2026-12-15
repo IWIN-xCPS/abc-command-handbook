@@ -4,6 +4,8 @@
 
 Export truth tables of GIA outputs. Align input order, bit order and radix when comparing files.
 
+![GIA outputs → Evaluate each function → Ordered truth tables](../figures/gia-write_truth.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

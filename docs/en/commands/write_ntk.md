@@ -4,6 +4,8 @@
 
 Dump nodes and fanins in ABC's text representation to trace internal identifiers.
 
+![Network nodes → List fanins by ID → ABC network dump](../figures/write_ntk.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

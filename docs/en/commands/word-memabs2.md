@@ -4,6 +4,8 @@
 
 Build an abstract memory representation and update the word-level network before inspecting its size or blasting it into bits.
 
+![Explicit memory → Build abstraction → Updated word network](../figures/word-memabs2.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

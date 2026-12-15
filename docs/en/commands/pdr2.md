@@ -4,6 +4,8 @@
 
 Check sequential safety with an alternative property-directed reachability engine. Start with a time limit before tuning induction and generalization.
 
+![Candidate bad state → Block and generalize → Proof, trace or undecided](../figures/pdr2.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

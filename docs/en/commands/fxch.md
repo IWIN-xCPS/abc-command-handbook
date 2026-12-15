@@ -4,6 +4,8 @@
 
 Use cube hashing to find shared divisors. Bound the number extracted and compare nodes and literals.
 
+![SOP cubes → Hash recurring terms → Shared divisor nodes](../figures/fxch.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`sop`](sop.md)

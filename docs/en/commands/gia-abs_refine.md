@@ -4,6 +4,8 @@
 
 Use an abstract counterexample to identify registers to restore.
 
+![Abstract counterexample → Find missing dependencies → Restore selected registers](../figures/gia-abs_refine.svg)
+
 ## When to use
 
 The original graph, abstraction map and trace must correspond.

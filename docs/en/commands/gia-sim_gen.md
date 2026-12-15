@@ -4,6 +4,8 @@
 
 Generate packed input patterns for a combinational GIA. A word holds one input's values across 64 assignments.
 
+![64 input assignments → Pack one bit from each → One word per input](../figures/gia-sim_gen.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

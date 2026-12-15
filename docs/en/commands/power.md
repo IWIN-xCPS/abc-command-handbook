@@ -4,6 +4,8 @@
 
 Estimate power using Liberty data and switching across simulation frames. Prefix frames provide a warm-up period.
 
+![Warm-up frames → Measure switching → Liberty power estimate](../figures/power.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

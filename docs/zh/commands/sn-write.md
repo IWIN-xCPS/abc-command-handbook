@@ -4,6 +4,8 @@
 
 按后缀写出 SN 二进制文件或 Verilog 系列网表。写 Verilog 时可尽量保留唯一信号名和实例名。
 
+![SN 层次设计 → 按后缀选择格式 → 二进制 SN 或 Verilog](../figures/sn-write.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md)

@@ -4,6 +4,8 @@
 
 在时序允许的位置换用较小驱动规格的同类单元。用 `stime` 复核缩小后的时序余量。
 
+![有时序余量的路径 → 尝试较小的单元 → 用 stime 复核余量](../figures/dnsize.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

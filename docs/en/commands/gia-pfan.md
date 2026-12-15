@@ -4,6 +4,8 @@
 
 Inspect fanin and fanout distributions and list a requested number of high-fanout nodes to locate heavily shared signals.
 
+![Graph nodes → Count fanins and fanouts → Rank high-fanout signals](../figures/gia-pfan.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

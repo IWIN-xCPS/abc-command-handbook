@@ -4,6 +4,8 @@
 
 Partition primary outputs using pivot signals and record group membership. Use `-m` to retain the largest group as the current network.
 
+![Pivot signals → Partition primary outputs → Extract largest with -m](../figures/gia-popart.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

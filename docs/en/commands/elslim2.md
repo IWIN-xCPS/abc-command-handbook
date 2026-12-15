@@ -4,6 +4,8 @@
 
 Intensify local LUT synthesis under a depth bound. Set two to six fanins and tune iterations per window.
 
+![Depth bound + LUT window → Retry local synthesis → Keep depth within bound](../figures/elslim2.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

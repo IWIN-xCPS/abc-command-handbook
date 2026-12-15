@@ -4,6 +4,8 @@
 
 Rewrite a LUT-mapped GIA using bi-decomposition. Run `&if` first if mapping data is absent.
 
+![Mapped LUT function → Split into two functions → Recombine local logic](../figures/gia-bidec.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

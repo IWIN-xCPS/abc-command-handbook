@@ -4,6 +4,8 @@
 
 Use a shorter current trace to replace part of a saved counterexample. The merged trace goes back into storage.
 
+![Saved trace with long span → Splice in shorter segment → Update the stored witness](../figures/cexmerge.svg)
+
 ## When to use
 
 Use it when a shorter trace can replace part of a saved counterexample.

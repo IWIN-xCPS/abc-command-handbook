@@ -4,6 +4,8 @@
 
 Read truth tables, remove variables on which each function is independent and group results by support size.
 
+![Fix x to 0 and 1 → Equal cofactors? → Drop x if equal](../figures/testsupp.svg)
+
 ## When to use
 
 Before running the example · [`testrand`](testrand.md)

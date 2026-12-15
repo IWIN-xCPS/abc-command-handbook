@@ -4,6 +4,8 @@
 
 Alternate balancing, seven-input and five-input `&jf` passes and factor extraction to expose sharing across rounds.
 
+![Balance and run &jf → Extract common factors → Compare sharing and levels](../figures/gia-dc4.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

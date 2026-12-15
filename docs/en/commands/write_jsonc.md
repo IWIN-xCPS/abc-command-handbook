@@ -4,6 +4,8 @@
 
 Export a cell-mapped network in JSONC form to inspect instances and wiring.
 
+![Cell-mapped network → Emit instances and wires → JSONC netlist](../figures/write_jsonc.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

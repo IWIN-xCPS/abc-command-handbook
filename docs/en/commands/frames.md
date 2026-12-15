@@ -4,6 +4,8 @@
 
 Unroll multiple register transitions into combinational logic. Use `-i` to fix the initial state for post-reset analysis.
 
+![State at cycle 0 → Connect successive frames → Unrolled combinational logic](../figures/frames.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

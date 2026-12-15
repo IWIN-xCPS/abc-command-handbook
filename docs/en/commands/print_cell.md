@@ -4,6 +4,8 @@
 
 Inspect the IF cell library loaded by `read_cell` to verify the cell descriptions available for matching.
 
+![IF library entry → Count input pins → Compare listed delays](../figures/print_cell.svg)
+
 ## When to use
 
 Before running the example · [`read_cell`](read_cell.md)

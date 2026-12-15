@@ -4,6 +4,8 @@
 
 Minimize two-level logic with Espresso on a PLA file. Inspect the resulting cover for merged input patterns.
 
+![PLA cover → Minimize with Espresso → Reduced two-level cover](../figures/espresso.svg)
+
 ## When to use
 
 Use it to look for a smaller set of product terms for the same output functions in a PLA file.

@@ -4,6 +4,8 @@
 
 Summarize the invariant size and compare clause and literal counts before and after inv_min.
 
+![Invariant → Count clauses and literals → Size before/after inv_min](../figures/inv_ps.svg)
+
 ## When to use
 
 Compare clause and literal counts before and after minimizing an invariant.

@@ -4,6 +4,8 @@
 
 将记录的子图写成 AIGER 库。若只需要函数，可切换到文本或二进制真值表输出。
 
+![已记录的子图 → 规范化实现 → 输出 AIGER 或真值表](../figures/rec_dump3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md) → [`rec_add3`](rec_add3.md)

@@ -4,6 +4,8 @@
 
 将 GIA 传到普通工作区，运行穿插八次重代入的 `resyn2rs`，再取回优化图。
 
+![&put 从 GIA 传出 → resyn2rs 穿插八轮重代入 → &get 取回优化图](../figures/gia-resyn2rs.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

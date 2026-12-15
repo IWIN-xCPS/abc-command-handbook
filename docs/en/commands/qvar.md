@@ -4,6 +4,8 @@
 
 Quantify a selected variable. Existential quantification ORs its two cofactors and universal quantification ANDs them.
 
+![Function f(x,y) → Find f(0,y) and f(1,y) → ∃x uses OR, ∀x uses AND](../figures/qvar.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

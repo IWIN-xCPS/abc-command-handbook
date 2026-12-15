@@ -4,6 +4,8 @@
 
 检查两份算术电路的组合等价性。只有一个文件名时，另一侧取当前 GIA。
 
+![两个算术逻辑锥 → 匹配加法树 → 验证对应输出](../figures/gia-acec.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

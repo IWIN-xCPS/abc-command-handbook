@@ -4,6 +4,8 @@
 
 沿现有反例重新仿真时序等价类，利用分歧细分候选。先确认反例和候选类数据均已建立，缺少反例时本版可能异常退出。
 
+![已保存的反例 → 对候选信号类重新仿真 → 按分歧细分候选类](../figures/gia-resim.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md) → [`&int2`](gia-int2.md) → [`print_status`](print_status.md)

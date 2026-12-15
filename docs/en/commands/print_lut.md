@@ -4,6 +4,8 @@
 
 Inspect area and delay by LUT width to understand the library model used by `if` when `-K` is omitted.
 
+![LUT library → Select input width → Area and pin delays](../figures/print_lut.svg)
+
 ## When to use
 
 Check how the mapper costs LUTs of different sizes in the active library.

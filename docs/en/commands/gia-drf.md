@@ -4,6 +4,8 @@
 
 Run one refactoring pass on a plain GIA and cache reusable factorizations. Level preservation starts enabled.
 
+![Local AND cone → Factor and reuse results → Depth-limited replacement](../figures/gia-drf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

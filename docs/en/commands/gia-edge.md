@@ -4,6 +4,8 @@
 
 Assign dedicated edges in a LUT network and assess delay. Recovering edges from packing requires packing data.
 
+![Mapped LUT network → Assign dedicated links → Evaluate path delay](../figures/gia-edge.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

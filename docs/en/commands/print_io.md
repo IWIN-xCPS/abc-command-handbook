@@ -4,6 +4,8 @@
 
 List the current network’s ports in order or inspect the immediate neighbors of one named node.
 
+![Inputs a and b → Node ab → Consumers abc, x, y · On pilot.blif, print_io ab lists three consumers despite the Fanouts (2) heading. Count the names in this example.](../figures/print_io.svg)
+
 ## When to use
 
 When [`cec`](cec.md) cannot match ports, check input and output names on each side. Supply a node name to trace a signal one step at a time.

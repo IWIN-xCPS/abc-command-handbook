@@ -4,6 +4,8 @@
 
 Copy the stored counterexample into the active slot to revisit an earlier trace.
 
+![Saved witness → Copy to active slot → Stored trace still available](../figures/cexload.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`bmc`](bmc.md) → [`cexsave`](cexsave.md)

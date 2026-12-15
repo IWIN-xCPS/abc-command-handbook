@@ -4,6 +4,8 @@
 
 先读取已映射网络，再转成 GIA。需要保留普通工作区网络时注意区分 read_mm。
 
+![映射文件 → 转换单元网络 → GIA 工作区](../figures/gia-read_mm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_mm`](write_mm.md)

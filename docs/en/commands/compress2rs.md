@@ -4,6 +4,8 @@
 
 Interleave compression with resubstitution searches from six to twelve cut leaves, allowing extra depth for sharing.
 
+![Relax level bounds → Resubstitute at K = 6…12 → Allow two new nodes with -N 2](../figures/compress2rs.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

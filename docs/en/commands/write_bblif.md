@@ -4,6 +4,8 @@
 
 Encode the network as binary BLIF. Save a text BLIF alongside it for human inspection.
 
+![Logic network → Encode binary records → Binary BLIF file](../figures/write_bblif.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

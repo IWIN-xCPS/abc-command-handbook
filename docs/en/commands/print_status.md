@@ -4,6 +4,8 @@
 
 Check the last verification result and see whether a counterexample was found.
 
+![Last solver run → Inspect saved status → Verdict and witness status](../figures/print_status.svg)
+
 ## When to use
 
 Run it after `sat`, `bmc` or `pdr` to find out whether the solver found a counterexample.

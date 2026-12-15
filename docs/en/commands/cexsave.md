@@ -4,6 +4,8 @@
 
 Copy the current sequential counterexample to a separate slot for later loading or merging.
 
+![Current witness → Copy to saved slot → Overwrite previous copy](../figures/cexsave.svg)
+
 ## When to use
 
 The example starts with a bounded search for a counterexample.

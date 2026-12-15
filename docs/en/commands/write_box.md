@@ -4,6 +4,8 @@
 
 Save the current box library separately so another session can restore the block boundary models.
 
+![Active box library → Serialize delay tables → Ordinary box file](../figures/write_box.svg)
+
 ## When to use
 
 Before running the example · [`read_box`](read_box.md)

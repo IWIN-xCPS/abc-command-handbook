@@ -4,6 +4,8 @@
 
 Look for XOR shifts that preserve an output function. Try complementing both inputs of a two-input XOR.
 
+![f = a ⊕ b → Flip both input bits → ¬a ⊕ ¬b = f](../figures/print_auto.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md)

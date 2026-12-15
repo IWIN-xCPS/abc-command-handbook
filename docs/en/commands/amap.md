@@ -4,6 +4,8 @@
 
 Select cells with AMAP, favoring area by default. Adjust the area-delay tradeoff and control XOR and mux matching independently.
 
+![AIG cuts → Weigh area against delay → AMAP cell cover](../figures/amap.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md)

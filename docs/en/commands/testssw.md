@@ -4,6 +4,8 @@
 
 Start a sequential sweeping test from a file to compare induction depths on a fixed input.
 
+![Design from file → Set prefix -N and depth -F → Test sequential sweeping](../figures/testssw.svg)
+
 ## When to use
 
 Try different induction depths on the same circuit and compare which equivalences are proved.

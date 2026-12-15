@@ -4,6 +4,8 @@
 
 Export cells and nets for placement or connectivity analysis.
 
+![Netlist → Extract cells and nets → Placement input](../figures/write_cellnet.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

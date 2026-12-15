@@ -4,6 +4,8 @@
 
 Enumerate minimum two-input-gate implementations of small functions under support and gate limits to study coverage by size.
 
+![Input and support limits → Enumerate two-input gates → Coverage by minimum size](../figures/funenum.svg)
+
 ## When to use
 
 Explore which small functions fit within a given gate budget.

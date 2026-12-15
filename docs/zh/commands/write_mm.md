@@ -4,6 +4,8 @@
 
 将映射后的普通网络写到文件，与 read_mm 配合保存映射结构。
 
+![已映射的普通网络 → 保留单元结构 → 可用 read_mm 恢复](../figures/write_mm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

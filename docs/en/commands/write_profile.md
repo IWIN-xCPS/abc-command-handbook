@@ -4,6 +4,8 @@
 
 Write only positive entries of the current library profile. The file can be empty if no profile has been loaded.
 
+![Library profile → Keep positive counts → Gate usage file](../figures/write_profile.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read_profile`](read_profile.md)

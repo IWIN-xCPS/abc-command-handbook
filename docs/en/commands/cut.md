@@ -4,6 +4,8 @@
 
 Enumerate cuts with bounded leaf count in an AIG to see which cones can fit into one LUT.
 
+![AIG node → Enumerate leaf sets → At most K leaves per cut · A four-input LUT can cover a cone with four leaf signals, even when the cone contains more than four internal gates.](../figures/cut.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

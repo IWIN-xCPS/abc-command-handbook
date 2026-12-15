@@ -4,6 +4,8 @@
 
 在已映射单元网络中利用无关条件优化。默认以初始 GENLIB 模块延迟为界降低面积。
 
+![已映射的单元网络 → 利用无关条件 → 在延迟限制下优化面积](../figures/mfsmap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

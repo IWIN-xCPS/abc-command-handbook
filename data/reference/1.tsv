@@ -56,7 +56,7 @@ read_blif_mv	io	L;write_blif_mv case.mv;read_blif_mv case.mv;print_stats	读入�
 read_cex	witness	S;bmc -F 4;write_cex -a witness.cex;read_cex witness.cex;print_status	读取与当前网络配套的反例，本例用 write_cex -a 生成匹配的见证格式，省略 -a 时回读失败。	Load a witness against the current design, using write_cex -a to produce the expected format. Omitting -a fails on this example.
 read_cnf	io	read_cnf_examples/lab/tiny.cnf;print_stats	从 CNF 文件构造逻辑网络。需要求解可满足性时再调用求解器。	Build a logic network from a CNF file. Invoke a solver separately for satisfiability.
 read_eqn	io	L;write_eqn_case.eqn;read_eqn_case.eqn;print_stats	从方程文件恢复组合逻辑，便于核对表达式和端口名。	Rebuild combinational logic from equations and inspect expressions and port names.
-read_fins	io	!L;read_fins_inputs.fins	为现有网络读入扇入信息，更新网络的 vFins 数据。先载入对应网表。	Read fanin data into the existing network's vFins field. Load the matching network first.
+read_fins	io	!L;read_fins_faults.txt	为当前网络载入故障列表，按名称匹配输入或内部节点，供故障分析使用。	Load a fault list for the current network. ABC matches each fault to an input or internal node by name.
 read_formula	truth	read_formula_a*b;print_stats	按 DSD 表达式语法创建逻辑网络。星号表示与，加号在这里表示异或。	Create a logic network from a DSD expression. The asterisk denotes AND and the plus sign denotes XOR here.
 read_init	stateQ	!S;read_init_state.init	依据 BENCH 初态文件设置已载入网络的寄存器初值。核实文件中的状态名与设计对应。	Set register initial values from a BENCH initialization file. Match its state names to the loaded design.
 read_json	json	read_json_examples/lab/tree.json;write_json_tree.json	解析 JSON 对象和字符串表并存入会话，后续由 write_json 使用。它不会把对象自动转成当前逻辑网络。	Parse JSON objects and strings into session storage for write_json. The objects do not automatically become the current logic network.

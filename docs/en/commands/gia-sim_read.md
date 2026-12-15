@@ -4,6 +4,8 @@
 
 Load simulation vectors for a combinational graph. Match the input count and bit order used to create the file.
 
+![Vector file → Match input count and order → Stored simulation patterns](../figures/gia-sim_read.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md) → [`&sim_write`](gia-sim_write.md)

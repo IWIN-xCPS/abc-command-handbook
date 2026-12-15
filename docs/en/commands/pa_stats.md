@@ -4,6 +4,8 @@
 
 Report estimated half-perimeter wirelength and density overflow to assess wiring and crowding after restructuring.
 
+![Placed network → Check wires and crowding → HPWL and density overflow](../figures/pa_stats.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

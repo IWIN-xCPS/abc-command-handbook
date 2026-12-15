@@ -4,6 +4,8 @@
 
 Enumerate reachable states in a small sequential graph. Stop on an asserted miter output or cap the number of states.
 
+![Initial states → Enumerate successors → Test for bad outputs](../figures/gia-era.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

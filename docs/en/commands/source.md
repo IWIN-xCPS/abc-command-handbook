@@ -4,6 +4,8 @@
 
 Execute ABC commands from a text file. Echo lines with -x to locate the last command reached in a long flow.
 
+![Script file → Execute lines in order → Trace progress with -x](../figures/source.svg)
+
 ## When to use
 
 If you often repeat the same steps, save them one per line in a script and run it with `source`.

@@ -4,6 +4,8 @@
 
 将普通工作区的 AIG 写成二进制 AIGER，可选择保留端口名。
 
+![平衡后的 AIG → 用 -s 写入符号 → optimized.aig · 保留端口名后，cec 能按名称与原始 BLIF 对齐输入和输出。](../figures/write_aiger.svg)
+
 ## 何时用
 
 要保存 [`strash`](strash.md) 或优化后的电路，用 `write_aiger`。后续若要按名比较原文件，优先加 `-s`。标准简写为 `wa`。

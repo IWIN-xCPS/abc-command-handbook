@@ -4,6 +4,8 @@
 
 Combine rewriting and SAT on a combinational miter. If the output encodes an implication violation, unsatisfiability proves the implication.
 
+![Test a∧b ⇒ a∨b → Seek (a∧b) ∧ ¬(a∨b) → UNSAT proves implication](../figures/iprove.svg)
+
 ## When to use
 
 Before running the example · [`miter`](miter.md)

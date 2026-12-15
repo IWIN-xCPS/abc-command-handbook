@@ -4,6 +4,8 @@
 
 Invoke the fourth AIG synthesis path. Compare both graph size and a fixed-K mapping against &syn3.
 
+![Fourth synthesis engine → Map at fixed K → Compare with &syn3](../figures/gia-syn4.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Use incremental SAT to select registers to keep within a depth bound. Add `-d` to replace the current GIA with the abstraction.
 
+![Bounded unrolling → Select registers by SAT → Install abstraction with -d](../figures/gia-abs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

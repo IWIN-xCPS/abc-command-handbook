@@ -4,6 +4,8 @@
 
 把已映射网络拆成随机分区，对每个分区应用给定综合脚本。先限制并发度和时间，使用可信脚本。
 
+![映射后的网络 → 随机划分分区 → 逐分区运行脚本](../figures/stochmap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

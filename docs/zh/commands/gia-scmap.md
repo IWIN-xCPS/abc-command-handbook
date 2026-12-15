@@ -4,6 +4,8 @@
 
 选择共享覆盖的标准单元映射，同时考虑缓冲和尺寸调整对结果的影响。
 
+![候选单元覆盖 → 考虑缓冲与尺寸调整 → 选择共享覆盖](../figures/gia-scmap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

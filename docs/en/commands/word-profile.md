@@ -4,6 +4,8 @@
 
 Profile arithmetic components in a word-level design to locate operators worth inspecting before bit blasting.
 
+![Arithmetic data path → Classify operators → Operator profile](../figures/word-profile.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

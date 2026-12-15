@@ -4,6 +4,8 @@
 
 Abstract periodic phases of a sequential graph. Use `-c` to translate a trace from the transformed graph to the original time scale.
 
+![Skip startup prefix → Group periodic phases → Translate trace with -c](../figures/phase.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 Generate simulation patterns to distinguish nodes during combinational SAT sweeping. Tune rounds and words per round independently.
 
+![Candidate node pairs → Seek distinguishing inputs → Refine candidate classes](../figures/gia-adv_sim_gen.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

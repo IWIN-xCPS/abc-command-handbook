@@ -4,6 +4,8 @@
 
 Check combinational equivalence with unknown X values.
 
+![Networks with X values → Validate SAT witness → Reject spurious mismatch](../figures/xec.svg)
+
 ## When to use
 
 Align input and output interfaces before comparing the specification and implementation.

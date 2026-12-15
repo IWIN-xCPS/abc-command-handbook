@@ -4,6 +4,8 @@
 
 Build an interpolant covering the on-set and avoiding the off-set. With no files the current network and its complement form the pair.
 
+![On-set and off-set → Separate the two sets → Interpolant function](../figures/inter.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`write_blif`](write_blif.md)

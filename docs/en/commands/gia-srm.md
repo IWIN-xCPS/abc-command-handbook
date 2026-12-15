@@ -4,6 +4,8 @@
 
 Turn candidate correspondences into a speculatively reduced model. Initialize candidates with `&equiv -s`. Protect any existing `gsrm.aig` before using the default filename.
 
+![Candidate correspondences → Build speculative model → Write gsrm.aig by default](../figures/gia-srm.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

@@ -4,6 +4,8 @@
 
 Trace adder trees back from outputs. Extra observation outputs can expose arithmetic structure in the resulting graph.
 
+![Output bits → Trace sums and carries → Adder tree structure](../figures/gia-atree.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Try to remove redundant objects from an existing gate abstraction. Check the graph and intended horizon first.
 
+![Existing gate map → Try dropping one object → Check for redundancy](../figures/gia-gla_shrink.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&gla`](gia-gla.md)

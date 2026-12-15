@@ -4,6 +4,8 @@
 
 Write the current GIA to a file in AIGER by default, with Verilog, MiniAIG and MiniLUT alternatives.
 
+![Current GIA → Encode as AIGER with -s → compact.aig · The -s flag omits the timestamp. Reading compact.aig back into GIA preserves 20 ANDs and 7 levels for pilot.blif.](../figures/gia-write.svg)
+
 ## When to use
 
 Save a result from `&` commands directly without [`&put`](gia-put.md). Choose Verilog to inspect structure. These examples write files in the working directory. Avoid existing files with the same names.

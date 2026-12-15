@@ -4,6 +4,8 @@
 
 Optimize an LNet circuit using input support size, output grouping and a sample threshold. Success replaces the current GIA.
 
+![Support and output groups → Apply sample thresholds → Update GIA on success](../figures/gia-lnetopt.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

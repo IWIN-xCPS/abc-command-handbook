@@ -4,6 +4,8 @@
 
 Check GIA outputs with Satoko or supply a DIMACS file directly. Split the query to identify satisfiable outputs.
 
+![Multi-output GIA → -i splits the query → Incremental Satoko checks](../figures/gia-satoko.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Start from global BDD collapse and decompose to reduce FPGA LUT count. The implementation supports four- to six-input LUTs.
 
+![Global BDDs → Decompose for K = 4…6 → Check LUT count](../figures/lutmin.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

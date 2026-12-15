@@ -4,6 +4,8 @@
 
 Exercise the experimental script generator. Start with a small command count and a few iterations to inspect the result.
 
+![Command count → Generate candidate script → Repeat for chosen trials](../figures/sgen.svg)
+
 ## When to use
 
 Start with a small run to see the kinds of synthesis scripts the generator creates.

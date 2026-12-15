@@ -4,6 +4,8 @@
 
 Inspect output cones across time frames on a sequential design to trace state dependencies.
 
+![Output at frame k → Trace across registers → Earlier state dependencies](../figures/print_cone.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

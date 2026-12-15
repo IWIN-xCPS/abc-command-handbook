@@ -4,6 +4,8 @@
 
 Use one gate map across time frames and refine the retained logic using proofs and counterexamples.
 
+![Shared gate map → Use proofs and traces → Refine across frames](../figures/gia-gla.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

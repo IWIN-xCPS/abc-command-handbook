@@ -4,6 +4,8 @@
 
 把已解析的 Liberty 数据写为 SCL 库文件，之后可用 `read_scl` 恢复该模型。
 
+![已解析的 Liberty 模型 → 保存提取数据 → 供 read_scl 使用的库文件](../figures/write_scl.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md)

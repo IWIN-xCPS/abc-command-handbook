@@ -4,6 +4,8 @@
 
 把 GIA 送入普通工作区，执行放宽层级限制并穿插重代入的压缩脚本，再取回结果。
 
+![&put 送到普通网络 → compress2rs 放宽层级约束 → &get 取回 GIA](../figures/gia-compress2rs.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

@@ -4,6 +4,8 @@
 
 Compare sample labels with the first output of a combinational GIA. The report includes errors, accuracy and a simple guessing baseline.
 
+![Labeled samples → Compare first output → Errors and accuracy](../figures/gia-mltest.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

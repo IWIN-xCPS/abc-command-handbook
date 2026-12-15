@@ -4,6 +4,8 @@
 
 Collect distinct AIG structures in the session and inspect store statistics. Clearing the store discards the collected structures.
 
+![Alternative AIGs → Store distinct structures → Read session store counts](../figures/gia-store.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

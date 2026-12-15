@@ -4,6 +4,8 @@
 
 Estimate transitions due to glitches beyond ordinary switching by random simulation. The assumed input activity affects this estimate.
 
+![Random input transitions → Simulate extra toggles → Glitch overhead (%)](../figures/glitch.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

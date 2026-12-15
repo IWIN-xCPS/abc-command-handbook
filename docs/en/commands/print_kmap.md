@@ -4,6 +4,8 @@
 
 Display a node's truth table as a Karnaugh map to spot adjacent assignments that can be grouped.
 
+![Truth table → Order by Gray code → Adjacent Karnaugh cells](../figures/print_kmap.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md)

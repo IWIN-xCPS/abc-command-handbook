@@ -4,6 +4,8 @@
 
 Use network flow to seek a retiming with fewer registers. Resolve structural choices before applying it.
 
+![AIG without choices → Optimize using network flow → Seek fewer registers](../figures/fretime.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -28,6 +28,14 @@ Paste `&if -K 4` into the [handbook search box](https://iwin-xcps.github.io/abc-
 | Map logic to FPGA lookup tables | [`if`](docs/en/commands/if.md) · [`&if`](docs/en/commands/gia-if.md) |
 | Check equivalence or find a counterexample | [`cec`](docs/en/commands/cec.md) · [`sat`](docs/en/commands/sat.md) · [`pdr`](docs/en/commands/pdr.md) |
 
+## Explore a circuit
+
+[797 guides](reports/coverage.md) include diagrams in both languages. The online and offline readers also let you compare cases in all 50 core guides.
+
+- [`strash`](https://iwin-xcps.github.io/abc-command-handbook/commands/strash.html) · Can two ANDs share a node if you swap their inputs? What if you invert one edge?
+- [`bmc`](https://iwin-xcps.github.io/abc-command-handbook/commands/bmc.html) · Follow two registers to see why one more frame reveals a counterexample.
+- [`&ps`](https://iwin-xcps.github.io/abc-command-handbook/commands/gia-ps.html) · Compare graph depth with LUT depth in the same report.
+
 ## Website preview
 
 Browse by task, search full command lines or jump to a lesson. Press `/` to search and use the arrow keys to select a result. Try `reduce logic depth` or `rwz`.

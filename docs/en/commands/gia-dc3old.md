@@ -4,6 +4,8 @@
 
 Interleave balancing with six-input and four-input `&jf` passes. Expand the alias to observe each stage.
 
+![Balance the GIA → Interleave &jf at K = 6, 4 → Check ANDs and depth](../figures/gia-dc3old.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

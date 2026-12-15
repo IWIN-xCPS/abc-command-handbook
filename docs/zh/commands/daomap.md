@@ -4,6 +4,8 @@
 
 对扁平与或式网络运行三轮 DAOmap，得到指定宽度的 LUT 网络。可直接提供扁平 BLIF 文件。
 
+![扁平与或式 → 三轮 DAOmap → K 输入 LUT 网络](../figures/daomap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

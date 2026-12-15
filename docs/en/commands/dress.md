@@ -4,6 +4,8 @@
 
 Transfer matching internal names from a reference file to the current logic network to trace signals across optimizations.
 
+![Reference names → Match signals by function → Rename matched nodes](../figures/dress.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

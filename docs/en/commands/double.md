@@ -4,6 +4,8 @@
 
 Place two parallel copies of an SOP circuit in one network for experiments requiring duplicate logic.
 
+![SOP network → Duplicate in parallel → Two copies in one network](../figures/double.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

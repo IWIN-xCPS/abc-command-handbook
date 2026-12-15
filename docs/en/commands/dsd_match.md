@@ -4,6 +4,8 @@
 
 Check whether stored DSD structures fit a target cell. Set a conflict budget for each matching attempt.
 
+![Stored DSD structure → Check fit to a target cell → Try SAT if needed](../figures/dsd_match.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

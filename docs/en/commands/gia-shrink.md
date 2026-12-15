@@ -4,6 +4,8 @@
 
 Shrink logic using boundaries of the current mapping. Compare results at the same LUT width.
 
+![Current mapping boundaries → Shrink enclosed logic → Compare at fixed LUT width](../figures/gia-shrink.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

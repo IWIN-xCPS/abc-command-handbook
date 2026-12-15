@@ -4,6 +4,8 @@
 
 Replace black boxes with AND-based white boxes for connectivity experiments.
 
+![Black box → Model with AND logic → Visible test implementation](../figures/bb2wb.svg)
+
 ## When to use
 
 Placeholder logic does not guarantee the original module behavior.

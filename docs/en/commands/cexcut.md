@@ -4,6 +4,8 @@
 
 Extract bad-state logic from selected frames of the current counterexample and install a new network for analysis.
 
+![Current trace → Select frames -F through -G → Extract bad-state network](../figures/cexcut.svg)
+
 ## When to use
 
 The example starts with a bounded search for a counterexample.

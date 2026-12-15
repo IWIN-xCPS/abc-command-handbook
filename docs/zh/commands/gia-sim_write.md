@@ -4,6 +4,8 @@
 
 把当前仿真数据写出到文件，按需要选择输入、输出和矩阵转置方式。
 
+![输入或输出样本 → 按需转置矩阵 → 写入向量文件](../figures/gia-sim_write.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

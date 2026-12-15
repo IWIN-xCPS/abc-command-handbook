@@ -4,6 +4,8 @@
 
 Estimate placement by high-dimensional graph embedding and inspect which connected logic should be nearby.
 
+![Node connectivity → Embed graph in space → Estimate nearby locations](../figures/gia-embed.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

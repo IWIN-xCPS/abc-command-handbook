@@ -4,6 +4,8 @@
 
 Compare sequential cones of influence, keep a representative per isomorphic output class and retain the grouping.
 
+![Sequential output cones → Group isomorphic cones → Keep one per group](../figures/gia-iso.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

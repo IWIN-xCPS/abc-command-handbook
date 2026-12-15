@@ -4,6 +4,8 @@
 
 Search for a single-rail LUT cascade in which each stage passes one result forward.
 
+![First LUT uses a,b,c → Pass one signal r → Next LUT uses r,d,e](../figures/casexact.svg)
+
 ## When to use
 
 The three-input table `80` can cause an abnormal exit.

@@ -4,6 +4,8 @@
 
 从真值表与到达时间样本生成六输入 LMS 库，规范化去重并保留面积和引脚深度不同的实现。输出文件须不存在。
 
+![真值表与输入到达时间 → 对候选结构去重 → 新的六输入 LMS 库](../figures/rec_gen3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`rec_collect3`](rec_collect3.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`rec_collect3`](rec_collect3.md)

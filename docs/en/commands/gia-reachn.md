@@ -4,6 +4,8 @@
 
 Use a nonlinear quantification schedule to control intermediate BDD sizes during successor computation.
 
+![Transition BDDs → Schedule quantification → Limit intermediate size](../figures/gia-reachn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 加载 GENLIB 文件中的门函数、面积和引脚延迟，供标准单元映射使用。
 
+![teaching.genlib → 解析函数与引脚 → 11 个门可供映射 · 载入该库后，对 pilot 电路依次执行 strash 和 map，得到面积 20.00、延迟 4.90。](../figures/read_genlib.svg)
+
 ## 何时用
 
 在 [`map`](map.md) 或 [`&nf`](gia-nf.md) 之前选择目标库。读取设计用 [`read`](read.md)，两者可以在同一会话中分别加载。

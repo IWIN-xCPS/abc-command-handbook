@@ -4,6 +4,8 @@
 
 Generate separate AIGER files for partial products and the adder tree at the chosen operand widths, so each multiplication stage can be studied independently.
 
+![Operand widths → Split multiplication → Partial products and tree](../figures/gia-prodadd.svg)
+
 ## When to use
 
 Study partial product generation and summation separately in a multiplier.

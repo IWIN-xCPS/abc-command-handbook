@@ -4,6 +4,8 @@
 
 Conjoin the primary outputs of a combinational AIG. A subsequent SAT query requires all original outputs to hold together.
 
+![Outputs p and q → Conjoin targets → p ∧ q](../figures/andpos.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

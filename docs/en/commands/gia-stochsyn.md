@@ -4,6 +4,8 @@
 
 Run a supplied synthesis script on graph partitions and compare area and levels across partitions. Use a trusted script.
 
+![Local graph partitions → Run a trusted script → Compare area and levels](../figures/gia-stochsyn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

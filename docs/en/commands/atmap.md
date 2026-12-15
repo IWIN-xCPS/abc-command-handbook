@@ -4,6 +4,8 @@
 
 Specify a rectangular adder tree by rank count and bits per rank. Compress successive layers with generalized parallel counters and inspect LUT costs.
 
+![Eight bits per rank → Compress weights 1, 2, 4, 8 → Max sum 120 needs 7 bits](../figures/atmap.svg)
+
 ## When to use
 
 Compare counter choices for compressing several rows of partial products into fewer rows.

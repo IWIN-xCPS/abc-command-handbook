@@ -4,6 +4,8 @@
 
 Convert local node functions to binary decision diagrams for subsequent variable-based analysis.
 
+![Local function → Branch on each variable → Binary decision diagram](../figures/bdd.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

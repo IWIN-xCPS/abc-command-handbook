@@ -4,6 +4,8 @@
 
 Inspect buffer trees in a mapped network with Liberty timing to see how high-fanout signals are distributed across stages.
 
+![High fanout net → Trace buffer stages → Load distribution](../figures/print_buf.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`buffer`](buffer.md)

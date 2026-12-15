@@ -4,6 +4,8 @@
 
 Move the GIA through the ordinary workspace for `resyn2rs` and its eight interleaved resubstitution passes, then retrieve the graph.
 
+![&put from GIA → resyn2rs with 8 resub passes → &get optimized graph](../figures/gia-resyn2rs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

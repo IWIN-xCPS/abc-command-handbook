@@ -4,6 +4,8 @@
 
 Use the current AIG as the functional target and synthesize node functions within a fixed BLIF topology.
 
+![Target AIG + fixed BLIF → Check matching I/O counts → Synthesize node functions](../figures/topoexact.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

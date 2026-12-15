@@ -4,6 +4,8 @@
 
 Generate a random KISS machine with chosen input, output, state and transition counts for testing finite-state tools.
 
+![State and port counts → Generate random transitions → KISS state machine](../figures/genfsm.svg)
+
 ## When to use
 
 Generate a small state machine for trying a KISS reader or exploring state transitions.

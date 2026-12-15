@@ -4,6 +4,8 @@
 
 Recognize shift-register memories and extract behavioral SRL primitives that preserve the shifting operation.
 
+![Memory updates → Identify shift behavior → SRL primitives](../figures/sn-map_srl.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

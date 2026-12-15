@@ -4,6 +4,8 @@
 
 Retrieve the best mapped network selected by `save`. Its slot is separate from the ordinary `backup` copy.
 
+![Best candidate from save → Retrieve mapped network → Current mapped design](../figures/load.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`save`](save.md)

@@ -4,6 +4,8 @@
 
 Represent unspecified register initial values with free inputs so verification can choose them explicitly.
 
+![Two unknown initial bits → Two free inputs at reset → Share one control register](../figures/undc.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`init`](init.md)

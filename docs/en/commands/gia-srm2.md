@@ -4,6 +4,8 @@
 
 Retain cross-partition correspondences in a graph with established classes and derive a reduced model for the two sides.
 
+![Two graph partitions → Keep cross-partition pairs → Reduced comparison model](../figures/gia-srm2.svg)
+
 ## When to use
 
 Use it to focus a comparison on candidate equivalences between two partitions.

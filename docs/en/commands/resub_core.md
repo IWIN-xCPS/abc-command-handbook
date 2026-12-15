@@ -4,6 +4,8 @@
 
 Search one resubstitution instance over several rounds.
 
+![Single-output PLA → Search over several rounds → Install solution if found](../figures/resub_core.svg)
+
 ## When to use
 
 The input stays intact unless `-s` requests writing the result back.

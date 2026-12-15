@@ -4,6 +4,8 @@
 
 Adjust register polarity for zero initialization before using solvers that require an all-zero starting state.
 
+![q starts at 1 → Store ¬q starting at 0 → Invert both read and update](../figures/zero.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`init`](init.md)

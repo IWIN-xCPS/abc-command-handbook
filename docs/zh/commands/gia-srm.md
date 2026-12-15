@@ -4,6 +4,8 @@
 
 将候选对应关系转成推测归约模型。先用 `&equiv -s` 建立候选。默认生成 `gsrm.aig`，请避免覆盖已有文件。
 
+![候选对应关系 → 构建推测归约模型 → 默认写出 gsrm.aig](../figures/gia-srm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

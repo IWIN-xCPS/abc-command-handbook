@@ -4,6 +4,8 @@
 
 Run one pass looking for existing signals that can replace local logic. Limit new nodes while preserving levels by default.
 
+![Local target cone → Find reusable signals → Replace within node budget](../figures/gia-resub.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

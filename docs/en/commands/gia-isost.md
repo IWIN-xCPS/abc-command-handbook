@@ -4,6 +4,8 @@
 
 Use the structural hashing path to reduce isomorphic combinational output cones. Compare the grouping with `&isonpn`.
 
+![Combinational output cones → Hash matching structures → Remove duplicate cones](../figures/gia-isost.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

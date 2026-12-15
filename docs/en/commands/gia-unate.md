@@ -4,6 +4,8 @@
 
 Inspect unateness of combinational outputs. Positive unateness means raising an input cannot lower the output.
 
+![Raise one input from 0 to 1 → Hold all other inputs fixed → Can the output fall?](../figures/gia-unate.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

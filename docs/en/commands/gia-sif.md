@@ -4,6 +4,8 @@
 
 Run the SIF mapping path on a GIA. Compare it with &if under matching device constraints.
 
+![GIA and device limits → Map using SIF → Compare against &if](../figures/gia-sif.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

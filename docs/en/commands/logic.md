@@ -4,6 +4,8 @@
 
 Convert a strashed AIG into a logic network with sum-of-products node functions for commands requiring SOP input.
 
+![Strashed AIG → Convert node functions → SOP logic network](../figures/logic.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

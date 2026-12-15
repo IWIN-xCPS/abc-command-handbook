@@ -4,6 +4,8 @@
 
 Consolidate frame-specific gate selections into a fixed gate map for flows requiring one structure.
 
+![Frame-specific selections → Consolidate selected gates → One shared gate map](../figures/gia-vta_gla.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&vta`](gia-vta.md)

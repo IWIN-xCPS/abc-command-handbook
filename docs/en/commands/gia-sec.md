@@ -4,6 +4,8 @@
 
 Compare two single-clock HDL designs or check an existing miter with -m.
 
+![Two single-clock designs → Compare outputs over time → Proof or failing trace](../figures/gia-sec.svg)
+
 ## When to use
 
 Confirm the known initial bits first.

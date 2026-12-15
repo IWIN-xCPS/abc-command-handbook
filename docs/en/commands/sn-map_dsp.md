@@ -4,6 +4,8 @@
 
 Map eligible multiplications to UltraScale+ DSP primitives to see which operations can use dedicated arithmetic resources.
 
+![Multipliers → Check DSP eligibility → UltraScale+ DSP blocks](../figures/sn-map_dsp.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

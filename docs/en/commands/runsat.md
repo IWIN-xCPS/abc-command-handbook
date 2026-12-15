@@ -4,6 +4,8 @@
 
 Repeat randomized SAT solving on a CNF.
 
+![CNF instance → Randomized solver runs → Compare outcomes](../figures/runsat.svg)
+
 ## When to use
 
 Confirm that any selected external solver is installed and trusted first.

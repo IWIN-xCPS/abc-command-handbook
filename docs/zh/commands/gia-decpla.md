@@ -4,6 +4,8 @@
 
 对明确标注 `.type fr` 的 PLA 进行分解和校验。
 
+![含 .type fr 的 PLA → 分解开集与关集 → 校验分解结果](../figures/gia-decpla.svg)
+
 ## 何时用
 
 多次尝试优先选 AND 最少的结果，平局看层级。

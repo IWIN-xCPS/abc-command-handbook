@@ -4,6 +4,8 @@
 
 Combine register abstraction with PDR2 to check bad outputs. Normalize initialization to zero and handle separate constraint outputs first.
 
+![Zero-initialized circuit → Abstract registers → Check bad outputs with PDR2](../figures/gia-fla.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

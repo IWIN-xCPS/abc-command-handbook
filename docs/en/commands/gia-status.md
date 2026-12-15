@@ -4,6 +4,8 @@
 
 Report the status of the current GIA miter. Inspect unresolved outputs before selecting a proof engine.
 
+![Current miter → Inspect output statuses → Locate unresolved targets](../figures/gia-status.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

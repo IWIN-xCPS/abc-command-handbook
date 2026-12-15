@@ -4,6 +4,8 @@
 
 当前 GIA 默认经内置 Kissat 接口求解。直接提供 DIMACS 路径时，程序另行查找外部 Kissat 可执行文件。
 
+![GIA 或 DIMACS 文件 → 分别用内置或外部 Kissat → 查看可满足性判定](../figures/gia-kissat.svg)
+
 ## 何时用
 
 本例先将电路转成与反相图（AIG），再送入 GIA 工作区。

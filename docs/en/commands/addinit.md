@@ -4,6 +4,8 @@
 
 Load the matching `.init` file, handle unspecified initial values, hash the circuit and normalize initialization to zero. Prepare both `controller.blif` and `controller.init` for the example.
 
+![Matching .init file → Handle unknown starts → Hash and normalize to zero](../figures/addinit.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

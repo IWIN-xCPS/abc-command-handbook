@@ -4,6 +4,8 @@
 
 Select binary SN or Verilog-family output by suffix. Verilog output can preserve unique signal and instance names.
 
+![SN hierarchy → Select format by suffix → Binary SN or Verilog](../figures/sn-write.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

@@ -4,6 +4,8 @@
 
 Simulate several cycles and use the reached state as the new initialization. Subsequent reachability conclusions depend on this starting state.
 
+![Initial state → Simulate N cycles → Reached state becomes start](../figures/gia-cycle.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

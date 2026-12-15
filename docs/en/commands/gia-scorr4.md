@@ -4,6 +4,8 @@
 
 Compute sequential correspondence using the fourth engine. Align conflict budgets when comparing with the third engine because the defaults differ.
 
+![Sequential candidates → Engine 4 with conflict cap → Compare with engine 3](../figures/gia-scorr4.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

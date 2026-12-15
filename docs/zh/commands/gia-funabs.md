@@ -4,6 +4,8 @@
 
 按选定输入的余因子类别抽象单输出组合函数。至少保留一个未抽象输入。
 
+![选定部分输入 → 按余因子分类 → 抽象各类](../figures/gia-funabs.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&cone`](gia-cone.md)

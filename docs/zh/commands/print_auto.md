@@ -4,6 +4,8 @@
 
 查找使输出函数保持不变的输入异或平移。可用两输入异或函数观察同时翻转两个输入的效果。
 
+![f = a ⊕ b → 同时翻转两个输入 → ¬a ⊕ ¬b = f](../figures/print_auto.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`strash`](strash.md)

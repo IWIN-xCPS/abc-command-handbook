@@ -4,6 +4,8 @@
 
 将所有已映射门换到各自类别的最小规格，建立统一的尺寸基准，再检查关键路径。
 
+![已映射的门 → 按类别挑最小规格 → 建立最小尺寸基准](../figures/minsize.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

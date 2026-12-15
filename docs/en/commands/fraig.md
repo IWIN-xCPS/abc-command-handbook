@@ -4,6 +4,8 @@
 
 Apply the original FRAIG algorithm to a logic network or AIG, using simulation and SAT to return a functionally reduced AIG.
 
+![u = (a∧b) ∨ (a∧¬b) → SAT checks u ≠ a → UNSAT allows sharing a · Simulation suggests that u and a agree. A proof rules out a difference on every input, even though the nodes look different.](../figures/fraig.svg)
+
 ## When to use
 
 Use `fraig` (alias `f`) to reproduce older scripts or study structural choices. **This version’s help warns of a known bug that can turn an unsatisfiable miter into a satisfiable one.** Prefer [`ifraig`](ifraig.md) for new flows and retain the original inputs for an independent [`cec`](cec.md) check.

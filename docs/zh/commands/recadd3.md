@@ -4,6 +4,8 @@
 
 依次在结构哈希、平衡、压缩与映射等阶段收集子图。脚本要求提前启动 `rec_start3`。
 
+![已启动的记录器 → 在六处综合步骤采样 → 积累 LMS 备选结构](../figures/recadd3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md) → [`read`](read.md)

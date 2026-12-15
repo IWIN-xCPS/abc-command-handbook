@@ -4,6 +4,8 @@
 
 Convert a ROM table to PLA and load it as logic.
 
+![ROM data → Convert to PLA rows → Loaded logic network](../figures/read_rom.svg)
+
 ## When to use
 
 Check for a colliding intermediate filename first.

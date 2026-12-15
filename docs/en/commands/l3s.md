@@ -4,6 +4,8 @@
 
 Convert liveness checks to safety checks. In the multi-property mode each liveness target can have its own output to localize failures.
 
+![Multiple liveness targets → Convert to safety checks → Separate failure outputs](../figures/l3s.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

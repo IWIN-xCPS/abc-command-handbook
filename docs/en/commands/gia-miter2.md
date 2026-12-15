@@ -4,6 +4,8 @@
 
 Build a miter between two copies of the design using an initialization file. Its string must cover primary inputs as well as registers.
 
+![Initialization file → Set up two design copies → Compare with a miter](../figures/gia-miter2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

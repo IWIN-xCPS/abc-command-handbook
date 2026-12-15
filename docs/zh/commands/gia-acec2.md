@@ -4,6 +4,8 @@
 
 利用经检查的算术区域比较组合逻辑。两侧端口按序号匹配，先核对位序。
 
+![按位对齐的电路 → 检查算术区域 → 比较剩余逻辑](../figures/gia-acec2.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

@@ -4,6 +4,8 @@
 
 Insert an externally modified sequential window back into an AIG. Match the extraction center and radius.
 
+![Modified window → Match center and radius → Splice into host AIG](../figures/inswin.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

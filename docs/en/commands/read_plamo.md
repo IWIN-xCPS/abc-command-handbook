@@ -4,6 +4,8 @@
 
 Read a multi-output PLA with input products shared across output columns.
 
+![Multi-output PLA → Share input products → Multiple output functions](../figures/read_plamo.svg)
+
 ## When to use
 
 Use this reader when several PLA outputs share the same input conditions.

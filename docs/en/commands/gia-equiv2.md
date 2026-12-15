@@ -4,6 +4,8 @@
 
 Filter sequential equivalence candidates through bounded checking rounds. Restrict the search to register outputs or refine with a stored witness.
 
+![Sequential candidates → Check bounded traces → Prune disproved pairs](../figures/gia-equiv2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

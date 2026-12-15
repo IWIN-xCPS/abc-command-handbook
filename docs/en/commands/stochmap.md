@@ -4,6 +4,8 @@
 
 Apply a supplied synthesis script to random partitions of a mapped network. Use a trusted script and bound concurrency and time.
 
+![Mapped network → Form random partitions → Run script per partition](../figures/stochmap.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Substitute internal functions into fanouts to remove intermediate logic. Bound the resulting support to control local growth.
 
+![x = a∧b, y = x∧c → Substitute x in y → y = a∧b∧c](../figures/eliminate.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

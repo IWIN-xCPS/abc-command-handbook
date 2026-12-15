@@ -4,6 +4,8 @@
 
 Extract unreachable states of a sequential AIG as external don’t-cares. Reevaluate them if reset conditions change.
 
+![Sequential AIG → Find unreachable states → External don’t-cares](../figures/ext_seq_dcs.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

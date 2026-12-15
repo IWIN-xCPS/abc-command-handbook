@@ -4,6 +4,8 @@
 
 将网络经 BLIF 交给外部 SIS 执行命令再读回。需要可信的本地 SIS 安装。
 
+![BLIF 网络 → 执行外部 SIS 命令 → 将结果读回 ABC](../figures/sis.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

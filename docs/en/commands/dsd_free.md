@@ -4,6 +4,8 @@
 
 Release the active DSD manager. Save the accumulated structures first if they must survive the session.
 
+![Primary and backup managers → Choose backup with -b → Release selected manager](../figures/dsd_free.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

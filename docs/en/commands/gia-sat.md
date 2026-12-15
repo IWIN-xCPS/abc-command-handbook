@@ -4,6 +4,8 @@
 
 Check whether each combinational GIA output can be asserted. Use this for a miter with multiple mismatch outputs.
 
+![Combinational outputs → Can output i reach 1? → SAT status per output](../figures/gia-sat.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

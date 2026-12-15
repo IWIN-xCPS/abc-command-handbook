@@ -4,6 +4,8 @@
 
 Write output truth tables to a file. Each extra input doubles the number of rows in a complete table.
 
+![n inputs → Enumerate 2ⁿ assignments → Output truth tables](../figures/write_truth.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md)

@@ -4,6 +4,8 @@
 
 导出当前 GENLIB 库，可只选最小面积门。`-g` 改写为 Verilog，适合检查门的逻辑函数。
 
+![当前 GENLIB 库 → 选择要导出的门 → 默认库格式或 -g 写 Verilog](../figures/write_genlib.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md)

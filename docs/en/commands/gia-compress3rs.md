@@ -4,6 +4,8 @@
 
 Compress the GIA by repeated rewriting with depth growth allowed. Compare both AND count and maximum level.
 
+![Current GIA → Rewrite over several passes → Compare size and depth](../figures/gia-compress3rs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

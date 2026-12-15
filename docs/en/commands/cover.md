@@ -4,6 +4,8 @@
 
 Decompose an AIG into local sums or exclusive sums of products to study two-level covers and sharing.
 
+![AND-inverter graph → Find local products → SOP or XOR of products](../figures/cover.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

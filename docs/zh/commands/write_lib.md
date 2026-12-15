@@ -4,6 +4,8 @@
 
 将内存中的 Liberty 库重新序列化为文本，便于检查 ABC 读入并保留的单元信息。
 
+![内存中的 Liberty 库 → 写出保留的单元信息 → Liberty 文本](../figures/write_lib.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md)

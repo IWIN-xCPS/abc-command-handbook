@@ -4,6 +4,8 @@
 
 Simulate walks through a regular-expression automaton. Control steps and repetitions to inspect possible symbol paths.
 
+![Automaton state → Follow symbol transitions → Inspect sampled walks](../figures/gia-rexwalk.svg)
+
 ## When to use
 
 Before running the example · [`&rex2gia`](gia-rex2gia.md)

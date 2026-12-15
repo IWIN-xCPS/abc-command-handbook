@@ -4,6 +4,8 @@
 
 Fuse carry inputs and compress word-level add/subtract trees. Preview candidates with `-n` without changing the design or GIA.
 
+![Add/subtract tree → Fuse carry inputs → Compressed tree](../figures/sn-opt_arith.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

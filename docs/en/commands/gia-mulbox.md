@@ -4,6 +4,8 @@
 
 Extract multiplier and register white boxes from an unmapped AIG and write a unit-delay box library to the named output.
 
+![Unmapped AIG → Box multipliers and registers → Write unit-delay library](../figures/gia-mulbox.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

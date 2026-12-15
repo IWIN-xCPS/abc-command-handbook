@@ -4,6 +4,8 @@
 
 Expand a retained-register selection into a gate abstraction map. The original register map is released.
 
+![Retained registers → Expand to gate boundaries → Gate map replaces flop map](../figures/gia-fla_gla.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md)

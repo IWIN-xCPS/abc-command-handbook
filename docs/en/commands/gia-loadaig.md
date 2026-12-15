@@ -4,6 +4,8 @@
 
 Restore a copy of the `&saveaig` snapshot over the current GIA to undo an experimental structural change.
 
+![Snapshot from &saveaig → Copy stored AIG → Overwrite current GIA](../figures/gia-loadaig.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&saveaig`](gia-saveaig.md) → [`&b`](gia-b.md)

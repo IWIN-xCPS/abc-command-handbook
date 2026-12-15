@@ -4,6 +4,8 @@
 
 恢复最近一次置换前的输入、输出和寄存器顺序，便于与原始设计按位置比对。
 
+![置换过的端口与寄存器 → 应用已存的逆置换 → 恢复原有位置对应关系](../figures/unpermute.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`permute`](permute.md)

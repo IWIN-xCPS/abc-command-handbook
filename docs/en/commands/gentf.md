@@ -4,6 +4,8 @@
 
 Build threshold logic from input weights followed by a threshold. Set the arithmetic width with `-W`.
 
+![Input weights → Form a weighted sum → Compare with threshold](../figures/gentf.svg)
+
 ## When to use
 
 Build logic that decides whether a weighted sum reaches a threshold.

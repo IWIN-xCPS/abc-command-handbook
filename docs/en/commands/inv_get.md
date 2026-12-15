@@ -4,6 +4,8 @@
 
 Convert a PDR invariant into an ordinary network.
 
+![PDR invariant → Convert clauses to logic → Ordinary network](../figures/inv_get.svg)
+
 ## When to use
 
 Clauses extracted from an undecided run need separate checking.

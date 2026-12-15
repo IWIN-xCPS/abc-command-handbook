@@ -4,6 +4,8 @@
 
 Expand memory access ports to study how address selection and data updates affect the word-level network.
 
+![Memory ports → Decode addresses → Read and update logic](../figures/word-blastmem.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

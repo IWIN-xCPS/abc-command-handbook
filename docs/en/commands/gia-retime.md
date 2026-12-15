@@ -4,6 +4,8 @@
 
 Retime registers forward through combinational logic under an iteration limit. The graph must already contain registers.
 
+![Registers before logic → Move forward across logic → New stage boundaries](../figures/gia-retime.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

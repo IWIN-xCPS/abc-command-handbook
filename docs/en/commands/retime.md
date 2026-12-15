@@ -4,6 +4,8 @@
 
 Move registers using a selected mode to optimize delay or register count. Check cycle-by-cycle behavior afterward.
 
+![Register between f and g → Move forward through g → Register after g · Q marks a register. Moving it across g changes the delay on each side. Match the new initial value to the original behavior.](../figures/retime.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Retain combinationally equivalent alternatives as choices for a mapper that can exploit them.
 
+![Alternative structures → Prove matching functions → Choices for mapping](../figures/gia-choice.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

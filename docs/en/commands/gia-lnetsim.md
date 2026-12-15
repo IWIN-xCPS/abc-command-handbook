@@ -4,6 +4,8 @@
 
 Simulate the current GIA on samples from the first file and write the resulting output vectors to the second.
 
+![Input vector file → Simulate current GIA → Output vector file](../figures/gia-lnetsim.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

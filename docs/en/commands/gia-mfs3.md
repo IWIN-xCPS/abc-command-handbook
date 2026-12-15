@@ -4,6 +4,8 @@
 
 Reuse a circuit SAT solver to resubstitute LUT inputs within a bounded observability window. LUTs with nine to fifteen inputs stay in place, and larger LUTs prevent the pass from running.
 
+![Local observation window → Reuse circuit SAT solver → Resubstitute LUT inputs](../figures/gia-mfs3.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

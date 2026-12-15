@@ -4,6 +4,8 @@
 
 Split a single-output combinational miter along its top AND structure. The output must have an uncomplemented AND driver.
 
+![Miter with positive AND root → Split top conjunction → Separate targets](../figures/topand.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 将网络编码为二进制 BLIF。需要人工查看时可另存一份文本 BLIF。
 
+![逻辑网络 → 编码二进制记录 → 二进制 BLIF 文件](../figures/write_bblif.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md)

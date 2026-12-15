@@ -4,6 +4,8 @@
 
 比较各输出的时序影响锥，删除结构同构的重复输出，减少待检性质数量。
 
+![各输出的影响锥 → 查找同构结构 → 删除重复性质](../figures/iso.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`addflop`](addflop.md)

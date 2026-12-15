@@ -4,6 +4,8 @@
 
 Convert a gate abstraction into a register selection for rebuilding the model at whole state-bit boundaries.
 
+![Gate abstraction → Identify retained state bits → Flop map replaces gate map](../figures/gia-gla_fla.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md) → [`&fla_gla`](gia-fla_gla.md)

@@ -4,6 +4,8 @@
 
 Enumerate bounded gate trees from a GENLIB file to precompute supergates.
 
+![GENLIB cells → Enumerate bounded trees → Supergate library](../figures/super.svg)
+
 ## When to use
 
 Cap inputs, levels and candidate count to limit the search.

@@ -4,6 +4,8 @@
 
 Try randomized transduction repeatedly in one thread, optionally supplying external don't-cares for a combinational graph.
 
+![Combinational graph → Try randomized rewiring → Repeat in one thread](../figures/gia-transtoch2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

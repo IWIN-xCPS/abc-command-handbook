@@ -4,6 +4,8 @@
 
 Search for a LUT network implementing a truth table under fixed size and width.
 
+![AND4 table 8000 → LUT₁ = a∧b∧c → LUT₂ = LUT₁∧d](../figures/lutexact.svg)
+
 ## When to use
 
 Vary the bounds to study small-function costs.

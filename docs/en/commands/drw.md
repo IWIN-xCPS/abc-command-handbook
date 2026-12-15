@@ -4,6 +4,8 @@
 
 Rewrite local structures in a structurally hashed AIG with DAR, or select resubstitution with a nonzero `-K`.
 
+![Cut truth table → Look up NPN alternatives → Score saved ANDs · If removing the old root frees three ANDs and the replacement reuses two of its three ANDs, only one new node is needed. The gain is two.](../figures/drw.svg)
+
 ## When to use
 
 Run [`strash`](strash.md) first. Choose the default mode to tune the number of cuts retained per node or library implementations tried per class. To rebuild a signal using its neighbors, try `drw -K 6` and compare with the separate [`resub`](resub.md) command.

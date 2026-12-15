@@ -4,6 +4,8 @@
 
 把另一个文件里的 DSD 结构合并到当前管理器，便于集中筛选多批收集结果。
 
+![外部 DSD 文件 → 检查 LUT 大小与变量限制 → 合并结构集合](../figures/dsd_merge.svg)
+
 ## 何时用
 
 示例准备步骤 · [`dsd_load`](dsd_load.md)

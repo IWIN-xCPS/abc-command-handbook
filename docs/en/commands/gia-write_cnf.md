@@ -4,6 +4,8 @@
 
 Export CNF constraints for the GIA. Check how outputs are constrained before passing the file to a SAT solver.
 
+![GIA outputs → Encode constraints → CNF for a SAT solver](../figures/gia-write_cnf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

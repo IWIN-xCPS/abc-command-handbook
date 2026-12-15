@@ -4,6 +4,8 @@
 
 Wrap input lines as C print statements in a separate file.
 
+![Text lines → Quote each line → File of C print statements](../figures/wrap.svg)
+
 ## When to use
 
 Review quotes and format characters before embedding them into code.

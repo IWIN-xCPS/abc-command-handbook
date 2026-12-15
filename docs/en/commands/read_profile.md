@@ -4,6 +4,8 @@
 
 Load gate usage into the current GENLIB library for profile-aware mapping. Match the library’s gate names to the profile first.
 
+![Gate usage records → Match GENLIB names → Updated library counts](../figures/read_profile.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md)

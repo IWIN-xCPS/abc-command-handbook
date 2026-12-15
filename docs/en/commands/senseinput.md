@@ -4,6 +4,8 @@
 
 Check how outputs respond to input changes under a constraint. Supply a combinational AIG with at least two outputs.
 
+![Constrained AIG → Change an input → Observe output sensitivity](../figures/senseinput.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

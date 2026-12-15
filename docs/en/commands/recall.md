@@ -4,6 +4,8 @@
 
 Recall a network by its saved step number. Replay the input flow if that step has fallen out of the backup history.
 
+![Saved step number → Look up network history → Restore matching snapshot](../figures/recall.svg)
+
 ## When to use
 
 Before running the example · [`set`](set.md) → [`set`](set.md) → [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md)

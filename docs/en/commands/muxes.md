@@ -4,6 +4,8 @@
 
 Implement local BDD decision branches as multiplexers to study how a decision diagram maps to hardware.
 
+![BDD branches low and high → Use variable as select → Mux of low and high](../figures/muxes.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`bdd`](bdd.md)

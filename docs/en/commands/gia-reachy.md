@@ -4,6 +4,8 @@
 
 Check sequential properties with an alternative nonlinear BDD reachability engine. Compare its node budget and convergence with `&reachn`.
 
+![Sequential property → Nonlinear BDD search → Track convergence and size](../figures/gia-reachy.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

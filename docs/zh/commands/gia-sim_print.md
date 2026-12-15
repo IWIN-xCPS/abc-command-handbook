@@ -4,6 +4,8 @@
 
 对已保存的仿真向量做统计。尽管帮助提到写文件，该处理函数调用的是 Gia_ManSimProfile。
 
+![已保存的仿真向量 → 分析向量分布 → 查看向量统计](../figures/gia-sim_print.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

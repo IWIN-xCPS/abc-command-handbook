@@ -4,6 +4,8 @@
 
 Draw the cut around a named node to inspect which boundary signals determine its value.
 
+![Named root → Locate cut boundary → View determining signals](../figures/show_cut.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

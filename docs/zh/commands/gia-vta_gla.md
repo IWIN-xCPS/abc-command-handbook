@@ -4,6 +4,8 @@
 
 将逐帧的门选择合成一份固定门级抽象表，供需要统一结构的流程使用。
 
+![逐帧选择的门集 → 合并各帧所选的门 → 共用一份门级表](../figures/gia-vta_gla.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&vta`](gia-vta.md)

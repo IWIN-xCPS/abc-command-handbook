@@ -4,6 +4,8 @@
 
 检查库中的 DSD 结构能否匹配目标单元。可为每个检查设置冲突预算。
 
+![已存 DSD 结构 → 检查与目标单元的匹配 → 必要时用 SAT 检查](../figures/dsd_match.svg)
+
 ## 何时用
 
 示例准备步骤 · [`dsd_load`](dsd_load.md)

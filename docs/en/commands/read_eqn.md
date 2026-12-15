@@ -4,6 +4,8 @@
 
 Rebuild combinational logic from equations and inspect expressions and port names.
 
+![Named equations → Resolve signal references → Combinational logic](../figures/read_eqn.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`write_eqn`](write_eqn.md)

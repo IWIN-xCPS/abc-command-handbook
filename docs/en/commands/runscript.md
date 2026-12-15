@@ -4,6 +4,8 @@
 
 Repeat a script. An asterisk can stand for the number generated from the starting value and increment for parameter sweeps.
 
+![Start + step → Substitute * in script → Run each parameter value](../figures/runscript.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

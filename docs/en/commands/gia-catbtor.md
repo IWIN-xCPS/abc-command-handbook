@@ -4,6 +4,8 @@
 
 Parse and print a BTOR file to inspect expressions and node references before importing the model.
 
+![BTOR text → Parse node references → Inspect expressions](../figures/gia-catbtor.svg)
+
 ## When to use
 
 Inspect the parsed list if a BTOR file appears to reference the wrong node.

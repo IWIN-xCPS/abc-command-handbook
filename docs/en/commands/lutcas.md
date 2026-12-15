@@ -4,6 +4,8 @@
 
 Organize mapped LUTs into cascades using logic and direct-connection delays. Existing nodes must fit the chosen capacity.
 
+![Mapped LUTs → Price direct connections → Form LUT cascades](../figures/lutcas.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

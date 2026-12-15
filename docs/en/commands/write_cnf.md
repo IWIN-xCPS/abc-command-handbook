@@ -4,6 +4,8 @@
 
 Export a satisfiability query for the current circuit as DIMACS CNF for an external SAT solver.
 
+![Two-input AND → Encode SAT query → gate.cnf · The header p cnf 5 5 gives the highest variable index and the clause count. The five clauses contain nine literals in total.](../figures/write_cnf.svg)
+
 ## When to use
 
 Use this on a combinational [`miter`](miter.md) to save a standalone problem, inspect clauses or compare solvers. To solve within ABC, use [`sat`](sat.md). The standard alias is `wc`.

@@ -4,6 +4,8 @@
 
 Collapse CBLIF hierarchy into a single AIG.
 
+![CBLIF hierarchy → Collapse module boundaries → Single AND-inverter graph](../figures/gia-read_cblif.svg)
+
 ## When to use
 
 Name an entry module when a file contains several modules.

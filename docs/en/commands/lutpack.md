@@ -4,6 +4,8 @@
 
 Rewrite local regions of a mapped LUT network under limits on region size and added levels.
 
+![Local LUT region → Rewrite with -L 0 → No extra levels allowed](../figures/lutpack.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

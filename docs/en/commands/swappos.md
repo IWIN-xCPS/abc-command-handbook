@@ -4,6 +4,8 @@
 
 Swap the drivers of output 0 and an indexed output to put the target of interest first.
 
+![Outputs 0 and i → Exchange drivers → Target i now drives 0](../figures/swappos.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

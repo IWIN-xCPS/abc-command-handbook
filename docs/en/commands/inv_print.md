@@ -4,6 +4,8 @@
 
 Print the stored inductive invariant to relate its clauses to register conditions.
 
+![Stored invariant → Display clauses → Register conditions](../figures/inv_print.svg)
+
 ## When to use
 
 Use it to see which register assignments an invariant rules out.

@@ -4,6 +4,8 @@
 
 Use the second Glucose interface on CNF or the current GIA.
 
+![Clauses or current graph → Second Glucose interface → Read solver verdict](../figures/gia-glucose2.svg)
+
 ## When to use
 
 Toggle preprocessing to compare against `&glucose`.

@@ -4,6 +4,8 @@
 
 Search intensively for local replacements under a default depth bound. Nonzero iteration counts select conflict budgets.
 
+![Depth budget → Search local replacements → Compare feasible areas](../figures/gia-eslim2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

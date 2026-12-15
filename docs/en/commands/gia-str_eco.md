@@ -4,6 +4,8 @@
 
 Apply an ECO patch to the current implementation by SAT sweeping, then check the patched design with a miter. This entry checks for one positional argument.
 
+![Current implementation → Patch via SAT sweeping → Verify with a miter](../figures/gia-str_eco.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Convert multi-output logic into a decision graph. Use the current GIA by default or learn from an IWLS-format file with `-f`.
 
+![Multi-output logic → Branch on input values → Decision graph](../figures/gia-dg.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

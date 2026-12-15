@@ -4,6 +4,8 @@
 
 Load one or more LUT libraries into successive slots, replacing previous models. Check the active library with `print_lut`.
 
+![LUT library files → Fill successive slots → Inspect with print_lut](../figures/read_lut.svg)
+
 ## When to use
 
 Use a library file to tell the mapper which LUT sizes and delays your target supports.

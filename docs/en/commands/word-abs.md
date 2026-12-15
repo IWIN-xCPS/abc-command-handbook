@@ -4,6 +4,8 @@
 
 Abstract word-level operators and state elements by width. Start with wide multipliers and check whether the smaller model still exposes the property failure.
 
+![Wide operators → Abstract by bit width → Check for a real failure](../figures/word-abs.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

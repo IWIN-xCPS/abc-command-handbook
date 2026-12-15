@@ -4,6 +4,8 @@
 
 Separate startup behavior from later sequential behavior to check the initialization prefix and remaining property separately.
 
+![Startup behavior → Separate remaining property → Map trace back with -c](../figures/tempor.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

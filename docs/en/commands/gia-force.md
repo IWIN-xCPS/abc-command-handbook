@@ -4,6 +4,8 @@
 
 Iteratively refine a one-dimensional order with FORCE to study how ordering affects connection span.
 
+![Initial linear order → Reorder with FORCE → Compare connection spans](../figures/gia-force.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

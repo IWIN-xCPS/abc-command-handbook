@@ -4,6 +4,8 @@
 
 Use multi-step induction to validate sequential equivalences and merge internal signals that agree on reachable states.
 
+![Candidate signal pairs → Induct across several frames → Merge proven equivalents](../figures/scorr.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Hash first, then rewrite, balance, rewrite and refactor with relaxed level constraints to prepare a compact graph for SAT.
 
+![Hash and rewrite → Balance and rewrite again → Refactor before solving](../figures/rwsat.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

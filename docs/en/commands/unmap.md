@@ -4,6 +4,8 @@
 
 Remove standard-cell bindings from the current network and express each gate function as a sum of products (SOP).
 
+![Mapped gates → Remove library bindings → SOP node functions · The mapped pilot circuit keeps 13 nodes and 28 edges. The report now counts 16 product terms and omits area and delay.](../figures/unmap.svg)
+
 ## When to use
 
 Use this on a gate network from [`map`](map.md) to inspect logic or retarget it to an FPGA. Record area, delay and the cell histogram first.

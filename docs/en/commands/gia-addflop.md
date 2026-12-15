@@ -4,6 +4,8 @@
 
 Add one register with constant-zero next state to exercise sequential flows on a combinational graph. Existing registers suppress the addition.
 
+![Combinational graph → Add a register with D = 0 → Sequential test case](../figures/gia-addflop.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

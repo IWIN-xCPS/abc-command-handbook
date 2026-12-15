@@ -4,6 +4,8 @@
 
 Synthesize a function with two-input gates, optionally restricted to ANDs with `-a`.
 
+![Hex function 8000 → Limit to AND gates with -a → Target a∧b∧c∧d](../figures/andexact.svg)
+
 ## When to use
 
 The three-input table `80` can cause an abnormal exit.

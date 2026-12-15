@@ -4,6 +4,8 @@
 
 Keep levels nearest the inputs of a combinational AIG for isolated analysis. The extracted network replaces the current one.
 
+![Combinational AIG → Cut above input layers → Input-side network](../figures/bottommost.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

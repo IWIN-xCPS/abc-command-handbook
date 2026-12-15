@@ -4,6 +4,8 @@
 
 Convert binary states of a sequential logic network to one-hot encoding, trading more registers for different decoding logic.
 
+![Two binary bits → Allocate one bit per state → Four one-hot registers](../figures/onehot.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

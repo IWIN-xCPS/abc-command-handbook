@@ -4,6 +4,8 @@
 
 从映射文件恢复普通网络，同时清除之前的验证状态。
 
+![映射文件 → 恢复普通网络 → 清除旧求解状态](../figures/read_mm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_mm`](write_mm.md)

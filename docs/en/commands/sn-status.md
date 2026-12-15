@@ -4,6 +4,8 @@
 
 Compare the SN revision, saved extraction boundary and current GIA to check eligibility for `@put` or `@put -n`.
 
+![SN revision + GIA → Check saved boundary → Eligibility for @put](../figures/sn-status.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md) → [`@blast`](sn-blast.md)

@@ -4,6 +4,8 @@
 
 Access the GIA test entry. Supplying an AIGER file reads a second graph and updates combinational output phases in the current graph.
 
+![Second AIGER design → Read reference graph → Update GIA output phases](../figures/gia-test.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

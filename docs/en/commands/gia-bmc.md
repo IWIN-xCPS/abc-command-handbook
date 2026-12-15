@@ -4,6 +4,8 @@
 
 Unroll a bounded number of frames to find an input sequence violating a property. Inspect the stored witness after a hit.
 
+![Initial state → Unroll up to frame bound → Look for a failing trace](../figures/gia-bmc.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

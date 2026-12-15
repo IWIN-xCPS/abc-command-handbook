@@ -4,6 +4,8 @@
 
 Increase drive strength selectively on critical paths and compare delay gains against area cost.
 
+![Critical path → Increase selected drives → Compare delay and area](../figures/upsize.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

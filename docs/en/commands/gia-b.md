@@ -4,6 +4,8 @@
 
 Rebalance logic trees in the GIA to reduce depth and look for shared subexpressions by default.
 
+![7 levels · 20 ANDs → Rebalance AND trees → 5 levels · 20 ANDs · On pilot.blif, &ps -x shows two fewer levels. The delay-only run with -d reaches the same depth.](../figures/gia-b.svg)
+
 ## When to use
 
 Try `&b` on a critical path with a long chain of ANDs. Compare `&b -d` when depth dominates. Use [`balance`](balance.md) on the ordinary network, or [`&dc2`](gia-dc2.md) to include local rewriting and refactoring.

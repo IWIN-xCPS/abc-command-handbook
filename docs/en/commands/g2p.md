@@ -4,6 +4,8 @@
 
 Derive a network from an existing gate abstraction, write `2.aig` and run PDR. Check abstraction data and the fixed filename first.
 
+![Existing gate abstraction → Derive and write 2.aig → Run PDR on abstraction](../figures/g2p.svg)
+
 ## When to use
 
 Start ABC in the handbook root. Enter `source abc.rc` to load the scripts, then run `alias g2p` to inspect this sequence.

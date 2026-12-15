@@ -4,6 +4,8 @@
 
 Append one-hot constraints as outputs. They apply to registers in sequential circuits and primary inputs in combinational ones.
 
+![Registers or inputs → Encode one-hot condition → Extra constraint outputs](../figures/gia-add1hot.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Resolve unknown initialization, hash the loaded network and normalize to a zero initial state. Load the BLIF file before invoking this alias.
 
+![Already loaded BLIF → Resolve unknowns and hash → AIG with zero initial state](../figures/blif2aig.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

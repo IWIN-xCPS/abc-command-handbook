@@ -4,6 +4,8 @@
 
 Measure the crosscut between visited and pending logic to estimate how many signals a traversal must keep live.
 
+![Visited logic → Count signals still needed → Crosscut size](../figures/print_xcut.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

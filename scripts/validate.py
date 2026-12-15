@@ -7,6 +7,7 @@ from reference import (ROOT, CORE, ADVANCED, index, guide, notes, aliases, HANDL
                        FRONTENDS, SYNTAX, VALUE_TYPE, usage, USAGE)
 from sources import extract
 from languages import switch
+from diagrams import library, sync
 from reference_runs import check as safe_recipe, verify_result, select
 
 SECTIONS={
@@ -94,6 +95,7 @@ def verify_commands(code,resolved):
                 assert arg in flags,(n,arg,line)
 
 def verify(src):
+    sync()
     build(True)
     from preview import example_files,local_script
     paths,_=example_files()
@@ -173,7 +175,7 @@ def verify(src):
             assert s.startswith('# `'+n+'`\n'),f
             assert re.findall(r'^## (.+)$',s,re.M)==sections,f
             assert s.count('```')%2==0 and '\ufffd' not in s,f
-            assert bool(re.search(r'^!\[',s,re.M))==(n in ADVANCED),f
+            assert bool(re.search(r'^!\[',s,re.M))==(n in ADVANCED or k in library()['pages']),f
             letters=OPTION.findall(s)
             for alias in r['other_names'].split():
                 assert re.search(r'`'+re.escape(alias)+r'(?:`| = )',s),(n,alias,lang)

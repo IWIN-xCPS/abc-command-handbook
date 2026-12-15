@@ -4,6 +4,8 @@
 
 针对关键路径有选择地增大门驱动能力，比较调整前后的延迟收益与面积代价。
 
+![关键路径 → 提高选定门的驱动档位 → 比较延迟与面积](../figures/upsize.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

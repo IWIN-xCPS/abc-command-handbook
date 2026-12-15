@@ -4,6 +4,8 @@
 
 导出当前字级设计。扩展名 .ndr 选择 NDR 写出器，其余路径进入 Verilog 写出流程。
 
+![字级网络 → 识别文件后缀 → .ndr 写 NDR，其他写 Verilog](../figures/word-write.svg)
+
 ## 何时用
 
 示例准备步骤 · [`%read`](word-read.md)

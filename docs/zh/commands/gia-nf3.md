@@ -4,6 +4,8 @@
 
 在标准单元映射后按结构回收面积。`-R` 至少为 2 时可尝试把局部逻辑分解为两个单元。
 
+![标准单元映射 → 用 -R 2 尝试双单元分解 → 按结构回收面积](../figures/gia-nf3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

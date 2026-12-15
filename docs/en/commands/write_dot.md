@@ -4,6 +4,8 @@
 
 Export Graphviz DOT to draw small circuits outside ABC.
 
+![Circuit graph → Write nodes and edges → DOT for Graphviz](../figures/write_dot.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

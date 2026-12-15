@@ -4,6 +4,8 @@
 
 Save the initial graph, the result of `resyn` and the subsequent `resyn2` result, then combine equivalent structures as mapping choices.
 
+![Store initial AIG → Store resyn then resyn2 → Merge three snapshots](../figures/choice.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

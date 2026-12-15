@@ -4,6 +4,8 @@
 
 Interleave synthesis with LUT mapping. Optionally target average delay and include `mfs2`.
 
+![Logic synthesis → Map into LUTs → Feed costs into next pass](../figures/gia-flow.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Export the current network as Verilog expressions, mapped cells or LUT instances of a chosen width.
 
+![Current network → Select Verilog encoding → Expressions, cells or LUTs · After if -K 4, use write_verilog -K 4 to emit four-input LUT instances. The writer leaves the current network in place.](../figures/write_verilog.svg)
+
 ## When to use
 
 Use this to hand a netlist to an HDL tool or inspect each LUT’s truth table and wiring. The default handles regular expressions. Choose `-K` for explicit LUT instances. The standard alias is `wv`.

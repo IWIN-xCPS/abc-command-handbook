@@ -4,6 +4,8 @@
 
 Use JF cut mapping for LUTs with up to eight inputs. It favors area by default and rejects barrier buffers.
 
+![LUT size up to 8 → Score cuts with JF → Area-oriented cover](../figures/gia-jf.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

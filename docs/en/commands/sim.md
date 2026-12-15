@@ -4,6 +4,8 @@
 
 Simulate random inputs for several cycles to expose a bad output quickly. A clean run still needs a formal proof.
 
+![Random input patterns → Simulate multiple frames → Look for a bad output](../figures/sim.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

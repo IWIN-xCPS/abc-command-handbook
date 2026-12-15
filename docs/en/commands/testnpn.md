@@ -4,6 +4,8 @@
 
 Test canonical or semi-canonical NPN forms. Cofactor one-counts offer a quick screening alternative to exhaustive enumeration.
 
+![Truth tables → Group by NPN forms → Count function classes](../figures/testnpn.svg)
+
 ## When to use
 
 Before running the example · [`testrand`](testrand.md)

@@ -4,6 +4,8 @@
 
 Collapse logic by disjoint-support decomposition, separating subfunctions that depend on disjoint input sets.
 
+![Function support → Split disjoint input sets → Independent subfunctions](../figures/gia-dsd.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

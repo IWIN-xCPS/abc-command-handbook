@@ -4,6 +4,8 @@
 
 Convert local node functions to sums of products for cube inspection or further splitting of large nodes.
 
+![Local function → Express as product terms → OR of the products](../figures/sop.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`bdd`](bdd.md)

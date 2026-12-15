@@ -4,6 +4,8 @@
 
 Unroll sequential designs for a specified frame count and check combinational equivalence.
 
+![Two sequential designs → Unroll the chosen frames → Check bounded equivalence](../figures/absec.svg)
+
 ## When to use
 
 Use `-m` for two files. The default expects the current miter and may crash in an empty session.

@@ -4,6 +4,8 @@
 
 把门级抽象转成寄存器级选择，以便按整个位的状态边界重建模型。
 
+![门级抽象 → 识别需保留的状态位 → 用寄存器表取代门级表](../figures/gia-gla_fla.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md) → [`&fla_gla`](gia-fla_gla.md)

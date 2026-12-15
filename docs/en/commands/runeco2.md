@@ -4,6 +4,8 @@
 
 Generate and formally verify a combinational ECO patch.
 
+![Implementation vs. spec → Build combinational patch → Verify patched logic](../figures/runeco2.svg)
+
 ## When to use
 
 Choose separate output files for the patch module and repaired implementation.

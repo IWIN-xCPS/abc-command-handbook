@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 223" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>pilot.blif after &amp;get -n → Inspect with &amp;ps -x → 20 ANDs · 7 levels · In lev = 7 (5.33), 7 is the maximum depth and 5.33 is the mean across outputs.</title>
+<rect x="1" y="1" width="700" height="221" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<rect x="18" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
+<path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(39 37)"><path d="M49 6h52l14 14v54h-66z" fill="#ffffff" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M101 6v14h14" fill="#e4efff" stroke="#215ac0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="44" y="27" width="76" height="23" rx="4" fill="#215ac0" stroke="#215ac0" stroke-width="1.6"/><text x="82" y="43" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">.blif</text><path d="M59 58h46M59 65h32" fill="none" stroke="#567692" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">pilot.blif after &amp;get</text>
+<text x="121" y="154" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">-n</text>
+<path d="M229 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="248" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="268" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">02</text>
+<path d="M286 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(269 37)"><rect x="51" y="22" width="62" height="36" rx="8" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="45" font-size="17" font-weight="600" fill="#007566" text-anchor="middle">&amp;ps</text></g>
+<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">Inspect with &amp;ps -x</text>
+<path d="M459 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="478" y="13" width="206" height="153" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
+<path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(499 37)"><rect x="11" y="14" width="143" height="52" rx="5" fill="#ffffff" stroke="#567692" stroke-width="1.6"/><text x="82" y="31" font-size="13" font-weight="600" fill="#193959" text-anchor="middle">and = 20</text><rect x="11" y="40" width="143" height="26" rx="4" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="57" font-size="13" font-weight="600" fill="#007566" text-anchor="middle">lev = 7 (5.33)</text></g>
+<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">20 ANDs · 7 levels</text>
+<text x="351" y="192" font-size="14" font-weight="500" fill="#193959" text-anchor="middle">In lev = 7 (5.33), 7 is the maximum depth and 5.33 is the mean across outputs.</text>
+</svg>

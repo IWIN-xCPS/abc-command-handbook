@@ -4,6 +4,8 @@
 
 Expand cubes in a single-level SOP without entering the off-set. Omitting the file uses the current function’s complement as the off-set.
 
+![SOP cube → Drop literals if safe → Larger cube avoids off-set](../figures/expand.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

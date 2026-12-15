@@ -4,6 +4,8 @@
 
 Convert the current ABC network into the GIA workspace used by `&` commands, replacing the graph there.
 
+![ABC · 14 logic nodes → Convert to ANDs and edges → GIA · 20 ANDs · On pilot.blif, print_stats still sees the original network. Use &ps to inspect the newly populated GIA.](../figures/gia-get.svg)
+
 ## When to use
 
 Use `&get` between a normal [`read`](read.md) and [`&b`](gia-b.md) or [`&if`](gia-if.md). Prefer `&get -n` if you plan to match ports by name later. To load AIGER directly into GIA, use [`&read`](gia-read.md).

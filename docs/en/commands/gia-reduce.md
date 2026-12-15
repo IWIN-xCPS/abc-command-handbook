@@ -4,6 +4,8 @@
 
 Merge redundant nodes using existing equivalence classes on the graph. Reduce only with relationships established reliably.
 
+![Trusted equivalence classes → Choose representatives → Merge redundant nodes](../figures/gia-reduce.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

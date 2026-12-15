@@ -4,6 +4,8 @@
 
 Capture potential loops using extra input and shadow registers, converting liveness violations into safety targets.
 
+![Save a candidate loop start → Watch for a state revisit → Encode violation as safety](../figures/l2s.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -127,6 +127,24 @@ def check(browser):
               if(!u.startsWith('#')&&!u.startsWith('https://'))fail(u);
             }
             if(art.querySelector('script,iframe,object,form,img:not([src^="data:image/"])'))fail('external markup');
+            const spec=D.diagrams.pages[k], diagram=art.querySelector('.walkthrough');
+            if(!!spec!==!!diagram)fail('diagram presence');
+            if(spec){
+              if(diagram.querySelectorAll('li svg').length!==3 ||
+                  [...diagram.querySelectorAll('li b')].some((b,i)=>b.textContent!==spec.labels[+zh][i]))fail('diagram labels');
+              if(core.has(k)){
+                const buttons=diagram.querySelectorAll('button');
+                if(buttons.length!==2)fail('missing case selectors');
+                const chart=diagram.querySelector('.casePanel svg');
+                const firstChart=chart.innerHTML;
+                for(const i of [1,0]){
+                  buttons[i].click();
+                  if(!chart.childElementCount || (chart.innerHTML===firstChart)!==(i===0))fail('case drawing');
+                  if(buttons[i].getAttribute('aria-pressed')!=='true'||
+                    diagram.querySelector('p').textContent!==D.diagrams.cases[k][1+Number(zh)][i])fail('case');
+                }
+              }
+            }
             if(r.tier==='A'&&!art.querySelector('button[aria-pressed],input[type="range"],.tutorial, [class^=tut]'))fail('interaction');
             if(document.body.scrollWidth>innerWidth+1)fail('width')
           }
@@ -174,6 +192,8 @@ def check(browser):
         p.locator('#st').select_option('conditional')
         assert p.locator('#results tr').count()==p.evaluate("count('conditional')+1")
         p.locator('#st').select_option('')
+        p.locator('#tier').select_option('visual')
+        assert p.locator('#results tbody tr').count()==p.evaluate("Object.keys(D.diagrams.pages).length+11")
         p.locator('#tier').select_option('A')
         assert p.locator('#results tr').count()==12
         p.locator('#tier').select_option('')
@@ -236,6 +256,11 @@ def check(browser):
             assert not set(required)-set(z.namelist())
         p.locator('#theme').click()
         p.set_viewport_size({'width':365,'height':780})
+        go('strash')
+        p.locator('.caseChoice button').last.click()
+        for _ in range(2):
+            p.locator('#lang').click()
+            assert p.locator('.caseChoice button').last.get_attribute('aria-pressed')=='true'
         for k in p.evaluate('D.core')+['start','index','paths','versions','lab','gia-eslim2','pla-write','word-ps','word-ufar','espresso','gia-brecover']:
             go(k)
             assert p.evaluate('document.body.scrollWidth<=innerWidth+1'),k

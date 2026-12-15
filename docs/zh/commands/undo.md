@@ -4,6 +4,8 @@
 
 恢复上一个已保存网络。用统计信息核对回退的版本，原来写出的文件仍然存在。
 
+![当前设计 → 回退一个已存步骤 → 已写出的文件仍然保留](../figures/undo.svg)
+
 ## 何时用
 
 示例准备步骤 · [`set`](set.md) → [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md)

@@ -4,6 +4,8 @@
 
 Build a logic network from a CNF file. Invoke a solver separately for satisfiability.
 
+![DIMACS clauses → Build ORs and conjunction → Logic network](../figures/read_cnf.svg)
+
 ## When to use
 
 Use it when the input to your next step is an existing CNF formula.

@@ -4,6 +4,8 @@
 
 Find and apply an input sequence that synchronizes possible initial states of a sequential network.
 
+![Multiple possible starts → Apply a synchronizing word → Converge to a common state](../figures/synch.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

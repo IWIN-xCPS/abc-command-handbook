@@ -4,6 +4,8 @@
 
 Enumerate solutions of a combinational miter. Budget time or conflicts for functions with many satisfying assignments.
 
+![Combinational miter → Find a satisfying input → Enumerate further witnesses](../figures/gia-satenum.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

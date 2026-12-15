@@ -32,6 +32,7 @@ pre{padding:17px 20px;margin:0;overflow:auto;font:15px/1.63 var(--mono);white-sp
 @media(max-width:760px){header>div{height:58px;gap:13px}header .brand{font-size:16px;gap:6px}.brand svg{width:27px}header a:not(.brand),header button{font-size:13px}header .long,.brand span.long{display:none}.grid{display:block;padding:0 5%}#hamb{display:block;color:var(--ink);font-size:21px}nav{display:none;position:fixed;left:0;top:58px;height:calc(100dvh - 58px);width:265px;padding:20px;z-index:4;background:#fff;box-shadow:10px 10px 30px #132c4420}nav.show{display:block}article{padding-top:25px;font-size:15px}h1{font-size:29px}h1+p{font-size:16px}h2{font-size:21px}#lang{padding:3px 8px}.toolbar{gap:13px}td{min-width:105px}td:last-child{min-width:176px}.toolbar div{font-size:12px}#topIndex{margin-left:auto}}
 @media print{header,aside,nav,.toolbar,.foot,.filter{display:none!important}.grid{display:block}article{padding:0}.sample,.sample span{background:#eee;color:#000}.scroll,pre{overflow:visible;white-space:normal}pre code{white-space:pre-wrap}}
 /*DEPTH-CSS*/
+/*DIAGRAM-CSS*/
 .snippet{margin:12px 0 18px;overflow:hidden;border-radius:9px;background:#122d46;color:#f3f9ff;min-width:0}
 article .snippet pre.script{background:#122d46;color:#f3f9ff;margin:0;padding:14px 18px;line-height:1.65;white-space:pre;overflow:auto;max-height:22rem}
 .snippet .toolbar{gap:8px;flex-wrap:wrap}
@@ -302,10 +303,10 @@ function menu(){
   const rows=items=>items.map(r=>{
    const names=r.other_names.split(' ');
    const short=names.includes(token)?token:names.find(a=>!presetNames.has(a))||'';
-   return `<a href="#${r.id}" data-cmd="${r.id}" class="${r.tier==='A'?'deep':''}" title="${esc(r.name+' · '+label(r.verification))}">${esc(r.name)}<small>${esc(short)}</small></a>`
+   return `<a href="#${r.id}" data-cmd="${r.id}" class="${core.has(r.id)?'deep':''}" title="${esc(r.name+' · '+label(r.verification))}">${esc(r.name)}<small>${esc(short)}</small></a>`
   }).join('');
   $('#resources').innerHTML='<a href="#paths">'+t('学习路线','Paths')+'</a><a href="#glossary">'+t('术语','Glossary')+'</a><a href="#index">'+t('索引','Index')+'</a>';
-  $('#hint').innerHTML='<div class="legend">'+t('图解与对照实验','Illustrated guides')+'</div>'+extras();
+  $('#hint').innerHTML='<div class="legend">'+t('交互图解','Interactive guides')+'</div>'+extras();
   $('#scope').hidden=!!query;
   $('#scope').setAttribute('aria-label',t('命令范围','Command list'));
   $('#showAll').textContent=t('全部 ','All ')+keys.size;
@@ -359,7 +360,7 @@ const rootUrl='https://github.com/berkeley-abc/abc/blob/'+D.pin+'/';
 function indexPage(){
  const opts=(values,title)=>'<option value="">'+title+'</option>'+options(values.map(x=>[x,x]));
  art.innerHTML=`<h1>${t('命令索引','Command index')}</h1><p>${t('输入命令、简写或想解决的问题，例如','Search by command, shortcut or task. Try')} <code>rwz</code> · <code>&amp;if</code> · <code>${t('反例','counterexample')}</code></p>
- <div class="filter"><input id="iq" type="search" aria-label="Search" placeholder="${t('搜索全部内容','Search all guides')}"><select id="st" aria-label="Status"><option value="">${t('全部示例类型','All examples')}</option>${options(statuses.map(v=>[v,label(v)]))}</select><select id="group" aria-label="Group">${opts([...new Set(D.items.map(r=>r.group))].sort(),t('全部分类','All groups'))}</select><select id="tier" aria-label="Depth"><option value="">${t('全部篇幅','All guides')}</option>${options([['core',t('核心 50','Core 50')],['A',t('带图解','Illustrated')],['B',t('标准手册','Standard')],['C',t('速查','Quick reference')]])}</select></div>
+ <div class="filter"><input id="iq" type="search" aria-label="Search" placeholder="${t('搜索全部内容','Search all guides')}"><select id="st" aria-label="Status"><option value="">${t('全部示例类型','All examples')}</option>${options(statuses.map(v=>[v,label(v)]))}</select><select id="group" aria-label="Group">${opts([...new Set(D.items.map(r=>r.group))].sort(),t('全部分类','All groups'))}</select><select id="tier" aria-label="Depth"><option value="">${t('全部篇幅','All guides')}</option>${options([['core',t('核心 50','Core 50')],['visual',t('带图解','Illustrated')],['A',t('对照实验','Experiments')],['B',t('标准手册','Standard')],['C',t('速查','Quick reference')]])}</select></div>
  <div class="filterInfo"><p class="tiny" id="n" aria-live="polite"></p><button id="resetIndex" hidden>${t('清除筛选','Clear filters')}</button></div><div id="results"></div><p><a href="#audit">${t('关于这本手册','About this handbook')}</a></p>`;
  const saved=filters();
  // A submitted query applies only to the next index visit. Back restores that entry's filters.
@@ -374,7 +375,7 @@ function indexPage(){
   q=$('#iq').value;const g=$('#group').value,s=$('#st').value,level=$('#tier').value;
   saveFilters({query:q,group:g,st:s,tier:level});
   $('#resetIndex').hidden=!(q||g||s||level);
-  const rows=match(q).filter(r=>(!g||r.group===g)&&(!s||r.verification===s)&&(!level||(level==='core'?core.has(r.id):r.tier===level)));
+  const rows=match(q).filter(r=>(!g||r.group===g)&&(!s||r.verification===s)&&(!level||(level==='core'?core.has(r.id):level==='visual'?r.tier==='A'||D.diagrams.pages[r.id]:r.tier===level)));
   $('#n').textContent=rows.length+' / 827';
   $('#results').innerHTML=unresolvedNotice(q)+(rows.length?`<table><thead><tr><th>${t('命令与别名','Command')}</th><th>${t('适用场景','When to use')}</th><th>${t('分类','Group')}</th><th>${t('示例状态','Examples')}</th></tr></thead><tbody>`+rows.map(r=>`<tr><td><a href="#${r.id}"><code>${esc(r.name)}</code></a><small>${esc(r.other_names)}</small></td><td>${first(D.docs[r.id][viewLang()])}</td><td>${esc(r.group)}</td><td>${badge(r)}</td></tr>`).join('')+'</tbody></table>':t('没有匹配项。试试去掉筛选，或查看','No match. Clear filters or check ')+'<a href="#audit">'+t('未解析的别名','unresolved aliases')+'</a>');
  }
@@ -416,7 +417,7 @@ function audit(){
  <h2>${t('示例怎么用','Using the examples')}</h2>
  <p>${statuses.map(s=>label(s)+' '+count(s)).join(' · ')}</p>
  <p>${t('带运行示例的页面可以展开输出，看看命令执行后发生了什么。&mulfind3、&trace、|merge 和 |test 只验证了空实现的返回行为。&semi 与 &speci 展示候选不足时提前停止的诊断。标为“需另做准备”的例子可能需要自己的文件、工具或更长的运行时间。“仅作说明”的页面帮你读懂旧脚本中的命令。','Open the output on a worked example to see what happened. The calls to &mulfind3, &trace, |merge and |test exercise no-op backends. The examples for &semi and &speci show early returns due to insufficient candidates. Some examples need your own files, tools or more time. Reference-only entries help you interpret older scripts.')}</p>
- <h2>${t('手册层级','Guide depth')}</h2><p>${t('想看电路怎样变化，可以在索引中选“带图解”。想查一个参数，用“速查”或直接搜命令名。','Choose Illustrated in the index to see how circuits change. For a specific option, search for the command name.')}</p>
+ <h2>${t('手册层级','Guide depth')}</h2><p>${t('选“带图解”看电路或数据如何变化。选“核心 50”切换示例，或选“对照实验”查看实测记录。','Choose Illustrated to follow a circuit or data flow. Choose Core 50 to switch between cases, or Experiments to compare recorded runs.')}</p>
  <h2>${t('未解析别名与脚本','Unresolved aliases and scripts')}</h2>
  <ul>${D.aliases.filter(x=>x.unresolved).map(x=>'<li><code>'+esc(x.name)+'</code> · '+t('缺少 ','Missing ')+'<code>'+esc(x.unresolved)+'</code></li>').join('')}</ul>
  <h2>${t('未匹配的旧稿名称','Unmatched legacy names')}</h2><p>${[...new Set(D.unresolved.map(x=>x.declared))].map(n=>'<code>'+esc(n)+'</code>').join(' ')}</p><div class="boxlinks">${extras()}</div>`
@@ -487,6 +488,7 @@ function moreLab(){
  $('#run2').onchange=show;show()
 }
 /*DEPTH-JS*/
+/*DIAGRAM-JS*/
 /*TUTORIAL-JS*/
 const sectionsByName=new Set(['index','start','audit','lab','glossary','paths','versions']);
 const narrow=matchMedia('(max-width:760px)');
@@ -585,6 +587,7 @@ function render(target){
  art.innerHTML=`<div class="crumb"><a href="#index">${esc(r.group)}</a><span>/</span><a href="#paths">${t('学习路线','Learning paths')}</a></div>`+v[viewLang()];
  const presets=D.aliases.filter(a=>a.canonical===r.name&&a.kind==='preset'&&!a.unresolved&&!art.textContent.includes(a.expansion));
  if(presets.length&&core.has(key))art.querySelectorAll('h2')[3].insertAdjacentHTML('afterend','<p class="tiny">abc.rc · '+presets.map(x=>'<code>'+esc(x.name)+'</code> → <code>'+esc(x.expansion)+'</code>').join('　')+'</p>');
+ if(D.diagrams.pages[key])drawGuide(key);
  if(D.views.zh[key])enhance(key);
  const img=art.querySelector('img[data-figure]');
  if(img&&D.figures[viewLang()][key])img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(D.figures[viewLang()][key][0]);
@@ -622,7 +625,8 @@ function render(target){
 }
 $('#lang').onclick=()=>{
  const homeQuery=$('#query')?.value;
- const anchors='h2, h3.experiment, .sample, .lab, .flagTable tbody tr, #results tbody tr, details.capture';
+ const secondCase=!!art.querySelector('.caseChoice button:last-child[aria-pressed=true]');
+ const anchors='.walkthrough, h2, h3.experiment, .sample, .lab, .flagTable tbody tr, #results tbody tr, details.capture';
  const entries=[...art.querySelectorAll(anchors)];
  const prev=entries.findLastIndex(s=>s.offsetHeight&&s.getBoundingClientRect().top<=110);
  const top=entries[prev]?.getBoundingClientRect().top;
@@ -631,6 +635,7 @@ $('#lang').onclick=()=>{
  const zoomOffset=art.querySelector('.plot.magnified')?.scrollLeft;
  const offsets=[...art.querySelectorAll('pre')].map(e=>[e.scrollLeft,e.scrollTop]);
  zh=!zh;pref('lang',viewLang());render();
+ if(secondCase)art.querySelector('.caseChoice button:last-child')?.click();
  if(homeQuery&&$('#query')){$('#query').value=homeQuery;$('#query').focus({preventScroll:true})}
  if(zoomOffset!==undefined){
   art.querySelector('.zoom').click();

@@ -4,6 +4,8 @@
 
 Identify hidden constraints in a miter and expose them as separate outputs for inspection.
 
+![Miter with hidden constraints → Extract conditions → Separate constraint outputs](../figures/unfold.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

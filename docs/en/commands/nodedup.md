@@ -4,6 +4,8 @@
 
 Duplicate high-fanout internal nodes to distribute load and inspect the tradeoff between fanout and logic count.
 
+![High fanout node → Replicate its logic → Spread loads across copies](../figures/nodedup.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

@@ -4,6 +4,8 @@
 
 Extract a local window around an object ID and radius in a sequential AIG for separate optimization or verification.
 
+![Sequential AIG → Pick object ID and radius → Extract a local window](../figures/extwin.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

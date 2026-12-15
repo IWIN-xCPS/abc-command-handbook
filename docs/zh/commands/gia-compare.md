@@ -4,6 +4,8 @@
 
 对照两个 AIG 文件的结构相似性。默认报告用于定位结构差异，功能比较需另行开启。
 
+![两个 AIG 文件 → 匹配图结构 → 查看结构差异](../figures/gia-compare.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

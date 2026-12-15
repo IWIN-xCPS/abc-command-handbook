@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 161" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Arial,sans-serif" role="img">
+<title>至多六输入的 LUT → 按块容量分组 → 区分直连与布线延迟</title>
+<rect x="1" y="1" width="700" height="159" rx="14" fill="#f7faff" stroke="#d5e3f0" stroke-width="1.6"/>
+<rect x="18" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="38" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">01</text>
+<path d="M56 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(39 37)"><rect x="51" y="22" width="62" height="36" rx="8" fill="#d5f5eb" stroke="#007566" stroke-width="1.6"/><text x="82" y="45" font-size="17" font-weight="600" fill="#007566" text-anchor="middle">K≤6</text></g>
+<text x="121" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">至多六输入的 LUT</text>
+<path d="M229 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="248" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="268" y="34" font-size="12" font-weight="700" fill="#215ac0" text-anchor="middle">02</text>
+<path d="M286 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(269 37)"><rect x="9" y="9" width="146" height="62" rx="5" fill="#ffffff" stroke="#007566" stroke-width="1.6"/><rect x="24" y="28" width="52" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="50" y="44" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">LUT</text><rect x="88" y="28" width="52" height="24" rx="5" fill="#e4efff" stroke="#215ac0" stroke-width="1.6"/><text x="114" y="44" font-size="13" font-weight="600" fill="#215ac0" text-anchor="middle">LUT</text></g>
+<text x="351" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">按块容量分组</text>
+<path d="M459 78h14m-5 -5l5 5 -5 5" fill="none" stroke="#007566" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="478" y="13" width="206" height="132" rx="10" fill="#ffffff" stroke="#dce6f2" stroke-width="1.6"/>
+<text x="498" y="34" font-size="12" font-weight="700" fill="#007566" text-anchor="middle">03</text>
+<path d="M516 30h148" fill="none" stroke="#e1eaf5" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(499 37)"><path d="M10 67H151M12 60H43V43H79V26H112V11H148" fill="none" stroke="#215ac0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M103 64V11" fill="none" stroke="#ad4c18" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="48" y="20" font-size="13" font-weight="600" fill="#ad4c18" text-anchor="middle">Δt</text></g>
+<text x="581" y="133" font-size="15" font-weight="600" fill="#193959" text-anchor="middle">区分直连与布线延迟</text>
+</svg>

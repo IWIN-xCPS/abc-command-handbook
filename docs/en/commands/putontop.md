@@ -4,6 +4,8 @@
 
 Cascade combinational networks by connecting the file’s inputs to the current outputs. Verify the intermediate interface first.
 
+![Current outputs → Connect to file inputs → Cascaded network](../figures/putontop.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

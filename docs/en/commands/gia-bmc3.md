@@ -4,6 +4,8 @@
 
 Check successive GIA frames incrementally with CaDiCaL. If the frame limit is reached without a hit, report only the checked range.
 
+![Frame 0 → Extend CaDiCaL incrementally → Check each new frame](../figures/gia-bmc3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Try resubstitution using simulation data on a combinational graph. Generate patterns first and use the parsed candidate switch -N.
 
+![Simulation vectors → Compare internal responses → Try signal substitution](../figures/gia-simrsb.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&sim_gen`](gia-sim_gen.md)

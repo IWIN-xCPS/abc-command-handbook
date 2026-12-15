@@ -4,6 +4,8 @@
 
 Send the current graph to the host process in bridge mode. Ordinary interactive sessions lack this channel.
 
+![GIA by default → Bridge session channel → Graph in host process](../figures/send_aig.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

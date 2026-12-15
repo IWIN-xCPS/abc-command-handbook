@@ -4,6 +4,8 @@
 
 Load box definitions for timing and mapping across block boundaries. Select the extended reader for the extended format.
 
+![Box descriptions → Parse pins and timing arcs → Box library in memory](../figures/read_box.svg)
+
 ## When to use
 
 Supply descriptions of module boundaries that mapping and timing analysis must preserve.

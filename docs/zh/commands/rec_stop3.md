@@ -4,6 +4,8 @@
 
 结束当前记录会话并释放子图存储。要保留结果，先执行 `rec_dump3`。
 
+![先用 rec_dump3 导出 → 停止记录器 → 释放子图存储](../figures/rec_stop3.svg)
+
 ## 何时用
 
 示例准备步骤 · [`rec_start3`](rec_start3.md)

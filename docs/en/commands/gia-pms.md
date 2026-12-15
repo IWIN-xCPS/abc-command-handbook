@@ -4,6 +4,8 @@
 
 Summarize miter outputs by whether they have collapsed to constant zero. Every other output is labeled sat without a fresh SAT query.
 
+![Miter outputs → Check for constant zero → Others labeled sat · Only constant zero is recognized here. The sat label does not imply that a witness was found.](../figures/gia-pms.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md) → [`&miter`](gia-miter.md)

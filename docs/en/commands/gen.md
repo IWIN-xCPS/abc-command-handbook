@@ -4,6 +4,8 @@
 
 Generate a regular test circuit of a chosen size, such as a ripple-carry adder, multiplier or sorting network.
 
+![Width and circuit type → Build regular structure → Adder, multiplier or sorter](../figures/gen.svg)
+
 ## When to use
 
 Use it to make a circuit of a chosen size for comparing optimization results.

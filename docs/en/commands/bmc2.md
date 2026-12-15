@@ -4,6 +4,8 @@
 
 Unroll sequential logic on demand to test bad outputs. Check earlier frames separately if starting later with `-S`.
 
+![Start at frame -S → Unroll on demand → Earlier frames need checks](../figures/bmc2.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

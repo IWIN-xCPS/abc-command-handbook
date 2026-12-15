@@ -4,6 +4,8 @@
 
 用 Glucose 求解 DIMACS CNF，省略文件时处理当前 GIA。
 
+![DIMACS CNF 或 GIA → 调用 Glucose → 查看可满足性状态](../figures/gia-glucose.svg)
+
 ## 何时用
 
 可限制冲突数或导出 CNF。

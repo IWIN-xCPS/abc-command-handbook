@@ -4,6 +4,8 @@
 
 Inspect statistics of the attached external don't-care network to understand which inputs a comparison may exclude.
 
+![Current network → Inspect external DCs → Size of attached network](../figures/print_exdc.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

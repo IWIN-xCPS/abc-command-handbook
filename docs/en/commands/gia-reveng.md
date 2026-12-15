@@ -4,6 +4,8 @@
 
 Use simulation to compare structural similarity with an AIGER file and locate corresponding signals. Similarity alone cannot establish equivalence.
 
+![GIA and AIGER design → Compare simulation traces → Likely signal matches](../figures/gia-reveng.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md) → [`&b`](gia-b.md)

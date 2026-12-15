@@ -4,6 +4,8 @@
 
 Run the RPO test algorithm on a function file.
 
+![Function file → Set variable count → Test RPO under a threshold](../figures/testrpo.svg)
+
 ## When to use
 
 Set variable count and search threshold to match the experiment.

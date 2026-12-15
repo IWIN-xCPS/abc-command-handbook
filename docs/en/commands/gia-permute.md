@@ -4,6 +4,8 @@
 
 Randomly permute and complement combinational interfaces using a seed to test sensitivity to ordering and polarity.
 
+![Combinational interface → Shuffle ports with a seed → Vary order and polarity](../figures/gia-permute.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

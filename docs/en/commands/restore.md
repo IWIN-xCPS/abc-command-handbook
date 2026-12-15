@@ -4,6 +4,8 @@
 
 Recover a network copy from the `backup` slot to compare alternative passes from the same starting design.
 
+![Saved backup slot → Retrieve saved copy → Restored current network](../figures/restore.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`backup`](backup.md) → [`balance`](balance.md)

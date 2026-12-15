@@ -4,6 +4,8 @@
 
 Rewrite a combinational AIG with Ivy. Allow zero-gain replacements to change the structure available to later passes.
 
+![Local AIG cone → Ivy rewrite with -z → Allow zero-gain changes](../figures/irw.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

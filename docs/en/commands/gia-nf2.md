@@ -4,6 +4,8 @@
 
 Guide candidate selection by the available standard cells. Use `-t` to preprocess constant and repeated pin connections.
 
+![Available library cells → Preprocess ties with -t → Match candidate pin patterns](../figures/gia-nf2.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

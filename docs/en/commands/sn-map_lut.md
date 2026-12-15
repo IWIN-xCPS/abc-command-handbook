@@ -4,6 +4,8 @@
 
 Run a LUT mapping script independently on each hierarchy partition. Serial mode leaves the last processed partition in the GIA workspace.
 
+![Hierarchy partitions → Map each separately → LUTs per partition](../figures/sn-map_lut.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

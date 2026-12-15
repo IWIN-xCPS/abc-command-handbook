@@ -4,6 +4,8 @@
 
 Inspect the current status of miter outputs. Solve any differences that structural simplification leaves unresolved.
 
+![Miter outputs → Check simplified values → Known or unresolved](../figures/print_miter.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md) → [`strash`](strash.md)

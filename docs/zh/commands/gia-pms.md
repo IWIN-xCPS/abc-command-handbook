@@ -4,6 +4,8 @@
 
 按比较电路各输出是否已化成常零汇总状态。其余输出均标成 sat，命令本身没有重新做 SAT 证明。
 
+![比较电路输出 → 检查是否化为常零 → 其余标 sat，未求解 · 这里只识别常零输出。sat 标签并不表示已找到反例。](../figures/gia-pms.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md) → [`&miter`](gia-miter.md)

@@ -4,6 +4,8 @@
 
 Reorder graph objects by depth-first traversal. Preserve any records keyed by old node IDs before reordering.
 
+![Existing node IDs → Depth-first traversal → Renumbered graph](../figures/gia-dfs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

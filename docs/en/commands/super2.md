@@ -4,6 +4,8 @@
 
 Generate small supergates using only two-input ANDs and inverters to study depth and input-width limits.
 
+![AND2 and inverters → Bound width and depth → Small supergates](../figures/super2.svg)
+
 ## When to use
 
 Limit the number of levels and see which functions AND gates and inverters can still implement.

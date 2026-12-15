@@ -4,6 +4,8 @@
 
 Use one cut per node for a fast rewrite. Check node savings with the default level constraint enabled.
 
+![One cut per node → Try a local rewrite → Check node savings](../figures/gia-drw.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

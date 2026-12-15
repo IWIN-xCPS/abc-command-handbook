@@ -4,6 +4,8 @@
 
 按已有的寄存器表生成抽象电路。未保留的状态位可作为自由输入，使模型容许更多行为。
 
+![两个状态位 → 仅保留编号 1 的寄存器 → 一个状态位加一个自由输入](../figures/gia-abs_derive.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md)

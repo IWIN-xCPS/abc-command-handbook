@@ -4,6 +4,8 @@
 
 把门使用记录载入当前 GENLIB 库，供支持使用统计的映射模式参考。先确保门名与记录一致。
 
+![门使用记录 → 匹配 GENLIB 门名 → 更新库中使用计数](../figures/read_profile.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md)

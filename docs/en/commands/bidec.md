@@ -4,6 +4,8 @@
 
 Try bi-decomposition on nodes with local AIG functions, expressing a complex function as a combination of two subfunctions.
 
+![Local AIG function → Seek subfunctions g and h → Combine g and h](../figures/bidec.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`aig`](aig.md)

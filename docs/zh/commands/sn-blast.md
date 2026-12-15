@@ -4,6 +4,8 @@
 
 把层次 SN 设计的选定模块展开成扁平 GIA。需要将优化结果送回设计时，先用 `@status` 检查提取边界。
 
+![选定的 SN 模块 → 按边界提取 → 扁平 GIA](../figures/sn-blast.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md)

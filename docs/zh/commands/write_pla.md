@@ -4,6 +4,8 @@
 
 导出两级乘积项覆盖表。先折叠多级网络再观察表示规模的变化。
 
+![两级网络 → 列出乘积项 → PLA 覆盖表](../figures/write_pla.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_truth`](read_truth.md) → [`collapse`](collapse.md)

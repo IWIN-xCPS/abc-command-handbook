@@ -4,6 +4,8 @@
 
 读取 ABC 支持的结构化 Verilog 子集，将选定的顶层电路载入普通工作区。
 
+![and.v → 解析 assign y = a & b → 一个与门驱动 y · 顶层模块 gate2 有两个输入和一个输出。用 cec 将其与 and.blif 比较。](../figures/read_verilog.svg)
+
 ## 何时用
 
 已有简单的门级网表、连续赋值表达式，或想检查 [`write_verilog`](write_verilog.md) 的常规输出时使用。标准简写为 `rv`。

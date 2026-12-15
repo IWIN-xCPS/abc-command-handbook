@@ -4,6 +4,8 @@
 
 把已映射门统一换成各自类别中最大的规格，用作驱动能力实验的一个端点。
 
+![已映射的门 → 按类别挑最大规格 → 统一升至最大驱动档](../figures/maxsize.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

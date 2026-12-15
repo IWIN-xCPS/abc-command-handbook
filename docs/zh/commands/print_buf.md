@@ -4,6 +4,8 @@
 
 在有 Liberty 时序信息的已映射网络上查看缓冲树，检查高扇出信号如何分配到各缓冲级。
 
+![高扇出信号 → 追踪各级缓冲器 → 各级负载分布](../figures/print_buf.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`buffer`](buffer.md)

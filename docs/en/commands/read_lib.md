@@ -4,6 +4,8 @@
 
 Load a standard-cell library so ABC knows which gates are available, their area and their timing.
 
+![Liberty text → Parse cells and timing → Area and delay models](../figures/read_lib.svg)
+
 ## When to use
 
 Load the Liberty library for your target technology before estimating area or timing after standard-cell mapping.

@@ -4,6 +4,8 @@
 
 Check and merge equivalent sequential AIG signals with k-induction. Configure the initial prefix and induction depth separately.
 
+![Initial prefix → Check equality by k-induction → Merge on success](../figures/ssweep.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

@@ -4,6 +4,8 @@
 
 Load and validate an SN mapping target while preserving parser-order cell IDs. Binary targets also need the original text with matching size and hash.
 
+![Target library → Validate source and IDs → SN mapping target](../figures/sn-read_lib.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

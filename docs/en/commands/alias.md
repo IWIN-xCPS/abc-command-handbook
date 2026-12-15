@@ -4,6 +4,8 @@
 
 List, inspect or define aliases. Query resyn2 to see which optimization passes a script actually requests.
 
+![alias resyn2 → Look up stored definition → Expanded sequence of passes](../figures/alias.svg)
+
 ## When to use
 
 When you see a shortcut such as `rwz` in a script, use `alias rwz` to see what it runs.

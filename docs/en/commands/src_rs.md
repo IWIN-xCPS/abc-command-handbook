@@ -4,6 +4,8 @@
 
 Hash first and try resubstitution with 6, 9 and 12 cut leaves, allowing two new nodes per replacement and relaxing level bounds.
 
+![Structurally hash → Try cuts of 6, 9, 12 leaves → Allow up to two new nodes](../figures/src_rs.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

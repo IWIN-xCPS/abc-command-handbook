@@ -4,6 +4,8 @@
 
 Solve interpolation queries incrementally for one safety property. Use `-c` for extra checks on interpolants and the invariant.
 
+![Interpolation queries → Reuse incremental solving → Check invariant with -c](../figures/gia-int2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

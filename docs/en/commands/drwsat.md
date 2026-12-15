@@ -4,6 +4,8 @@
 
 Optimize a hashed network with DAR before SAT solving. Optional balancing changes the graph and a separate solver call tests it.
 
+![Hashed miter → DAR rewrites → Ready for a separate SAT run](../figures/drwsat.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

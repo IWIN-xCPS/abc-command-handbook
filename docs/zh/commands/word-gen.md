@@ -4,6 +4,8 @@
 
 用紧凑的 mini-Verilog 字符串生成测试设计。
 
+![迷你 Verilog 字符串 → 解析表达式 → 测试设计](../figures/word-gen.svg)
+
 ## 何时用
 
 复杂表达式可先用 -F 写到文件，再交给完整的 Verilog 前端。

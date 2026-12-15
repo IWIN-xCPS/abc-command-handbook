@@ -4,6 +4,8 @@
 
 Propagate unknown values across frames of a multi-output sequential miter to see which outputs still depend on uncertain signals.
 
+![Unknown X values → Propagate across frames → Find affected outputs](../figures/gia-poxsim.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

@@ -4,6 +4,8 @@
 
 显示当前 GIA 的节点数、深度以及已有的映射信息。
 
+![导入 pilot.blif → 用 &ps -x 查看 → 20 个与门 · 7 层 · lev = 7 (5.33) 中，7 表示最大深度，5.33 表示各输出深度的平均值。](../figures/gia-ps.svg)
+
 ## 何时用
 
 在 [`&get`](gia-get.md) 后或两个 `&` 优化步骤之间执行。普通 [`print_stats`](print_stats.md) 读取的是另一个工作区。

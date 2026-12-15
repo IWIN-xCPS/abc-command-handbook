@@ -4,6 +4,8 @@
 
 Load an IF cell description file into the session and inspect the result with `print_cell`.
 
+![Cell description rows → Parse function and delays → IF cell library](../figures/read_cell.svg)
+
 ## When to use
 
 Give the IF mapper your own cell functions, areas and delays.

@@ -4,6 +4,8 @@
 
 将存储器映射到 UltraScale+ 存储原语。希望使用专用存储资源时，在展开数组为寄存器之前执行。
 
+![存储阵列 → 匹配专用存储资源 → UltraScale+ 原语](../figures/sn-map_mem.svg)
+
 ## 何时用
 
 示例准备步骤 · [`@read`](sn-read.md)

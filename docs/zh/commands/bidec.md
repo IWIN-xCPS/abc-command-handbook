@@ -4,6 +4,8 @@
 
 对已有局部 AIG 的节点尝试二分解，将复杂函数拆为两个子函数再组合。
 
+![局部 AIG 函数 → 寻找子函数 g 和 h → 组合 g 与 h](../figures/bidec.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`aig`](aig.md)

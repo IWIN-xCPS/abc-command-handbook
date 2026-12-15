@@ -4,6 +4,8 @@
 
 尝试用 Ivy 证明比较电路恒为零。冲突预算限制了对差异输出的搜索。
 
+![比较电路输出 m → Ivy 检查 m = 1 是否可满足 → 无解则 m 恒为零](../figures/isat.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`balance`](balance.md) → [`miter`](miter.md)

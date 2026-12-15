@@ -4,6 +4,8 @@
 
 Use per-output counterexamples to force already refuted outputs low and clean up their logic, leaving other targets for further solving.
 
+![Per-output witnesses → Tie refuted targets low → Clean up remaining logic](../figures/dropsat.svg)
+
 ## When to use
 
 Before running the example · [`bmc3`](bmc3.md)

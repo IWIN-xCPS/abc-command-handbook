@@ -4,6 +4,8 @@
 
 Replicate a design into parallel instances. Compare port and node counts as the copy count grows.
 
+![One design → Create N parallel copies → Recount ports and nodes](../figures/gia-times.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

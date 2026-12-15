@@ -4,6 +4,8 @@
 
 Schedule several engines across sequential properties and keep per-output status and counterexamples. A timeout on one output need not leave others undecided.
 
+![Sequential properties → Schedule proof engines → Status per output](../figures/gia-mprove.svg)
+
 ## When to use
 
 Before running the example · [`&read`](gia-read.md)

@@ -4,6 +4,8 @@
 
 Check whether two registered designs, starting in their respective initial states, produce matching outputs cycle by cycle for the same inputs.
 
+![Shared input sequence → Track reachable state pairs → Look for an output mismatch · The designs may encode states differently. One reachable disagreement disproves equivalence even if every earlier output matched.](../figures/dsec.svg)
+
 ## When to use
 
 After sequential optimization or retiming, internal states may correspond differently. Use `dsec` to check observable behavior. For combinational comparison see [`cec`](cec.md), and for a safety property on one design see [`pdr`](pdr.md).

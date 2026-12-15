@@ -4,6 +4,8 @@
 
 Try complementary gate implementations to save area in a mapped network. Check path delay separately afterward.
 
+![Mapped logic → Try complementary gates → Compare mapped area](../figures/phase_map.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

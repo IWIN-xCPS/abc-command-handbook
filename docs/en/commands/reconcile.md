@@ -4,6 +4,8 @@
 
 Map a counterexample from an input-reparameterized model back to the original design.
 
+![Reparameterized trace → Recover original inputs → Witness for original design](../figures/reconcile.svg)
+
 ## When to use
 
 No further sequential synthesis should intervene.

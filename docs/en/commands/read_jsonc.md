@@ -4,6 +4,8 @@
 
 Build a network from a JSONC netlist. Check the library and cell names first.
 
+![JSONC netlist → Resolve library cells → Logic network](../figures/read_jsonc.svg)
+
 ## When to use
 
 Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_jsonc`](write_jsonc.md)

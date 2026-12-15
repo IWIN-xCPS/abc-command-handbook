@@ -4,6 +4,8 @@
 
 Filter or clear marks in a loaded DSD manager. Clear old matches before switching target cells.
 
+![Stored DSD entries → -m clears match flags → Ready for a new target cell](../figures/dsd_filter.svg)
+
 ## When to use
 
 Before running the example · [`dsd_load`](dsd_load.md)

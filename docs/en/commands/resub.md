@@ -4,6 +4,8 @@
 
 Find signals that the circuit already computes nearby. Reuse one directly or combine them with a few new AND nodes to replace the target logic.
 
+![(a∧b) ∨ (a∧c) → Reuse nearby t = b∨c → Build just a∧t · If t already exists, one new AND completes the expression. Savings depend on which old nodes can be removed.](../figures/resub.svg)
+
 ## When to use
 
 Try resubstitution when outputs share intermediate conditions. [`refactor`](refactor.md) extracts factors from a local function, while `resub` looks for existing signals to reuse. Start with a structurally hashed AIG from [`strash`](strash.md) with no choice nodes. With `abc.rc` loaded, `rs` expands to `resub` and `rsz` to `resub -z`.

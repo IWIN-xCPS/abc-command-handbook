@@ -4,6 +4,8 @@
 
 根据已有布局重新分解局部逻辑。搜索使用十输入节点和十六输入锥的边界。
 
+![已布局逻辑锥 → 结合位置重构 → 新的局部分解](../figures/pa_rf.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

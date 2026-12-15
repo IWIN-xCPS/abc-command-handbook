@@ -4,6 +4,8 @@
 
 Move local computations to reduce structural bias in later mapping. Set the target LUT width with `-K`.
 
+![Neighboring LUT functions → Move local computations → Changed LUT input sets](../figures/logicpush.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

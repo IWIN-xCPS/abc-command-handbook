@@ -4,6 +4,8 @@
 
 Use SAT to explore an AIG implementation within a grid and time bound. The graph must have one combinational output and at most twenty combinational inputs.
 
+![Single-output AIG → Constrain grid and time → Check feasibility by SAT](../figures/gia-mesh.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

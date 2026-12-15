@@ -4,6 +4,8 @@
 
 Build combinational signals for stabilization analysis. Some paths read k from standard input, so check interaction requirements before batching.
 
+![Sequential design → Supply k when prompted → Build stabilization signals](../figures/nck.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

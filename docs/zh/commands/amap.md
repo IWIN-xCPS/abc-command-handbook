@@ -4,6 +4,8 @@
 
 用 AMAP 引擎选择标准单元，默认偏向面积。可以调节面积与延迟权衡并单独控制异或和多路器匹配。
 
+![AIG 割 → 权衡面积与延迟 → AMAP 单元覆盖](../figures/amap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md)

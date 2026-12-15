@@ -4,6 +4,8 @@
 
 Read and solve a DIMACS file directly to check satisfiability of an exported CNF independently.
 
+![Unit clause forces x₂ → x₁ ∨ ¬x₂ forces x₁ → Two propagations, no branches](../figures/xsat.svg)
+
 ## When to use
 
 Check a CNF formula independently after exporting it from a circuit.

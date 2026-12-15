@@ -4,6 +4,8 @@
 
 撤回上一次 GIA 图变换。普通网络的版本回退由 undo 处理。
 
+![原 GIA → 执行一次图变换 → 仅撤回 GIA 的变换](../figures/gia-undo.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&b`](gia-b.md)

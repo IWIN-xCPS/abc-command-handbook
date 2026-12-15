@@ -4,6 +4,8 @@
 
 Compare sequential cones of influence and remove structurally isomorphic outputs to reduce the property count.
 
+![Output cones → Find structural isomorphs → Drop duplicate properties](../figures/iso.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`addflop`](addflop.md)

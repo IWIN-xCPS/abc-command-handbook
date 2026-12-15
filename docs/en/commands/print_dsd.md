@@ -4,6 +4,8 @@
 
 Inspect disjoint-support decomposition of a single-output function. Start with a small function before trying recursive cofactoring.
 
+![f = (a ∧ b) ⊕ c → Separate disjoint inputs → XOR of (a ∧ b) and c](../figures/print_dsd.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md)

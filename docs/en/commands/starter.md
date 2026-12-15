@@ -4,6 +4,8 @@
 
 Run command lines from a file with a chosen concurrency limit.
 
+![File of command lines → Limit concurrent jobs → Parallel execution](../figures/starter.svg)
+
 ## When to use
 
 Verify that the file is trusted and jobs use separate outputs.

@@ -4,6 +4,8 @@
 
 Extract an UNSAT core for one output at one bounded frame. Both indices start at zero and a satisfiable instance has no such core.
 
+![Output O at frame F → Prove assertion impossible → UNSAT core if proved](../figures/gia-bcore.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

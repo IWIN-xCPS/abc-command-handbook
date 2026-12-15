@@ -4,6 +4,8 @@
 
 Run a quick rewrite, refactor and rewrite sequence on a plain AIG before verification. Invoke a solver separately.
 
+![First rewrite → Refactor local logic → Rewrite again before SAT](../figures/gia-drwsat.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

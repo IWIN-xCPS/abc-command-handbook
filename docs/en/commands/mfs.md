@@ -4,6 +4,8 @@
 
 Simplify nodes using assignments hidden by downstream logic in a local window. Window size and conflict limits control effort.
 
+![y = x∧en → If en = 0 then y = 0 → x is unobservable here](../figures/mfs.svg)
+
 ## When to use
 
 The example uses a LUT-mapped network in the ordinary workspace.

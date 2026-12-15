@@ -4,6 +4,8 @@
 
 Synthesize a general LUT topology exactly.
 
+![Target function → Search by LUT count → UNKNOWN leaves a gap](../figures/lutexact2.svg)
+
 ## When to use
 
 A solution can replace the current network, so save any design you need first.

@@ -4,6 +4,8 @@
 
 通过推测归约检查候选等价类。先运行 `&equiv -s`，让当前时序图带有候选关系。
 
+![来自 &equiv -s 的候选 → 进行推测归约 → 检查假设的等价关系](../figures/gia-speci.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&equiv`](gia-equiv.md)

@@ -4,6 +4,8 @@
 
 Alternate balancing, rewriting and refactoring on a GIA using level information to guide replacements.
 
+![Level information → Balance and rewrite → Refactor within depth bound](../figures/gia-resyn3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

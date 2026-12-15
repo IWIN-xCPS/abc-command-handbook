@@ -4,6 +4,8 @@
 
 Estimate local hashed AND counts and levels per module with extra area weights for registers and memory bits. The design stays unchanged.
 
+![Module logic → Hash ANDs, weight state → Area estimate and depth](../figures/sn-aig_cost.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

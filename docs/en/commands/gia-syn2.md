@@ -4,6 +4,8 @@
 
 Run AIG synthesis with a configurable delay relaxation ratio. Record baseline depth before changing the area objective.
 
+![Baseline AIG depth → Set delay relaxation → Synthesize within depth bound](../figures/gia-syn2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

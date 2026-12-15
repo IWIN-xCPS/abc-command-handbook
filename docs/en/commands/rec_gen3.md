@@ -4,6 +4,8 @@
 
 Build a six-input LMS library from truth tables and arrivals. Canonicalize, deduplicate and retain area and pin-depth alternatives in a new file.
 
+![Truth tables and arrivals → Deduplicate candidates → New six-input LMS library](../figures/rec_gen3.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`rec_collect3`](rec_collect3.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&if`](gia-if.md) → [`rec_collect3`](rec_collect3.md)

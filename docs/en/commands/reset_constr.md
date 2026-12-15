@@ -4,6 +4,8 @@
 
 Clear the active timing constraint manager before a new constraint set. No filename is needed despite the usage text.
 
+![Active timing constraints → Clear constraint manager → Ready for new constraints](../figures/reset_constr.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`read_constr`](read_constr.md)

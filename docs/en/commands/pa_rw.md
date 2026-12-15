@@ -4,6 +4,8 @@
 
 Evaluate equivalent rewrites of four-input cuts on a placed AIG and use geometry when selecting local implementations.
 
+![Placed 4-input cut → Compare equivalent shapes → Geometry-aware rewrite](../figures/pa_rw.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

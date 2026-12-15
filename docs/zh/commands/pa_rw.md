@@ -4,6 +4,8 @@
 
 在已布局的与反图上检查四输入割的等价改写，把几何信息纳入局部实现选择。
 
+![已布局的四输入割 → 比较等价结构 → 按几何信息选择改写](../figures/pa_rw.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`pa_place`](pa_place.md)

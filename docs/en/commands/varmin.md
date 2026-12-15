@@ -4,6 +4,8 @@
 
 Test selecting fewer support variables from a difference matrix.
 
+![Difference matrix → Select distinguishing bits → Reduced support candidate](../figures/varmin.svg)
+
 ## When to use
 
 Set the combination weight and verify the final selection.

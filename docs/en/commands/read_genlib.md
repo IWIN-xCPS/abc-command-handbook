@@ -4,6 +4,8 @@
 
 Load gate functions, areas and pin delays from a GENLIB file for standard-cell mapping.
 
+![teaching.genlib → Parse functions and pins → 11 gates available to map · With this library, map on the strashed pilot circuit reports area 20.00 and delay 4.90.](../figures/read_genlib.svg)
+
 ## When to use
 
 Choose a target library before [`map`](map.md) or [`&nf`](gia-nf.md). Load the design separately with [`read`](read.md) in the same session.

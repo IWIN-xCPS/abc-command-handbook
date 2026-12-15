@@ -4,6 +4,8 @@
 
 对结构哈希 AIG 做基于 GENLIB 的结构映射，库中存在合适的多输出门时也会考虑它们。
 
+![结构哈希 AIG → 匹配 GENLIB 结构 → 单输出或多输出单元](../figures/emap.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md)

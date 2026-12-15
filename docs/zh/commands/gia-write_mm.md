@@ -4,6 +4,8 @@
 
 将已有标准单元映射信息的 GIA 转为网络并写入映射文件。仅做 LUT 映射不能满足这一前提。
 
+![单元映射后的 GIA → 重建单元网络 → 映射文件](../figures/gia-write_mm.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&nf`](gia-nf.md)

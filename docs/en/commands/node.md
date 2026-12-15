@@ -4,6 +4,8 @@
 
 Extract one node’s local function with its immediate fanins as the interface. Use `cone` to retain upstream logic.
 
+![Selected node → Cut at direct fanins → Isolated local function](../figures/node.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

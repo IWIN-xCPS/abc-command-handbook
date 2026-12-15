@@ -4,6 +4,8 @@
 
 Restore a DSD manager from a file for structural matching or filtering.
 
+![Open DSD file → Clear selected manager → Restore if format is valid](../figures/dsd_load.svg)
+
 ## When to use
 
 Select the second manager with `-b`.

@@ -4,6 +4,8 @@
 
 把保留寄存器的范围展开为门级抽象表。转换后原寄存器表被释放。
 
+![已保留的寄存器 → 展开到门级边界 → 用门级表取代寄存器表](../figures/gia-fla_gla.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&abs_create`](gia-abs_create.md)

@@ -4,6 +4,8 @@
 
 Check combinational equivalence in ABC9 by matching interfaces positionally.
 
+![Match ports by position → Search for unequal outputs → Verdict or counterexample · For AND and OR, inputs (1, 0) give outputs 0 and 1. One mismatching assignment disproves equivalence.](../figures/gia-cec.svg)
+
 ## When to use
 
 Use this for a GIA in the `&` workspace or for two AIGER or supported HDL files. If port order changed but names survived, consider [`cec`](cec.md), which matches names by default.

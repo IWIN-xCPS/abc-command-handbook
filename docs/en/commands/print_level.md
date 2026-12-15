@@ -4,6 +4,8 @@
 
 Group combinational outputs by depth, locate the deepest output or inspect the logic cone of one node.
 
+![Output depths 7, 5, 4 → Count depths ≤ 5 → 2 of 3 outputs · On the strashed pilot circuit, 66.7% is cumulative. One output ends at level 4 and another at level 5.](../figures/print_level.svg)
+
 ## When to use
 
 Use this when [`print_stats`](print_stats.md) gives the maximum depth and you want to know how many outputs approach it. Use [`print_io`](print_io.md) to associate indices with ports.

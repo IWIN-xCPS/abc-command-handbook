@@ -4,6 +4,8 @@
 
 Run three DAOmap passes on a flat SOP network to produce LUTs of a chosen width. A flat BLIF file can also supply the input.
 
+![Flat SOP → Three DAOmap passes → K-input LUT network](../figures/daomap.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

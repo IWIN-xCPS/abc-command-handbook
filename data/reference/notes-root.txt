@@ -55,7 +55,7 @@ read_blif_mv~样例回读时得到 23 个与节点。多值编码和展开方式
 read_cex~本例用相同的寄存器次序和输入位序重放，确认第 0 个输出在第 2 帧为 1。~With register and input order preserved, replay confirms that output zero is high in frame two.
 read_cnf~每个子句表示一个析取，将所有子句相与得到整个公式。样例对应一个两输入、单输出网络。~Each clause is a disjunction. Conjoining them yields the formula, represented here by a two-input, one-output network.
 read_eqn~左侧名称定义信号，右侧引用决定扇入。样例恢复 14 个逻辑节点。~Left-hand names define signals and references on the right define their fanins. This restores 14 logic nodes.
-read_fins~扇入数据依附于已有节点，重建网络后旧文件中的编号可能指向不同对象。~Fanin data attaches to existing nodes. After rebuilding, IDs from an older file can refer to different objects.
+read_fins~每行依次写从 1 开始的连续编号、对象名和故障类型。`SA0` 和 `SA1` 分别表示固定为 0 和固定为 1。ABC 将名字解析为网络中的对象编号，把编号与故障类型成对存入 `vFins`。~Each line gives a consecutive number starting at 1, an object name and a fault type. `SA0` and `SA1` mean stuck at 0 and stuck at 1. ABC resolves the name to an object ID and stores the ID and fault type together in `vFins`.
 read_formula~示例表达式经过 DSD 读取路径，最终只有一个双输入节点。可用 `print_factor` 查看其函数。~The example follows the DSD reader and produces one two-input node. Inspect its function with `print_factor`.
 read_init~处理函数先复制网络再装入寄存器初值。用 `print_latch` 检查各类初值数量的变化。~The handler duplicates the network before applying initial values. Compare the initialization counts with `print_latch`.
 read_json~本例把已读入的数据重新写成 `tree.json`。比较解析后的字段，空白格式可能变化。~The example writes the parsed data back to `tree.json`. Compare parsed fields since whitespace may change.

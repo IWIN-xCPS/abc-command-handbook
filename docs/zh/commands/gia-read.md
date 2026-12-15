@@ -4,6 +4,8 @@
 
 从文件直接读取与反图到 GIA 工作区，默认使用 AIGER 格式。
 
+![文件 copy.aig → 将 AIGER 读入 GIA → 用 &ps 核对端口 · 往返读写 pilot.blif 保留了 10 个输入、3 个输出。MiniAIG 文件即使以 .aig 结尾也要加 -m。](../figures/gia-read.svg)
+
 ## 何时用
 
 已有 AIGER 文件且接下来只用 `&` 命令时直接读取。普通 BLIF 先用 [`read`](read.md)，再用 [`&get`](gia-get.md)。下例用 [`&write`](gia-write.md) 生成输入文件，建议在空目录副本中运行以免覆盖同名文件。

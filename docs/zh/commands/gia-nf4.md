@@ -4,6 +4,8 @@
 
 面向单输出单元映射。割宽至少为 5 时可考虑同一信号连接多个引脚，六输入时还可匹配算术逻辑。
 
+![单输出标准单元 → K ≥ 5 时尝试重复接线 → 匹配更宽的割](../figures/gia-nf4.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md)

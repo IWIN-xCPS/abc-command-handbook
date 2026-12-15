@@ -4,6 +4,8 @@
 
 Iterate image computations on a combinational transition relation to derive unreachable states. Supply paired present- and next-state variables.
 
+![Transition relation → Iterate forward images → Unreachable states](../figures/qreach.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`qrel`](qrel.md)

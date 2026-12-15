@@ -4,6 +4,8 @@
 
 Compute classification accuracy from saved simulation outputs, the current GIA output count and a group width. The higher group index wins a tie.
 
+![Saved output vectors → Score output groups → Classification accuracy](../figures/gia-lneteval.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

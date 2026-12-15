@@ -4,6 +4,8 @@
 
 从 GIA 重建并替换 ABC 的普通当前网络，让后续普通命令使用 `&` 工作区里的结果。
 
+![由 &b 平衡后的 GIA → 重建普通 ABC 网络 → 用 print_stats 查看 · 在 &b 前用 &get -n 保存名称，&put 后 pilot.blif 的输出仍为 match、mux 和 parity。](../figures/gia-put.svg)
+
 ## 何时用
 
 在 [`&b`](gia-b.md)、[`&if`](gia-if.md) 或 [`&nf`](gia-nf.md) 后要用 [`print_stats`](print_stats.md) 查看结果时执行。只查看 GIA 用 [`&ps`](gia-ps.md) 即可。

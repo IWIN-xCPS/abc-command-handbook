@@ -4,6 +4,8 @@
 
 Search predecessors of bad states by cofactoring the circuit. Supply a graph with one primary output.
 
+![Bad states → Cofactor transition logic → Predecessor states](../figures/gia-back_reach.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

@@ -4,6 +4,8 @@
 
 Interleave resubstitution with synthesis passes to replace new logic with existing signals. Compare node count and depth with `&resyn3`.
 
+![Synthesis passes → Substitute existing signals → Compare ANDs and depth](../figures/gia-resyn3rs.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

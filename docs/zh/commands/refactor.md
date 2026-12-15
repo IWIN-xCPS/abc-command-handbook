@@ -4,6 +4,8 @@
 
 从一片局部逻辑的真值表重新提取公因子，尝试用更少的与节点实现同一功能。
 
+![两项 (a∧b) ∨ (a∧c) → 提取公因子 a → 合并为 a ∧ (b∨c) · 孤立计算时，AIG 的与节点从三个减为两个。如果其他输出也使用原分支，就可能需要保留它们。](../figures/refactor.svg)
+
 ## 何时用
 
 如果电路里多个分支反复使用相同条件，或 [`rewrite`](rewrite.md) 的四输入范围太小，可以试 `refactor`。输入必须是经过 [`strash`](strash.md) 的 AIG，且不含结构选择（choice）节点。加载 `abc.rc` 后可用 `rf` 和 `rfz`，分别对应 `refactor` 和 `refactor -z`。

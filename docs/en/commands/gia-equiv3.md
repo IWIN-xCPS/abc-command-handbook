@@ -4,6 +4,8 @@
 
 Filter sequential equivalence conjectures with rarity-based simulation. Adjust sample size and restart interval.
 
+![Candidate signal pairs → Simulate rare states → Drop pairs that diverge](../figures/gia-equiv3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

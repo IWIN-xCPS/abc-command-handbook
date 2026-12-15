@@ -4,6 +4,8 @@
 
 沿标准单元映射网络追踪一条关键路径。可按输出名和输入名缩小范围，需先加载库并完成映射。示例库没有完整时序约束，负十亿的裕量是占位值。
 
+![映射后的路径终点 → 追溯关键扇入 → 路径上各门的延迟](../figures/print_delay.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Try to prove bad outputs unreachable in a sequential miter by combining sequential simplification and verification passes.
 
+![Sequential miter → Simplify and check → Read final proof status](../figures/dprove.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

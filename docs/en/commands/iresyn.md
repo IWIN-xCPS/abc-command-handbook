@@ -4,6 +4,8 @@
 
 Run Ivy combinational resynthesis on a hashed network. Toggle level preservation and compare size with depth.
 
+![Hashed AIG → Ivy resynthesis → Compare ANDs and levels](../figures/iresyn.svg)
+
 ## When to use
 
 The example works on an AND-inverter graph (AIG) in the ordinary workspace.

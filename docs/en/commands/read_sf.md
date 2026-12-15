@@ -4,6 +4,8 @@
 
 Translate an SF file into PLA and load it.
 
+![SF description → Translate into PLA → Loaded cover](../figures/read_sf.svg)
+
 ## When to use
 
 Keep the original input to check the generated cover.

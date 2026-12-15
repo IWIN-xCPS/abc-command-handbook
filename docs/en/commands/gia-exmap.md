@@ -4,6 +4,8 @@
 
 Search with SAT for an implementation of a hexadecimal truth table with up to six variables.
 
+![Hex truth table → SAT search for a cover → Inspect candidate mapping](../figures/gia-exmap.svg)
+
 ## When to use
 
 Specify a node count and make the external `kadical` solver available.

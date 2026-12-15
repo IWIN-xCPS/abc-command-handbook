@@ -4,6 +4,8 @@
 
 Replace cells with smaller equivalents where timing permits. Recheck slack with `stime` after downsizing.
 
+![Path with spare slack → Try smaller cells → Recheck slack with stime](../figures/dnsize.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

@@ -4,6 +4,8 @@
 
 Search for a LUT cover on an unmapped GIA. The objective can switch from maximum to average depth.
 
+![Unmapped GIA → Select max or mean depth → Optimize LUT cover](../figures/gia-of.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

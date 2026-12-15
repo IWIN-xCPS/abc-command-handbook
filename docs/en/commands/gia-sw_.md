@@ -4,6 +4,8 @@
 
 Transfer with `&put`, sweep, hash and retrieve the graph. Classical `sweep` will reject the ordinary workspace if it still holds an AIG.
 
+![&put as logic → sweep removes redundancies → strash then &get](../figures/gia-sw_.svg)
+
 ## When to use
 
 The example maps the circuit to lookup tables (LUTs) first, then uses the mapping.

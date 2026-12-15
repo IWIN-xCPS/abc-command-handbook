@@ -4,6 +4,8 @@
 
 Combine simulation and SAT to identify equivalent combinational nodes in the GIA. A larger conflict budget allows more work on difficult comparisons.
 
+![Simulation signatures → Prove node equality by SAT → Merge verified pairs](../figures/gia-fraig.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

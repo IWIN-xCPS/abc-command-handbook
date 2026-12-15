@@ -4,6 +4,8 @@
 
 Supply a dummy input when the network has no primary inputs. Existing input interfaces stay unchanged.
 
+![No primary inputs → Add dummy input → One primary input](../figures/addpi.svg)
+
 ## When to use
 
 Before running the example · [`read_truth`](read_truth.md)

@@ -4,6 +4,8 @@
 
 Try LNet’s grouped-output LUT mapping. The resulting logic network goes to the ordinary workspace for inspection with `print_stats`.
 
+![Grouped GIA outputs → Map with LNet LUTs → Regular ABC network](../figures/gia-lnetmap.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

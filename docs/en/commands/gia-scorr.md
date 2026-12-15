@@ -4,6 +4,8 @@
 
 Find signals that agree over time and can be merged. Compare runs with matching initial conditions and induction depth.
 
+![Equal initial assumptions → Check signals by induction → Merge proven matches](../figures/gia-scorr.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

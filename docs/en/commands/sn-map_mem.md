@@ -4,6 +4,8 @@
 
 Map memories to UltraScale+ memory primitives. Run this before lowering arrays to registers when targeting dedicated memory resources.
 
+![Memory arrays → Match storage resources → UltraScale+ primitives](../figures/sn-map_mem.svg)
+
 ## When to use
 
 Before running the example · [`@read`](sn-read.md)

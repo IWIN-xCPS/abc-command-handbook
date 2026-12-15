@@ -4,6 +4,8 @@
 
 Use the second word-level abstraction engine. Keep width thresholds fixed when comparing its refinement rounds and verdict with %abs.
 
+![Fixed width thresholds → Refine with engine 2 → Compare with %abs](../figures/word-abs2.svg)
+
 ## When to use
 
 Before running the example · [`%read`](word-read.md)

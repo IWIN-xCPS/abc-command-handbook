@@ -4,6 +4,8 @@
 
 Promote the attached external don’t-care circuit to the current network to inspect excluded inputs.
 
+![Attached EXDC → Extract mask as logic → Mask is current network](../figures/exdc_get.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`exdc_set`](exdc_set.md)

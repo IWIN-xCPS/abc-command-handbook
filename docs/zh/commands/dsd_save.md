@@ -4,6 +4,8 @@
 
 将当前 DSD 管理器的结构和状态写入文件，供其他会话重新载入。
 
+![当前 DSD 结构 → 编码规模信息与状态 → 写入可复用的 DSD 文件](../figures/dsd_save.svg)
+
 ## 何时用
 
 示例准备步骤 · [`dsd_load`](dsd_load.md)

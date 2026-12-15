@@ -4,6 +4,8 @@
 
 把已布局的单元网络转换为结构哈希 AIG，让新节点继承来源单元的中心位置。
 
+![已布局单元 → 对与节点做结构哈希 → 继承单元中心坐标](../figures/pa_strash.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`pa_place`](pa_place.md)

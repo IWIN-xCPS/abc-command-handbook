@@ -4,6 +4,8 @@
 
 Check combinational equivalence of arithmetic circuits. With one filename, the current GIA supplies the other side.
 
+![Two arithmetic cones → Match adder trees → Check paired outputs](../figures/gia-acec.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`strash`](strash.md) → [`&get`](gia-get.md) → [`&write`](gia-write.md)

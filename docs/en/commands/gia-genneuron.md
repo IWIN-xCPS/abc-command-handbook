@@ -4,6 +4,8 @@
 
 Generate a single neuron from hexadecimal weights and bias.
 
+![Hex weights and bias → Encode weighted sum → Single neuron circuit](../figures/gia-genneuron.svg)
+
 ## When to use
 
 Put one weight per line and the bias last.

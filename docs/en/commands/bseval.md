@@ -4,6 +4,8 @@
 
 Evaluate candidate bound sets for decomposing a hexadecimal truth table.
 
+![AND4 table 8000 → Fix two variables → Two columns 0, a∧b](../figures/bseval.svg)
+
 ## When to use
 
 Variable count fixes the table length and bound-set size is specified separately.

@@ -4,6 +4,8 @@
 
 读取 DIMACS 文件并直接调用 Satoko 求解，便于脱离当前网络检查现有 CNF。
 
+![DIMACS 子句 2 0 → 强制 x₂ 为真 → 1 -2 0 进而要求 x₁ 为真](../figures/satoko.svg)
+
 ## 何时用
 
 手里已有 DIMACS 格式的 CNF 文件，想直接判断约束有没有解时使用。

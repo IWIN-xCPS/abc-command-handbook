@@ -4,6 +4,8 @@
 
 合并多次保存的 AIG 快照，利用功能等价关系把不同结构作为选择放回当前网络。
 
+![多份 AIG 快照 → 合并功能等价的信号 → 带备选结构的 AIG](../figures/fraig_restore.svg)
+
 ## 何时用
 
 示例准备步骤 · [`read`](read.md) → [`strash`](strash.md) → [`fraig_store`](fraig_store.md) → [`balance`](balance.md) → [`fraig_store`](fraig_store.md)

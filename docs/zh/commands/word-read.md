@@ -4,6 +4,8 @@
 
 把支持的 Verilog、SMT 或 NDR 设计载入字级工作区，保留运算符和位宽供分析。
 
+![Verilog、SMT 或 NDR → 保留运算与位宽 → 字级工作区](../figures/word-read.svg)
+
 ## 何时用
 
 想保留加法、乘法等整字运算，准备继续做字级分析时使用。

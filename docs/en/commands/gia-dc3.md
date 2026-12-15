@@ -4,6 +4,8 @@
 
 Coordinate area optimization passes on a plain GIA. Convert graphs with choices, explicit XOR or MUX nodes, or barrier buffers first.
 
+![Plain AND graph → Coordinate area reductions → Measure remaining ANDs](../figures/gia-dc3.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

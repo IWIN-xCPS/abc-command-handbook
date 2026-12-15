@@ -4,6 +4,8 @@
 
 Replay a stored &sprove strategy with its matching design, trace file and build.
 
+![Design and strategy trace → Replay &sprove decisions → Check reproduced outcome](../figures/gia-sprove2.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.

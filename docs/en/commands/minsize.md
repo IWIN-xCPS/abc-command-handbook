@@ -4,6 +4,8 @@
 
 Set every mapped gate to the smallest size in its class to establish a common sizing baseline before checking critical paths.
 
+![Mapped gates → Find smallest in each class → Minimum sizing baseline](../figures/minsize.svg)
+
 ## When to use
 
 Before running the example · [`read_lib`](read_lib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md)

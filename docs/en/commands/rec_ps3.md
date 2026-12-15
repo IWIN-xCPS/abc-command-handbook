@@ -4,6 +4,8 @@
 
 Inspect recorded AIG subgraph statistics to see whether new samples have expanded the active LMS library.
 
+![Recorded LMS library → 29 subgraphs in the example → 23 function classes](../figures/rec_ps3.svg)
+
 ## When to use
 
 Before running the example · [`rec_start3`](rec_start3.md) → [`read`](read.md) → [`strash`](strash.md) → [`rec_add3`](rec_add3.md)

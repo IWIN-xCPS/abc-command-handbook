@@ -4,6 +4,8 @@
 
 Regroup the AIG into multi-input nodes, convert to SOP, extract common factors and finish with `resyn2`.
 
+![Group AIG into logic nodes → Extract terms with SOP and fx → Finish with resyn2](../figures/share.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md)

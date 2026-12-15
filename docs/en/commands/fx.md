@@ -4,6 +4,8 @@
 
 Find recurring divisors in sums of products and extract new shared nodes to reduce literal count.
 
+![abc, abd, abe → Extract x = ab → xc, xd, xe](../figures/fx.svg)
+
 ## When to use
 
 Before running the example · [`read`](read.md) → [`sop`](sop.md)

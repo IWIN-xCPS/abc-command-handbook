@@ -4,6 +4,8 @@
 
 Run this build's specialized directory scan.
 
+![Directory → Select matching files → Load contents into memory](../figures/scandir.svg)
+
 ## When to use
 
 It reads file contents. Use ls for a simple listing.

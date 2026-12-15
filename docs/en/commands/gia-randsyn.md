@@ -4,6 +4,8 @@
 
 Generate an alternative synthesis structure from a seed. Hold the mapper and target width fixed to isolate its effect on mapping.
 
+![Fixed seed → Vary synthesis structure → Compare under one mapper](../figures/gia-randsyn.svg)
+
 ## When to use
 
 The example converts a circuit to an AND-inverter graph (AIG) and imports it into GIA.
