@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 247" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>AND count and depth over ten passes</title>
+<rect width="640" height="247" rx="9" fill="#f4f8fd"/>
+<text x="13" y="58" text-anchor="start" font-weight="650" fill="#1455bb" font-size="16">AND</text>
+<text x="13" y="81" text-anchor="start" font-weight="600" fill="#142f4b" font-size="14">2675→1829</text>
+<path d="M118 91H612" fill="none" stroke="#dae5f1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M118 36 L167 54 L216 77 L265 81 L314 81 L363 84 L412 88 L461 88 L510 89 L559 91 L608 91" fill="none" stroke="#1455bb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="118" cy="36" r="4" fill="#1455bb"/>
+<text x="118" y="26" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="14">2675</text>
+<circle cx="167" cy="54" r="4" fill="#1455bb"/>
+<circle cx="216" cy="77" r="4" fill="#1455bb"/>
+<circle cx="265" cy="81" r="4" fill="#1455bb"/>
+<text x="265" y="71" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="14">1989</text>
+<circle cx="314" cy="81" r="4" fill="#1455bb"/>
+<circle cx="363" cy="84" r="4" fill="#1455bb"/>
+<circle cx="412" cy="88" r="4" fill="#1455bb"/>
+<text x="412" y="78" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="14">1872</text>
+<circle cx="461" cy="88" r="4" fill="#1455bb"/>
+<circle cx="510" cy="89" r="4" fill="#1455bb"/>
+<circle cx="559" cy="91" r="4" fill="#1455bb"/>
+<circle cx="608" cy="91" r="4" fill="#1455bb"/>
+<text x="608" y="81" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="14">1829</text>
+<text x="13" y="158" text-anchor="start" font-weight="650" fill="#007261" font-size="16">Depth</text>
+<text x="13" y="181" text-anchor="start" font-weight="600" fill="#142f4b" font-size="14">50→32</text>
+<path d="M118 191H612" fill="none" stroke="#dae5f1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M118 136 L167 176 L216 179 L265 179 L314 191 L363 191 L412 191 L461 191 L510 191 L559 191 L608 191" fill="none" stroke="#007261" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="118" cy="136" r="4" fill="#007261"/>
+<text x="118" y="126" text-anchor="middle" font-weight="650" fill="#007261" font-size="14">50</text>
+<circle cx="167" cy="176" r="4" fill="#007261"/>
+<circle cx="216" cy="179" r="4" fill="#007261"/>
+<circle cx="265" cy="179" r="4" fill="#007261"/>
+<text x="265" y="169" text-anchor="middle" font-weight="650" fill="#007261" font-size="14">36</text>
+<circle cx="314" cy="191" r="4" fill="#007261"/>
+<circle cx="363" cy="191" r="4" fill="#007261"/>
+<circle cx="412" cy="191" r="4" fill="#007261"/>
+<text x="412" y="181" text-anchor="middle" font-weight="650" fill="#007261" font-size="14">32</text>
+<circle cx="461" cy="191" r="4" fill="#007261"/>
+<circle cx="510" cy="191" r="4" fill="#007261"/>
+<circle cx="559" cy="191" r="4" fill="#007261"/>
+<circle cx="608" cy="191" r="4" fill="#007261"/>
+<text x="608" y="181" text-anchor="middle" font-weight="650" fill="#007261" font-size="14">32</text>
+<text x="118" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">0</text>
+<text x="167" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">1</text>
+<text x="216" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">2</text>
+<text x="265" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">3</text>
+<text x="314" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">4</text>
+<text x="363" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">5</text>
+<text x="412" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">6</text>
+<text x="461" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">7</text>
+<text x="510" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">8</text>
+<text x="559" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">9</text>
+<text x="608" y="230" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">10</text>
+<text x="13" y="230" text-anchor="start" font-weight="600" fill="#506d85" font-size="15">Pass</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 227" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Sharing and rewrite gain</title>
+<rect width="640" height="227" rx="9" fill="#f4f8fd"/>
+<path d="M315 30V184" fill="none" stroke="#dae5f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="152" y="29" text-anchor="middle" font-weight="700" fill="#142f4b" font-size="18">Original</text>
+<path d="M133 73H166V99H199 M133 143H166V117H199 M267 108h23" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="43.0" y="54.0" width="90" height="38" rx="7" stroke="#a64127" stroke-width="1.7" fill="#fff"/>
+<text x="88" y="78.61" text-anchor="middle" font-weight="650" fill="#a64127" font-size="17">a ∧ b</text>
+<text x="88" y="111" text-anchor="middle" font-weight="550" fill="#a64127" font-size="14">removable</text>
+<rect x="43.0" y="124.0" width="90" height="38" rx="7" stroke="#a64127" stroke-width="1.7" fill="#fff"/>
+<text x="88" y="148.61" text-anchor="middle" font-weight="650" fill="#a64127" font-size="17">c ∧ d</text>
+<text x="88" y="181" text-anchor="middle" font-weight="550" fill="#a64127" font-size="14">removable</text>
+<rect x="199.0" y="89.0" width="68" height="38" rx="7" stroke="#a64127" stroke-width="1.7" fill="#fff"/>
+<text x="233" y="115.26" text-anchor="middle" font-weight="650" fill="#a64127" font-size="22">∧</text>
+<text x="301" y="114" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="17">r</text>
+<text x="232" y="155" text-anchor="middle" font-weight="550" fill="#a64127" font-size="14">removable</text>
+<text x="475" y="29" text-anchor="middle" font-weight="700" fill="#142f4b" font-size="18">Candidate</text>
+<path d="M456 73H489V99H522 M456 143H489V117H522 M590 108h23" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="366.0" y="54.0" width="90" height="38" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="411" y="78.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">a ∧ c</text>
+<text x="411" y="111" text-anchor="middle" font-weight="550" fill="#007261" font-size="14">reused</text>
+<rect x="366.0" y="124.0" width="90" height="38" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="411" y="148.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">b ∧ d</text>
+<text x="411" y="181" text-anchor="middle" font-weight="550" fill="#007261" font-size="14">reused</text>
+<rect x="522.0" y="89.0" width="68" height="38" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#fff"/>
+<text x="556" y="115.26" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="22">∧</text>
+<text x="624" y="114" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="17">r</text>
+<text x="555" y="155" text-anchor="middle" font-weight="550" fill="#1455bb" font-size="14">new</text>
+<text x="320" y="211" text-anchor="middle" font-weight="700" fill="#007261" font-size="18">Gain = 3 − 1 = 2 ANDs</text>
+</svg>

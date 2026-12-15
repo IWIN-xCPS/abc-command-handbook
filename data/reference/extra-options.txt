@@ -1,0 +1,63 @@
+&exorcism netexact~v~~切换详细日志~Toggle verbose output
+irws isat~l~~切换更新层级的设置~Toggle level updates
+&blut~n~~切换旧版路径~Toggle the previous implementation
+&reachn &reachy &satlut indcut~w~~切换更详细的诊断~Toggle extra diagnostic output
+&cuts~b~~切换二进制转储~Toggle binary dump mode
+&dsdinfo~a~~切换全部条目模式~Toggle processing all entries
+&equiv3~B~num~设置非负的分桶大小~Set a nonnegative bin size
+&genqbf~S~str~读取字符串参数 `pStr`~Read the string parameter `pStr`
+&gla~t~~切换终端变量选项 `fUseTermVars`~Toggle terminal variables via `fUseTermVars`
+&lf &mf~W~num~设置详细输出限制 `nVerbLimit`~Set the diagnostic limit `nVerbLimit`
+&reachp~B~num~设置 BDD 规模上限~Set the BDD size limit
+&sec~M~name~指定顶层模块~Select the top module
+&sec~D~define~添加宏定义，可重复~Add a macro definition, repeatable
+&sec~F~file~添加 Verilog 源文件~Add a Verilog source file
+&sec~N~num~指定复位边沿数~Set the number of reset edges
+&sec~m~~只读取一份 HDL miter。重复指定仍只读一份~Read one HDL miter. Repeating this flag still selects one file
+&sim3~G~num~设置超时间隔 `TimeOutGap`~Set the timeout gap `TimeOutGap`
+&simrsb~N~num~候选数，初值 32。帮助误标为 `-C`~Candidate count, initially 32. Help labels this `-C`
+&test~P~num~读取进程数，未见后续使用~Read the process count. No subsequent use was found
+@blast~A~mem or mul~切出存储器或乘法器，启用验证模式~Cut memories or multipliers and enable verification mode
+@blast~B~name~指定模块名~Specify a module name
+@blast~I~path~指定实例路径~Specify an instance path
+@slang~I~path~本版明确报告不支持~Explicitly unsupported in this version
+allexact~g~~切换 Glucose 求解器~Toggle the Glucose solver
+bmc2~N~num~设置规模上限 `nSizeMax`~Set the size bound `nSizeMax`
+bmc2~r~~切换逻辑重写~Toggle rewriting
+cover~i~~切换 `fUseInvs` 设置~Toggle the `fUseInvs` setting
+cut~o~~切换 oracle 选项~Toggle the oracle option
+dsat~w~~切换显示输入模式~Toggle input pattern display
+fraig_clean fraig_store fraig_trust~d~~切换复制选项 `fDuplicate`~Toggle duplication via `fDuplicate`
+fraig_sweep~i~~切换 `fUseInv` 设置~Toggle the `fUseInv` setting
+l2ssim~1~~切换单步循环~Toggle a one-step loop
+l3s~f~~本版进入非法分支并退出进程，避免使用~Avoid this flag. The invalid branch exits the process
+nck~c~~指定安全不变量~Select safety invariants
+nck~m~~发现单调信号~Discover monotone signals
+nck~C~~选择安全属性和无关集~Select safety properties and don’t-cares
+nck~g~~使用安全属性和给定的无关集~Select safety properties with supplied don’t-cares
+powerdown~l~~切换 LUT 库选项~Toggle the LUT library setting
+print_cone print_miter print_sharing print_xcut~l~~仅切换 `fUseLibrary`，未见后续使用~Toggle `fUseLibrary`. No subsequent use was found
+print_exdc~s~~切换简短输出~Toggle short output
+qrel~I~num~指定变量下标 `iVar`~Set the variable index `iVar`
+read_formula~c~~切换 `fCheck`，未见后续使用~Toggle `fCheck`. No subsequent use was found
+rec_add3~g~~启用 `fUseSOPB`~Enable `fUseSOPB`
+rec_embed3~d~~解码内嵌库~Decode the embedded library
+rec_ps3~p~~切换打印库内容~Toggle library listing
+source~i~~启用交互读取。重复指定仍然启用~Enable interactive input. Repeating this flag keeps it enabled
+ssweep testssw~I~num~设置最大蕴含数，须为正数~Set a positive implication limit
+ssweep testssw~i~~切换使用蕴含关系~Toggle using implications
+pdr2~B~num~调度策略。0 至 2 直接调度并按数字执行抽象轮次，3 原始结构，4 调优结构，5 调优直接，6 已检查的 PDR 策略~Schedule. 0 to 2 select direct with that many abstraction runs, 3 original structural, 4 tuned structural, 5 tuned direct, 6 checked PDR policy
+pdr2~O~[num or NAME=value]~单独使用切换远期义务保留，数值设置 JFTR 冲突预算，键值对覆盖本次设置且可重复~Alone, toggle keeping obligations pushed past the last frame. A number sets the JFTR conflict budget. Repeat NAME=value to override settings
+casexact~P~<str>~指定主输入位置顺序，例如 `K=4`、`M=2` 时可用 `abcd_aef` 或 `a*cd_***`~Set ordered PI positions, for example `abcd_aef` or `a*cd_***` at `K=4` and `M=2`
+lutexact~P~<str>~指定变量排列，例如 `S44` 使用 `abcd_aef`~Specify a variable permutation such as `abcd_aef` for `S44`
+&genlutcas~P~str~指定变量排列，例如 `S44` 使用 `abcd_aef`~Specify a variable permutation such as `abcd_aef` for `S44`
+&trace~F~file~接收输出路径。此版的追踪函数为空，不会创建文件~Accept an output path. This build has an empty tracing routine and creates no file
+&trace~v~~切换详细标记。本版没有可输出的追踪摘要~Toggle verbosity. This build emits no trace summary
+&write_ver~S~file~读取原始层次网表，并将普通工作区的对应网络插回层次结构~Read the source hierarchy and insert the corresponding network from the ordinary workspace
+&inse~T~num~接收秒数，但本版 `Gia_ManInseTest` 没有将其传给实际计算函数~Accept a timeout in seconds. In this revision `Gia_ManInseTest` does not pass it to the computation
+&inse &maxi~s~~切换三值仿真标记，但本版后端未使用该标记~Toggle the ternary simulation flag. This revision does not use the flag in the backend
+&maxi~W~num~接收仿真字数，但本版 `Gia_ManMaxiTest` 不使用此值~Accept a word count. This revision of `Gia_ManMaxiTest` does not use the value
+&trace~l~~选择 LUT 库，与 `-c` 互斥。本版不会输出路径~Select the LUT library, incompatible with `-c`. This build produces no path report
+&trace~c~~选择单元库，与 `-l` 互斥。本版不会输出路径~Select the cell library, incompatible with `-l`. This build produces no path report
+&satsyn~N~<num>~接收窗口节点上限，后端未实现~Accept a window node limit. The backend is unimplemented
+&satsyn~T~<num>~接收秒数，0 表示不限时。后端未实现~Accept a timeout in seconds, with zero for no limit. The backend is unimplemented

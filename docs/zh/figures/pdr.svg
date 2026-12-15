@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>连续两拍输入 1，流水线到达坏状态 11，互锁电路停在 10</title>
+<rect width="640" height="230" rx="9" fill="#f4f8fd"/>
+<text x="22" y="30" text-anchor="start" font-weight="700" fill="#142f4b" font-size="17">状态 qr</text>
+<text x="169" y="30" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">第 0 帧</text>
+<text x="320" y="30" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">第 1 帧</text>
+<text x="471" y="30" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">第 2 帧</text>
+<text x="22" y="84" text-anchor="start" font-weight="600" fill="#142f4b" font-size="17">safe.blif</text>
+<rect x="135.5" y="56.0" width="67" height="44" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="169" y="84.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">00</text>
+<path d="M203 78h80 m-8 -5l8 5l-8 5" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="244" y="68" text-anchor="middle" font-weight="550" fill="#506d85" font-size="14">en = 1</text>
+<rect x="286.5" y="56.0" width="67" height="44" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="320" y="84.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">10</text>
+<path d="M354 78h80 m-8 -5l8 5l-8 5" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="395" y="68" text-anchor="middle" font-weight="550" fill="#506d85" font-size="14">en = 1</text>
+<rect x="437.5" y="56.0" width="67" height="44" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="471" y="84.6" text-anchor="middle" font-weight="650" fill="#007261" font-size="20">10</text>
+<text x="570" y="84" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">bad = 0</text>
+<text x="22" y="166" text-anchor="start" font-weight="600" fill="#142f4b" font-size="17">bug.blif</text>
+<rect x="135.5" y="138.0" width="67" height="44" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="169" y="166.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">00</text>
+<path d="M203 160h80 m-8 -5l8 5l-8 5" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="244" y="150" text-anchor="middle" font-weight="550" fill="#506d85" font-size="14">en = 1</text>
+<rect x="286.5" y="138.0" width="67" height="44" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="320" y="166.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">10</text>
+<path d="M354 160h80 m-8 -5l8 5l-8 5" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="395" y="150" text-anchor="middle" font-weight="550" fill="#506d85" font-size="14">en = 1</text>
+<rect x="437.5" y="138.0" width="67" height="44" rx="7" stroke="#a64127" stroke-width="1.7" fill="#ffebe4"/>
+<text x="471" y="166.6" text-anchor="middle" font-weight="650" fill="#a64127" font-size="20">11</text>
+<text x="570" y="166" text-anchor="middle" font-weight="650" fill="#a64127" font-size="17">bad = 1</text>
+<text x="320" y="213" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">相同输入序列 · 坏输出 bad = q ∧ r</text>
+</svg>

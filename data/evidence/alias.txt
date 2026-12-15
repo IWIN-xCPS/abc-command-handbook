@@ -1,0 +1,114 @@
+======== ABC command line "source abc.rc; alias"
+Loading resource file "abc.rc".
+&compress2rs    &put; compress2rs; &get
+&dc3old         &b; &jf -K 6; &b; &jf -K 4; &b
+&dc4            &b; &jf -K 7; &fx; &b; &jf -K 5; &fx; &b
+&fx_            &put; sweep; sop; fx; st; &get
+&resyn2rs       &put; resyn2rs; &get
+&sw_            &put; sweep; st; &get
+addinit         read_init; undc; strash; zero
+b               balance
+blif2aig        undc; strash; zero
+c2rs            b -l; rs -K 6 -l; rw -l; rs -K 6 -N 2 -l; rf -l; rs -K 8 -l; b -l; rs -K 8 -N 2 -l; rw -l; rs -K 10 -l; rwz -l; rs -K 10 -N 2 -l; b -l; rs -K 12 -l; rfz -l; rs -K 12 -N 2 -l; rwz -l; b -l
+cg              clockgate
+choice          fraig_store; resyn; fraig_store; resyn2; fraig_store; fraig_restore
+choice2         fraig_store; balance; fraig_store; resyn; fraig_store; resyn2; fraig_store; resyn2; fraig_store; fraig_restore
+cl              cleanup
+clp             collapse
+compress        b -l; rw -l; rwz -l; b -l; rwz -l; b -l
+compress2       b -l; rw -l; rf -l; b -l; rw -l; rwz -l; b -l; rfz -l; rwz -l; b -l
+compress2rs     b -l; rs -K 6 -l; rw -l; rs -K 6 -N 2 -l; rf -l; rs -K 8 -l; b -l; rs -K 8 -N 2 -l; rw -l; rs -K 10 -l; rwz -l; rs -K 10 -N 2 -l; b -l; rs -K 12 -l; rfz -l; rs -K 12 -N 2 -l; rwz -l; b -l
+cs              care_set
+dret            dretime
+drwsat2         st; drw; b -l; drw; drf; ifraig -C 20; drw; b -l; drw; drf
+el              eliminate
+esd             ext_seq_dcs
+f               fraig
+fix_aig         logic; undc; strash; zero
+fix_blif        undc; strash; zero
+fr              fretime
+fres            fraig_restore
+fs              fraig_sweep
+fsto            fraig_store
+ft              fraig_trust
+g2p             &ps; &gla_derive; &put; w 2.aig; pdr -v
+hi              history
+ic              indcut
+lp              lutpack
+pcon            print_cone
+pd              print_dsd
+pex             print_exdc -d
+pf              print_factor
+pfan            print_fanio
+pg              print_gates
+pio             print_io
+pk              print_kmap
+pl              print_level
+plat            print_latch
+pm              print_miter
+ps              print_stats
+psb             print_stats -b
+psu             print_supp
+psy             print_symm
+pun             print_unate
+q               quit
+r               read
+r2rs            b; rs -K 6; rw; rs -K 6 -N 2; rf; rs -K 8; b; rs -K 8 -N 2; rw; rs -K 10; rwz; rs -K 10 -N 2; b; rs -K 12; rfz; rs -K 12 -N 2; rwz; b
+r3              retime -M 3
+r3b             retime -M 3 -b
+r3f             retime -M 3 -f
+ra              read_aiger
+rb              read_bench
+re              restructure
+recadd3         st; rec_add3; b; rec_add3; dc2; rec_add3; if -K 8; bidec; st; rec_add3; dc2; rec_add3; if -g -K 6; st; rec_add3
+ren             renode
+resyn           b; rw; rwz; b; rwz; b
+resyn2          b; rw; rf; b; rw; rwz; b; rfz; rwz; b
+resyn2a         b; rw; b; rw; rwz; b; rwz; b
+resyn2rs        b; rs -K 6; rw; rs -K 6 -N 2; rf; rs -K 8; b; rs -K 8 -N 2; rw; rs -K 10; rwz; rs -K 10 -N 2; b; rs -K 12; rfz; rs -K 12 -N 2; rwz; b
+resyn3          b; rs; rs -K 6; b; rsz; rsz -K 6; b; rsz -K 5; b
+ret             retime
+rez             restructure -z
+rf              refactor
+rfz             refactor -z
+rh              read_hie
+ri              read_init
+rl              read_blif
+rlib            read_library
+rlibc           read_library cadence.genlib
+rlut            read_lut
+rp              read_pla
+rs              resub
+rsup            read_super mcnc5_old.super
+rsz             resub -z
+rt              read_truth
+rty             read_liberty
+rv              read_verilog
+rvl             read_verlib
+rw              rewrite
+rwsat           st; rw -l; b -l; rw -l; rf -l
+rwz             rewrite -z
+sa              set autoexec ps
+scl             scleanup
+share           st; multi -m; sop; fx; resyn2
+sif             if -s
+so              source -x
+src_rs          st; rs -K 6 -N 2 -l; rs -K 9 -N 2 -l; rs -K 12 -N 2 -l
+src_rw          st; rw -l; rwz -l; rwz -l
+src_rws         st; rw -l; rs -K 6 -N 2 -l; rwz -l; rs -K 9 -N 2 -l; rwz -l; rs -K 12 -N 2 -l
+ssw             ssweep
+st              strash
+sw              sweep
+tr0             trace_start
+tr1             trace_check
+trt             r c.blif; st; tr0; b; tr1
+u               undo
+v2p             &vta_gla; &ps; &gla_derive; &put; w 1.aig; pdr -v
+w               write
+wa              write_aiger
+wb              write_bench
+wc              write_cnf
+wh              write_hie
+wl              write_blif
+wp              write_pla
+wv              write_verilog

@@ -1,0 +1,36 @@
+{
+  "command": "write_book",
+  "abc": "564d3abc8d9b6d68d37e4a588318a4a951d14708",
+  "status": "limited",
+  "example_success": {
+    "code": "read examples/flows/and.blif\nwrite_book floor",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/and.blif; write_book floor\"\nLoading resource file \"abc.rc\".\nNumNodes : 4\tNumTerminals : 3\nNumNets  : 3\tNumPins      : 6\n\nCore cell height(==site height) is 1\nTotal core cell width is 3 giving an ave width of 3.000000\nTarget Dimensions:\n  Area  :   3.333333\n  WS%   :   10.000000\n  AR    :   1.000000\nActual Dimensions:\n  Width :   3.000000\n  Height:   1.000000 (1 rows)\n  Area  :   3.000000\n  WS%   :   0.000000\n  AR    :   3.000000\n\nDone constructing layout region\nTerminals: 3\n  Top:     0\n  Bottom:  0\n  Left:    1\n  Right:   2",
+    "files": {
+      "floor.aux": 71,
+      "floor.nets": 222,
+      "floor.nodes": 144,
+      "floor.pl": 128,
+      "floor.scl": 219,
+      "floor.wts": 0
+    }
+  },
+  "repeated_check": {
+    "query": "source abc.rc; read examples/flows/and.blif; write_book floor",
+    "fresh_processes": 80,
+    "workers": 3,
+    "outcomes": [
+      {
+        "exit_code": 0,
+        "files_seen": 6,
+        "diagnostic": "",
+        "count": 77
+      },
+      {
+        "exit_code": 3,
+        "files_seen": 6,
+        "diagnostic": "Assertion failed: termCount==numTerms, file src/base/io/ioWriteBook.c, line 764",
+        "count": 3
+      }
+    ]
+  }
+}

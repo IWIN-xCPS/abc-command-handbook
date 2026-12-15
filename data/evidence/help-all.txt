@@ -1,0 +1,261 @@
+======== ABC command line "help -a"
+      Welcome to ABC compiled on Dec 15 2026 15:12:54!
+
+ABC9 commands:
+ &acec            &acec2           &add1hot         &addflop
+ &adv_sim_gen     &andcare         &anorm           &append
+ &atree           &atree2          &b               &back_reach
+ &bcore           &bidec           &blut            &bmc
+ &bmc3            &bmci            &bmcs            &bmiter
+ &brecover        &bsfind          &catbtor         &cec
+ &cexinfo         &cfraig          &cfs             &chainbmc
+ &choice          &cof             &cofs            &compare
+ &compress3rs     &cone            &cuts            &cycle
+ &dc2             &dc3             &dch             &dch2
+ &decla           &decpla          &deepsyn         &demiter
+ &dfs             &dg              &dg2             &divide
+ &drf             &drw             &drwsat          &dsd
+ &dsdb            &dsdinfo         &edge            &embed
+ &enable          &equiv           &equiv2          &equiv3
+ &equiv_filter    &equiv_mark      &era             &eslim
+ &eslim2          &esop            &exmap           &exorcism
+ &extract         &fadds           &false           &fftest
+ &filter          &flow            &flow2           &flow3
+ &force           &fraig           &frames          &funabs
+ &funtrace        &fx              &gen             &gen_hie
+ &genadder        &gencex          &gencomp         &genlutcas
+ &genmux          &genneuron       &genprefix       &genqbf
+ &genrel          &gensorter       &get             &glucose
+ &glucose2        &gprove          &homoqbf         &icec
+ &icheck          &if              &if2             &if2old
+ &if3             &if4             &iff             &iiff
+ &init1           &inse            &int             &int2
+ &iso             &isonpn          &isost           &itpsimp
+ &iwls21test      &jf              &kf              &kind
+ &lcorr           &lf              &lms             &lms2
+ &lneteval        &lnetmap         &lnetopt         &lnetread
+ &lnetsim         &load            &load2           &loadaig
+ &lutabsorb       &maxi            &mesh            &mf
+ &mfs             &mfs2            &mfs3            &miter
+ &miter2          &mlgen           &mltest          &move_names
+ &mprove          &mulbox          &mulfind         &mulfind3
+ &mulmatch        &muxdec          &muxpos          &muxprep
+ &muxstr          &nf              &nf2             &nf3
+ &nf4             &odc             &of              &pack
+ &permute         &pfan            &pipe            &pms
+ &polyn           &popart          &posplit         &poxsim
+ &print_path      &print_truth     &prodadd         &profile
+ &ps              &psig            &put             &putontop
+ &qbf             &qvar            &r               &randsyn
+ &reachm          &reachn          &reachp          &reachy
+ &read            &read_blif       &read_cblif      &read_stg
+ &read_ver        &reduce          &regio           &reshape
+ &resim           &resub           &resyn3          &resyn3rs
+ &retime          &reveng          &rewire          &rewire2
+ &rex2gia         &rexwalk         &rpm             &rrr
+ &rrr2            &sat             &satclp          &satenum
+ &satfx           &satlut          &satsyn          &sattest
+ &save            &save2           &saveaig         &scl
+ &scmap           &scorr           &scorr2          &scorr3
+ &scorr4          &sec             &semi            &setregnum
+ &show            &shrink          &sif             &sim
+ &sim2            &sim3            &sim4            &sim_gen
+ &sim_print       &sim_read        &sim_write       &simap
+ &simrsb          &slice           &sopb            &speci
+ &speedup         &splitprove      &splitsat        &sprove
+ &sprove2         &sresub          &srm             &srm2
+ &st              &status          &stochsyn        &store
+ &str_eco         &struct          &super_prove     &sweep
+ &symfun          &syn2            &syn3            &syn4
+ &synch2          &test            &times           &topand
+ &trace           &transduction    &transtoch       &transtoch2
+ &trim            &ttopt           &uif             &unate
+ &undo            &unmap           &unpipe          &verify
+ &w               &window          &wlut            &write
+ &write_ver
+
+Abstraction commands:
+ &abs             &abs_create      &abs_derive      &abs_refine
+ &fla             &fla_gla         &gla             &gla_derive
+ &gla_fla         &gla_refine      &gla_shrink      &gla_vta
+ &vta             &vta_gla
+
+Basic commands:
+ abcrc            alias            echo             empty
+ help             hi               history          ls
+ quit             recall           renamefiles      scandir
+ scrgen           set              sgen             sleep
+ source           time             unalias          undo
+ unset            version
+
+Choicing commands:
+ rec_add3         rec_collect3     rec_dump3        rec_embed3
+ rec_filter3      rec_gen3         rec_merge3       rec_ps3
+ rec_start3       rec_stop3
+
+DSD manager commands:
+ dsd_filter       dsd_free         dsd_load         dsd_match
+ dsd_merge        dsd_ps           dsd_save
+
+Exact synthesis commands:
+ allexact         andexact         bms_ps           bms_start
+ bms_stop         casexact         lutexact         lutexact2
+ majexact         majexact2        majgen           netexact
+ testexact        topoexact        twoexact         twoexact2
+
+FPGA mapping commands:
+ daomap           if               ifif             print_box
+ print_cell       print_lut        print_tim        read_box
+ read_cell        read_lut         write_box
+
+Fraiging commands:
+ dress            dump_equiv       fraig            fraig_clean
+ fraig_restore    fraig_store      fraig_sweep      fraig_trust
+
+I/O commands:
+ &read_gig        &read_mm         &write_cnf       &write_mm
+ &write_resub     &write_truth     &write_truths    read
+ read_aiger       read_baf         read_bblif       read_bench
+ read_blif        read_blif_mv     read_cex         read_cnf
+ read_eqn         read_fins        read_formula     read_init
+ read_json        read_jsonc       read_mm          read_pla
+ read_plamo       read_rom         read_sf          read_status
+ read_truth       read_verilog     write            write_aiger
+ write_aiger_cex  write_baf        write_bblif      write_bench
+ write_blif       write_blif_mv    write_book       write_cellnet
+ write_cex        write_cnf        write_dot        write_edgelist
+ write_eqn        write_gml        write_hie        write_hmetis
+ write_json       write_jsonc      write_mm         write_ntk
+ write_pla        write_smv        write_sorter_cnf write_status
+ write_truth      write_verilog
+
+Liveness commands:
+ kcs              l2s              l2ssim           l3s
+ nck
+
+LogiCS commands:
+ testrpo
+
+New AIG commands:
+ aigsim           csweep           dc2              dch
+ dchoice          dfraig           drf              drw
+ drwsat           icut             ifraig           iresyn
+ irw              irws             isat             istrash
+ qbf
+
+New word level commands:
+ @aig_cost        @blast           @check           @collapse
+ @lower_mem       @map_add         @map_cell        @map_dff
+ @map_dsp         @map_ff          @map_lut         @map_mem
+ @map_srl         @opt_arith       @opt_mux         @opt_mux4
+ @partition       @ps              @put             @read
+ @read_lib        @retime          @slang           @status
+ @stitch          @write
+
+Physical synthesis commands:
+ agr              pa_place         pa_rf            pa_rs
+ pa_rw            pa_stats         pa_strash
+
+Printing commands:
+ pf               pfan             pg               print_auto
+ print_cone       print_delay      print_dsd        print_exdc
+ print_factor     print_fanio      print_gates      print_io
+ print_kmap       print_latch      print_level      print_mffc
+ print_mint       print_miter      print_npn        print_sharing
+ print_stats      print_status     print_supp       print_symm
+ print_unate      print_xcut       ps               psu
+ show             show_bdd         show_cut
+
+SC mapping commands:
+ amap             attach           emap             map
+ phase_map        print_genlib     print_library    print_profile
+ read_genlib      read_library     read_profile     read_super
+ rewire           stochmap         super            super2
+ superc           supercl          timescale        unmap
+ write_genlib     write_library    write_profile
+
+SCL mapping commands:
+ buffer           dnsize           dump_genlib      leak2area
+ maxsize          minsize          power            print_buf
+ print_constr     print_gs         print_lib        read_constr
+ read_lib         read_scl         reset_constr     stime
+ topo             unbuffer         upsize           write_constr
+ write_lib        write_scl
+
+Sequential commands:
+ atmap            clockgate        cretime          cubeenum
+ cycle            dretime          extwin           fretime
+ funenum          init             inswin           lcorr
+ onehot           pathenum         permute          phase
+ pipe             retime           scleanup         scorr
+ sim              sim3             ssweep           symfun
+ synch            testscorr        testssw          undc
+ unpermute        xsim             zero
+
+Synthesis commands:
+ addbuffs         aigaug           b                balance
+ bseval           cascade          cleanup          clp
+ collapse         dsd              eliminate        elslim
+ elslim2          exact            extract          faultclasses
+ fx               fx2              fxch             glitch
+ logicpush        lutabsorb        lutcas           lutcasdec
+ lutcasdec2       lutmin           lutpack          lutresyn
+ merge            mfs              mfs2             mfsmap
+ multi            mux_struct       orchestrate      powerdown
+ rd_inv           refactor         renode           resub
+ resub_check      resub_core       resub_unate      rewrite
+ runeco           runeco2          rungen           runsat
+ runscript        satclp           sparsify         speedup
+ st               strash           sweep            testdec
+ testnpn          testrand         testsupp         testtruth
+ trace            varmin           xec
+
+Two-level commands:
+ |gen             |merge           |ps              |read
+ |test            |write
+
+Various commands:
+ &solver          &solver2         addflop          addpi
+ aig              andpos           append           autotuner
+ backup           bb2wb            bdd              bidec
+ bottommost       capo             care_set         cof
+ comb             cone             cover            cubes
+ cut              demiter          dframes          double
+ dropsat          espresso         exdc_free        exdc_get
+ exdc_set         expand           ext_seq_dcs      frames
+ gen              genat            genfsm           genpop
+ gentf            inter            load             load_plugin
+ logic            minisat          minisimp         miter
+ miter2           move_names       muxes            mvsis
+ node             nodedup          npnload          npnsave
+ order            orpos            outdec           putontop
+ qreach           qrel             qvar             range
+ reach            removepo         reorder          restore
+ save             send_aig         send_status      senseinput
+ short_names      sis              sop              splitsop
+ starter          swappos          test             testcolor
+ topand           topmost          trim             wrap
+ zeropo
+
+Verification commands:
+ &kissat          &sat3            &satoko          absec
+ blockpo          bm               bm2              bmc
+ bmc2             bmc3             cec              cexcut
+ cexload          cexmerge         cexsave          constr
+ dcec             debug            dprove           dsat
+ dsec             dualrail         eco              enlarge
+ fold             fold2            ind              indcut
+ int              iprove           iso              match
+ pdr              pdr2             prove            psat
+ reconcile        sat              satoko           saucy3
+ simsec           tempor           testcex          unfold
+ unfold2          xsat
+
+Word level commands:
+ %abs             %abs2            %blast           %blastmem
+ %collapse        %cone            %gen             %graft
+ %hierarchy       %memabs          %memabs2         %pdra
+ %print           %profile         %ps              %read
+ %retime          %short_names     %show            %test
+ %ufar            %write           inv_check        inv_get
+ inv_min          inv_print        inv_ps           inv_put

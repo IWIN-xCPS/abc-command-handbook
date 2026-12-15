@@ -1,0 +1,53 @@
+# `read_mm`
+
+Restore the ordinary network from a mapped file, clearing the previous verification status.
+
+## When to use
+
+Before running the example · [`read_genlib`](read_genlib.md) → [`read`](read.md) → [`strash`](strash.md) → [`map`](map.md) → [`write_mm`](write_mm.md)
+
+## Quick start
+
+```abc
+read_genlib examples/mapping/teaching.genlib
+read examples/pilot.blif
+strash
+map
+write_mm cells.mm
+read_mm cells.mm
+print_stats
+```
+
+Output files · `cells.mm`
+
+Example output
+
+```text
+mapped                        : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4
+```
+
+## How it works
+
+The mapped network has 13 nodes here. The `&read_mm` path reports the converted graph instead.
+
+A cell library associates Boolean functions with gates, areas and timing models. Available functions and input polarity affect feasible matches.
+
+## Options
+
+```text
+read_mm [-h] <file>
+```
+
+| Flag | Effect | Reported default |
+| --- | --- | --- |
+| `-h` | prints the command summary | — |
+
+## Pitfalls
+
+Check the library format and drive conditions. Area and delay are comparable only under a consistent model.
+
+## Source and further reading
+
+[Registration](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/io/io.c#L146) · [`IoCommandReadMM`](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/src/base/io/io.c#L2085)
+
+[`read_genlib`](read_genlib.md) · [`map`](map.md) · [`unmap`](unmap.md) · [`read`](read.md) · [`strash`](strash.md) · [`write_mm`](write_mm.md) · [Glossary](../glossary.md)

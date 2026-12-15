@@ -1,0 +1,57 @@
+nav a.deep:before,.legend:before{content:"";width:6px;height:6px;background:#218574;border-radius:50%;position:absolute;left:6px;top:calc(50% - 3px)}
+nav a{position:relative}
+#list a{padding-left:18px}
+.legend{position:relative;color:var(--sub);padding-left:18px;margin:5px 0 15px -10px;font-size:12px}
+.counter{padding:7px 18px;color:var(--sub);font-size:13px}
+.zoom{display:none}
+@media(max-width:630px){
+ .zoom{display:block;margin:0 auto 8px;font-size:13px;padding:4px 15px}
+ .plot.magnified{overflow-x:auto}
+ .plot.magnified svg{min-width:630px}
+ .matrix :is(th,td):first-child{position:sticky;left:0;background:var(--soft);box-shadow:1px 0 var(--line)}
+ .matrix :is(th,td),.matrix td:last-child{min-width:0;white-space:nowrap;padding:8px 10px}
+}
+#resources{display:flex;justify-content:space-between;margin:11px 0 0;padding:0 4px;gap:4px}
+#resources a{padding:3px 4px;font:600 13px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--accent)}
+.jumps,.inputs,.tune,.labTitle,.numbers,.slide,.slide output{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.jumps,.inputs{justify-content:flex-start;gap:8px 22px;font-size:14px}
+.jumps{margin:2px 0 15px}
+.lesson,.lab{margin:18px 0 24px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lesson{background:#f4f8fd}.tune{padding:11px 17px;background:#fbfdff;border-bottom:1px solid #e1ebf6;font-size:14px;line-height:1.7}
+.tune select{margin-left:8px;padding:5px 10px}
+.switches{display:flex;gap:4px;flex-wrap:wrap}.switches button{padding:5px 12px;border:1px solid #d4e1f4;border-radius:6px;font:14px/1.4 var(--mono);color:#275790;background:#fff;min-width:39px}
+.switches button:hover{background:#e4effd}
+.switches [aria-pressed=true],.switches [aria-pressed=true]:hover{background:var(--accent);color:white;border-color:var(--accent)}
+.lesson figcaption{margin:0;padding:3px 15px 12px;line-height:1.6}
+.plot svg{width:100%;display:block;max-height:304px;margin:auto}
+.slide{border-top:1px solid var(--line);padding:11px 18px;gap:10px 20px;background:#fbfdff}
+.slide input{min-width:105px;flex:1;accent-color:var(--accent);cursor:ew-resize}
+.slide output{flex:auto;font:14px/1.7 var(--mono);gap:5px 10px;color:#23538d}
+.lab{font-size:14px;padding:16px 19px;background:#f7faff}
+.labTitle{font-size:16px}.labTitle button{font-size:13px}
+.pair{display:grid;grid-template-columns:1fr 2.5fr;gap:16px;margin:9px 0 12px}.pair label{font-size:13px;color:var(--sub);min-width:0}.pair select{width:100%;display:block;margin-top:4px;font-family:var(--mono);text-overflow:ellipsis}
+.numbers{font-variant-numeric:tabular-nums;padding:3px 0 9px}.diff{color:#a64127}
+.lab details{border-top:1px solid var(--line);padding-top:9px}.lab summary,.more summary{cursor:pointer;color:var(--accent)}
+.inputs{font-size:13px;margin:9px 0;color:var(--sub)}
+.lab pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;padding:11px 14px}
+.lab .script{background:#15334e;border-radius:6px;color:white;user-select:all}
+.lab .stdout{background:#fff;overflow:auto;max-height:325px;white-space:pre}
+details.more{border-bottom:1px solid var(--line);margin:0}
+.more summary{padding:12px 0;line-height:1.65;font-weight:600;color:#265685}
+.more summary::marker{color:#7496bf;font-size:.83em}
+.more summary:hover,.more[open] summary{color:var(--accent)}
+.more[open] summary{padding-bottom:3px}
+.expand{font-size:13px;line-height:2.1;float:right;font-weight:500}
+summary:focus-visible{outline:2px solid #548ee2}
+aside a.sub{padding-left:10px;border-left:2px solid var(--line);margin-left:2px}
+@media(max-width:560px){
+.jumps{gap:5px 14px;font-size:13px}
+.tune{gap:8px;padding:10px 12px;font-size:13px}
+.switches button{padding:5px 7px;font-size:13px;min-width:32px}
+.lesson figcaption{font-size:12px}.slide{padding:9px 12px;gap:3px}
+.slide input,.slide output{flex-basis:100%}
+.pair{grid-template-columns:minmax(0,1fr);gap:7px}
+.lab{padding:12px 14px}
+.lesson svg{min-width:0}
+}
+@media print{.jumps,.switches,.expand,.labTitle button,.slide input{display:none}details.more::details-content{display:block!important;content-visibility:visible!important}.lesson{break-inside:avoid}}

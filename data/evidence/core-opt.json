@@ -1,0 +1,258 @@
+[
+  {
+    "id": "dc2",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\ndc2 -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "Starting:  pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Rewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Refactor:  pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Balance:   pilot           : pi =    10  po =     3  and =      20  lev =   4",
+      "Rewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   4",
+      "RewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "RefactorZ: pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "RewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  5"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; dc2 -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nStarting:  pilot           : pi =    10  po =     3  and =      20  lev =   7\nRewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   7\nRefactor:  pilot           : pi =    10  po =     3  and =      20  lev =   7\nBalance:   pilot           : pi =    10  po =     3  and =      20  lev =   4\nRewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   4\nRewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5\nRefactorZ: pilot           : pi =    10  po =     3  and =      20  lev =   5\nRewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  5\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "dc2",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\ndc2 -b -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "Starting:  pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Rewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Refactor:  pilot           : pi =    10  po =     3  and =      20  lev =   7",
+      "Balance:   pilot           : pi =    10  po =     3  and =      20  lev =   4",
+      "Rewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   4",
+      "RewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "Balance:   pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "RefactorZ: pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "RewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5",
+      "Balance:   pilot           : pi =    10  po =     3  and =      20  lev =   4",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; dc2 -b -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nStarting:  pilot           : pi =    10  po =     3  and =      20  lev =   7\nRewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   7\nRefactor:  pilot           : pi =    10  po =     3  and =      20  lev =   7\nBalance:   pilot           : pi =    10  po =     3  and =      20  lev =   4\nRewrite:   pilot           : pi =    10  po =     3  and =      20  lev =   4\nRewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5\nBalance:   pilot           : pi =    10  po =     3  and =      20  lev =   5\nRefactorZ: pilot           : pi =    10  po =     3  and =      20  lev =   5\nRewriteZ:  pilot           : pi =    10  po =     3  and =      20  lev =   5\nBalance:   pilot           : pi =    10  po =     3  and =      20  lev =   4\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "drw",
+    "example": 1,
+    "code": "read examples/lab/adder8.blif\nstrash\nprint_stats\ndrw -l -v\nprint_stats",
+    "appended": "cec examples/lab/adder8.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     64  lev = 18"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/lab/adder8.blif; strash; print_stats; drw -l -v; print_stats; cec examples/lab/adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nTried =       73. Beg =       72. End =       64. Gain =      8. ( 11.11 %).  Cut mem = 0 MB\nCuts =      979. Tried =      438. Used =      276. Bad =     0. Skipped =     0. Ave = 4.31.\nBufs =     0. BufMax =     1. BufReplace =      8. BufFix =      8.  Levels =   18.\nCuts   =     0.00 sec\nEval   =     0.00 sec\nOther  =     0.00 sec\nTOTAL  =     0.00 sec\nadder8                        : i/o =   17/    9  lat =    0  and =     64  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "drw",
+    "example": 2,
+    "code": "read examples/lab/adder8.blif\nstrash\nprint_stats\ndrw -K 6 -l -v\nprint_stats",
+    "appended": "cec examples/lab/adder8.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/lab/adder8.blif; strash; print_stats; drw -K 6 -l -v; print_stats; cec examples/lab/adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nDAR_RESUB cut=6 roots=72 commits=16 gain=16 candidates=58\nDAR_ZERO_MIXED enabled=1 check=0 queries=0 layers=0 fanout_rows=0 pair_rows=0 audits=0 absent_audits=0\nDAR_COLLECT_REUSE enabled=1 check=0 queries=16 eligible=0 closed=0 skipped=0 shadow=0 high_fanout=0 capped=0 leaf_alias=0 unsupported=0\nDAR_GLOBAL_FAIL enabled=1 check=0 queries=72 whole_one=56 negative=56 skipped=56 shadow_checked=0 init_signals=90 new_signals=32 computed_nodes=104 live_tests=56 deleted_pruned=0 audit_calls=0 audit_objects=0 classes=106 signature_bits=256 equality_is_proof=0 grammar=any_strict_cost\nDAR_RESUB_MEMO queries=16 hits=0 replayed=0 complete=0 bytes=0\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "drf",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nprint_stats\ndrf -z -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_stats; drf -z -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNodesBeg =       20. NodesEnd =       20. Gain =      0. (  0.00 %).\nTried =     12. Below =     0. Extended =     0.  Used =     8.  Levels =    4.\nCuts   =     0.00 sec\nEval   =     0.00 sec\nOther  =     0.00 sec\nTOTAL  =     0.00 sec\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "drf",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nprint_stats\ndrf -z -e -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_stats; drf -z -e -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNodesBeg =       20. NodesEnd =       19. Gain =      1. (  5.00 %).\nTried =     12. Below =     0. Extended =    11.  Used =     8.  Levels =    4.\nCuts   =     0.00 sec\nEval   =     0.00 sec\nOther  =     0.00 sec\nTOTAL  =     0.00 sec\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "ifraig",
+    "example": 1,
+    "code": "read examples/lab/adder8.blif\nstrash\nprint_stats\nifraig -P 3 -C 100 -L 8\nprint_stats",
+    "appended": "cec examples/lab/adder8.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/lab/adder8.blif; strash; print_stats; ifraig -P 3 -C 100 -L 8; print_stats; cec examples/lab/adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "ifraig",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nbalance\nmiter examples/pilot.blif\nprint_stats\nifraig -C 100 -v\nprint_stats\nsat",
+    "appended": "",
+    "verdict": "UNSATISFIABLE",
+    "stats": [
+      "pilot_pilot_miter             : i/o =   10/    1  lat =    0  and =     32  lev = 10",
+      "pilot_pilot_miter             : i/o =   10/    1  lat =    0  and =      0  lev =  0"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; balance; miter examples/pilot.blif; print_stats; ifraig -C 100 -v; print_stats; sat\"\nLoading resource file \"abc.rc\".\npilot_pilot_miter             : i/o =   10/    1  lat =    0  and =     32  lev = 10\nSimWords = 32. Rounds = 4. Mem = 0.01 MB.  Classes: Beg = 6. End = 6.\nProof = 4. Counter-example = 0. Fail = 0. FailReal = 0. Zero = 8.\nFinal = 0. Miter = 24. Total = 32. Mux = 0. (Exor = 0.) SatVars = 21.\nstarts        :                0\nconflicts     :                0\ndecisions     :                0\npropagations  :               49\nAIG simulation   =     0.00 sec\nAIG traversal    =     0.00 sec\nSAT solving      =     0.00 sec\n    Unsat        =     0.00 sec\n    Sat          =     0.00 sec\n    Fail         =     0.00 sec\nClass refining   =     0.00 sec\nTOTAL RUNTIME    =     0.00 sec\npilot_pilot_miter             : i/o =   10/    1  lat =    0  and =      0  lev =  0\nUNSATISFIABLE  Time =     0.00 sec"
+  },
+  {
+    "id": "fraig",
+    "example": 1,
+    "code": "read examples/pilot.blif\nprint_stats\nfraig -R 512 -D 512 -C 20\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; print_stats; fraig -R 512 -D 512 -C 20; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "fraig",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nbalance\nmiter examples/pilot.blif\nprint_stats\nfraig -v\nprint_stats\nsat",
+    "appended": "",
+    "verdict": "UNSATISFIABLE",
+    "stats": [
+      "pilot_pilot_miter             : i/o =   10/    1  lat =    0  and =     32  lev = 10",
+      "pilot_pilot_miter             : i/o =   10/    1  lat =    0  and =      0  lev =  0"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; balance; miter examples/pilot.blif; print_stats; fraig -v; print_stats; sat\"\nLoading resource file \"abc.rc\".\npilot_pilot_miter             : i/o =   10/    1  lat =    0  and =     32  lev = 10\nWords: Random = 64. Dynamic = 64. Used = 0. Memory = 0.03 MB.\nProof = 4. Counter-example = 0. Fail = 0. FailReal = 0. Zero = 0.\nNodes: Final = 1. Total = 35. Mux = 0. (Exor = 0.) ClaVars = 11.\nC solver (35 vars; 53 clauses; 0 learned):\nstarts        : 0\nconflicts     : 0\ndecisions     : 0\npropagations  : 42\ninspects      : 85\nAIG simulation   =   0.00 sec\nAIG traversal    =   0.00 sec\nSolver feedback  =   0.00 sec\nSAT solving      =   0.00 sec\nNetwork update   =   0.00 sec\nTOTAL RUNTIME    =   0.00 sec\npilot_pilot_miter             : i/o =   10/    1  lat =    0  and =      0  lev =  0\nUNSATISFIABLE  Time =     0.00 sec"
+  },
+  {
+    "id": "sweep",
+    "example": 1,
+    "code": "read examples/pilot.blif\naddbuffs\nprint_stats\nsweep -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    47  edge =     62  cube =    52  lev = 7",
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  bdd  =    29  lev = 7"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; addbuffs; print_stats; sweep -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    47  edge =     62  cube =    52  lev = 7\nSweep removed 33 nodes.\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  bdd  =    29  lev = 7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "sweep",
+    "example": 2,
+    "code": "read examples/pilot.blif\naddbuffs\nprint_stats\nsweep -s -v\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    47  edge =     62  cube =    52  lev = 7",
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  aig  =    20  lev = 7"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; addbuffs; print_stats; sweep -s -v; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    47  edge =     62  cube =    52  lev = 7\nRemoved 39 single input nodes.\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  aig  =    20  lev = 7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "cleanup",
+    "example": 1,
+    "code": "read examples/pilot.blif\nprint_stats\ncleanup\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7",
+      "pilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; print_stats; cleanup; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7\nCleanup removed 0 dangling nodes.\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "cleanup",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nprint_io\ncleanup\nprint_io\nprint_stats",
+    "appended": "cec -n examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_io; cleanup; print_io; print_stats; cec -n examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nPrimary inputs (10):  0=a 1=b 2=c 3=d 4=e 5=f 6=g 7=h 8=k 9=sel\nPrimary outputs (3): 0=match 1=mux 2=parity\nLatches (0):  \nCleanup removed 0 primary inputs without fanout.\nCleanup removed 0 primary outputs driven by const-0.\nPrimary inputs (10):  0=pi0 1=pi1 2=pi2 3=pi3 4=pi4 5=pi5 6=pi6 7=pi7 8=pi8 9=pi9\nPrimary outputs (3): 0=po0 1=po1 2=po2\nLatches (0):  \npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+  },
+  {
+    "id": "resyn",
+    "example": 1,
+    "code": "alias resyn\nread examples/pilot.blif\nstrash\nprint_stats\nresyn\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4"
+    ],
+    "output": "======== ABC command line \"source abc.rc; alias resyn; read examples/pilot.blif; strash; print_stats; resyn; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nresyn           b; rw; rwz; b; rwz; b\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "resyn",
+    "example": 2,
+    "code": "read examples/lab/adder8.blif\nstrash\nprint_stats\nbalance\nrewrite\nrewrite -z\nprint_stats\nbalance\nrewrite -z\nbalance\nprint_stats",
+    "appended": "cec examples/lab/adder8.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/lab/adder8.blif; strash; print_stats; balance; rewrite; rewrite -z; print_stats; balance; rewrite -z; balance; print_stats; cec examples/lab/adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "compress2",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nprint_stats\ncompress2\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  5"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_stats; compress2; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  5\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "compress2",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nresyn2\nprint_stats\nread examples/pilot.blif\nstrash\ncompress2\nprint_stats",
+    "appended": "cec examples/pilot.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "pilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4",
+      "pilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  5"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; resyn2; print_stats; read examples/pilot.blif; strash; compress2; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  5\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "resyn2rs",
+    "example": 1,
+    "code": "read examples/lab/adder8.blif\nstrash\nprint_stats\nresyn2rs\nprint_stats",
+    "appended": "cec examples/lab/adder8.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "adder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18",
+      "adder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18"
+    ],
+    "output": "======== ABC command line \"source abc.rc; read examples/lab/adder8.blif; strash; print_stats; resyn2rs; print_stats; cec examples/lab/adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+  },
+  {
+    "id": "resyn2rs",
+    "example": 2,
+    "code": "alias r2rs\nread examples/lab/shared.blif\nstrash\nprint_stats\nr2rs\nprint_stats",
+    "appended": "cec examples/lab/shared.blif",
+    "verdict": "Networks are equivalent",
+    "stats": [
+      "shared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2",
+      "shared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2"
+    ],
+    "output": "======== ABC command line \"source abc.rc; alias r2rs; read examples/lab/shared.blif; strash; print_stats; r2rs; print_stats; cec examples/lab/shared.blif\"\nLoading resource file \"abc.rc\".\nr2rs            b; rs -K 6; rw; rs -K 6 -N 2; rf; rs -K 8; b; rs -K 8 -N 2; rw; rs -K 10; rwz; rs -K 10 -N 2; b; rs -K 12; rfz; rs -K 12 -N 2; rwz; b\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+  }
+]

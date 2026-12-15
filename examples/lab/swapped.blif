@@ -1,0 +1,6 @@
+.model swapped
+.inputs b a
+.outputs y
+.names a b y
+10 1
+.end

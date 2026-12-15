@@ -1,0 +1,49 @@
+.model mux16
+.inputs s0 s1 s2 s3 x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15
+.outputs y
+.names s0 x0 x1 m0_0
+01- 1
+1-1 1
+.names s0 x2 x3 m0_1
+01- 1
+1-1 1
+.names s0 x4 x5 m0_2
+01- 1
+1-1 1
+.names s0 x6 x7 m0_3
+01- 1
+1-1 1
+.names s0 x8 x9 m0_4
+01- 1
+1-1 1
+.names s0 x10 x11 m0_5
+01- 1
+1-1 1
+.names s0 x12 x13 m0_6
+01- 1
+1-1 1
+.names s0 x14 x15 m0_7
+01- 1
+1-1 1
+.names s1 m0_0 m0_1 m1_0
+01- 1
+1-1 1
+.names s1 m0_2 m0_3 m1_1
+01- 1
+1-1 1
+.names s1 m0_4 m0_5 m1_2
+01- 1
+1-1 1
+.names s1 m0_6 m0_7 m1_3
+01- 1
+1-1 1
+.names s2 m1_0 m1_1 m2_0
+01- 1
+1-1 1
+.names s2 m1_2 m1_3 m2_1
+01- 1
+1-1 1
+.names s3 m2_0 m2_1 y
+01- 1
+1-1 1
+.end

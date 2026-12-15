@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>等价类中的两个实现</title>
+<rect width="640" height="215" rx="9" fill="#f4f8fd"/>
+<text x="28" y="28" text-anchor="start" font-weight="650" fill="#142f4b" font-size="17">两种结合顺序</text>
+<path d="M126 70H178 M126 146H178" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="28.0" y="50.0" width="98" height="40" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#fff"/>
+<text x="77" y="75.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">a ∧ b</text>
+<rect x="178.0" y="50.0" width="138" height="40" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="247" y="75.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">(a ∧ b) ∧ c</text>
+<text x="152" y="60" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">∧ c</text>
+<rect x="28.0" y="126.0" width="98" height="40" rx="7" stroke="#007261" stroke-width="1.7" fill="#fff"/>
+<text x="77" y="151.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">b ∧ c</text>
+<rect x="178.0" y="126.0" width="138" height="40" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="247" y="151.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">a ∧ (b ∧ c)</text>
+<text x="152" y="136" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">∧ a</text>
+<path d="M247 91V125" fill="none" stroke="#506d85" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="270" y="114" text-anchor="middle" font-weight="600" fill="#506d85" font-size="21">≡</text>
+<path d="M316 70H370V108H421" fill="none" stroke="#1455bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M316 146H370V108" fill="none" stroke="#007261" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="421.0" y="81.0" width="194" height="54" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#fff"/>
+<text x="518" y="113.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">保留两种候选</text>
+<text x="514" y="57" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="19">&amp;dch</text>
+<text x="320" y="199" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">已证明等价 · 映射器再选实现</text>
+</svg>

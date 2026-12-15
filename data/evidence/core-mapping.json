@@ -1,0 +1,226 @@
+[
+  {
+    "id": "gia-get",
+    "example": 1,
+    "code": "read examples/pilot.blif\n&get\n&ps -x\nprint_stats",
+    "appended": "",
+    "verdict": "The GIA has 20 ANDs at depth 7 and the classic network retains 14 logic nodes.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; &get; &ps -x; print_stats\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  aig  =    20  lev = 7\n"
+  },
+  {
+    "id": "gia-get",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\ndch\n&get -s\n&ps -x",
+    "appended": "",
+    "verdict": "Six choices reach the GIA after dch and &get -s.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; dch; &get -s; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      39  lev =    6 (3.67)  mem = 0.00 MB  ch =    6\ncst =       0  cls =      6  lit =       6  unused =      37  proof =     0\n"
+  },
+  {
+    "id": "gia-put",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&b\n&put\nprint_io\nprint_stats",
+    "appended": "",
+    "verdict": "The balanced network has depth 5 and the named outputs are match, mux and parity.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &b; &put; print_io; print_stats\"\nLoading resource file \"abc.rc\".\nPrimary inputs (10):  0=a 1=b 2=c 3=d 4=e 5=f 6=g 7=h 8=k 9=sel\nPrimary outputs (3): 0=match 1=mux 2=parity\nLatches (0):  \npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  5\n"
+  },
+  {
+    "id": "gia-put",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&if -K 4\n&put -o\nprint_stats",
+    "appended": "",
+    "verdict": "The returned LUT network has 7 nodes and 24 edges at depth 3.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &if -K 4; &put -o; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =     7  edge =     24  aig  =    22  lev = 3\n"
+  },
+  {
+    "id": "gia-ps",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&ps -x",
+    "appended": "",
+    "verdict": "The GIA has 10 inputs, 3 outputs, 20 ANDs and depth 7.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-ps",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&if -K 4\n&ps -l -x",
+    "appended": "",
+    "verdict": "Four 3-input and three 4-input LUTs account for 24 edges at depth 3.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &if -K 4; &ps -l -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      22  lev =    7 (5.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    3 (2.00)  mem = 0.00 MB\nLUT = 7 : 2=0 0.0 %  3=4 57.1 %  4=3 42.9 %  Ave = 3.43\n"
+  },
+  {
+    "id": "gia-read",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&write copy.aig\n&read copy.aig\n&ps -x",
+    "appended": "",
+    "verdict": "AIGER round-trip preserves the observed 10 inputs, 3 outputs and 20 ANDs.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &write copy.aig; &read copy.aig; &ps -x\"\nLoading resource file \"abc.rc\".\ncopy     : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-read",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&write -m tiny.aig\n&read -m tiny.aig\n&ps -x",
+    "appended": "",
+    "verdict": "MiniAIG round-trip preserves the observed 10 inputs, 3 outputs and 20 ANDs.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &write -m tiny.aig; &read -m tiny.aig; &ps -x\"\nLoading resource file \"abc.rc\".\ntiny     : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-write",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&write -s compact.aig\n&read compact.aig\n&ps -x",
+    "appended": "",
+    "verdict": "The AIGER file reads back with 20 ANDs at depth 7.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &write -s compact.aig; &read compact.aig; &ps -x\"\nLoading resource file \"abc.rc\".\ncompact  : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-write",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&write -p -a demo.v\n&ps -x",
+    "appended": "",
+    "verdict": "Inspected demo.v for module pilot and continuous assignments. The GIA still has 20 ANDs.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &write -p -a demo.v; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-b",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&ps -x\n&b\n&ps -x",
+    "appended": "",
+    "verdict": "Default balancing reduces depth from 7 to 5 at 20 ANDs.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &ps -x; &b; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      20  lev =    5 (4.00)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-b",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&b -d\n&ps -x",
+    "appended": "",
+    "verdict": "Delay-oriented balancing produces 20 ANDs at depth 5.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &b -d; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    5 (4.00)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-dc2",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&ps -x\n&dc2\n&ps -x",
+    "appended": "",
+    "verdict": "Compression reduces depth from 7 to 4 at 20 ANDs.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &ps -x; &dc2; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      20  lev =    4 (3.67)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-dc2",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\n&get -n\n&dc2 -l\n&ps -x",
+    "appended": "",
+    "verdict": "Disabling level updates also produces 20 ANDs at depth 4.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; &get -n; &dc2 -l; &ps -x\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    4 (3.67)  mem = 0.00 MB\n"
+  },
+  {
+    "id": "gia-nf",
+    "example": 1,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\n&get -n\n&nf\n&put\nprint_stats",
+    "appended": "",
+    "verdict": "The returned cell mapping has 15 nodes, area 21.50 and delay 4.90.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; &get -n; &nf; &put; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    15  edge =     31  area =21.50  delay = 4.90  lev = 5\n"
+  },
+  {
+    "id": "gia-nf",
+    "example": 2,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\n&get -n\n&nf -K 2\n&put\nprint_stats",
+    "appended": "",
+    "verdict": "Restricting cuts to two leaves yields 21 nodes, area 22.00 and delay 5.50.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; &get -n; &nf -K 2; &put; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    21  edge =     37  area =22.00  delay = 5.50  lev = 7\n"
+  },
+  {
+    "id": "map",
+    "example": 1,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nprint_stats\nprint_gates",
+    "appended": "",
+    "verdict": "The cell histogram totals 13 instances and area 20.00. Delay is 4.90.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; print_stats; print_gates\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4\nAND2    Fanin =  2   Instance =        1   Area =       1.50     7.50 %          0         0   A*B\nAND3    Fanin =  3   Instance =        3   Area =       6.00    30.00 %          0         0   A*B*C\nINV     Fanin =  1   Instance =        2   Area =       1.00     5.00 %          0         0   !A\nMUX2    Fanin =  3   Instance =        1   Area =       2.50    12.50 %          0         0   (S*A)+(!S*B)\nNOR2    Fanin =  2   Instance =        4   Area =       4.00    20.00 %          0         0   !(A+B)\nXOR2    Fanin =  2   Instance =        2   Area =       5.00    25.00 %          0         0   (!A*B)+(A*!B)\nTOTAL                Instance =       13   Area =      20.00   100.00 %   AbsDiff = 0\n"
+  },
+  {
+    "id": "map",
+    "example": 2,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap -a\nprint_stats\nprint_gates",
+    "appended": "",
+    "verdict": "Area mode yields 14 instances and area 20.00. Delay is 5.00.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map -a; print_stats; print_gates\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  area =20.00  delay = 5.00  lev = 5\nAND3    Fanin =  3   Instance =        3   Area =       6.00    30.00 %          0         0   A*B*C\nINV     Fanin =  1   Instance =        3   Area =       1.50     7.50 %          0         0   !A\nMUX2    Fanin =  3   Instance =        1   Area =       2.50    12.50 %          0         0   (S*A)+(!S*B)\nNAND2   Fanin =  2   Instance =        1   Area =       1.00     5.00 %          0         0   !(A*B)\nNOR2    Fanin =  2   Instance =        4   Area =       4.00    20.00 %          0         0   !(A+B)\nXOR2    Fanin =  2   Instance =        2   Area =       5.00    25.00 %          0         0   (!A*B)+(A*!B)\nTOTAL                Instance =       14   Area =      20.00   100.00 %   AbsDiff = 0\n"
+  },
+  {
+    "id": "unmap",
+    "example": 1,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nprint_stats\nunmap\nprint_stats",
+    "appended": "",
+    "verdict": "The 13 mapped nodes become SOP nodes with 16 cubes. Depth stays at 4.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; print_stats; unmap; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  cube =    16  lev = 4\n"
+  },
+  {
+    "id": "unmap",
+    "example": 2,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nunmap\nstrash\nif -K 4\nprint_stats",
+    "appended": "",
+    "verdict": "Remapping the SOP network to LUTs yields 7 nodes and depth 3.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; unmap; strash; if -K 4; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =     7  edge =     24  aig  =    22  lev = 3\n"
+  },
+  {
+    "id": "read_genlib",
+    "example": 1,
+    "code": "read_genlib -v examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nprint_stats",
+    "appended": "",
+    "verdict": "The library loads 11 cells. Mapping reports area 20.00.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib -v examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; print_stats\"\nLoading resource file \"abc.rc\".\nEntered genlib library with 11 gates from file \"examples/mapping/teaching.genlib\".\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4\n"
+  },
+  {
+    "id": "read_genlib",
+    "example": 2,
+    "code": "read_genlib -v -K 2 examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nprint_stats",
+    "appended": "",
+    "verdict": "The wildcard PIN records pass the two-pin filter. All 11 cells load.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib -v -K 2 examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; print_stats\"\nLoading resource file \"abc.rc\".\nEntered genlib library with 11 gates from file \"examples/mapping/teaching.genlib\".\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4\n"
+  },
+  {
+    "id": "print_stats",
+    "example": 1,
+    "code": "read examples/pilot.blif\nprint_stats -f\nstrash\nprint_stats",
+    "appended": "",
+    "verdict": "The 14-node SOP network becomes a 20-AND AIG. Both have depth 7.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; print_stats -f; strash; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lit(sop) =    34  lit(fac) =    34  lev = 7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\n"
+  },
+  {
+    "id": "print_stats",
+    "example": 2,
+    "code": "read_genlib examples/mapping/teaching.genlib\nread examples/pilot.blif\nstrash\nmap\nprint_stats",
+    "appended": "",
+    "verdict": "The mapped network reports 13 nodes, area 20.00 and delay 4.90.",
+    "output": "======== ABC command line \"source abc.rc; read_genlib examples/mapping/teaching.genlib; read examples/pilot.blif; strash; map; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    13  edge =     28  area =20.00  delay = 4.90  lev = 4\n"
+  },
+  {
+    "id": "print_io",
+    "example": 1,
+    "code": "read examples/pilot.blif\nprint_io",
+    "appended": "",
+    "verdict": "ABC lists 10 primary inputs, 3 primary outputs and zero latches.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; print_io\"\nLoading resource file \"abc.rc\".\nPrimary inputs (10):  0=a 1=b 2=c 3=d 4=e 5=f 6=g 7=h 8=k 9=sel\nPrimary outputs (3): 0=match 1=mux 2=parity\nLatches (0):  \n"
+  },
+  {
+    "id": "print_io",
+    "example": 2,
+    "code": "read examples/pilot.blif\nprint_io ab",
+    "appended": "",
+    "verdict": "Node ab has inputs a and b. ABC lists three fanout names despite a count of two.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; print_io ab\"\nLoading resource file \"abc.rc\".\nNode ab\nFanins (2):  a b\nFanouts (2):  abc x y\n"
+  },
+  {
+    "id": "print_level",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nprint_level",
+    "appended": "",
+    "verdict": "The output histogram has one output each at levels 4, 5 and 7.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_level\"\nLoading resource file \"abc.rc\".\nLevel =    4.  COs =    1.    33.3 %\nLevel =    5.  COs =    1.    66.7 %\nLevel =    7.  COs =    1.   100.0 %\n"
+  },
+  {
+    "id": "print_level",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nprint_level -o",
+    "appended": "",
+    "verdict": "Output indices 0, 1 and 2 have levels 7, 5 and 4.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; print_level -o\"\nLoading resource file \"abc.rc\".\nOutputs by level: 0=7 1=5 2=4 \n"
+  }
+]

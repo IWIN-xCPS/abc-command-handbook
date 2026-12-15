@@ -1,0 +1,202 @@
+abcrc~观察日志里加载的文件名。配置脚本中的命令会在当前会话再次执行，已有设置可能被覆盖。~Check the file named in the log. Its commands run again in the current session and can replace settings.
+alias~本例的展开式中 `b` 表示平衡，`rwz` 表示允许零收益的重写。需要追踪参数时继续查询短名。~In this expansion, `b` balances and `rwz` allows zero-gain rewriting. Query the shortcuts themselves to trace their arguments.
+echo~本例只打印 `begin`。配对使用开始和结束标记，可以定位在哪条命令之后中断。~This prints `begin`. Pair start and end markers to identify the last block reached in a script.
+empty~网络清空后，依赖当前网络的命令需要重新读入设计。磁盘上的输入文件可以继续使用。~Commands requiring a network need another load after the reset. The input file on disk remains available.
+help~输出按注册组排列。查到名称后，再看该命令自己的选项表，特别留意带前缀的同名命令。~The listing groups registered commands. Follow the exact spelling to its option table, especially for prefixed variants.
+history~条目来自会话的命令历史。通过单次批处理调用时，这个列表可能为空。~Entries come from the session history. A single batch invocation can yield an empty list.
+ls~示例同时看见 `abc.rc` 和 `examples`，说明后面的相对路径能从此处解析。~Seeing both `abc.rc` and `examples` confirms the working directory for the relative paths in these examples.
+quit~解释器收到退出信号后停止取下一条命令，导出语句应放在退出之前。~The interpreter stops taking commands on the exit signal. Put exports before it.
+recall~处理函数沿备份链寻找指定步骤并复制命中的网络。这里取回的图有 20 个与节点。~The handler searches the backup chain by step and duplicates the matching network. The restored graph here has 20 ANDs.
+renamefiles~批量重命名会按文件集合计算编号和位数。先在副本上检查顺序以及目标名是否冲突。~The batch determines numbering and digit widths. Check ordering and name collisions on copies.
+scandir~扫描会把匹配文件的内容读入内存。先缩小目录和文件范围，控制读取量。~Matching file contents are read into memory. Limit the input directory and file set to bound the amount read.
+scrgen~对照输入目录逐行检查生成的脚本，尤其是路径中空格以及输出名的拼接。~Compare generated lines against the input directory. Inspect spaces in paths and how output names are assembled.
+set~不带参数时列出当前绑定，可在改动前后各执行一次，检查拼写和值。~Run without arguments before and after a change to compare the current names and values.
+sgen~命令数决定单个候选流程的长度，迭代数控制重复尝试的次数。两者都会增加工作量。~Command count determines the candidate length and iteration count controls repeated trials. Both increase work.
+sleep~用文件存在性同步时，旧文件可能提前满足条件。为每次运行使用独立文件名。~When synchronizing on file existence, a stale file can satisfy the condition early. Use a distinct filename per run.
+source~读取器把每条命令交回当前解释器，脚本中定义的别名随后也能在交互提示符使用。~Lines go back through the current interpreter. Aliases defined in the file remain available at the prompt.
+time~`elapse` 是分段用时，`total` 是累计值。很短的操作可重复多次后取平均。~Read `elapse` for the interval and `total` for accumulated time. Average repeated runs for short operations.
+unalias~删掉短名后，解释器仍会查找同名内置入口。例如 `ps` 在本版也直接注册为内置命令。~After removing a shortcut, a same-named built-in may still resolve. This build registers `ps` directly too.
+undo~回退按保存网络的先后顺序工作。一次统计打印通常不会产生新的网络版本。~Rollback follows saved network versions. Printing a statistic typically creates no new version.
+unset~删除后用无参 `set` 检查目标名称是否已消失，再观察下游命令采用的缺省行为。~Check the listing from bare `set` for removal, then inspect the downstream command’s fallback behavior.
+version~本例显示 `ABC 1.01` 和编译时间。多个源码提交可以共享该版本号。~This build prints `ABC 1.01` and a build timestamp. Several source revisions can share that version string.
+print_auto~若异或掩码为 m，检验的是任意 x 是否都有 `f(x) = f(x XOR m)`。全零掩码总成立。~For a mask m, the test is whether `f(x) = f(x XOR m)` for every x. The all-zero mask always works.
+print_cone~读每个输出的分帧统计时，注意本帧新增的状态位。继续向前追踪这些位的下一状态逻辑。~Look for newly reached state bits at each frame of an output. Trace their next-state logic further back.
+print_delay~本例关键路径起于输入 `b`，止于输出 `match`。沿路径检查哪一级贡献了较多延时。~The critical path here starts at input `b` and ends at output `match`. Inspect which stage contributes the most delay.
+print_dsd~示例的 `(b*a)` 把两路独立输入相与。表达式中每个变量只出现在一个子树里。~The example `(b*a)` conjoins two independent inputs. Each variable belongs to a single subtree.
+print_exdc~外部无关条件标记不必约束输出的输入组合。核对这些条件是否对应当前环境假设。先用 `exdc_set` 挂接一张独立的 OR 网络。请核对输出标题 `EXDC network statistics`，下方的数字描述这张辅助网络。~External don’t-cares identify assignments on which outputs need not be constrained. Check them against the environment assumptions. The example uses `exdc_set` to attach a separate OR network. Look for `EXDC network statistics`. The numbers below it describe the auxiliary network.
+print_factor~例如 `ab + ac` 可写成 `a(b+c)`。提取公因子能减少表达式中的文字出现次数。~For example, `ab + ac` factors into `a(b+c)`, reducing literal occurrences in the expression.
+print_fanio~扇入对应节点直接依赖的信号，扇出对应直接使用它的对象。看分布尾部可定位极端值。~Fanins are immediate dependencies and fanouts are immediate consumers. Inspect distribution tails to find outliers.
+print_gates~在同一库下比较映射前后的门型分布。出现次数多的小门未必占据最大面积。~Compare cell distributions under the same library. Frequent small gates need not dominate area.
+print_kmap~格子按格雷码排列，相邻格只差一个变量。合并相邻的两个 1 可以消去这个变量。~Gray-code order makes adjacent cells differ in one variable. Combining adjacent ones eliminates that variable.
+print_latch~样例中 `Init0 = 2`，两位状态都从 0 开始。若 `InitDC` 非零，先明确未指定初值的处理方式。~Here `Init0 = 2` means both state bits start at zero. For a nonzero `InitDC`, establish the policy for unspecified initial states.
+print_mffc~从根向输入追踪，遇到仍被锥外逻辑使用的节点就止步。分别看 `Supp` 边界和 `Cone` 规模。~Trace back from the root and stop at nodes still needed outside the cone. Read `Supp` for the boundary and `Cone` for its size.
+print_mint~示例首项 `SuppSize = 2` 且 `MintCount = 1`，表示四种局部输入组合中只有一种使输出为真。~The first row has `SuppSize = 2` and `MintCount = 1`. Only one of four local input combinations makes the output true.
+print_miter~示例的问号列为 1，仍有一个输出要检查。可对该差异函数继续做 SAT 查询。~The question-mark column is one here. One output still needs analysis, for example by a SAT query on its difference function.
+print_npn~对两输入函数有四种输入取反、两种排列和两种输出相位，共 16 种配置，结果可能重复。~Two inputs allow four input phases, two orders and two output phases. The 16 configurations can contain duplicates.
+print_sharing~把两个输出各自可达的节点取交集。交集越大，单独改动一侧时能释放的独占节点往往越少。~Intersect the cones reachable from two outputs. More overlap tends to leave fewer exclusive nodes to remove on one side.
+print_status~示例中 `Output 0` 在 `frame 2` 触发。初态算作第 0 帧，因此已经过两次状态更新。~Here `Output 0` fires in `frame 2`. With frame zero as the initial state, two state updates have elapsed.
+print_supp~结构支持集只问有没有路径，功能支持集还要确认翻转该变量能否改变输出。~Structural support asks whether a path exists. Functional support also asks whether flipping that input can change the output.
+print_symm~把两个输入对调，若所有赋值下输出仍相同，就可把这对变量视为对称。与函数的两个输入就是一例。~A pair is symmetric if swapping it leaves the output unchanged on every assignment. The inputs of AND are an example.
+print_unate~比较固定某一输入为 0 和 1 时的余因子。后者始终不小于前者时函数对此输入正单调。~Compare the cofactors for one input set to zero and one. If the latter is never smaller, the function is positive unate in that input.
+print_xcut~某节点已算出，但还有未处理的使用者时，需要保留它的结果。示例遍历的峰值为 3。~An evaluated node stays live while an unprocessed consumer needs it. The traversal in this example peaks at three.
+show~沿边从目标输出向输入回溯，观察多个分支是否回到同一共享节点。~Trace edges back from an output to see where branches converge on a shared node.
+show_bdd~每个决策点按变量的 0 和 1 分支选择后继。变量次序会显著影响图的规模。~Each decision follows a zero or one branch for its variable. Variable ordering can substantially change graph size.
+show_cut~从根到输入的每条路径都应经过割的叶节点。固定叶值就能确定根值。`strash` 后内部名称可能消失。示例选用保留的输出名 `match`，可先用 `print_io match` 核对驱动节点。~Cut leaves intercept all paths from the root to inputs. Fixing their values determines the root. Internal names can disappear after `strash`. The example uses the retained output name `match`. Check its driver with `print_io match` first.
+&read_gig~读取成功后由 GIA 管理器接管图。用 `&ps` 检查端口、与节点及寄存器数量。~After a successful read the GIA manager owns the graph. Check ports, ANDs and registers with `&ps`.
+&read_mm~处理路径经过映射网络、AIG 再到 GIA。本例转换后有 10 个输入、3 个输出和 20 个与节点。~The reader goes from a mapped network through an AIG to GIA. This case has 10 inputs, 3 outputs and 20 ANDs after conversion.
+&write_cnf~示例中 35 个子句含 107 次文字出现，变量总数为 19。辅助变量也占用编号。~The 35 clauses contain 107 literal occurrences over 19 variables here. Auxiliary variables also take IDs.
+&write_mm~写入前会检查单元映射。只有 LUT 覆盖时还缺少目标单元及其引脚对应信息。~The writer checks for cell mapping. LUT coverage alone lacks target cell and pin assignments.
+&write_resub~本次同时得到 `case.resub` 与 `case.sol`。把问题和对应解配对保存，避免跨设计混用。~This produces both `case.resub` and `case.sol`. Keep the problem and solution together to avoid mixing designs.
+&write_truth~二进制与十六进制只是同一组输出位的两种书写方式。一个十六进制数字对应四位。~Binary and hexadecimal encode the same output bits. One hexadecimal digit represents four bits.
+read_baf~样例回读后仍为 20 个与节点、7 层。对真实设计，结构统计一致后还可运行等价检查。~This round trip preserves 20 ANDs and seven levels. Follow matching statistics with an equivalence check on real designs.
+read_bblif~本例先写再读，恢复的端口为 10 入 3 出。二进制内容应交给对应读取器解析。~This write and read restores 10 inputs and three outputs. Use the matching reader to decode the binary contents.
+read_bench~门级连接被还原为逻辑节点。示例读回 20 个节点，随后可做结构哈希再比较。~Gate connections become logic nodes. This example reads back 20 nodes, ready for structural hashing and comparison.
+read_blif_mv~样例回读时得到 23 个与节点。多值编码和展开方式会影响恢复出的二值结构。~This read gives 23 ANDs. Multivalued encoding and expansion affect the resulting binary structure.
+read_cex~本例用相同的寄存器次序和输入位序重放，确认第 0 个输出在第 2 帧为 1。~With register and input order preserved, replay confirms that output zero is high in frame two.
+read_cnf~每个子句表示一个析取，将所有子句相与得到整个公式。样例对应一个两输入、单输出网络。~Each clause is a disjunction. Conjoining them yields the formula, represented here by a two-input, one-output network.
+read_eqn~左侧名称定义信号，右侧引用决定扇入。样例恢复 14 个逻辑节点。~Left-hand names define signals and references on the right define their fanins. This restores 14 logic nodes.
+read_fins~扇入数据依附于已有节点，重建网络后旧文件中的编号可能指向不同对象。~Fanin data attaches to existing nodes. After rebuilding, IDs from an older file can refer to different objects.
+read_formula~示例表达式经过 DSD 读取路径，最终只有一个双输入节点。可用 `print_factor` 查看其函数。~The example follows the DSD reader and produces one two-input node. Inspect its function with `print_factor`.
+read_init~处理函数先复制网络再装入寄存器初值。用 `print_latch` 检查各类初值数量的变化。~The handler duplicates the network before applying initial values. Compare the initialization counts with `print_latch`.
+read_json~本例把已读入的数据重新写成 `tree.json`。比较解析后的字段，空白格式可能变化。~The example writes the parsed data back to `tree.json`. Compare parsed fields since whitespace may change.
+read_jsonc~样例从单元连接重建了 13 个节点。核对门名和引脚顺序后再做时序分析。~The example rebuilds 13 nodes from cell connections. Verify gate names and pin order before timing analysis.
+read_mm~本例读回的映射网络有 13 个节点。若走 `&read_mm` 路径，看到的是转换后的图统计。~The mapped network has 13 nodes here. The `&read_mm` path reports the converted graph instead.
+read_pla~按输出列收集能使该输出置 1 的输入项。例子最终产生两个输入、两个输出。~Collect input cubes asserting each output column. This example yields two inputs and two outputs.
+read_plamo~观察相同项和包含项的消减计数。示例三项均保留，输出文字数仍为 4。~Look for reductions of equal and contained cubes. Here all three remain and the output literal count stays at four.
+read_rom~中间 PLA 以地址位作输入、数据位作输出。先确认数据宽度和地址顺序。~The intermediate PLA uses address bits as inputs and data bits as outputs. Confirm word width and address order.
+read_sf~先从输入文件名生成中间文件名，再按 PLA 读取。选择不会覆盖其他设计的工作目录。~The input name determines the intermediate filename, which is then read as a PLA. Use a directory without naming conflicts.
+read_status~示例从日志取回 SAT 状态。检查其关联的目标和帧数，再决定是否需要重放见证。~This restores a SAT status from a log. Check the associated target and frame count before replaying a witness.
+read_truth~按低位对应全零输入的约定，`8` 只有最高位为 1，恰好编码两输入与。~With bit zero assigned to the all-zero input, only the high bit of `8` is set. This encodes two-input AND.
+write~本例扩展名 `.aig` 选择 AIGER 路径。导出后可用 `read_aiger` 在新会话中检查。~The `.aig` suffix selects the AIGER path here. Inspect the export with `read_aiger` in a fresh session.
+write_aiger_cex~示例把第 2 帧触发的轨迹保存为 `bad.cex`。重放方还需要与位序一致的原设计。~The frame-two failure is saved in `bad.cex`. Replay also needs the original design with matching bit order.
+write_baf~写入器选择 BAF 文件类型。可将同一文件交给 `read_baf`，再核对原图的 20 个与节点。~The writer selects the BAF file type. Read it with `read_baf` and compare against the original 20 ANDs.
+write_bblif~用对应的 `read_bblif` 检查 `case.bblif`，不要依赖把文件改为文本后缀来转换格式。~Check `case.bblif` with `read_bblif`. Renaming a binary file to a text suffix will not convert it.
+write_bench~逻辑先转换为目标可接受的门连接。读回的门数和原始多输入节点数可能不同。~The logic is expressed as supported gate connections. The recovered gate count can differ from the original multi-input node count.
+write_blif_mv~检查输出文件中的变量域和表项。多值变量重新编码后可能需要若干二值信号。~Inspect variable domains and table entries. A multivalued variable may need several binary signals after encoding.
+write_book~前缀 `floor` 对应 `.aux`、`.nodes`、`.nets`、`.pl`、`.scl` 和 `.wts` 六个文件。`.aux` 列出配套文件。写入布局时，`Io_NtkOrderingPads` 会检查已排列的端口数量。数量不符时会触发断言。~The prefix `floor` produces six files with extensions `.aux`, `.nodes`, `.nets`, `.pl`, `.scl` and `.wts`. The `.aux` file names its companions. During placement, `Io_NtkOrderingPads` checks the number of ordered terminals and can abort on a mismatch.
+write_cellnet~每条网的驱动端和接收端共同定义连接。导出后先检查有多个负载的网。~Drivers and sinks define connections. Inspect a net with multiple loads in the export first.
+write_cex~组合 SAT 的见证是一组输入值。时序反例还需要初态和逐帧输入，回读时请使用相配的格式。~A combinational SAT witness is an input assignment. A sequential trace also needs the initial state and frame inputs in a compatible format.
+write_dot~DOT 记录图对象和连接。可以先筛选目标锥，再将文件交给独立的图形布局工具。~DOT describes objects and edges. Restrict the design to the desired cone before passing the file to a layout tool.
+write_edgelist~同一信号被多个节点使用时会对应多条边。保留边方向才能区分驱动端和负载。~A signal with multiple consumers contributes multiple edges. Keep edge direction to distinguish drivers from loads.
+write_eqn~同一名称可在多个方程右侧被引用，从而显式保留中间信号的复用。~Several right-hand sides can reference the same signal, making intermediate sharing visible.
+write_gml~导出结果可按节点标识符重建邻接关系。分析前确认导入器是否保留有向边。~Use node identifiers to reconstruct adjacency. Check whether the importer preserves edge direction.
+write_hie~原文件提供模块与实例边界，当前网络提供更新后的逻辑。两者接口要能对应。~The original file supplies module and instance boundaries while the current network supplies updated logic. Their interfaces must correspond.
+write_hmetis~一条超边可连接多个对象。高扇出网只需一条超边就能表达多个接收端。~One hyperedge can connect multiple objects, so a high-fanout net can represent all sinks together.
+write_json~本例把先前解析的树写为 `copy.json`。检查对象字段与数组次序是否保留。~The previously parsed tree is saved as `copy.json`. Check object fields and array order.
+write_jsonc~导出包含映射单元信息。可用同一套库和 `read_jsonc` 回读后检查门型统计。~The export carries mapped cell data. Read it with the same library and `read_jsonc` to compare gate statistics.
+write_mm~文件保存的是单元映射结果。普通网络回读后可用 `print_gates` 比较单元构成。~The file carries cell mapping. Reload into the ordinary network and compare cell mix with `print_gates`.
+write_ntk~沿每个节点的直接扇入可以重建依赖关系。跨文件比较时先对齐编号。~Direct fanins reconstruct dependencies. Align node IDs before comparing files.
+write_pla~一个中间函数被多个输出共享时，展成两级形式可能让同一逻辑出现在多个乘积项中。~Expanding shared intermediate functions to two levels can repeat logic across several cubes.
+write_smv~检查初态约束和下一状态赋值。两者共同决定模型从何处出发以及如何转移。~Check initial constraints and next-state assignments. Together they determine starting states and transitions.
+write_sorter_cnf~四输入示例还生成了 `sorter4.blif`。保留该网络便于追溯 CNF 变量对应的逻辑。~The four-input example also creates `sorter4.blif`. Retain it to trace CNF variables back to logic.
+write_status~示例把 SAT 结果保存为 `state.log`。在下一轮求解覆盖状态前写出文件。~This records the SAT result in `state.log`. Write it before a later query replaces the status.
+write_truth~n 个独立输入需要每个输出保存 2 的 n 次方个位。先在小锥上确认位序。~Each output needs two to the power of n bits for n independent inputs. Check bit order on a small cone first.
+%abs~以自由输入替代宽运算的结果可缩小位级问题，但也允许出现原运算无法产生的值。~Replacing a wide result by a free input shrinks the bit-level problem while admitting values the operator cannot produce.
+%abs2~此入口调用 `Wlc_NtkAbsCore2`。比较抽象策略时记录每轮恢复的逻辑量和最后的验证状态。~This path invokes `Wlc_NtkAbsCore2`. Compare how much logic each round restores and the final verification status.
+%blast~例中的两输入与在展开后只需一个与节点、一层。总线加法则还会引入逐位进位逻辑。~The two-input AND takes a single node and level here. A bus adder also introduces bitwise carry logic.
+%blastmem~展开读端口需要按地址选择数据，写端口还要处理使能和地址命中条件。~A read selects data by address. A write also has to account for enable and address matches.
+%collapse~展开从指定顶层出发，沿实例连接组合子模块。相同模块的两个实例可能接收不同的输入。~Expansion starts at a top module and follows instance connections. Two instances of one module can receive different inputs.
+%cone~示例从编号 0 的输出抽取组合锥。只保留追溯该输出时需要访问的依赖。~The example extracts the combinational cone of output zero. It retains dependencies reached from that output.
+%gen~输入字符串先交给字级 Verilog 读取器。对生成结果运行 `%ps` 可核对端口和运算类型。~The word-level Verilog reader parses the string. Inspect ports and operators on the result with `%ps`.
+%graft~替换时由实例边界决定哪些信号需要重接。方向、位宽和参数化后的接口都要对齐。~The instance boundary determines the wires to reconnect. Match directions, widths and the elaborated interface.
+%hierarchy~标记保存在层次库中，实际边界取决于之后展开设计时采用的设置。~Marks live in the hierarchy library. The boundaries retained depend on the subsequent expansion settings.
+%memabs~检查候选轨迹中同址读写能否同时成立，用不可实现的访问关系约束下一轮搜索。~Check whether same-address operations in the candidate trace can coexist. Infeasible accesses guide further refinement.
+%memabs2~处理函数把抽象结果设为当前字级网络。先保存原始设计，方便对照端口及状态规模。~The handler installs the abstraction as the current word-level network. Save the original for interface and state comparisons.
+%pdra~PDR 尝试用归纳子句排除坏状态。若抽象丢失约束，出现的反例需要回到原始位宽核验。~PDR uses inductive clauses to exclude bad states. Recheck traces at the original widths when abstraction relaxes constraints.
+%print~定义数与实例数是两个量，同一模块在顶层被引用三次仍只需要一份定义。~Definitions and instances count different things. A module used three times can have just one definition.
+%profile~样例只有简单与逻辑，因此日志中的算术锥数量为零。可换用带加法器的设计做对照。~The simple AND example has zero arithmetic cones. Compare it with a design containing an adder.
+%ps~本例的 `PI = 2`、`PO = 1`、`FF = 0` 表示两入一出的组合设计。~Here `PI = 2`, `PO = 1` and `FF = 0` describe a two-input, one-output combinational design.
+%read~读取器依据输入类型构造字级对象。示例先用 `%ps` 确认两入一出的接口。~The input type selects a reader that builds word-level objects. The example checks the two-input, one-output interface with `%ps`.
+%retime~算法在字级边界上评估寄存器移动。比较时要保持运算位宽和延时模型一致。~The pass evaluates register movement across word-level boundaries. Keep operator widths and delay models consistent.
+%short_names~短名用于简化标识符。改名前后可比较端口数并保存名称对照，方便追溯波形。~Short identifiers simplify naming. Compare port counts and preserve a name mapping for waveform inspection.
+%show~先抽取目标输出锥，再沿图追踪某个数据字依次经过哪些运算。~Extract the target output cone first and follow a data word through successive operators.
+%test~实验路径直接访问字级模型。先确认模型中确实有待分析的存储器对象。~The experiment accesses the word-level model directly. Confirm that the design contains the memory objects of interest.
+%ufar~未解释函数保留相同输入产生相同输出的关系。需要时再恢复具体运算的位级语义。示例检查 `a * b` 与 `a * c` 是否总相等。取 `a = b = 1`、`c = 0` 就能推翻等式。`Falsified` 表示找到了反例。默认会组合两个输出进行比较，传入 `--miter` 会关闭这一步。若只看乘法器分布，重新读入设计后运行 `%ufar --miter --crossstats`，左右锥各有一个乘法器。~An uninterpreted function retains the rule that equal inputs yield equal outputs. Refinement can restore concrete bit-level semantics. This example asks whether `a * b` always equals `a * c`. Setting `a = b = 1` and `c = 0` disproves it. `Falsified` means a counterexample was found. The default pairs the outputs for comparison. Passing `--miter` turns this off. To inspect multiplier counts, reload the design and run `%ufar --miter --crossstats`. Each cone has one multiplier.
+%write~样例将字级网络写成 `copy.v`，可再用 `%read` 核对端口宽度和运算结构。~The example writes `copy.v`. Load it with `%read` to compare port widths and operations.
+&sat~本例统计有一次可满足调用和零次未决调用。多输出时还要核对各自的查询结果。~The sample shows one satisfiable call and no undefined calls. For multiple outputs, inspect the individual results too.
+&satclp~折叠尝试用求解得到的输入覆盖表示输出。内部断言会中止进程，无法当作求解结论。~Collapsing seeks an input cover for an output using a solver. An assertion aborts the process and yields no solver conclusion.
+&satenum~每找到一个解就需要排除已见赋值。两输入与只有两位同时为 1 时满足，因此总数为一。~Each found assignment must be excluded before continuing. Two-input AND has just one satisfying assignment with both bits high.
+&satfx~提取因子会引入共享节点。只有多个使用点节省的逻辑足以抵消新节点，才有净收益。默认先分解第一个输出，`11111111--` 中的两个横线表示该项不关心最后两个输入。~Factoring adds a shared node. Reuse must save enough logic across consumers to pay for this new node. By default the command decomposes the first output. The last two dashes in `11111111--` mean those inputs do not affect this cube.
+&satlut~窗口边界固定输入函数。读结果时区分底层 AIG 的 `and` 与覆盖统计的 `lut`。~Window boundaries fix the input functions. Distinguish the underlying AIG’s `and` from the cover’s `lut` count.
+&satsyn~理想的替代电路要对每组输入都给出相同的输出。这里没有生成替代电路，看到 `Transformation has failed` 时原图不会变小。~A replacement must preserve the output for every input. This command produces no replacement. If you see `Transformation has failed`, the original graph has not shrunk.
+&sattest~查询涉及新的逻辑时才需要加载相应约束。本例显示 `Callbacks = 2` 和 `Loadings = 2`，分别统计回调与加载次数，不能据此推断 CNF 子句总数。~Constraints can be loaded when a query reaches new logic. Here `Callbacks = 2` and `Loadings = 2` count callbacks and loading events. They do not give the total number of CNF clauses.
+&save~加入 `-a` 让面积优先。本例取回的四输入覆盖用了 7 张 LUT、3 层。~Use `-a` to prioritize area. The retrieved four-input cover uses seven LUTs in three levels.
+&save2~用 `&load2` 取回第二个槽位，本例读到 24 条映射连边。第一槽位仍由 `&load` 访问。~Use `&load2` to recover the second slot, here with 24 mapped edges. The first remains accessible with `&load`.
+&saveaig~保存的是图副本，后续重写应与取回副本后的规模和深度比较。示例恢复到 20 个与节点、7 层。~A graph copy provides a baseline for later rewriting. The example restores 20 ANDs and seven levels.
+&scl~从仍需观察的逻辑向后查找必要的寄存器。本例保留两位状态，它们共同决定坏输出。~Tracing backwards from observable logic identifies needed registers. Both state bits survive here because they determine the bad output.
+&scmap~多个输出锥可共用同一单元。共享能减少重复面积，但增加的负载也会影响缓冲需求。~Output cones can share a cell. Sharing reduces duplicate area while the added load can affect buffering.
+&scorr~示例的两个状态位互斥，坏输出始终为零。化简后没有与节点，仍保留一个输出端口。~The example’s two state bits are mutually exclusive, so the bad output stays zero. Reduction leaves no AND nodes and one output.
+&scorr2~用 `-o` 切回原增量路径，`-/` 查看扩展选项。先固定归纳帧数再切换引擎。~Use `-o` for the original incremental path and `-/` for extended options. Fix the induction depth before changing engines.
+&scorr3~先通过模拟找出可能始终相等的信号，再用归纳查询判断哪些关系可安全保留。~Simulation suggests signals that may stay equal. Inductive queries check which relations can be retained.
+&scorr4~按节点设置冲突预算，`-C 0` 取消该上限。预算耗尽的候选关系仍需验证。~The conflict budget applies per node. `-C 0` removes the cap. Candidates left open by a budget still require verification.
+&sec~两份设计的对应输出组成时序差异目标。复位边沿和初始位决定哪些轨迹可以作为见证。~Paired outputs form a sequential difference target. Reset edges and initial bits determine admissible traces.
+&semi~若同类节点在某一帧取值不同，就要拆分该类。小例子只剩驱动输出的平凡候选，出现 `only trivial equiv candidates left` 后会提前停止。此时没有证明整个电路的安全性。~Nodes in a class must separate if their values differ in any frame. In this small example only output drivers remain, so `only trivial equiv candidates left` signals early termination. This gives no safety proof for the circuit.
+&setregnum~每对寄存器端口中，一个提供当前状态，另一个给出下一状态。这里重新解释边界，不综合寄存器逻辑。本例将 10 入 3 出的接口重新解释为 9 入 2 出，`ff = 1`。仅用它观察端口计数的变化。~Each port pair supplies present and next state. This reinterprets the boundary without synthesizing register logic. In this illustration the interface changes from 10 inputs and 3 outputs to 9 inputs and 2 outputs, with `ff = 1`. Use it to observe the change in port counts.
+&show~观察映射时先区分 LUT 边界与普通与节点，沿一条路径比较两种抽象的级数。~Separate mapped LUT boundaries from individual ANDs and compare their level counts along a path.
+&shrink~样例缩减后得到 21 个与节点和 5 层。要评价 LUT 面积还需按原 K 值重新映射。~The result has 21 ANDs and five levels. Remap at the same K to assess LUT area.
+&sif~示例报告组合延时 2 无法继续改善。检查后续 `&ps` 是否真的出现映射统计行。~The example reports no improvement over combinational delay two. Check whether the next `&ps` actually shows a mapping row.
+&sim~本例在 4 帧、8 个机器字的模拟中没有观察到错误。更长的轨迹仍未覆盖。~No bug appears in four frames with eight simulation words here. Longer traces remain unexplored.
+&sim2~两侧必须在同一输入向量下比较。示例两次使用同一份图，可作为检查仿真流程的基准。~Compare both sides under the same vectors. Using the same graph twice provides a simulation baseline.
+&sim3~本例在第 2 帧命中坏输出。结合初态 00 检查连续两个高电平如何进入两个寄存器。~The bad output fires in frame two. Starting from 00, trace two successive high inputs through the registers.
+&sim4~示例日志中的 `SATISFIABLE` 表示找到能触发坏输出的可达轨迹。~In this log, `SATISFIABLE` means a reachable trace triggers the bad output.
+&sim_gen~本次每个输入生成一个机器字，对应 64 组并行模式。每个字的同一位组成一组输入。~One word per input supplies 64 parallel patterns. Bits at the same position across words form one assignment.
+&sim_print~样例中 30 个对象得到 28 种不同签名。样本签名相同的节点还需要进一步判等。~Thirty objects yield 28 distinct signatures here. Matching sample signatures need further equivalence checking.
+&sim_read~本例从文件恢复 10 个对象各一个机器字。回读后比较签名数量可初步发现位序问题。~This restores one word for each of ten objects. Comparing signature counts helps detect ordering problems.
+&sim_write~本次写出 10 个输入对象各一个字。导入前要对齐每行代表对象还是代表模式。~The file contains one word for each of ten input objects. Check whether rows represent objects or patterns on import.
+&simap~`-B` 限制解的规模。Windows 版本调用 `kadical.exe`。若出现 `Simple mapping has failed`，先检查外部求解器能否启动，再判断规模限制是否合理。~`-B` bounds the solution size. On Windows the command invokes `kadical.exe`. If it reports `Simple mapping has failed`, first check that the solver can launch before changing the size bound.
+&simrsb~256 个模式筛出 3 个可能重代入的节点。候选数参数为 `-N`，正式替换前要核验功能。~The 256 patterns identify three resubstitution candidates. Set the candidate count with `-N` and verify function before replacement.
+&slice~截取后边界会成为新的输出。本例从 3 个输出变为 4 个，不能按原接口直接判等。~The slice boundary supplies new outputs. This example goes from three to four outputs, so direct interface comparison is inappropriate.
+&sopb~平衡乘积项中的与树及项间的或树可以缩短路径。本例得到 20 个与节点、4 层。~Balancing the ANDs within products and the OR across terms can shorten paths. This yields 20 ANDs and four levels.
+&speci~暂时以代表节点替代同类节点，生成检查这些关系的目标。本例的 `cls = 0` 和 `No equivalences left` 表明候选已耗尽，程序提前停止。要检查原设计的安全性，仍需运行验证命令。~Replace class members temporarily with representatives and construct obligations for the proposed equalities. Here `cls = 0` and `No equivalences left` indicate that the candidates are exhausted and the command stops early. A separate property check is still needed.
+&speedup~本例产生了一个选择节点。用 `&put` 再 `&get -s` 衔接后续流程，留意转换时的选择提示。~This case produces a choice node. Continue through `&put` and `&get -s` and inspect the conversion warning.
+&splitprove~若两个分支分别约束同一信号为 0 和 1，合起来就覆盖原输入空间。证明成立需要两支都成立。~Splitting a signal into zero and one covers the original space. Both branches must pass to prove the whole goal.
+&splitsat~选 k 个不同变量并穷举它们的赋值，最多得到 2 的 k 次方个子问题。分支之间的难度可能相差很大。~Exhausting k distinct split variables yields up to two to the power of k subproblems. Their difficulty may vary widely.
+&sprove~不同策略可能先化简目标再交给证明引擎。读最终结论时确认每个属性都已解决。~Strategies can simplify targets before handing them to a prover. Check the final status of every property.
+&sprove2~重放依赖策略记录中的操作顺序。模型或输出编号变化后，历史决策可能指向别的目标。~Replay follows recorded decisions in order. Model changes or output renumbering can redirect a step to a different target.
+&sresub~某个局部差异若在可达状态下始终无法传播到观察点，替代信号仍可保持外部行为。~A local difference that never reaches an observation point in reachable states may permit a behavior-preserving substitution.
+&srm~合并候选节点时会建立检查其关系的输出。本例先提示模型缺少主输出，然后仍写出 `gsrm.aig`。文件存在只说明写出步骤完成，还需确认模型中保留了所需的验证目标。~Merging candidate nodes creates outputs to check their proposed relations. This example warns about missing primary outputs, then still writes `gsrm.aig`. Check that the desired obligations survived before using the file in a proof.
+&srm2~只选跨分区关系时，两侧内部的同类节点不会自动成为比较目标。先核实分区边界。~With cross-partition relationships selected, internal class members need not become comparison targets. Verify the split first.
+&st~结构哈希以扇入及其反相位作为键。相同键复用同一节点，本例重建后仍有 20 个与节点。~Structural hashing keys on fanins and polarity. Matching keys share a node. The rebuilt example retains 20 ANDs.
+&status~本例 `Undec = 1`，说明仍有一个未决输出。继续用合适的求解器处理它。~Here `Undec = 1` leaves one output open. Continue with a suitable solver.
+&stochsyn~不同分区给局部优化器暴露的共享节点不同，多轮尝试可能得到不同的全局结果。~Each partition exposes different shared nodes to local optimization. Multiple rounds can produce different global results.
+&store~本例 `1=1` 表示引用计数为 1 的存储项有一个，`ALL` 给出总量。~Here `1=1` means one stored item has a reference count of one. `ALL` gives the total.
+&str_eco~当前图提供原实现，位置参数提供补丁文件。帮助首行显示了两个文件名，应以本版参数检查为准。~The current graph supplies the implementation and the positional argument supplies the patch. The synopsis shows two files despite the one-file check.
+&struct~本例 K 为 4，7 个小 LUT 都计入 `LUT5` 桶，不能据此断言每个 LUT 都用了五路输入。~At K equal to four, all seven small LUTs land in the `LUT5` bucket. That label does not imply five used inputs each.
+&super_prove~组合引擎可能在不同模型上分步工作。记录最终状态，并在原设计上核对生成的反例。~The engines can work on successive models. Record the final status and check any resulting trace on the original design.
+&sweep~先用仿真签名筛候选，再由 SAT 排除不相等的可能。例子中图仍是 20 个与节点。~Simulation signatures suggest candidates. SAT then rules out differences before merging. The example retains 20 ANDs.
+&symfun~三输入共有四种汉明重量。多数函数只在重量为 2 或 3 时为真。~Three inputs allow four Hamming weights. Majority is true only at weights two and three.
+&syn2~允许的深度放宽量影响面积优化可探索的结构。本例输出 20 个与节点、5 层。~The depth relaxation changes which area-saving structures can be considered. The result here has 20 ANDs and five levels.
+&syn3~同一输入经此路径从 7 层变为 5 层，与节点数仍为 20。可用这个结果对照第四套路径。~This path reduces depth from seven to five while retaining 20 ANDs. Compare that result with the fourth path.
+&syn4~本例得到 21 个与节点、4 层。与第三套流程相比，多一个节点换来少一层。~This yields 21 ANDs in four levels. Relative to the third flow, one extra node saves a level.
+&synch2~示例中 `ch = 5`，含备选结构的图增至 39 个与节点。应在映射选择之后再评价成本。~The example shows `ch = 5` and 39 ANDs including alternatives. Judge cost after mapping selects among them.
+&test~更新的是组合输出的相位信息。提供参考文件前先核对两张图的输出数量和次序。本版在调用更新函数前未检查参考图读取是否成功。请先在独立进程中用 `&read` 验证文件可用。~The update affects combinational output phases. Match output counts and order before supplying a reference. The handler does not check that reading the reference succeeded before calling the update routine. Check the file with `&read` in a separate process first.
+&times~对两输入与门复制两份，本例得到四个输入、两个输出、两个与节点，深度仍为 1。~Two copies of the two-input AND give four inputs, two outputs and two ANDs, still one level deep.
+&topand~本例先识别五个与叶，下一轮报告无法再分解。最终图保留五个输出。~The example first identifies five AND leaves. The next pass finds no further split, leaving five outputs.
+&trace~`Gia_ManDelayTraceDump` 的函数体为空。`-F` 接收文件名却不创建文件，`-v` 也没有输出。查看 LUT 层数时可用 `&ps`。~The body of `Gia_ManDelayTraceDump` is empty. `-F` accepts a filename without creating a file and `-v` prints nothing. Use `&ps` to inspect LUT levels.
+&transduction~如果看到 `Transformation has failed`，说明没有得到新图。此时 `&ps` 显示的仍是原电路。~If you see `Transformation has failed`, no new graph was produced. The next `&ps` still describes the original circuit.
+&transtoch~每轮搜索都依赖 `&transduction` 产生新图。若没有生成新图，流程可能中断。可以先看 `&transtoch2` 的限时示例。~Each search depends on a new graph from `&transduction`. The process can stop if no graph is produced. See the time-limited example in `&transtoch2`.
+&transtoch2~单线程逐次评估候选时，先固定输入和预算，比较每轮最好结果是否还在改善。示例用 `-o` 从当前图出发，`-t` 采用真值表，`-T 1` 设定一秒软预算。外部无关条件文件可省略。~For serial candidate evaluation, fix inputs and budget and track whether the best cost still improves across rounds. Here `-o` starts from the current graph, `-t` selects truth tables and `-T 1` sets a soft one-second budget. The external don’t-care file is optional.
+&trim~本例端口仍为 10 入 3 出。若裁剪改变接口，做等价检查前需要恢复端口对应关系。~This example keeps ten inputs and three outputs. Restore port correspondence before equivalence checking if trimming changes it.
+&ttopt~按输出分组可让局部真值表复用同一组输入。组内支持集并集越大，表长增长越快。~Output groups can share a local input set. Table size rises exponentially with the group’s support union.
+&uif~当两个实例调用相同未知函数且输入相等时，约束要求它们给出相同输出。~Calls to the same unknown function must yield the same result whenever their inputs agree.
+&unate~示例两输入与的 `Total supp` 和 `Total unate` 均为 2，两个输入都只会令输出保持或升高。~Both `Total supp` and `Total unate` equal two for AND. Raising either input preserves or raises the output.
+&undo~用 `&ps` 对照回退前后的层数。示例恢复的 GIA 有 20 个与节点、7 层。~Compare depth with `&ps` around rollback. The restored GIA here has 20 ANDs and seven levels.
+&unmap~样例的映射统计行消失，但底层仍有 22 个与节点。重新映射时应从这张图开始计量。~The mapping row disappears while 22 underlying ANDs remain. Use that graph as the baseline for remapping.
+&unpipe~寄存器边界决定输入和输出的拍数对应。移除后按相应的周期偏移比较结果。示例移除移位流水线后，`&ps` 显示 `and = 0` 和 `lev = 0`，输入直接传到输出。~Register boundaries determine the cycle alignment. Account for the corresponding shift after removal. After removing the shift pipeline, `&ps` shows `and = 0` and `lev = 0`. The input passes straight to the output.
+&verify~盒子接口及其假设决定验证边界。先确保参考文件和当前图对这些模块的处理一致。~Box interfaces and assumptions set the verification boundary. Match how the reference and current graphs treat them.
+&window~窗口内部可单独分析，边界叶节点承担局部输入。重建图后应重新查找根节点编号。本例输出 `3 inputs, 5 internal nodes, and 2 outputs`，给出了窗口的边界大小与内部规模。~Boundary leaves supply local inputs for analyzing the window. Resolve the root ID again after rebuilding the graph. The example reports `3 inputs, 5 internal nodes, and 2 outputs`, distinguishing the boundary size from the internal logic.
+&wlut~本次二进制覆盖数据为 1764 字节。后续读取时要配合生成它的那张图。~The recorded binary cover occupies 1764 bytes. Keep it together with the graph used to produce it.
+&write_ver~示例用 `&if -K 4` 做映射，再将 LUT 连接写入 `result.v`。没有映射时不能用 `-l`。传入 `-S original.v` 会改走另一条路径，将普通网络 `pNtkCur` 的逻辑插回原层次网表。~The example maps with `&if -K 4` and writes the LUT connections to `result.v`. The `-l` option requires a mapping. With `-S original.v` the command takes a separate path that inserts logic from the ordinary network `pNtkCur` into the source hierarchy.
+inv_check~一个安全不变式应覆盖初态、在转移下封闭，并排除坏状态。三项缺一都不能构成安全证明。~A safety invariant contains initial states, is closed under transitions and excludes bad states. All three obligations matter.
+inv_get~将不变式视为状态位上的布尔函数后，就能用普通逻辑网络命令观察其结构。~Viewing the invariant as a Boolean function of state bits makes it accessible to ordinary network inspection commands.
+inv_min~删除子句会放宽合取式，从某个子句删除文字则会收紧它。两类修改都需重新检查归纳性。~Dropping a clause weakens a conjunction. Dropping a literal from a clause strengthens it. Recheck induction after either change.
+inv_print~每个子句排除一组状态赋值。根据文字的正负相位，把被排除的组合还原到寄存器。~Each clause excludes a set of state assignments. Use literal polarities to recover the excluded register combinations.
+inv_ps~子句数描述约束条数，文字数描述这些子句中出现的变量总次数。二者可以独立变化。~Clause count measures constraints while literal count measures variable occurrences in them. The counts can change independently.
+inv_put~候选网络的输入顺序需要与被验证设计的寄存器顺序对应。导入之后执行 `inv_check`。~Match candidate network inputs to the design’s register order. Run `inv_check` after import.
+testrpo~输入函数的变量数决定真值表长度。先用能手算的函数检查文件格式和位序。~The variable count fixes the truth-table length. Check file layout and bit order on a hand-computable function.
+|gen~本例生成三输入单输出的三个立方体，输入文字总数为 9。~The example generates three cubes over three inputs and one output, with nine input literals.
+|merge~例如输出相同的 `10` 和 `11` 可合并为 `1-`。本版 `Pla_ManDist1Merge` 直接返回 0，示例的 `Cube = 3` 只反映原覆盖表。若需化简 PLA 文件，可试 `espresso`。~For equal outputs, `10` and `11` could merge to `1-`. Here `Pla_ManDist1Merge` simply returns zero. The example’s `Cube = 3` describes the original cover. To minimize a PLA file, try `espresso`.
+|ps~本例 `LitIn = 6` 统计输入文字，`LitOut = 4` 统计输出端的文字。一个立方体可贡献多个输出。~Here `LitIn = 6` counts input literals and `LitOut = 4` counts output literals. A cube can contribute to several outputs.
+|read~读入后用 `|ps` 可见三个立方体。想把同一文件送入普通网络流程可另用 `read_pla`。~After the read, `|ps` shows three cubes. Use `read_pla` to load the same file into the ordinary network.
+|test~处理函数不会调用覆盖表修改例程。样例仅验证该入口可以返回，无法用它评价优化效果。~The handler calls no cover modification routine. This run checks only that the entry returns and cannot measure optimization.
+|write~示例把当前覆盖表保存到 `copy.pla`。可在新会话中用 `|read` 和 `|ps` 比较立方体数。~This saves the current cover to `copy.pla`. Compare cube counts with `|read` and `|ps` in a fresh session.

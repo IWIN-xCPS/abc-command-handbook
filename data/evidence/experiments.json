@@ -1,0 +1,2641 @@
+{
+  "abc": "564d3abc8d9b6d68d37e4a588318a4a951d14708",
+  "steps": [
+    "balance",
+    "rewrite",
+    "refactor",
+    "balance",
+    "rewrite",
+    "rewrite -z",
+    "balance",
+    "refactor -z",
+    "rewrite -z",
+    "balance"
+  ],
+  "designs": [
+    "pilot",
+    "shared",
+    "adder8",
+    "mux16",
+    "i10"
+  ],
+  "sha256": {
+    "abc.rc": "bbb7cc9c0c7015baa7e83b92c48f7123a4984fc89360ea95b7f4e2087f37fbde",
+    "adder8.blif": "d2d90c30ef035bd1c27bec88c7f8ba5b0b33cc22749922072fd37e5f13820c34",
+    "and2.blif": "5c138ab8e24f146c867f0fda74f297fe7e134e55f7045e638e6944b65d742837",
+    "i10.aig": "b551b0932703d7d3c5e3b3cd0fc742b484d0f5d8332b1bf3dd7567679d1559d7",
+    "left.blif": "292edda3788387595a55abaf2415b518197a765e3446751bc007d42e842eb275",
+    "mux16.blif": "b58cee3c6d09bb7c69adfaa876a657f5dbeee46ff33141f0cd24563bedb55fd5",
+    "or2.blif": "07ddcaee48c63c8eebb9bda3c69a20a56031c67f6ece9b37094c773555962d14",
+    "pilot.blif": "2b5be303a3a9689cfc76ffe6d4c495d193569241ce059a2ef7b16c2c59e5325f",
+    "shared.blif": "03d314fdfd50539d7f2e23b3e9fb8e8700fb120e41f3f15864d56d8ab06a32fa",
+    "swapped.blif": "dec1ab8f9f3b5434a6f9d8040643d66af13f899914a41128c0b2e584a373a05b"
+  },
+  "runs": [
+    {
+      "design": "pilot",
+      "case": "base",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "balance",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "rw",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; rewrite -v; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 7
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; rewrite -v; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nRewriting statistics:\nTotal cuts tries  =       13.\nBad cuts found    =        0.\nTotal subgraphs   =       99.\nUsed NPN classes  =        3.\nNodes considered  =       20.\nNodes rewritten   =        0.\nGain              =        0. (  0.00 %).\nStart        =     0.00 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.00 sec\n\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "rwz",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; rewrite -z -v; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 6
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; rewrite -z -v; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nRewriting statistics:\nTotal cuts tries  =       18.\nBad cuts found    =        0.\nTotal subgraphs   =      136.\nUsed NPN classes  =        3.\nNodes considered  =       20.\nNodes rewritten   =        8.\nGain              =        0. (  0.00 %).\nStart        =     0.00 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.00 sec\n\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  6\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "rwz_b",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; rewrite -z; balance; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; rewrite -z; balance; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "resyn",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; resyn; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; resyn; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "nozero",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 4
+        },
+        {
+          "and": 20,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "resyn2",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; resyn2; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 19,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; resyn2; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "twice",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; resyn2; resyn2; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 19,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; resyn2; resyn2; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "trace",
+      "family": "AIG",
+      "script": "source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 4
+        },
+        {
+          "and": 20,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 19,
+          "lev": 4
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\npilot                         : i/o =   10/    3  lat =    0  and =     19  lev =  4\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "direct3",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 20,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 8,
+          "edge": 23,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=3)  :  lut =      8  edge =      23  lev =    4 (2.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "direct4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 22,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 7,
+          "edge": 24,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      22  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    3 (2.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "direct6",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 21,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 5,
+          "edge": 20,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      21  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=6)  :  lut =      5  edge =      20  lev =    2 (1.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "choice3",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 39,
+          "lev": 6,
+          "ch": 6
+        },
+        {
+          "and": 20,
+          "lev": 5
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 9,
+          "edge": 24,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      39  lev =    6 (   3.67)  mem = 0.00 MB  ch =    6\ncst =       0  cls =      6  lit =       6  unused =      37  proof =     0\npilot    : i/o =     10/      3  and =      20  lev =    5 (   4.33)  mem = 0.00 MB\nMapping (K=3)  :  lut =      9  edge =      24  lev =    3 (2.33)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "choice4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 39,
+          "lev": 6,
+          "ch": 6
+        },
+        {
+          "and": 22,
+          "lev": 5
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 7,
+          "edge": 24,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      39  lev =    6 (   3.67)  mem = 0.00 MB  ch =    6\ncst =       0  cls =      6  lit =       6  unused =      37  proof =     0\npilot    : i/o =     10/      3  and =      22  lev =    5 (   4.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    2 (1.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "choice6",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 39,
+          "lev": 6,
+          "ch": 6
+        },
+        {
+          "and": 20,
+          "lev": 4
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 5,
+          "edge": 19,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      39  lev =    6 (   3.67)  mem = 0.00 MB  ch =    6\ncst =       0  cls =      6  lit =       6  unused =      37  proof =     0\npilot    : i/o =     10/      3  and =      20  lev =    4 (   3.67)  mem = 0.00 MB\nMapping (K=6)  :  lut =      5  edge =      19  lev =    2 (1.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "merge4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 22,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 7,
+          "edge": 24,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      22  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    3 (2.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "area4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 22,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 7,
+          "edge": 24,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      22  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    3 (2.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "cuts4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 20,
+          "lev": 7
+        },
+        {
+          "and": 22,
+          "lev": 7
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 7,
+          "edge": 24,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      20  lev =    7 (   5.33)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      22  lev =    7 (   5.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      7  edge =      24  lev =    3 (2.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "pilot",
+      "case": "resyn4",
+      "family": "LUT",
+      "script": "source abc.rc; read pilot.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n pilot.blif",
+      "stats": [
+        {
+          "and": 19,
+          "lev": 4
+        },
+        {
+          "and": 22,
+          "lev": 4
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 9,
+          "edge": 27,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read pilot.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n pilot.blif\"\nLoading resource file \"abc.rc\".\npilot    : i/o =     10/      3  and =      19  lev =    4 (   3.67)  mem = 0.00 MB\npilot    : i/o =     10/      3  and =      22  lev =    4 (   3.67)  mem = 0.00 MB\nMapping (K=4)  :  lut =      9  edge =      27  lev =    2 (1.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "base",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "balance",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "rw",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; rewrite -v; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; rewrite -v; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nRewriting statistics:\nTotal cuts tries  =        1.\nBad cuts found    =        0.\nTotal subgraphs   =       15.\nUsed NPN classes  =        1.\nNodes considered  =        5.\nNodes rewritten   =        1.\nGain              =        2. ( 40.00 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.04 sec\n\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "rwz",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; rewrite -z -v; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; rewrite -z -v; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nRewriting statistics:\nTotal cuts tries  =        1.\nBad cuts found    =        0.\nTotal subgraphs   =       15.\nUsed NPN classes  =        1.\nNodes considered  =        5.\nNodes rewritten   =        1.\nGain              =        2. ( 40.00 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.04 sec\n\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "rwz_b",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; rewrite -z; balance; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; rewrite -z; balance; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "resyn",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; resyn; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; resyn; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "nozero",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "resyn2",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; resyn2; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; resyn2; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "twice",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; resyn2; resyn2; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; resyn2; resyn2; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "trace",
+      "family": "AIG",
+      "script": "source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec shared.blif\"\nLoading resource file \"abc.rc\".\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      5  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nshared                        : i/o =    4/    3  lat =    0  and =      3  lev =  2\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "direct3",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 4,
+          "edge": 9,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=3)  :  lut =      4  edge =       9  lev =    2 (1.33)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "direct4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "direct6",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "choice3",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 6,
+          "lev": 2,
+          "ch": 1
+        },
+        {
+          "and": 3,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 6,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       6  lev =    2 (   1.33)  mem = 0.00 MB  ch =    1\ncst =       0  cls =      1  lit =       1  unused =       8  proof =     0\nshared   : i/o =      4/      3  and =       3  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=2)  :  lut =      3  edge =       6  lev =    2 (1.33)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "choice4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 6,
+          "lev": 2,
+          "ch": 1
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       6  lev =    2 (   1.33)  mem = 0.00 MB  ch =    1\ncst =       0  cls =      1  lit =       1  unused =       8  proof =     0\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "choice6",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 6,
+          "lev": 2,
+          "ch": 1
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       6  lev =    2 (   1.33)  mem = 0.00 MB  ch =    1\ncst =       0  cls =      1  lit =       1  unused =       8  proof =     0\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "shared",
+      "case": "merge4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "area4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "cuts4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 5,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "shared",
+      "case": "resyn4",
+      "family": "LUT",
+      "script": "source abc.rc; read shared.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n shared.blif",
+      "stats": [
+        {
+          "and": 3,
+          "lev": 2
+        },
+        {
+          "and": 5,
+          "lev": 2
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 3,
+          "edge": 8,
+          "lev": 1
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read shared.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n shared.blif\"\nLoading resource file \"abc.rc\".\nshared   : i/o =      4/      3  and =       3  lev =    2 (   1.33)  mem = 0.00 MB\nshared   : i/o =      4/      3  and =       5  lev =    2 (   1.33)  mem = 0.00 MB\nMapping (K=4)  :  lut =      3  edge =       8  lev =    1 (1.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "base",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "balance",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 72,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "rw",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; rewrite -v; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; rewrite -v; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nRewriting statistics:\nTotal cuts tries  =      162.\nBad cuts found    =        0.\nTotal subgraphs   =      433.\nUsed NPN classes  =        1.\nNodes considered  =       72.\nNodes rewritten   =        7.\nGain              =        7. (  9.72 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.04 sec\n\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "rwz",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; rewrite -z -v; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; rewrite -z -v; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nRewriting statistics:\nTotal cuts tries  =      162.\nBad cuts found    =        0.\nTotal subgraphs   =      433.\nUsed NPN classes  =        1.\nNodes considered  =       72.\nNodes rewritten   =        7.\nGain              =        7. (  9.72 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.04 sec\n\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "rwz_b",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; rewrite -z; balance; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; rewrite -z; balance; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "resyn",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; resyn; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; resyn; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "nozero",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "resyn2",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; resyn2; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; resyn2; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "twice",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; resyn2; resyn2; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; resyn2; resyn2; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "trace",
+      "family": "AIG",
+      "script": "source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 65,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 56,
+          "lev": 18
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     72  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     65  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nadder8                        : i/o =   17/    9  lat =    0  and =     56  lev = 18\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "direct3",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 96,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 16,
+          "edge": 48,
+          "lev": 8
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =      96  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=3)  :  lut =     16  edge =      48  lev =    8 (4.89)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "direct4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 104,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 18,
+          "edge": 58,
+          "lev": 6
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=4)  :  lut =     18  edge =      58  lev =    6 (3.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "direct6",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 120,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 12,
+          "edge": 52,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =     120  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=5)  :  lut =     12  edge =      52  lev =    4 (2.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "choice3",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 104,
+          "lev": 18,
+          "ch": 16
+        },
+        {
+          "and": 88,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 16,
+          "edge": 48,
+          "lev": 8
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB  ch =   16\ncst =       0  cls =     16  lit =      16  unused =      89  proof =     0\nadder8   : i/o =     17/      9  and =      88  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=3)  :  lut =     16  edge =      48  lev =    8 (4.89)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "choice4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 104,
+          "lev": 18,
+          "ch": 16
+        },
+        {
+          "and": 96,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 18,
+          "edge": 58,
+          "lev": 6
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB  ch =   16\ncst =       0  cls =     16  lit =      16  unused =      89  proof =     0\nadder8   : i/o =     17/      9  and =      96  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=4)  :  lut =     18  edge =      58  lev =    6 (3.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "choice6",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 104,
+          "lev": 18,
+          "ch": 16
+        },
+        {
+          "and": 108,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 12,
+          "edge": 52,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB  ch =   16\ncst =       0  cls =     16  lit =      16  unused =      89  proof =     0\nadder8   : i/o =     17/      9  and =     108  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=5)  :  lut =     12  edge =      52  lev =    4 (2.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "merge4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 104,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 18,
+          "edge": 58,
+          "lev": 6
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=4)  :  lut =     18  edge =      58  lev =    6 (3.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "area4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 96,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 16,
+          "edge": 48,
+          "lev": 8
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =      96  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=3)  :  lut =     16  edge =      48  lev =    8 (4.89)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "cuts4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 72,
+          "lev": 18
+        },
+        {
+          "and": 104,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 18,
+          "edge": 58,
+          "lev": 6
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      72  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =     104  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=4)  :  lut =     18  edge =      58  lev =    6 (3.67)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "adder8",
+      "case": "resyn4",
+      "family": "LUT",
+      "script": "source abc.rc; read adder8.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n adder8.blif",
+      "stats": [
+        {
+          "and": 56,
+          "lev": 18
+        },
+        {
+          "and": 96,
+          "lev": 18
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 18,
+          "edge": 58,
+          "lev": 6
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read adder8.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n adder8.blif\"\nLoading resource file \"abc.rc\".\nadder8   : i/o =     17/      9  and =      56  lev =   18 (  11.78)  mem = 0.00 MB\nadder8   : i/o =     17/      9  and =      96  lev =   18 (  11.78)  mem = 0.00 MB\nMapping (K=4)  :  lut =     18  edge =      58  lev =    6 (3.67)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "base",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "balance",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "rw",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; rewrite -v; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; rewrite -v; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nRewriting statistics:\nTotal cuts tries  =       70.\nBad cuts found    =        0.\nTotal subgraphs   =       84.\nUsed NPN classes  =        1.\nNodes considered  =       45.\nNodes rewritten   =        0.\nGain              =        0. (  0.00 %).\nStart        =     0.00 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.00 sec\n\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "rwz",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; rewrite -z -v; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; rewrite -z -v; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nRewriting statistics:\nTotal cuts tries  =       71.\nBad cuts found    =        0.\nTotal subgraphs   =       60.\nUsed NPN classes  =        1.\nNodes considered  =       45.\nNodes rewritten   =       10.\nGain              =        0. (  0.00 %).\nStart        =     0.00 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.00 sec\nTOTAL        =     0.00 sec\n\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "rwz_b",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; rewrite -z; balance; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; rewrite -z; balance; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "resyn",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; resyn; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; resyn; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "nozero",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "resyn2",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; resyn2; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; resyn2; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "twice",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; resyn2; resyn2; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; resyn2; resyn2; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "trace",
+      "family": "AIG",
+      "script": "source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nmux16                         : i/o =   20/    1  lat =    0  and =     45  lev =  8\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "direct3",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 15,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 3; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=3)  :  lut =     15  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "direct4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "direct6",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 5,
+          "edge": 30,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 6; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=6)  :  lut =      5  edge =      30  lev =    2 (2.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "choice3",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 90,
+          "lev": 8,
+          "ch": 15
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 15,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      90  lev =    8 (   8.00)  mem = 0.00 MB  ch =   15\ncst =       0  cls =     15  lit =      15  unused =      80  proof =     0\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=3)  :  lut =     15  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "choice4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 90,
+          "lev": 8,
+          "ch": 15
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 50,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      90  lev =    8 (   8.00)  mem = 0.00 MB  ch =   15\ncst =       0  cls =     15  lit =      15  unused =      80  proof =     0\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      50  lev =    3 (3.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "choice6",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 90,
+          "lev": 8,
+          "ch": 15
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 5,
+          "edge": 30,
+          "lev": 2
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      90  lev =    8 (   8.00)  mem = 0.00 MB  ch =   15\ncst =       0  cls =     15  lit =      15  unused =      80  proof =     0\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=6)  :  lut =      5  edge =      30  lev =    2 (2.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "merge4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "area4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "cuts4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 45,
+          "lev": 4
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      45  lev =    4 (4.00)  mem = 0.00 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "mux16",
+      "case": "resyn4",
+      "family": "LUT",
+      "script": "source abc.rc; read mux16.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n mux16.blif",
+      "stats": [
+        {
+          "and": 45,
+          "lev": 8
+        },
+        {
+          "and": 45,
+          "lev": 8
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 13,
+          "edge": 50,
+          "lev": 3
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read mux16.blif; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n mux16.blif\"\nLoading resource file \"abc.rc\".\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nmux16    : i/o =     20/      1  and =      45  lev =    8 (   8.00)  mem = 0.00 MB\nMapping (K=4)  :  lut =     13  edge =      50  lev =    3 (3.00)  mem = 0.00 MB\nNetworks are equivalent.  Time =     0.01 sec"
+    },
+    {
+      "design": "i10",
+      "case": "base",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "balance",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2396,
+          "lev": 37
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   2396  lev = 37\nNetworks are equivalent.  Time =     0.28 sec"
+    },
+    {
+      "design": "i10",
+      "case": "rw",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; rewrite -v; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2117,
+          "lev": 47
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; rewrite -v; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\nRewriting statistics:\nTotal cuts tries  =    11314.\nBad cuts found    =        3.\nTotal subgraphs   =    50546.\nUsed NPN classes  =       28.\nNodes considered  =     2662.\nNodes rewritten   =      482.\nGain              =      558. ( 20.86 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.01 sec\nTOTAL        =     0.08 sec\n\ni10                           : i/o =  257/  224  lat =    0  and =   2117  lev = 47\nNetworks are equivalent.  Time =     0.33 sec"
+    },
+    {
+      "design": "i10",
+      "case": "rwz",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; rewrite -z -v; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2074,
+          "lev": 48
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; rewrite -z -v; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\nRewriting statistics:\nTotal cuts tries  =    10996.\nBad cuts found    =       66.\nTotal subgraphs   =    49223.\nUsed NPN classes  =       26.\nNodes considered  =     2665.\nNodes rewritten   =     1406.\nGain              =      601. ( 22.47 %).\nStart        =     0.04 sec\nCuts         =     0.00 sec\nResynthesis  =     0.00 sec\n    Mffc     =     0.00 sec\n    Eval     =     0.00 sec\nUpdate       =     0.01 sec\nTOTAL        =     0.08 sec\n\ni10                           : i/o =  257/  224  lat =    0  and =   2074  lev = 48\nNetworks are equivalent.  Time =     0.43 sec"
+    },
+    {
+      "design": "i10",
+      "case": "rwz_b",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; rewrite -z; balance; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2038,
+          "lev": 34
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; rewrite -z; balance; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   2038  lev = 34\nNetworks are equivalent.  Time =     0.40 sec"
+    },
+    {
+      "design": "i10",
+      "case": "resyn",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; resyn; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 1857,
+          "lev": 33
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; resyn; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   1857  lev = 33\nNetworks are equivalent.  Time =     0.34 sec"
+    },
+    {
+      "design": "i10",
+      "case": "nozero",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2396,
+          "lev": 37
+        },
+        {
+          "and": 2046,
+          "lev": 36
+        },
+        {
+          "and": 1989,
+          "lev": 36
+        },
+        {
+          "and": 1981,
+          "lev": 32
+        },
+        {
+          "and": 1943,
+          "lev": 32
+        },
+        {
+          "and": 1936,
+          "lev": 32
+        },
+        {
+          "and": 1933,
+          "lev": 32
+        },
+        {
+          "and": 1926,
+          "lev": 32
+        },
+        {
+          "and": 1921,
+          "lev": 32
+        },
+        {
+          "and": 1921,
+          "lev": 32
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite; print_stats; balance; print_stats; refactor; print_stats; rewrite; print_stats; balance; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   2396  lev = 37\ni10                           : i/o =  257/  224  lat =    0  and =   2046  lev = 36\ni10                           : i/o =  257/  224  lat =    0  and =   1989  lev = 36\ni10                           : i/o =  257/  224  lat =    0  and =   1981  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1943  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1936  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1933  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1926  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1921  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1921  lev = 32\nNetworks are equivalent.  Time =     0.34 sec"
+    },
+    {
+      "design": "i10",
+      "case": "resyn2",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; resyn2; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 1829,
+          "lev": 32
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; resyn2; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   1829  lev = 32\nNetworks are equivalent.  Time =     0.45 sec"
+    },
+    {
+      "design": "i10",
+      "case": "twice",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; resyn2; resyn2; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 1804,
+          "lev": 32
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; resyn2; resyn2; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   1804  lev = 32\nNetworks are equivalent.  Time =     0.45 sec"
+    },
+    {
+      "design": "i10",
+      "case": "trace",
+      "family": "AIG",
+      "script": "source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2396,
+          "lev": 37
+        },
+        {
+          "and": 2046,
+          "lev": 36
+        },
+        {
+          "and": 1989,
+          "lev": 36
+        },
+        {
+          "and": 1981,
+          "lev": 32
+        },
+        {
+          "and": 1943,
+          "lev": 32
+        },
+        {
+          "and": 1872,
+          "lev": 32
+        },
+        {
+          "and": 1868,
+          "lev": 32
+        },
+        {
+          "and": 1861,
+          "lev": 32
+        },
+        {
+          "and": 1831,
+          "lev": 32
+        },
+        {
+          "and": 1829,
+          "lev": 32
+        }
+      ],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; print_stats; balance; print_stats; rewrite; print_stats; refactor; print_stats; balance; print_stats; rewrite; print_stats; rewrite -z; print_stats; balance; print_stats; refactor -z; print_stats; rewrite -z; print_stats; balance; print_stats; cec i10.aig\"\nLoading resource file \"abc.rc\".\ni10                           : i/o =  257/  224  lat =    0  and =   2675  lev = 50\ni10                           : i/o =  257/  224  lat =    0  and =   2396  lev = 37\ni10                           : i/o =  257/  224  lat =    0  and =   2046  lev = 36\ni10                           : i/o =  257/  224  lat =    0  and =   1989  lev = 36\ni10                           : i/o =  257/  224  lat =    0  and =   1981  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1943  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1872  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1868  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1861  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1831  lev = 32\ni10                           : i/o =  257/  224  lat =    0  and =   1829  lev = 32\nNetworks are equivalent.  Time =     0.42 sec"
+    },
+    {
+      "design": "i10",
+      "case": "direct3",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &ps; &if -K 3; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 2830,
+          "lev": 50
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 1241,
+          "edge": 3313,
+          "lev": 24
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &ps; &if -K 3; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2675  lev =   50 (  15.54)  mem = 0.04 MB\ni10      : i/o =    257/    224  and =    2830  lev =   50 (  15.54)  mem = 0.04 MB\nMapping (K=3)  :  lut =   1241  edge =    3313  lev =   24 (8.57)  mem = 0.03 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "direct4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 3382,
+          "lev": 50
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 851,
+          "edge": 2859,
+          "lev": 17
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2675  lev =   50 (  15.54)  mem = 0.04 MB\ni10      : i/o =    257/    224  and =    3382  lev =   50 (  15.54)  mem = 0.05 MB\nMapping (K=4)  :  lut =    851  edge =    2859  lev =   17 (6.58)  mem = 0.03 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "direct6",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &ps; &if -K 6; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 4037,
+          "lev": 50
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 601,
+          "edge": 2668,
+          "lev": 11
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &ps; &if -K 6; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2675  lev =   50 (  15.54)  mem = 0.04 MB\ni10      : i/o =    257/    224  and =    4037  lev =   50 (  15.54)  mem = 0.05 MB\nMapping (K=6)  :  lut =    601  edge =    2668  lev =   11 (4.88)  mem = 0.03 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "choice3",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 4251,
+          "lev": 38,
+          "ch": 754
+        },
+        {
+          "and": 1983,
+          "lev": 31
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 1006,
+          "edge": 2646,
+          "lev": 16
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 3; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    4251  lev =   38 (  11.44)  mem = 0.06 MB  ch =  754\ncst =       0  cls =    631  lit =     754  unused =    3123  proof =     0\ni10      : i/o =    257/    224  and =    1983  lev =   31 (  11.41)  mem = 0.03 MB\nMapping (K=3)  :  lut =   1006  edge =    2646  lev =   16 (7.42)  mem = 0.03 MB\nNetworks are equivalent.  Time =     0.40 sec"
+    },
+    {
+      "design": "i10",
+      "case": "choice4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 4251,
+          "lev": 38,
+          "ch": 754
+        },
+        {
+          "and": 2241,
+          "lev": 34
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 742,
+          "edge": 2429,
+          "lev": 12
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 4; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    4251  lev =   38 (  11.44)  mem = 0.06 MB  ch =  754\ncst =       0  cls =    631  lit =     754  unused =    3123  proof =     0\ni10      : i/o =    257/    224  and =    2241  lev =   34 (  11.58)  mem = 0.03 MB\nMapping (K=4)  :  lut =    742  edge =    2429  lev =   12 (5.83)  mem = 0.03 MB\nNetworks are equivalent.  Time =     0.46 sec"
+    },
+    {
+      "design": "i10",
+      "case": "choice6",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 4251,
+          "lev": 38,
+          "ch": 754
+        },
+        {
+          "and": 2721,
+          "lev": 36
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 554,
+          "edge": 2384,
+          "lev": 8
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &dch; &ps; &if -K 6; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    4251  lev =   38 (  11.44)  mem = 0.06 MB  ch =  754\ncst =       0  cls =    631  lit =     754  unused =    3123  proof =     0\ni10      : i/o =    257/    224  and =    2721  lev =   36 (  11.92)  mem = 0.04 MB\nMapping (K=6)  :  lut =    554  edge =    2384  lev =    8 (4.46)  mem = 0.03 MB\nNetworks are equivalent.  Time =     0.48 sec"
+    },
+    {
+      "design": "i10",
+      "case": "merge4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2249,
+          "lev": 47
+        },
+        {
+          "and": 2677,
+          "lev": 47
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 794,
+          "edge": 2686,
+          "lev": 17
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &dch -e; &ps; &if -K 4; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2249  lev =   47 (  15.03)  mem = 0.03 MB\ni10      : i/o =    257/    224  and =    2677  lev =   47 (  15.03)  mem = 0.04 MB\nMapping (K=4)  :  lut =    794  edge =    2686  lev =   17 (6.61)  mem = 0.03 MB\nNetworks are equivalent.  Time =     0.45 sec"
+    },
+    {
+      "design": "i10",
+      "case": "area4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 3333,
+          "lev": 50
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 831,
+          "edge": 2813,
+          "lev": 26
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4 -a; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2675  lev =   50 (  15.54)  mem = 0.04 MB\ni10      : i/o =    257/    224  and =    3333  lev =   50 (  15.54)  mem = 0.05 MB\nMapping (K=4)  :  lut =    831  edge =    2813  lev =   26 (8.29)  mem = 0.03 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "cuts4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 2675,
+          "lev": 50
+        },
+        {
+          "and": 3382,
+          "lev": 50
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 856,
+          "edge": 2859,
+          "lev": 17
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; &get; &ps; &if -K 4 -C 4; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    2675  lev =   50 (  15.54)  mem = 0.04 MB\ni10      : i/o =    257/    224  and =    3382  lev =   50 (  15.54)  mem = 0.05 MB\nMapping (K=4)  :  lut =    856  edge =    2859  lev =   17 (6.62)  mem = 0.03 MB\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "i10",
+      "case": "resyn4",
+      "family": "LUT",
+      "script": "source abc.rc; read i10.aig; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n i10.aig",
+      "stats": [
+        {
+          "and": 1829,
+          "lev": 32
+        },
+        {
+          "and": 2175,
+          "lev": 32
+        }
+      ],
+      "mapping": [
+        {
+          "lut": 747,
+          "edge": 2427,
+          "lev": 12
+        }
+      ],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; read i10.aig; strash; resyn2; &get; &ps; &if -K 4; &ps; &put; cec -n i10.aig\"\nLoading resource file \"abc.rc\".\ni10      : i/o =    257/    224  and =    1829  lev =   32 (  11.67)  mem = 0.03 MB\ni10      : i/o =    257/    224  and =    2175  lev =   32 (  11.67)  mem = 0.03 MB\nMapping (K=4)  :  lut =    747  edge =    2427  lev =   12 (5.92)  mem = 0.03 MB\nNetworks are equivalent.  Time =     0.36 sec"
+    },
+    {
+      "design": "gates",
+      "case": "same",
+      "family": "CEC",
+      "script": "source abc.rc; cec and2.blif and2.blif",
+      "stats": [],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; cec and2.blif and2.blif\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "gates",
+      "case": "logic",
+      "family": "CEC",
+      "script": "source abc.rc; cec and2.blif or2.blif",
+      "stats": [],
+      "mapping": [],
+      "verdict": "NOT EQUIVALENT",
+      "output": "======== ABC command line \"source abc.rc; cec and2.blif or2.blif\"\nLoading resource file \"abc.rc\".\nNetworks are NOT EQUIVALENT.  Time =     0.01 sec\nINPUT: a = 1'h1, b = 1'h0.  OUTPUT: y = 1'h0 (and2), y = 1'h1 (or2).\nVerification failed for at least 1 outputs:  y\nOutput y: Value in Network1 = 0. Value in Network2 = 1.\nInput pattern:  a=1 b=0"
+    },
+    {
+      "design": "gates",
+      "case": "sat",
+      "family": "CEC",
+      "script": "source abc.rc; cec -s and2.blif or2.blif",
+      "stats": [],
+      "mapping": [],
+      "verdict": "NOT EQUIVALENT",
+      "output": "======== ABC command line \"source abc.rc; cec -s and2.blif or2.blif\"\nLoading resource file \"abc.rc\".\nNetworks are NOT EQUIVALENT after SAT.\nINPUT: a = 1'h1, b = 1'h0.  OUTPUT: y = 1'h0 (and2), y = 1'h1 (or2).\nVerification failed for at least 1 outputs:  y\nOutput y: Value in Network1 = 0. Value in Network2 = 1.\nInput pattern:  a=1 b=0"
+    },
+    {
+      "design": "gates",
+      "case": "names",
+      "family": "CEC",
+      "script": "source abc.rc; cec left.blif swapped.blif",
+      "stats": [],
+      "mapping": [],
+      "verdict": "equivalent",
+      "output": "======== ABC command line \"source abc.rc; cec left.blif swapped.blif\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent after structural hashing.  Time =     0.00 sec"
+    },
+    {
+      "design": "gates",
+      "case": "order",
+      "family": "CEC",
+      "script": "source abc.rc; cec -n left.blif swapped.blif",
+      "stats": [],
+      "mapping": [],
+      "verdict": "NOT EQUIVALENT",
+      "output": "======== ABC command line \"source abc.rc; cec -n left.blif swapped.blif\"\nLoading resource file \"abc.rc\".\nNetworks are NOT EQUIVALENT.  Time =     0.01 sec\nINPUT: pi0 = 1'h1, pi1 = 1'h0.  OUTPUT: po0 = 1'h1 (left), po0 = 1'h0 (swapped).\nVerification failed for at least 1 outputs:  po0\nOutput po0: Value in Network1 = 1. Value in Network2 = 0.\nInput pattern:  pi0=1 pi1=0"
+    }
+  ]
+}

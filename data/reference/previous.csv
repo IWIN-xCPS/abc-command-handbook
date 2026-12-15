@@ -1,0 +1,850 @@
+﻿name,group,site
+abcrc,Basic,src/base/cmd/cmd.c:99
+%abs,Word level,src/base/wlc/wlcCom.c:86
+%abs2,Word level,src/base/wlc/wlcCom.c:88
+&abs_create,Abstraction,src/base/abci/abc.c:1481
+&abs_derive,Abstraction,src/base/abci/abc.c:1482
+&abs_refine,Abstraction,src/base/abci/abc.c:1483
+absec,Verification,src/base/abci/abc.c:1219
+&acec,ABC9,src/base/abci/abc.c:1465
+&add1hot,ABC9,src/base/abci/abc.c:1303
+addbuffs,Synthesis,src/base/abci/abc.c:997
+&addflop,ABC9,src/base/abci/abc.c:1503
+addflop,Various,src/base/abci/abc.c:1056
+addinit,abc.rc alias,abc.rc
+addpi,Various,src/base/abci/abc.c:1055
+&adv_sim_gen,ABC9,src/base/abci/abc.c:1357
+aig,Various,src/base/abci/abc.c:1063
+aigaug,Synthesis,src/base/abci/abc.c:1029
+aigsim,New AIG,src/base/abci/abc.c:1138
+alias,Basic,src/base/cmd/cmd.c:102
+allexact,Exact synthesis,src/base/abci/abc.c:1038
+amap,SC mapping,src/base/abci/abc.c:1157
+&andcare,ABC9,src/base/abci/abc.c:1526
+andexact,Exact synthesis,src/base/abci/abc.c:1037
+andpos,Various,src/base/abci/abc.c:1050
+&anorm,ABC9,src/base/abci/abc.c:1466
+&append,ABC9,src/base/abci/abc.c:1349
+append,Various,src/base/abci/abc.c:1057
+atmap,Sequential,src/base/abci/abc.c:1208
+&atree,ABC9,src/base/abci/abc.c:1463
+attach,SC mapping,src/base/abci/abc.c:1161
+autotuner,Various,src/base/cmd/cmd.c:126
+&b,ABC9,src/base/abci/abc.c:1338
+b,"Synthesis, abc.rc alias",src/base/abci/abc.c:974<br>abc.rc
+&back_reach,ABC9,src/base/abci/abc.c:1414
+backup,Various,src/base/abci/abc.c:1115
+balance,Synthesis,src/base/abci/abc.c:975
+bb2wb,Various,src/base/abci/abc.c:1097
+&bcore,ABC9,src/base/abci/abc.c:1446
+bdd,Various,src/base/abci/abc.c:1062
+&bidec,ABC9,src/base/abci/abc.c:1334
+bidec,Various,src/base/abci/abc.c:1065
+%blast,Word level,src/base/wlc/wlcCom.c:91
+@blast,New word level,src/base/sn/snCom.c:886
+%blastmem,Word level,src/base/wlc/wlcCom.c:92
+blif2aig,abc.rc alias,abc.rc
+blockpo,Verification,src/base/abci/abc.c:1261
+&blut,ABC9,src/base/abci/abc.c:1339
+bm,Verification,src/base/abci/abc.c:1247
+bm2,Verification,src/base/abci/abc.c:1248
+&bmc,ABC9,src/base/abci/abc.c:1443
+bmc,Verification,src/base/abci/abc.c:1234
+bmc2,Verification,src/base/abci/abc.c:1235
+bmc3,Verification,src/base/abci/abc.c:1236
+&bmci,ABC9,src/base/abci/abc.c:1459
+&bmcs,ABC9,src/base/abci/abc.c:1444
+&bmiter,ABC9,src/base/abci/abc.c:1505
+bms_ps,Exact synthesis,src/base/abci/abc.c:1033
+bms_start,Exact synthesis,src/base/abci/abc.c:1031
+bms_stop,Exact synthesis,src/base/abci/abc.c:1032
+bottommost,Various,src/base/abci/abc.c:1078
+&brecover,ABC9,src/base/abci/abc.c:1508
+bseval,Synthesis,src/base/abci/abc.c:1023
+&bsfind,ABC9,src/base/abci/abc.c:1525
+buffer,SCL mapping,src/map/scl/scl.c:117
+c2rs,abc.rc alias,abc.rc
+capo,Various,src/base/cmd/cmd.c:124
+care_set,Various,src/base/abci/abc.c:1086
+cascade,Synthesis,src/base/abci/abc.c:1020
+&catbtor,ABC9,src/base/abci/abc.c:1539
+&cec,ABC9,src/base/abci/abc.c:1366
+cec,Verification,src/base/abci/abc.c:1215
+cexcut,Verification,src/base/abci/abc.c:1257
+&cexinfo,ABC9,src/base/abci/abc.c:1432
+cexload,Verification,src/base/abci/abc.c:1256
+cexmerge,Verification,src/base/abci/abc.c:1258
+cexsave,Verification,src/base/abci/abc.c:1255
+&cfraig,ABC9,src/base/abci/abc.c:1359
+&cfs,ABC9,src/base/abci/abc.c:1501
+cg,abc.rc alias,abc.rc
+&chainbmc,ABC9,src/base/abci/abc.c:1445
+@check,New word level,src/base/sn/snCom.c:877
+&choice,ABC9,src/base/abci/abc.c:1354
+choice,abc.rc alias,abc.rc
+choice2,abc.rc alias,abc.rc
+cl,abc.rc alias,abc.rc
+cleanup,Synthesis,src/base/abci/abc.c:979
+clockgate,Sequential,src/base/abci/abc.c:1204
+clp,"Synthesis, abc.rc alias",src/base/abci/abc.c:969<br>abc.rc
+&cof,ABC9,src/base/abci/abc.c:1304
+cof,Various,src/base/abci/abc.c:1076
+&cofs,ABC9,src/base/abci/abc.c:1305
+%collapse,Word level,src/base/wln/wlnCom.c:61
+@collapse,New word level,src/base/sn/snCom.c:878
+collapse,Synthesis,src/base/abci/abc.c:970
+comb,Various,src/base/abci/abc.c:1045
+&compare,ABC9,src/base/abci/abc.c:1429
+compress,abc.rc alias,abc.rc
+compress2,abc.rc alias,abc.rc
+&compress2rs,abc.rc alias,abc.rc
+compress2rs,abc.rc alias,abc.rc
+&compress3rs,ABC9,src/base/abci/abc.c:1331
+%cone,Word level,src/base/wlc/wlcCom.c:85
+&cone,ABC9,src/base/abci/abc.c:1434
+cone,Various,src/base/abci/abc.c:1073
+constr,Verification,src/base/abci/abc.c:1242
+cover,Various,src/base/abci/abc.c:1094
+cretime,Sequential,src/base/abci/abc.c:1189
+cs,abc.rc alias,abc.rc
+csweep,New AIG,src/base/abci/abc.c:1135
+cubeenum,Sequential,src/base/abci/abc.c:1211
+cubes,Various,src/base/abci/abc.c:1068
+cut,Various,src/base/abci/abc.c:1087
+&cuts,ABC9,src/base/abci/abc.c:1527
+&cycle,ABC9,src/base/abci/abc.c:1433
+cycle,Sequential,src/base/abci/abc.c:1198
+&dc2,ABC9,src/base/abci/abc.c:1332
+dc2,New AIG,src/base/abci/abc.c:1126
+&dc3,abc.rc alias,abc.rc
+&dc4,abc.rc alias,abc.rc
+dcec,Verification,src/base/abci/abc.c:1216
+&dch,ABC9,src/base/abci/abc.c:1412
+dch,New AIG,src/base/abci/abc.c:1128
+dchoice,New AIG,src/base/abci/abc.c:1127
+debug,Verification,src/base/abci/abc.c:1232
+&decla,ABC9,src/base/abci/abc.c:1467
+&deepsyn,ABC9,src/base/abci/abc.c:1472
+&demiter,ABC9,src/base/abci/abc.c:1461
+demiter,Various,src/base/abci/abc.c:1048
+dfraig,New AIG,src/base/abci/abc.c:1134
+dframes,Various,src/base/abci/abc.c:1060
+&dfs,ABC9,src/base/abci/abc.c:1307
+&dg,ABC9,src/base/abci/abc.c:1404
+&divide,ABC9,src/base/abci/abc.c:1528
+dnsize,SCL mapping,src/map/scl/scl.c:122
+double,Various,src/base/abci/abc.c:1095
+dprove,Verification,src/base/abci/abc.c:1218
+dress,Fraiging,src/base/abci/abc.c:1146
+dret,abc.rc alias,abc.rc
+dretime,Sequential,src/base/abci/abc.c:1187
+drf,New AIG,src/base/abci/abc.c:1125
+dropsat,Various,src/base/abci/abc.c:1054
+drw,New AIG,src/base/abci/abc.c:1124
+drwsat,New AIG,src/base/abci/abc.c:1129
+drwsat2,abc.rc alias,abc.rc
+dsat,Verification,src/base/abci/abc.c:1223
+&dsd,ABC9,src/base/abci/abc.c:1333
+dsd,Synthesis,src/base/abci/abc.c:984
+dsd_filter,DSD manager,src/base/abci/abc.c:1178
+dsd_free,DSD manager,src/base/abci/abc.c:1174
+dsd_load,DSD manager,src/base/abci/abc.c:1173
+dsd_match,DSD manager,src/base/abci/abc.c:1176
+dsd_merge,DSD manager,src/base/abci/abc.c:1177
+dsd_ps,DSD manager,src/base/abci/abc.c:1175
+dsd_save,DSD manager,src/base/abci/abc.c:1172
+&dsdb,ABC9,src/base/abci/abc.c:1373
+&dsdinfo,ABC9,src/base/abci/abc.c:1521
+dsec,Verification,src/base/abci/abc.c:1217
+dualrail,Verification,src/base/abci/abc.c:1260
+dump_equiv,Fraiging,src/base/abci/abc.c:1147
+dump_genlib,SCL mapping,src/map/scl/scl.c:111
+echo,Basic,src/base/cmd/cmd.c:97
+eco,Verification,src/base/abci/abc.c:1233
+&edge,ABC9,src/base/abci/abc.c:1392
+el,abc.rc alias,abc.rc
+eliminate,Synthesis,src/base/abci/abc.c:983
+elslim,ABC9,src/base/abci/abc.c:1537
+emap,SC mapping,src/map/emap/emap.c:40
+&embed,ABC9,src/base/abci/abc.c:1371
+empty,Basic,src/base/cmd/cmd.c:110
+&enable,ABC9,src/base/abci/abc.c:1328
+enlarge,Verification,src/base/abci/abc.c:1239
+&equiv,ABC9,src/base/abci/abc.c:1321
+&equiv2,ABC9,src/base/abci/abc.c:1322
+&equiv3,ABC9,src/base/abci/abc.c:1323
+&equiv_filter,ABC9,src/base/abci/abc.c:1365
+&equiv_mark,ABC9,src/base/abci/abc.c:1364
+&era,ABC9,src/base/abci/abc.c:1411
+esd,abc.rc alias,abc.rc
+&eslim,ABC9,src/base/abci/abc.c:1536
+&esop,ABC9,src/base/abci/abc.c:1468
+espresso,Various,src/base/abci/abc.c:1088
+exact,Synthesis,src/base/abci/abc.c:1027
+exdc_free,Various,src/base/abci/abc.c:1083
+exdc_get,Various,src/base/abci/abc.c:1084
+exdc_set,Various,src/base/abci/abc.c:1085
+&exmap,ABC9,src/base/abci/abc.c:1389
+&exorcism,ABC9,src/base/abci/abc.c:1469
+expand,Various,src/base/abci/abc.c:1069
+ext_seq_dcs,Various,src/base/abci/abc.c:1071
+&extract,ABC9,src/base/abci/abc.c:1337
+extract,Synthesis,src/base/abci/abc.c:1024
+extwin,Sequential,src/base/abci/abc.c:1205
+f,abc.rc alias,abc.rc
+&fadds,ABC9,src/base/abci/abc.c:1462
+&false,ABC9,src/base/abci/abc.c:1346
+faultclasses,Synthesis,src/base/abci/abc.c:1026
+&fftest,ABC9,src/base/abci/abc.c:1449
+&filter,ABC9,src/base/abci/abc.c:1362
+fix_aig,abc.rc alias,abc.rc
+fix_blif,abc.rc alias,abc.rc
+&fla_gla,Abstraction,src/base/abci/abc.c:1491
+&flow,ABC9,src/base/abci/abc.c:1374
+&flow2,ABC9,src/base/abci/abc.c:1375
+&flow3,ABC9,src/base/abci/abc.c:1376
+fold,Verification,src/base/abci/abc.c:1244
+fold2,Verification,src/base/abci/abc.c:1246
+&force,ABC9,src/base/abci/abc.c:1370
+fr,abc.rc alias,abc.rc
+&fraig,ABC9,src/base/abci/abc.c:1358
+fraig,Fraiging,src/base/abci/abc.c:1140
+fraig_clean,Fraiging,src/base/abci/abc.c:1144
+fraig_restore,Fraiging,src/base/abci/abc.c:1143
+fraig_store,Fraiging,src/base/abci/abc.c:1142
+fraig_sweep,Fraiging,src/base/abci/abc.c:1145
+fraig_trust,Fraiging,src/base/abci/abc.c:1141
+&frames,ABC9,src/base/abci/abc.c:1326
+frames,Various,src/base/abci/abc.c:1059
+fres,abc.rc alias,abc.rc
+fretime,Sequential,src/base/abci/abc.c:1188
+fs,abc.rc alias,abc.rc
+fsto,abc.rc alias,abc.rc
+ft,abc.rc alias,abc.rc
+&funabs,ABC9,src/base/abci/abc.c:1520
+funenum,Sequential,src/base/abci/abc.c:1213
+&funtrace,ABC9,src/base/abci/abc.c:1522
+&fx,ABC9,src/base/abci/abc.c:1336
+fx,Synthesis,src/base/abci/abc.c:981
+&fx_,abc.rc alias,abc.rc
+fxch,Synthesis,src/base/abci/abc.c:982
+g2p,abc.rc alias,abc.rc
+%gen,Word level,src/base/wlc/wlcCom.c:83
+&gen,ABC9,src/base/abci/abc.c:1500
+gen,Various,src/base/abci/abc.c:1089
+|gen,Two-level,src/base/pla/plaCom.c:62
+&gen_hie,ABC9,src/base/abci/abc.c:1506
+&genadder,ABC9,src/base/abci/abc.c:1517
+genat,Various,src/base/abci/abc.c:1091
+&gencex,ABC9,src/base/abci/abc.c:1510
+&gencomp,ABC9,src/base/abci/abc.c:1514
+genfsm,Various,src/base/abci/abc.c:1093
+&genlutcas,ABC9,src/base/abci/abc.c:1453
+&genmux,ABC9,src/base/abci/abc.c:1513
+&genneuron,ABC9,src/base/abci/abc.c:1516
+genpop,Various,src/base/abci/abc.c:1092
+&genprefix,ABC9,src/base/abci/abc.c:1518
+&genqbf,ABC9,src/base/abci/abc.c:1452
+&genrel,ABC9,src/base/abci/abc.c:1512
+&gensorter,ABC9,src/base/abci/abc.c:1515
+gentf,Various,src/base/abci/abc.c:1090
+&get,ABC9,src/base/abci/abc.c:1267
+&gla,Abstraction,src/base/abci/abc.c:1487
+&gla_derive,Abstraction,src/base/abci/abc.c:1484
+&gla_fla,Abstraction,src/base/abci/abc.c:1492
+&gla_refine,Abstraction,src/base/abci/abc.c:1485
+&gla_shrink,Abstraction,src/base/abci/abc.c:1486
+&gla_vta,Abstraction,src/base/abci/abc.c:1490
+glitch,Synthesis,src/base/abci/abc.c:994
+&glucose,ABC9,src/sat/glucose/AbcGlucoseCmd.cpp:60
+&glucose2,ABC9,src/sat/glucose2/AbcGlucoseCmd2.cpp:60
+&gprove,ABC9,src/base/abci/abc.c:1437
+%graft,Word level,src/base/wln/wlnCom.c:59
+help,Basic,src/base/cmd/cmd.c:104
+hi,"Basic, abc.rc alias",src/base/cmd/cmd.c:101<br>abc.rc
+%hierarchy,Word level,src/base/wln/wlnCom.c:60
+history,Basic,src/base/cmd/cmd.c:100
+&homoqbf,ABC9,src/base/abci/abc.c:1454
+ic,abc.rc alias,abc.rc
+&icec,ABC9,src/base/abci/abc.c:1367
+&icheck,ABC9,src/base/abci/abc.c:1447
+icut,New AIG,src/base/abci/abc.c:1122
+&if,ABC9,src/base/abci/abc.c:1377
+if,FPGA mapping,src/base/abci/abc.c:1169
+&if2,ABC9,src/base/abci/abc.c:1380
+&iff,ABC9,src/base/abci/abc.c:1378
+ifif,FPGA mapping,src/base/abci/abc.c:1170
+ifraig,New AIG,src/base/abci/abc.c:1133
+&iiff,ABC9,src/base/abci/abc.c:1379
+ind,Verification,src/base/abci/abc.c:1241
+indcut,Verification,src/base/abci/abc.c:1238
+init,Sequential,src/base/abci/abc.c:1181
+&init1,ABC9,src/base/abci/abc.c:1504
+&inse,ABC9,src/base/abci/abc.c:1457
+inswin,Sequential,src/base/abci/abc.c:1206
+int,Verification,src/base/abci/abc.c:1237
+inter,Various,src/base/abci/abc.c:1096
+inv_check,Word level,src/base/wlc/wlcCom.c:102
+inv_get,Word level,src/base/wlc/wlcCom.c:103
+inv_min,Word level,src/base/wlc/wlcCom.c:105
+inv_print,Word level,src/base/wlc/wlcCom.c:101
+inv_ps,Word level,src/base/wlc/wlcCom.c:100
+inv_put,Word level,src/base/wlc/wlcCom.c:104
+iprove,Verification,src/base/abci/abc.c:1231
+iresyn,New AIG,src/base/abci/abc.c:1131
+irw,New AIG,src/base/abci/abc.c:1123
+irws,New AIG,src/base/abci/abc.c:1130
+isat,New AIG,src/base/abci/abc.c:1132
+&iso,ABC9,src/base/abci/abc.c:1425
+iso,Verification,src/base/abci/abc.c:1262
+&isonpn,ABC9,src/base/abci/abc.c:1426
+&isost,ABC9,src/base/abci/abc.c:1427
+istrash,New AIG,src/base/abci/abc.c:1121
+&iwls21test,ABC9,src/base/abci/abc.c:1313
+&jf,ABC9,src/base/abci/abc.c:1382
+kcs,Liveness,src/base/abci/abc.c:1497
+&kf,ABC9,src/base/abci/abc.c:1383
+&kissat,Verification,src/base/abci/abc.c:1228
+l2s,Liveness,src/base/abci/abc.c:1494
+l2ssim,Liveness,src/base/abci/abc.c:1495
+l3s,Liveness,src/base/abci/abc.c:1496
+&lcorr,ABC9,src/base/abci/abc.c:1351
+lcorr,Sequential,src/base/abci/abc.c:1196
+leak2area,SCL mapping,src/map/scl/scl.c:108
+&lf,ABC9,src/base/abci/abc.c:1384
+&lneteval,ABC9,src/base/abci/abc.c:1396
+&lnetmap,ABC9,src/base/abci/abc.c:1406
+&lnetopt,ABC9,src/base/abci/abc.c:1397
+&lnetread,ABC9,src/base/abci/abc.c:1394
+&lnetsim,ABC9,src/base/abci/abc.c:1395
+&load,ABC9,src/base/abci/abc.c:1273
+load,Various,src/base/abci/abc.c:1265
+&load2,ABC9,src/base/abci/abc.c:1274
+load_plugin,Various,src/base/cmd/cmd.c:130
+&loadaig,ABC9,src/base/abci/abc.c:1275
+logic,Various,src/base/abci/abc.c:1044
+logicpush,Synthesis,src/base/abci/abc.c:992
+lp,abc.rc alias,abc.rc
+ls,Basic,src/base/cmd/cmd.c:114
+lutcas,Synthesis,src/base/abci/abc.c:1022
+lutcasdec,Synthesis,src/base/abci/abc.c:1021
+lutexact,Exact synthesis,src/base/abci/abc.c:1036
+lutmin,Synthesis,src/base/abci/abc.c:987
+lutpack,Synthesis,src/base/abci/abc.c:986
+majexact,Exact synthesis,src/base/abci/abc.c:1034
+majgen,Exact synthesis,src/base/abci/abc.c:1042
+map,SC mapping,src/base/abci/abc.c:1156
+@map_add,New word level,src/base/sn/snCom.c:881
+@map_cell,New word level,src/base/sn/snCom.c:890
+@map_dff,New word level,src/base/sn/snCom.c:882
+@map_dsp,New word level,src/base/sn/snCom.c:880
+@map_ff,New word level,src/base/sn/snCom.c:883
+@map_lut,New word level,src/base/sn/snCom.c:891
+@map_mem,New word level,src/base/sn/snCom.c:879
+@map_srl,New word level,src/base/sn/snCom.c:884
+match,Verification,src/base/abci/abc.c:1221
+&maxi,ABC9,src/base/abci/abc.c:1458
+maxsize,SCL mapping,src/map/scl/scl.c:120
+%memabs,Word level,src/base/wlc/wlcCom.c:89
+%memabs2,Word level,src/base/wlc/wlcCom.c:90
+merge,Synthesis,src/base/abci/abc.c:998
+|merge,Two-level,src/base/pla/plaCom.c:63
+&mesh,ABC9,src/base/abci/abc.c:1424
+&mf,ABC9,src/base/abci/abc.c:1385
+&mfs,ABC9,src/base/abci/abc.c:1470
+mfs,Synthesis,src/base/abci/abc.c:989
+mfs2,Synthesis,src/base/abci/abc.c:990
+mfs3,Synthesis,src/base/abci/abc.c:991
+&mfsd,ABC9,src/base/abci/abc.c:1471
+minisat,Various,src/base/abci/abc.c:1118
+minisimp,Various,src/base/abci/abc.c:1119
+minsize,SCL mapping,src/map/scl/scl.c:119
+&miter,ABC9,src/base/abci/abc.c:1347
+miter,Various,src/base/abci/abc.c:1046
+&miter2,ABC9,src/base/abci/abc.c:1348
+miter2,Various,src/base/abci/abc.c:1047
+&mlgen,ABC9,src/base/abci/abc.c:1311
+&mltest,ABC9,src/base/abci/abc.c:1312
+&move_names,ABC9,src/base/abci/abc.c:1269
+move_names,Various,src/base/abci/abc.c:1082
+&mprove,ABC9,src/base/abci/abc.c:1438
+&mulfind,ABC9,src/base/abci/abc.c:1523
+&mulfind3,ABC9,src/base/abci/abc.c:1524
+multi,Synthesis,src/base/abci/abc.c:977
+mux_struct,Synthesis,src/base/abci/abc.c:976
+&muxdec,ABC9,src/base/abci/abc.c:1294
+muxes,Various,src/base/abci/abc.c:1067
+&muxpos,ABC9,src/base/abci/abc.c:1292
+&muxstr,ABC9,src/base/abci/abc.c:1293
+mvsis,Various,src/base/cmd/cmd.c:123
+nck,Liveness,src/base/abci/abc.c:1498
+netexact,Exact synthesis,src/base/abci/abc.c:1040
+&nf,ABC9,src/base/abci/abc.c:1386
+node,Various,src/base/abci/abc.c:1074
+nodedup,Various,src/base/abci/abc.c:1099
+npnload,Various,src/base/abci/abc.c:1109
+npnsave,Various,src/base/abci/abc.c:1110
+&odc,ABC9,src/base/abci/abc.c:1511
+&of,ABC9,src/base/abci/abc.c:1387
+onehot,Sequential,src/base/abci/abc.c:1184
+@opt_mux,New word level,src/base/sn/snCom.c:885
+orchestrate,Synthesis,src/base/abci/abc.c:1028
+order,Various,src/base/abci/abc.c:1066
+orpos,Various,src/base/abci/abc.c:1049
+outdec,Various,src/base/abci/abc.c:1098
+&pack,ABC9,src/base/abci/abc.c:1391
+pathenum,Sequential,src/base/abci/abc.c:1212
+pcon,abc.rc alias,abc.rc
+pd,abc.rc alias,abc.rc
+pdr,Verification,src/base/abci/abc.c:1251
+%pdra,Word level,src/base/wlc/wlcCom.c:87
+&permute,ABC9,src/base/abci/abc.c:1416
+permute,Sequential,src/base/abci/abc.c:1209
+pex,abc.rc alias,abc.rc
+pf,"Printing, abc.rc alias",src/base/abci/abc.c:942<br>abc.rc
+&pfan,ABC9,src/base/abci/abc.c:1287
+pfan,"Printing, abc.rc alias",src/base/abci/abc.c:939<br>abc.rc
+pg,"Printing, abc.rc alias",src/base/abci/abc.c:955<br>abc.rc
+phase,Sequential,src/base/abci/abc.c:1202
+phase_map,SC mapping,src/base/abci/abc.c:1158
+pio,abc.rc alias,abc.rc
+&pipe,ABC9,src/base/abci/abc.c:1529
+pipe,Sequential,src/base/abci/abc.c:1185
+pk,abc.rc alias,abc.rc
+pl,abc.rc alias,abc.rc
+plat,abc.rc alias,abc.rc
+pm,abc.rc alias,abc.rc
+&pms,ABC9,src/base/abci/abc.c:1288
+&polyn,ABC9,src/base/abci/abc.c:1464
+&popart,ABC9,src/base/abci/abc.c:1436
+&posplit,ABC9,src/base/abci/abc.c:1415
+power,SCL mapping,src/map/scl/scl.c:114
+powerdown,Synthesis,src/base/abci/abc.c:996
+&poxsim,ABC9,src/base/abci/abc.c:1460
+%print,Word level,src/base/wln/wlnCom.c:63
+print_auto,Printing,src/base/abci/abc.c:953
+print_box,FPGA mapping,src/map/if/ifCom.c:68
+print_buf,SCL mapping,src/map/scl/scl.c:123
+print_cell,FPGA mapping,src/map/if/ifCom.c:65
+print_cone,Printing,src/base/abci/abc.c:960
+print_constr,SCL mapping,src/map/scl/scl.c:126
+print_delay,Printing,src/base/abci/abc.c:963
+print_dsd,Printing,src/base/abci/abc.c:959
+print_exdc,Printing,src/base/abci/abc.c:936
+print_factor,Printing,src/base/abci/abc.c:943
+print_fanio,Printing,src/base/abci/abc.c:940
+print_gates,Printing,src/base/abci/abc.c:956
+print_genlib,SC mapping,src/map/mio/mio.c:204
+print_gs,SCL mapping,src/map/scl/scl.c:112
+print_io,Printing,src/base/abci/abc.c:937
+print_kmap,Printing,src/base/abci/abc.c:954
+print_latch,Printing,src/base/abci/abc.c:938
+print_level,Printing,src/base/abci/abc.c:944
+print_lib,SCL mapping,src/map/scl/scl.c:107
+print_library,SC mapping,src/map/mio/mio.c:212
+print_lut,FPGA mapping,src/map/fpga/fpga.c:70<br>src/map/if/ifCom.c:62
+print_mffc,Printing,src/base/abci/abc.c:941
+print_mint,Printing,src/base/abci/abc.c:949
+print_miter,Printing,src/base/abci/abc.c:961
+print_npn,Printing,src/base/abci/abc.c:947
+&print_path,ABC9,src/base/abci/abc.c:1533
+print_profile,SC mapping,src/map/mio/mio.c:208
+print_sharing,Printing,src/base/abci/abc.c:957
+print_stats,Printing,src/base/abci/abc.c:935
+print_status,Printing,src/base/abci/abc.c:962
+print_supp,Printing,src/base/abci/abc.c:946
+print_symm,Printing,src/base/abci/abc.c:951
+print_tim,FPGA mapping,src/map/if/ifCom.c:70
+&print_truth,ABC9,src/base/abci/abc.c:1295
+print_unate,Printing,src/base/abci/abc.c:952
+print_xcut,Printing,src/base/abci/abc.c:958
+&prodadd,ABC9,src/base/abci/abc.c:1502
+%profile,Word level,src/base/wlc/wlcCom.c:95
+&profile,ABC9,src/base/abci/abc.c:1291
+prove,Verification,src/base/abci/abc.c:1230
+%ps,Word level,src/base/wlc/wlcCom.c:84
+&ps,ABC9,src/base/abci/abc.c:1286
+@ps,New word level,src/base/sn/snCom.c:893
+ps,"Printing, abc.rc alias",src/base/abci/abc.c:934<br>abc.rc
+|ps,Two-level,src/base/pla/plaCom.c:61
+psat,Verification,src/base/abci/abc.c:1229
+psb,abc.rc alias,abc.rc
+&psig,ABC9,src/base/abci/abc.c:1289
+psu,"Printing, abc.rc alias",src/base/abci/abc.c:945<br>abc.rc
+psy,abc.rc alias,abc.rc
+pun,abc.rc alias,abc.rc
+&put,ABC9,src/base/abci/abc.c:1268
+@put,New word level,src/base/sn/snCom.c:888
+&putontop,ABC9,src/base/abci/abc.c:1507
+putontop,Various,src/base/abci/abc.c:1058
+q,abc.rc alias,abc.rc
+&qbf,ABC9,src/base/abci/abc.c:1450
+qbf,New AIG,src/base/abci/abc.c:1137
+qreach,Various,src/base/abci/abc.c:1107
+qrel,Various,src/base/abci/abc.c:1106
+quit,Basic,src/base/cmd/cmd.c:98
+&qvar,ABC9,src/base/abci/abc.c:1451
+qvar,Various,src/base/abci/abc.c:1105
+&r,ABC9,src/base/abci/abc.c:1276
+r,abc.rc alias,abc.rc
+r2rs,abc.rc alias,abc.rc
+r3,abc.rc alias,abc.rc
+r3b,abc.rc alias,abc.rc
+r3f,abc.rc alias,abc.rc
+ra,abc.rc alias,abc.rc
+&randsyn,ABC9,src/base/abci/abc.c:1473
+range,Various,src/base/abci/abc.c:1075
+rb,abc.rc alias,abc.rc
+rd_inv,Synthesis,src/base/abci/abc.c:1018
+re,abc.rc alias,abc.rc
+reach,Various,src/base/abci/abc.c:1072
+&reachm,ABC9,src/base/abci/abc.c:1418
+&reachn,ABC9,src/base/abci/abc.c:1420
+&reachp,ABC9,src/base/abci/abc.c:1419
+&reachy,ABC9,src/base/abci/abc.c:1421
+%read,Word level,src/base/wlc/wlcCom.c:81
+&read,ABC9,src/base/abci/abc.c:1277
+@read,New word level,src/base/sn/snCom.c:876
+read,I/O,src/base/io/io.c:122
+|read,Two-level,src/base/pla/plaCom.c:59
+read_aiger,I/O,src/base/io/io.c:123
+read_baf,I/O,src/base/io/io.c:124
+read_bblif,I/O,src/base/io/io.c:125
+read_bench,I/O,src/base/io/io.c:128
+&read_blif,ABC9,src/base/abci/abc.c:1278
+read_blif,I/O,src/base/io/io.c:126
+read_blif_mv,I/O,src/base/io/io.c:127
+read_box,FPGA mapping,src/map/if/ifCom.c:67
+&read_cblif,ABC9,src/base/abci/abc.c:1279
+read_cell,FPGA mapping,src/map/if/ifCom.c:64
+read_cex,I/O,src/base/io/io.c:129
+read_cnf,I/O,src/base/io/io.c:138
+read_constr,SCL mapping,src/map/scl/scl.c:124
+read_eqn,I/O,src/base/io/io.c:132
+read_fins,I/O,src/base/io/io.c:133
+read_formula,I/O,src/base/io/io.c:130
+read_genlib,SC mapping,src/map/mio/mio.c:202
+&read_gig,I/O,src/base/io/io.c:141
+read_init,I/O,src/base/io/io.c:134
+read_json,I/O,src/base/io/io.c:142
+read_jsonc,I/O,src/base/io/io.c:143
+@read_lib,New word level,src/base/sn/snCom.c:889
+read_lib,SCL mapping,src/map/scl/scl.c:105
+read_library,SC mapping,src/map/mio/mio.c:210
+read_lut,FPGA mapping,src/map/fpga/fpga.c:69<br>src/map/if/ifCom.c:61
+&read_mm,I/O,src/base/io/io.c:147
+read_mm,I/O,src/base/io/io.c:146
+read_pla,I/O,src/base/io/io.c:135
+read_plamo,I/O,src/base/io/io.c:136
+read_profile,SC mapping,src/map/mio/mio.c:206
+read_rom,I/O,src/base/io/io.c:145
+read_scl,SCL mapping,src/map/scl/scl.c:109
+read_sf,I/O,src/base/io/io.c:144
+read_status,I/O,src/base/io/io.c:140
+&read_stg,ABC9,src/base/abci/abc.c:1280
+read_super,SC mapping,src/map/mapper/mapper.c:50
+read_truth,I/O,src/base/io/io.c:137
+&read_ver,ABC9,src/base/abci/abc.c:1281
+read_verilog,I/O,src/base/io/io.c:139
+rec_add3,Choicing,src/base/abci/abc.c:1152
+rec_dump3,Choicing,src/base/abci/abc.c:1153
+rec_merge3,Choicing,src/base/abci/abc.c:1154
+rec_ps3,Choicing,src/base/abci/abc.c:1151
+rec_start3,Choicing,src/base/abci/abc.c:1149
+rec_stop3,Choicing,src/base/abci/abc.c:1150
+recadd3,abc.rc alias,abc.rc
+recall,Basic,src/base/cmd/cmd.c:109
+reconcile,Verification,src/base/abci/abc.c:1253
+&reduce,ABC9,src/base/abci/abc.c:1363
+refactor,Synthesis,src/base/abci/abc.c:1012
+&regio,ABC9,src/base/abci/abc.c:1531
+removepo,Various,src/base/abci/abc.c:1053
+ren,abc.rc alias,abc.rc
+renamefiles,Basic,src/base/cmd/cmd.c:113
+renode,Synthesis,src/base/abci/abc.c:978
+reorder,Various,src/base/abci/abc.c:1064
+reset_constr,SCL mapping,src/map/scl/scl.c:127
+&reshape,ABC9,src/base/abci/abc.c:1341
+&resim,ABC9,src/base/abci/abc.c:1319
+restore,Various,src/base/abci/abc.c:1116
+&resub,ABC9,src/base/abci/abc.c:1340
+resub,Synthesis,src/base/abci/abc.c:1014
+resub_check,Synthesis,src/base/abci/abc.c:1017
+resub_core,Synthesis,src/base/abci/abc.c:1016
+resub_unate,Synthesis,src/base/abci/abc.c:1015
+resyn,abc.rc alias,abc.rc
+resyn2,abc.rc alias,abc.rc
+resyn2a,abc.rc alias,abc.rc
+&resyn2rs,abc.rc alias,abc.rc
+resyn2rs,abc.rc alias,abc.rc
+&resyn3,ABC9,src/base/abci/abc.c:1329
+resyn3,abc.rc alias,abc.rc
+&resyn3rs,ABC9,src/base/abci/abc.c:1330
+ret,abc.rc alias,abc.rc
+%retime,Word level,src/base/wlc/wlcCom.c:94
+&retime,ABC9,src/base/abci/abc.c:1327
+retime,Sequential,src/base/abci/abc.c:1186
+&reveng,ABC9,src/base/abci/abc.c:1430
+&rewire,ABC9,src/base/abci/abc.c:1403
+rewire,SC mapping,src/base/abci/abc.c:1165
+rewrite,Synthesis,src/base/abci/abc.c:1011
+&rex2gia,ABC9,src/base/abci/abc.c:1297
+&rexwalk,ABC9,src/base/abci/abc.c:1298
+rez,abc.rc alias,abc.rc
+rf,abc.rc alias,abc.rc
+rfz,abc.rc alias,abc.rc
+rh,abc.rc alias,abc.rc
+ri,abc.rc alias,abc.rc
+rl,abc.rc alias,abc.rc
+rlib,abc.rc alias,abc.rc
+rlibc,abc.rc alias,abc.rc
+rlut,abc.rc alias,abc.rc
+rp,abc.rc alias,abc.rc
+&rpm,ABC9,src/base/abci/abc.c:1413
+&rrr,ABC9,src/base/abci/abc.c:1402
+rs,abc.rc alias,abc.rc
+rsup,abc.rc alias,abc.rc
+rsz,abc.rc alias,abc.rc
+rt,abc.rc alias,abc.rc
+rty,abc.rc alias,abc.rc
+runeco,Synthesis,src/base/abci/abc.c:1006
+rungen,Synthesis,src/base/abci/abc.c:1007
+runsat,Synthesis,src/base/abci/abc.c:1005
+runscript,Synthesis,src/base/abci/abc.c:1008
+rv,abc.rc alias,abc.rc
+rvl,abc.rc alias,abc.rc
+rw,abc.rc alias,abc.rc
+rwsat,abc.rc alias,abc.rc
+rwz,abc.rc alias,abc.rc
+sa,abc.rc alias,abc.rc
+&sat,ABC9,src/base/abci/abc.c:1355
+sat,Verification,src/base/abci/abc.c:1222
+&sat3,Verification,src/base/abci/abc.c:1227
+&satclp,ABC9,src/base/abci/abc.c:1456
+satclp,Synthesis,src/base/abci/abc.c:971
+&satenum,ABC9,src/base/abci/abc.c:1356
+&satfx,ABC9,src/base/abci/abc.c:1455
+&satlut,ABC9,src/base/abci/abc.c:1393
+&satoko,Verification,src/base/abci/abc.c:1226
+satoko,Verification,src/base/abci/abc.c:1225
+&satsyn,ABC9,src/base/abci/abc.c:1474
+&sattest,ABC9,src/base/abci/abc.c:1448
+saucy3,Verification,src/base/abci/abc.c:1249
+&save,ABC9,src/base/abci/abc.c:1270
+save,Various,src/base/abci/abc.c:1264
+&save2,ABC9,src/base/abci/abc.c:1271
+&saveaig,ABC9,src/base/abci/abc.c:1272
+scandir,Basic,src/base/cmd/cmd.c:112
+&scl,ABC9,src/base/abci/abc.c:1350
+scl,abc.rc alias,abc.rc
+scleanup,Sequential,src/base/abci/abc.c:1197
+&scorr,ABC9,src/base/abci/abc.c:1352
+scorr,Sequential,src/base/abci/abc.c:1193
+&scorr2,ABC9,src/base/abci/abc.c:1353
+scrgen,Basic,src/base/cmd/cmd.c:115<br>src/base/cmd/cmd.c:117
+&semi,ABC9,src/base/abci/abc.c:1324
+send_aig,Various,src/base/abci/abc.c:1112
+send_status,Various,src/base/abci/abc.c:1113
+senseinput,Various,src/base/abci/abc.c:1108
+set,Basic,src/base/cmd/cmd.c:106
+&setregnum,ABC9,src/base/abci/abc.c:1300
+sgen,Basic,src/base/cmd/cmd.c:120
+share,abc.rc alias,abc.rc
+%short_names,Word level,src/base/wlc/wlcCom.c:96
+short_names,Various,src/base/abci/abc.c:1081
+%show,Word level,src/base/wlc/wlcCom.c:97
+&show,ABC9,src/base/abci/abc.c:1299
+show,Printing,src/base/abci/abc.c:965
+show_bdd,Printing,src/base/abci/abc.c:966
+show_cut,Printing,src/base/abci/abc.c:967
+&shrink,ABC9,src/base/abci/abc.c:1335
+&sif,ABC9,src/base/abci/abc.c:1381
+sif,abc.rc alias,abc.rc
+&sim,ABC9,src/base/abci/abc.c:1308
+sim,Sequential,src/base/abci/abc.c:1200
+&sim2,ABC9,src/base/abci/abc.c:1309
+&sim3,ABC9,src/base/abci/abc.c:1310
+sim3,Sequential,src/base/abci/abc.c:1201
+&sim_gen,ABC9,src/base/abci/abc.c:1317
+&sim_print,ABC9,src/base/abci/abc.c:1316
+&sim_read,ABC9,src/base/abci/abc.c:1314
+&sim_write,ABC9,src/base/abci/abc.c:1315
+&simap,ABC9,src/base/abci/abc.c:1388
+&simrsb,ABC9,src/base/abci/abc.c:1318
+simsec,Verification,src/base/abci/abc.c:1220
+sis,Various,src/base/cmd/cmd.c:122
+@slang,New word level,src/base/sn/snCom.c:875
+sleep,Basic,src/base/cmd/cmd.c:96
+&slice,ABC9,src/base/abci/abc.c:1435
+so,abc.rc alias,abc.rc
+&solver,Various,src/base/cmd/cmd.c:127
+&solver2,Various,src/base/cmd/cmd.c:128
+sop,Various,src/base/abci/abc.c:1061
+&sopb,ABC9,src/base/abci/abc.c:1372
+source,Basic,src/base/cmd/cmd.c:105
+sparsify,Synthesis,src/base/abci/abc.c:985
+&speci,ABC9,src/base/abci/abc.c:1320
+&speedup,ABC9,src/base/abci/abc.c:1410
+speedup,Synthesis,src/base/abci/abc.c:995
+&splitprove,ABC9,src/base/abci/abc.c:1439
+&splitsat,ABC9,src/base/abci/abc.c:1442
+splitsop,Various,src/base/abci/abc.c:1070
+&sprove,ABC9,src/base/abci/abc.c:1440
+&sprove2,ABC9,src/base/abci/abc.c:1441
+src_rs,abc.rc alias,abc.rc
+src_rw,abc.rc alias,abc.rc
+src_rws,abc.rc alias,abc.rc
+&srm,ABC9,src/base/abci/abc.c:1360
+&srm2,ABC9,src/base/abci/abc.c:1361
+ssw,abc.rc alias,abc.rc
+ssweep,Sequential,src/base/abci/abc.c:1192
+&st,ABC9,src/base/abci/abc.c:1301
+st,"Synthesis, abc.rc alias",src/base/abci/abc.c:972<br>abc.rc
+starter,Various,src/base/cmd/cmd.c:125
+&status,ABC9,src/base/abci/abc.c:1290
+@status,New word level,src/base/sn/snCom.c:894
+stime,SCL mapping,src/map/scl/scl.c:113
+@stitch,New word level,src/base/sn/snCom.c:887
+stochmap,SC mapping,src/base/abci/abc.c:1159
+&stochsyn,ABC9,src/base/abci/abc.c:1475
+&store,ABC9,src/base/abci/abc.c:1428
+&str_eco,ABC9,src/base/abci/abc.c:1509
+strash,Synthesis,src/base/abci/abc.c:973
+&struct,ABC9,src/base/abci/abc.c:1408
+super,SC mapping,src/map/super/super.c:50
+super2,SC mapping,src/map/super/super.c:51
+superc,SC mapping,src/base/abci/abc.c:1162
+supercl,SC mapping,src/base/abci/abc.c:1163
+sw,abc.rc alias,abc.rc
+&sw_,abc.rc alias,abc.rc
+swappos,Various,src/base/abci/abc.c:1052
+&sweep,ABC9,src/base/abci/abc.c:1369
+sweep,Synthesis,src/base/abci/abc.c:980
+&symfun,ABC9,src/base/abci/abc.c:1390
+symfun,Sequential,src/base/abci/abc.c:1207
+&syn2,ABC9,src/base/abci/abc.c:1342
+&syn3,ABC9,src/base/abci/abc.c:1343
+&syn4,ABC9,src/base/abci/abc.c:1344
+synch,Sequential,src/base/abci/abc.c:1203
+&synch2,ABC9,src/base/abci/abc.c:1345
+tempor,Verification,src/base/abci/abc.c:1240
+%test,Word level,src/base/wlc/wlcCom.c:98
+&test,ABC9,src/base/abci/abc.c:1534
+test,Various,src/base/abci/abc.c:1102
+|test,Two-level,src/base/pla/plaCom.c:64
+testcex,Verification,src/base/abci/abc.c:1250
+testcolor,Various,src/base/abci/abc.c:1101
+testdec,Synthesis,src/base/abci/abc.c:999
+testexact,Exact synthesis,src/base/abci/abc.c:1041
+testnpn,Synthesis,src/base/abci/abc.c:1000
+testrand,Synthesis,src/base/abci/abc.c:1004
+testrpo,LogiCS,src/base/abci/abc.c:1001
+testscorr,Sequential,src/base/abci/abc.c:1195
+testssw,Sequential,src/base/abci/abc.c:1194
+testsupp,Synthesis,src/base/abci/abc.c:1003
+testtruth,Synthesis,src/base/abci/abc.c:1002
+time,Basic,src/base/cmd/cmd.c:95
+&times,ABC9,src/base/abci/abc.c:1325
+timescale,SC mapping,src/base/abci/abc.c:1164
+&topand,ABC9,src/base/abci/abc.c:1302
+topand,Various,src/base/abci/abc.c:1079
+topmost,Various,src/base/abci/abc.c:1077
+topo,SCL mapping,src/map/scl/scl.c:115
+topoexact,Exact synthesis,src/base/abci/abc.c:1039
+tr0,abc.rc alias,abc.rc
+tr1,abc.rc alias,abc.rc
+&trace,ABC9,src/base/abci/abc.c:1409
+trace,Synthesis,src/base/abci/abc.c:993
+&transduction,ABC9,src/base/abci/abc.c:1400
+&transtoch,ABC9,src/base/abci/abc.c:1401
+&trim,ABC9,src/base/abci/abc.c:1306
+trim,Various,src/base/abci/abc.c:1080
+trt,abc.rc alias,abc.rc
+&ttopt,ABC9,src/base/abci/abc.c:1399
+twoexact,Exact synthesis,src/base/abci/abc.c:1035
+u,abc.rc alias,abc.rc
+%ufar,Word level,src/opt/ufar/UfarCmd.cpp:418
+&uif,ABC9,src/base/abci/abc.c:1431
+unalias,Basic,src/base/cmd/cmd.c:103
+&unate,ABC9,src/base/abci/abc.c:1296
+unbuffer,SCL mapping,src/map/scl/scl.c:116
+undc,Sequential,src/base/abci/abc.c:1183
+&undo,ABC9,src/base/abci/abc.c:1423
+undo,Basic,src/base/cmd/cmd.c:108
+unfold,Verification,src/base/abci/abc.c:1243
+unfold2,Verification,src/base/abci/abc.c:1245
+&unmap,ABC9,src/base/abci/abc.c:1407
+unmap,SC mapping,src/base/abci/abc.c:1160
+unpermute,Sequential,src/base/abci/abc.c:1210
+&unpipe,ABC9,src/base/abci/abc.c:1530
+unset,Basic,src/base/cmd/cmd.c:107
+upsize,SCL mapping,src/map/scl/scl.c:121
+v2p,abc.rc alias,abc.rc
+varmin,Synthesis,src/base/abci/abc.c:1025
+&verify,ABC9,src/base/abci/abc.c:1368
+version,Basic,src/base/cmd/cmd.c:119
+&vta,Abstraction,src/base/abci/abc.c:1488
+&vta_gla,Abstraction,src/base/abci/abc.c:1489
+&w,ABC9,src/base/abci/abc.c:1283
+w,abc.rc alias,abc.rc
+wa,abc.rc alias,abc.rc
+wb,abc.rc alias,abc.rc
+wc,abc.rc alias,abc.rc
+wh,abc.rc alias,abc.rc
+&window,ABC9,src/base/abci/abc.c:1519
+wl,abc.rc alias,abc.rc
+&wlut,ABC9,src/base/abci/abc.c:1285
+wp,abc.rc alias,abc.rc
+wrap,Various,src/base/abci/abc.c:1100
+%write,Word level,src/base/wlc/wlcCom.c:82
+&write,ABC9,src/base/abci/abc.c:1284
+@write,New word level,src/base/sn/snCom.c:892
+write,I/O,src/base/io/io.c:149
+|write,Two-level,src/base/pla/plaCom.c:60
+write_aiger,I/O,src/base/io/io.c:151
+write_aiger_cex,I/O,src/base/io/io.c:152
+write_baf,I/O,src/base/io/io.c:153
+write_bblif,I/O,src/base/io/io.c:154
+write_bench,I/O,src/base/io/io.c:157
+write_blif,I/O,src/base/io/io.c:155
+write_blif_mv,I/O,src/base/io/io.c:156
+write_book,I/O,src/base/io/io.c:158
+write_box,FPGA mapping,src/map/if/ifCom.c:69
+write_cellnet,I/O,src/base/io/io.c:159
+write_cex,I/O,src/base/io/io.c:160
+&write_cnf,I/O,src/base/io/io.c:162
+write_cnf,I/O,src/base/io/io.c:161
+write_constr,SCL mapping,src/map/scl/scl.c:125
+write_dot,I/O,src/base/io/io.c:163
+write_edgelist,I/O,src/base/io/io.c:165
+write_eqn,I/O,src/base/io/io.c:164
+write_genlib,SC mapping,src/map/mio/mio.c:203
+write_gml,I/O,src/base/io/io.c:167
+write_hie,I/O,src/base/io/io.c:150
+write_hmetis,I/O,src/base/io/io.c:169
+write_json,I/O,src/base/io/io.c:179
+write_jsonc,I/O,src/base/io/io.c:180
+write_lib,SCL mapping,src/map/scl/scl.c:106
+write_library,SC mapping,src/map/mio/mio.c:211
+&write_mm,I/O,src/base/io/io.c:183
+write_mm,I/O,src/base/io/io.c:182
+write_ntk,I/O,src/base/io/io.c:166
+write_pla,I/O,src/base/io/io.c:170
+write_profile,SC mapping,src/map/mio/mio.c:207
+&write_resub,I/O,src/base/io/io.c:181
+write_scl,SCL mapping,src/map/scl/scl.c:110
+write_smv,I/O,src/base/io/io.c:178
+write_sorter_cnf,I/O,src/base/io/io.c:173
+write_status,I/O,src/base/io/io.c:177
+&write_truth,I/O,src/base/io/io.c:175
+write_truth,I/O,src/base/io/io.c:174
+&write_truths,I/O,src/base/io/io.c:176
+&write_ver,ABC9,src/base/abci/abc.c:1282
+write_verilog,I/O,src/base/io/io.c:171
+wv,abc.rc alias,abc.rc
+xec,Synthesis,src/base/abci/abc.c:1009
+xsat,Verification,src/base/abci/abc.c:1224
+xsim,Sequential,src/base/abci/abc.c:1199
+%yosys,Word level,src/base/wln/wlnCom.c:58
+zero,Sequential,src/base/abci/abc.c:1182
+zeropo,Various,src/base/abci/abc.c:1051

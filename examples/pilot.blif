@@ -1,0 +1,37 @@
+.model pilot
+.inputs a b c d e f g h k sel
+.outputs match mux parity
+.names a b ab
+11 1
+.names ab c abc
+11 1
+.names abc d abcd
+11 1
+.names abcd e abcde
+11 1
+.names abcde f abcdef
+11 1
+.names abcdef g abcdefg
+11 1
+.names abcdefg h match
+11 1
+.names ab e x
+1- 1
+-1 1
+.names x g left
+11 1
+.names ab f y
+1- 1
+-1 1
+.names y h right
+11 1
+.names sel left right mux
+11- 1
+0-1 1
+.names c d cd_xor
+01 1
+10 1
+.names k cd_xor parity
+01 1
+10 1
+.end

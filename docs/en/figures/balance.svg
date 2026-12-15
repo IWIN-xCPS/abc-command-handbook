@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 238" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Four inputs, three ANDs, three levels in a chain or two in a tree</title>
+<rect width="640" height="238" rx="9" fill="#f4f8fd"/>
+<path d="M320 20V220" fill="none" stroke="#dae5f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="160" y="27" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="18">Chain · 3 levels</text>
+<text x="46" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">a</text>
+<text x="122" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">b</text>
+<text x="198" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">c</text>
+<text x="274" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">d</text>
+<text x="480" y="27" text-anchor="middle" font-weight="700" fill="#007261" font-size="18">Tree · 2 levels</text>
+<text x="366" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">a</text>
+<text x="442" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">b</text>
+<text x="518" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">c</text>
+<text x="594" y="55" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">d</text>
+<path d="M46 62V73H74V82 M122 62V73H94V82 M84 112V121H137V130 M198 62V121H157V130 M147 160V169H193V178 M274 62V169H213V178" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="55.0" y="82.0" width="58" height="30" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="84" y="103.27" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="19">∧</text>
+<rect x="118.0" y="130.0" width="58" height="30" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="147" y="151.27" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="19">∧</text>
+<rect x="174.0" y="178.0" width="58" height="30" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="203" y="199.27" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="19">∧</text>
+<path d="M366 62V73H394V82 M442 62V73H414V82 M518 62V73H546V82 M594 62V73H566V82 M404 112V121H470V130 M556 112V121H490V130" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="375.0" y="82.0" width="58" height="30" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="404" y="103.27" text-anchor="middle" font-weight="650" fill="#007261" font-size="19">∧</text>
+<rect x="527.0" y="82.0" width="58" height="30" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="556" y="103.27" text-anchor="middle" font-weight="650" fill="#007261" font-size="19">∧</text>
+<rect x="451.0" y="130.0" width="58" height="30" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="480" y="151.27" text-anchor="middle" font-weight="650" fill="#007261" font-size="19">∧</text>
+<path d="M203 208V221" fill="none" stroke="#1455bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M480 160V173" fill="none" stroke="#007261" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="203" cy="221" r="3" fill="#1455bb"/>
+<circle cx="480" cy="173" r="3" fill="#007261"/>
+<text x="480" y="211" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">Both use 3 AND gates</text>
+</svg>

@@ -1,0 +1,4139 @@
+[
+  {
+    "path": "commands/aig/addbuffs.md",
+    "declared": "addbuffs",
+    "title": "&addbuffs",
+    "stale_abc_c": true,
+    "blob_sha": "85f044f729bad8b1317ef5ee0712bd4ff5a16010"
+  },
+  {
+    "path": "commands/aig/addflop.md",
+    "declared": "addflop",
+    "title": "&addflop",
+    "stale_abc_c": true,
+    "blob_sha": "ef37c44bbb2a30339e262651d5d1f31713acddb3"
+  },
+  {
+    "path": "commands/aig/addpi.md",
+    "declared": "addpi",
+    "title": "&addpi",
+    "stale_abc_c": true,
+    "blob_sha": "e20af43aa1254570f669ece307d4aa9f238f457f"
+  },
+  {
+    "path": "commands/aig/aigaug.md",
+    "declared": "aigaug",
+    "title": "&aigaug",
+    "stale_abc_c": true,
+    "blob_sha": "5f48a9bda5fb60ab5ccd351705bd0d1a849d1eeb"
+  },
+  {
+    "path": "commands/aig/aigsim.md",
+    "declared": "aigsim",
+    "title": "&aigsim",
+    "stale_abc_c": true,
+    "blob_sha": "68a99d1f3ae7c61b168f09049ccefe8ba2856c3c"
+  },
+  {
+    "path": "commands/aig/allexact.md",
+    "declared": "allexact",
+    "title": "&allexact",
+    "stale_abc_c": true,
+    "blob_sha": "2fe75abc9c51c0cd40a26ca929ab967ae3c39fac"
+  },
+  {
+    "path": "commands/aig/andexact.md",
+    "declared": "andexact",
+    "title": "&andexact",
+    "stale_abc_c": true,
+    "blob_sha": "6c0278dd190cc2be9b5580eb35205ed69b4a40bf"
+  },
+  {
+    "path": "commands/aig/andpos.md",
+    "declared": "andpos",
+    "title": "&andpos",
+    "stale_abc_c": true,
+    "blob_sha": "507edab04c12b97afa2a4cfc898ae462d7a97560"
+  },
+  {
+    "path": "commands/aig/b.md",
+    "declared": "b",
+    "title": "&b",
+    "stale_abc_c": true,
+    "blob_sha": "cd2b4f3f62242580241e42c1bbe3c83763466c51"
+  },
+  {
+    "path": "commands/aig/balance.md",
+    "declared": "balance",
+    "title": "&balance",
+    "stale_abc_c": true,
+    "blob_sha": "2060e0cd1f74b58ba6a1a16dab36cbbefc1c209f"
+  },
+  {
+    "path": "commands/aig/bdd.md",
+    "declared": "bdd",
+    "title": "&bdd",
+    "stale_abc_c": true,
+    "blob_sha": "1f33b98de27e1f7de8aa453ba648fa98d9b69ea3"
+  },
+  {
+    "path": "commands/aig/bseval.md",
+    "declared": "bseval",
+    "title": "&bseval",
+    "stale_abc_c": true,
+    "blob_sha": "42eef3504e859cdafd33e1c98b71a121cef8c175"
+  },
+  {
+    "path": "commands/aig/care_set.md",
+    "declared": "care_set",
+    "title": "&care_set",
+    "stale_abc_c": true,
+    "blob_sha": "ebe642025c8025f8e9c27bbaf0c0fdf5d56ef2ed"
+  },
+  {
+    "path": "commands/aig/cascade.md",
+    "declared": "cascade",
+    "title": "&cascade",
+    "stale_abc_c": true,
+    "blob_sha": "0a1b854f6aed2f3af8a2bbbc6073ff7128b5d819"
+  },
+  {
+    "path": "commands/aig/cleanup.md",
+    "declared": "cleanup",
+    "title": "&cleanup",
+    "stale_abc_c": true,
+    "blob_sha": "d33ac7536957eeb6e1448b430f0a980782cb8b9d"
+  },
+  {
+    "path": "commands/aig/cof.md",
+    "declared": "cof",
+    "title": "&cof",
+    "stale_abc_c": true,
+    "blob_sha": "eae188ef946f7c7a409ef8b09cc439383e527e4c"
+  },
+  {
+    "path": "commands/aig/collapse.md",
+    "declared": "collapse",
+    "title": "&collapse",
+    "stale_abc_c": true,
+    "blob_sha": "39436ccda38f68da41035fc59a0e2525571a46e1"
+  },
+  {
+    "path": "commands/aig/csweep.md",
+    "declared": "csweep",
+    "title": "&csweep",
+    "stale_abc_c": true,
+    "blob_sha": "5a3977e72e2ba058f862dbd6f7084290bec7b7e1"
+  },
+  {
+    "path": "commands/aig/cubes.md",
+    "declared": "cubes",
+    "title": "&cubes",
+    "stale_abc_c": true,
+    "blob_sha": "af8b4ebb5275fdfc31ba30ff3c5062f9dfe0a075"
+  },
+  {
+    "path": "commands/aig/dc2.md",
+    "declared": "dc2",
+    "title": "&dc2",
+    "stale_abc_c": true,
+    "blob_sha": "6880c298e4944be29ffb91d0965d19a7c98caca9"
+  },
+  {
+    "path": "commands/aig/dch.md",
+    "declared": "dch",
+    "title": "&dch",
+    "stale_abc_c": true,
+    "blob_sha": "8efca638975f6c823beef0dce0c1add3dbf6f284"
+  },
+  {
+    "path": "commands/aig/dchoice.md",
+    "declared": "dchoice",
+    "title": "&dchoice",
+    "stale_abc_c": true,
+    "blob_sha": "a2a7ba3e37826a91ed22d5ece3299bd7bea5c6d4"
+  },
+  {
+    "path": "commands/aig/demiter.md",
+    "declared": "demiter",
+    "title": "&demiter",
+    "stale_abc_c": true,
+    "blob_sha": "4678286800e1fa8325e499d97fb20f8f32fd0fed"
+  },
+  {
+    "path": "commands/aig/dfraig.md",
+    "declared": "dfraig",
+    "title": "&dfraig",
+    "stale_abc_c": true,
+    "blob_sha": "ecc0b3f388e5943291ca5a4feacc4a6888b9d2c8"
+  },
+  {
+    "path": "commands/aig/dframes.md",
+    "declared": "dframes",
+    "title": "&dframes",
+    "stale_abc_c": true,
+    "blob_sha": "6ec873fc7c6a2ecaaf54dee3f9bee3ffed98fef7"
+  },
+  {
+    "path": "commands/aig/double.md",
+    "declared": "double",
+    "title": "&double",
+    "stale_abc_c": true,
+    "blob_sha": "9c3836adfe42c7454628758caf655c37dced7e51"
+  },
+  {
+    "path": "commands/aig/dress.md",
+    "declared": "dress",
+    "title": "&dress",
+    "stale_abc_c": true,
+    "blob_sha": "0384bbfbde7ac3457b87f8f6f9414fb757387a6b"
+  },
+  {
+    "path": "commands/aig/dropsat.md",
+    "declared": "dropsat",
+    "title": "dropsat",
+    "stale_abc_c": true,
+    "blob_sha": "a42b9e967ee8b5d761cf6ff20d1d86fa3eb59b99"
+  },
+  {
+    "path": "commands/aig/drw.md",
+    "declared": "drw",
+    "title": "&drw",
+    "stale_abc_c": true,
+    "blob_sha": "31601501dce266abd2aed3c7b3eb2092039db18f"
+  },
+  {
+    "path": "commands/aig/drwsat.md",
+    "declared": "drwsat",
+    "title": "&drwsat",
+    "stale_abc_c": true,
+    "blob_sha": "f92f61efba2c073d12017764446d0b46c1d18e44"
+  },
+  {
+    "path": "commands/aig/dump_equiv.md",
+    "declared": "dump_equiv",
+    "title": "&dump_equiv",
+    "stale_abc_c": true,
+    "blob_sha": "dabbc4171d48fc6a93943aa93f22397109ec0052"
+  },
+  {
+    "path": "commands/aig/eliminate.md",
+    "declared": "eliminate",
+    "title": "&eliminate",
+    "stale_abc_c": true,
+    "blob_sha": "0b32e341b108b4b9c675cdbbd9e90a01a2580373"
+  },
+  {
+    "path": "commands/aig/exdc_free.md",
+    "declared": "exdc_free",
+    "title": "exdc_free",
+    "stale_abc_c": true,
+    "blob_sha": "13e5c9f0aedf63f488e2a2d15ea35bffadd1965d"
+  },
+  {
+    "path": "commands/aig/exdc_get.md",
+    "declared": "exdc_get",
+    "title": "exdc_get",
+    "stale_abc_c": true,
+    "blob_sha": "6b77f313e241f1338f876dc5ad46473ae0a8178c"
+  },
+  {
+    "path": "commands/aig/exdc_set.md",
+    "declared": "exdc_set",
+    "title": "exdc_set",
+    "stale_abc_c": true,
+    "blob_sha": "076d659d499613a94d330310db1427d9bc06f858"
+  },
+  {
+    "path": "commands/aig/fraig.md",
+    "declared": "fraig",
+    "title": "&fraig",
+    "stale_abc_c": true,
+    "blob_sha": "91217110fca8c38edc8fb6fc49b533ac34453fa5"
+  },
+  {
+    "path": "commands/aig/fraig_clean.md",
+    "declared": "fraig_clean",
+    "title": "&fraig_clean",
+    "stale_abc_c": true,
+    "blob_sha": "e471ae10c9b2196b9ee1870fe94b39c06846531f"
+  },
+  {
+    "path": "commands/aig/fraig_restore.md",
+    "declared": "fraig_restore",
+    "title": "&fraig_restore",
+    "stale_abc_c": true,
+    "blob_sha": "84d7ac2bfeb10d50e9dba99efe265c5096b27275"
+  },
+  {
+    "path": "commands/aig/fraig_store.md",
+    "declared": "fraig_store",
+    "title": "&fraig_store",
+    "stale_abc_c": true,
+    "blob_sha": "c2ccc1ab128e9c0bc8a017561b1bbce3c866843b"
+  },
+  {
+    "path": "commands/aig/fraig_sweep.md",
+    "declared": "fraig_sweep",
+    "title": "&fraig_sweep",
+    "stale_abc_c": true,
+    "blob_sha": "0cf49072c63e1e8cc38791143ce07cf6883c1638"
+  },
+  {
+    "path": "commands/aig/fraig_trust.md",
+    "declared": "fraig_trust",
+    "title": "&fraig_trust",
+    "stale_abc_c": true,
+    "blob_sha": "99ffdcd950feeaa0f878e8f210dc214016f5d765"
+  },
+  {
+    "path": "commands/aig/frames.md",
+    "declared": "frames",
+    "title": "frames",
+    "stale_abc_c": true,
+    "blob_sha": "35b0039163194c2a0c0bfe8bc0d7b7144b9fb808"
+  },
+  {
+    "path": "commands/aig/icut.md",
+    "declared": "icut",
+    "title": "&icut",
+    "stale_abc_c": true,
+    "blob_sha": "f5f10aaf848a27de3179d541f70dee774edc8605"
+  },
+  {
+    "path": "commands/aig/ifraig.md",
+    "declared": "ifraig",
+    "title": "&ifraig",
+    "stale_abc_c": true,
+    "blob_sha": "445d1ccd2d179bbcf660a03a5483bd4857b30f14"
+  },
+  {
+    "path": "commands/aig/iresyn.md",
+    "declared": "iresyn",
+    "title": "&iresyn",
+    "stale_abc_c": true,
+    "blob_sha": "6b7c138decdb935ae918fda91537bffd8e018c53"
+  },
+  {
+    "path": "commands/aig/irw.md",
+    "declared": "irw",
+    "title": "&irw",
+    "stale_abc_c": true,
+    "blob_sha": "d104a909047f63468aa8f48119989528f1e9ab5e"
+  },
+  {
+    "path": "commands/aig/irws.md",
+    "declared": "irws",
+    "title": "&irws",
+    "stale_abc_c": true,
+    "blob_sha": "26b744b7705ae6cc474dc58d64b14a962968c0f4"
+  },
+  {
+    "path": "commands/aig/isat.md",
+    "declared": "isat",
+    "title": "&isat",
+    "stale_abc_c": true,
+    "blob_sha": "895328df63160e986b92ce3a63fb7a69773ca7e8"
+  },
+  {
+    "path": "commands/aig/istrash.md",
+    "declared": "istrash",
+    "title": "&istrash",
+    "stale_abc_c": true,
+    "blob_sha": "c978cbf318d53eb0113924cef0f00a034c2d8af4"
+  },
+  {
+    "path": "commands/aig/load.md",
+    "declared": "load",
+    "title": "load",
+    "stale_abc_c": true,
+    "blob_sha": "b32819cb6f541cb9939b63964b83460815aa0121"
+  },
+  {
+    "path": "commands/aig/logic.md",
+    "declared": "logic",
+    "title": "logic",
+    "stale_abc_c": true,
+    "blob_sha": "254a7634f00042c940602b23085c46f2c50129d8"
+  },
+  {
+    "path": "commands/aig/lutcas.md",
+    "declared": "lutcas",
+    "title": "&lutcas",
+    "stale_abc_c": true,
+    "blob_sha": "0ceeb75ab3c00670df8a370d64f86d6105059c42"
+  },
+  {
+    "path": "commands/aig/lutcasdec.md",
+    "declared": "lutcasdec",
+    "title": "&lutcasdec",
+    "stale_abc_c": true,
+    "blob_sha": "ef5a48cdf4dd62803384b31d41c5ed5a67f63f2a"
+  },
+  {
+    "path": "commands/aig/lutmin.md",
+    "declared": "lutmin",
+    "title": "&lutmin",
+    "stale_abc_c": true,
+    "blob_sha": "3ea46ae9d27d1da6bda6af5a9eeb38729b645cec"
+  },
+  {
+    "path": "commands/aig/lutpack.md",
+    "declared": "lutpack",
+    "title": "&lutpack",
+    "stale_abc_c": true,
+    "blob_sha": "d2be35c92c6128f594ea0495f97f491e6e0f8048"
+  },
+  {
+    "path": "commands/aig/multi.md",
+    "declared": "multi",
+    "title": "&multi",
+    "stale_abc_c": true,
+    "blob_sha": "0f5f6fd5784105b6c037981f6be5d804c7a5cd46"
+  },
+  {
+    "path": "commands/aig/mux_struct.md",
+    "declared": "mux_struct",
+    "title": "&mux_struct",
+    "stale_abc_c": true,
+    "blob_sha": "d9728ba1753c60919d2201a0f973a63691bf4cb8"
+  },
+  {
+    "path": "commands/aig/muxes.md",
+    "declared": "muxes",
+    "title": "muxes",
+    "stale_abc_c": true,
+    "blob_sha": "ec1063c02d65a07b22403a8035b1c717db9b4f11"
+  },
+  {
+    "path": "commands/aig/node.md",
+    "declared": "node",
+    "title": "node",
+    "stale_abc_c": true,
+    "blob_sha": "3ca460075d476e9e222c4ce12844b080ad7b0782"
+  },
+  {
+    "path": "commands/aig/npnload.md",
+    "declared": "npnload",
+    "title": "npnload",
+    "stale_abc_c": true,
+    "blob_sha": "950ca3d326e0551ad6e3192fc3e03fe95ca0365e"
+  },
+  {
+    "path": "commands/aig/npnsave.md",
+    "declared": "npnsave",
+    "title": "npnsave",
+    "stale_abc_c": true,
+    "blob_sha": "a20b22a9bef40706821d97be8a6efb8d6390ea7c"
+  },
+  {
+    "path": "commands/aig/order.md",
+    "declared": "order",
+    "title": "order",
+    "stale_abc_c": true,
+    "blob_sha": "8bb72999f20b80f3d302d9a2e82036faf9dc7d9d"
+  },
+  {
+    "path": "commands/aig/orpos.md",
+    "declared": "orpos",
+    "title": "orpos",
+    "stale_abc_c": true,
+    "blob_sha": "e19444c40129ae8d1cc3b9e0c7fac2326b057cb8"
+  },
+  {
+    "path": "commands/aig/outdec.md",
+    "declared": "outdec",
+    "title": "outdec",
+    "stale_abc_c": true,
+    "blob_sha": "4af8916b46ae0e648399cda1dcdc542c7523aeda"
+  },
+  {
+    "path": "commands/aig/pipe_gen.md",
+    "declared": "|gen",
+    "title": "&|gen",
+    "stale_abc_c": false,
+    "blob_sha": "ec14e36da829add3ac05dc005a7c4695799021c8"
+  },
+  {
+    "path": "commands/aig/pipe_merge.md",
+    "declared": "|merge",
+    "title": "&|merge",
+    "stale_abc_c": false,
+    "blob_sha": "f57efcf44d56b8c75650dcab4aedabf3f8fd53ed"
+  },
+  {
+    "path": "commands/aig/pipe_ps.md",
+    "declared": "|ps",
+    "title": "&|ps",
+    "stale_abc_c": false,
+    "blob_sha": "8aa35370b538b12ef2462811a28079245b789cb7"
+  },
+  {
+    "path": "commands/aig/pipe_test.md",
+    "declared": "|test",
+    "title": "&|test",
+    "stale_abc_c": false,
+    "blob_sha": "0f64e226942603fdace15d42e2e01ec7e22e7fe6"
+  },
+  {
+    "path": "commands/aig/qbf.md",
+    "declared": "qbf",
+    "title": "&qbf",
+    "stale_abc_c": true,
+    "blob_sha": "6fc8148900f8a2ab1c2a316bd64be33baa80b892"
+  },
+  {
+    "path": "commands/aig/qreach.md",
+    "declared": "qreach",
+    "title": "qreach",
+    "stale_abc_c": true,
+    "blob_sha": "8de922e66c522a672ec06737c9d5729045bc70f0"
+  },
+  {
+    "path": "commands/aig/qrel.md",
+    "declared": "qrel",
+    "title": "qrel",
+    "stale_abc_c": true,
+    "blob_sha": "d06382802b1658ecd46a8601af72ed8ba4e873c1"
+  },
+  {
+    "path": "commands/aig/range.md",
+    "declared": "range",
+    "title": "range",
+    "stale_abc_c": true,
+    "blob_sha": "5b1f0d7d67d80e157560987ab72488d782a87c53"
+  },
+  {
+    "path": "commands/aig/reach.md",
+    "declared": "reach",
+    "title": "reach",
+    "stale_abc_c": true,
+    "blob_sha": "2a2d71040c89446eeaf58320b9acada9454daff6"
+  },
+  {
+    "path": "commands/aig/rec_add3.md",
+    "declared": "rec_add3",
+    "title": "&rec_add3",
+    "stale_abc_c": true,
+    "blob_sha": "6f39a87e4d92124c751ccf26252d88d7fc184d71"
+  },
+  {
+    "path": "commands/aig/rec_ps3.md",
+    "declared": "rec_ps3",
+    "title": "&rec_ps3",
+    "stale_abc_c": true,
+    "blob_sha": "e386d0b783e4eb28e1a576f7b447c51332ea59d4"
+  },
+  {
+    "path": "commands/aig/rec_start3.md",
+    "declared": "rec_start3",
+    "title": "&rec_start3",
+    "stale_abc_c": true,
+    "blob_sha": "48cb7f9fa7196868732b1d8bd39354997eff64de"
+  },
+  {
+    "path": "commands/aig/rec_stop3.md",
+    "declared": "rec_stop3",
+    "title": "&rec_stop3",
+    "stale_abc_c": true,
+    "blob_sha": "f614ca28d3596e747abb99ee82d5128910bed101"
+  },
+  {
+    "path": "commands/aig/refactor.md",
+    "declared": "refactor",
+    "title": "&refactor",
+    "stale_abc_c": true,
+    "blob_sha": "7a73ebc5382e6b97802f4a99242a3e18ab708757"
+  },
+  {
+    "path": "commands/aig/removepo.md",
+    "declared": "removepo",
+    "title": "removepo",
+    "stale_abc_c": true,
+    "blob_sha": "e6fa0270cd274e6a7ce1ba0a2c39f07983e3d07b"
+  },
+  {
+    "path": "commands/aig/reorder.md",
+    "declared": "reorder",
+    "title": "reorder",
+    "stale_abc_c": true,
+    "blob_sha": "3c533eb1e5fff385b03d49e5bf07b6663e0a3931"
+  },
+  {
+    "path": "commands/aig/restore.md",
+    "declared": "restore",
+    "title": "restore",
+    "stale_abc_c": true,
+    "blob_sha": "950c5bc22854354e567675c48b05764b1c6fcb77"
+  },
+  {
+    "path": "commands/aig/restructure.md",
+    "declared": "restructure",
+    "title": "&restructure",
+    "stale_abc_c": true,
+    "blob_sha": "57ea87dfd16825772ad63f4ac9543981f6e04b69"
+  },
+  {
+    "path": "commands/aig/resub.md",
+    "declared": "resub",
+    "title": "&resub",
+    "stale_abc_c": true,
+    "blob_sha": "b4098f10736788f3c1c91623a98df915de57aa04"
+  },
+  {
+    "path": "commands/aig/resub_check.md",
+    "declared": "resub_check",
+    "title": "&resub_check",
+    "stale_abc_c": true,
+    "blob_sha": "baf610292e9fedab290afa482320fcd10801b236"
+  },
+  {
+    "path": "commands/aig/resub_core.md",
+    "declared": "resub_core",
+    "title": "&resub_core",
+    "stale_abc_c": true,
+    "blob_sha": "a86296f75ad46b5b73f2640f0ca076bb894be5ad"
+  },
+  {
+    "path": "commands/aig/resub_unate.md",
+    "declared": "resub_unate",
+    "title": "&resub_unate",
+    "stale_abc_c": true,
+    "blob_sha": "1f4e7badd306cb11ff545e0733e3edc7d9338aa3"
+  },
+  {
+    "path": "commands/aig/rewire.md",
+    "declared": "rewire",
+    "title": "&rewire",
+    "stale_abc_c": true,
+    "blob_sha": "182ca6cb2aab81696ecb519b2c20fbd9fd5430cd"
+  },
+  {
+    "path": "commands/aig/rewrite.md",
+    "declared": "rewrite",
+    "title": "&rewrite",
+    "stale_abc_c": true,
+    "blob_sha": "276e2c1f2dc17f5efbfd23a3154674646753cc83"
+  },
+  {
+    "path": "commands/aig/senseinput.md",
+    "declared": "senseinput",
+    "title": "senseinput",
+    "stale_abc_c": true,
+    "blob_sha": "4758ce8b571828a64a320cecd82e0bb1121765e9"
+  },
+  {
+    "path": "commands/aig/sop.md",
+    "declared": "sop",
+    "title": "sop",
+    "stale_abc_c": true,
+    "blob_sha": "cab73e48d4e64b38a06a40a46a25ed5cf1b6a890"
+  },
+  {
+    "path": "commands/aig/splitsop.md",
+    "declared": "splitsop",
+    "title": "splitsop",
+    "stale_abc_c": true,
+    "blob_sha": "6937511bf0e0061ec87a28eb35ffe2b054c1cd8b"
+  },
+  {
+    "path": "commands/aig/st.md",
+    "declared": "st",
+    "title": "&st",
+    "stale_abc_c": true,
+    "blob_sha": "3a56ac83b444af100134bb8bd906919b3dedd197"
+  },
+  {
+    "path": "commands/aig/strash.md",
+    "declared": "strash",
+    "title": "&strash",
+    "stale_abc_c": true,
+    "blob_sha": "c6c0c5beaf3e509d4623ba899dfdfebe5e608707"
+  },
+  {
+    "path": "commands/aig/swappos.md",
+    "declared": "swappos",
+    "title": "swappos",
+    "stale_abc_c": true,
+    "blob_sha": "ce30cdd60d3e9a00a6416e798ceaebf7c99d9727"
+  },
+  {
+    "path": "commands/aig/sweep.md",
+    "declared": "sweep",
+    "title": "&sweep",
+    "stale_abc_c": true,
+    "blob_sha": "ed78dbba79cbf69984a153ee6a19c623e9100ed1"
+  },
+  {
+    "path": "commands/aig/topo.md",
+    "declared": "topo",
+    "title": "&topo",
+    "stale_abc_c": false,
+    "blob_sha": "fed0a9ff7765fac1ba7ad5983ea6f4336f1cc3ef"
+  },
+  {
+    "path": "commands/aig/varmin.md",
+    "declared": "varmin",
+    "title": "&varmin",
+    "stale_abc_c": true,
+    "blob_sha": "1b0dc199b669ac8679a7e8189f47ef1af8e1aac6"
+  },
+  {
+    "path": "commands/aig/xec.md",
+    "declared": "xec",
+    "title": "&xec",
+    "stale_abc_c": true,
+    "blob_sha": "032c7cdffd8339f0b137af73d37196b4eb62fc5b"
+  },
+  {
+    "path": "commands/aig/zeropo.md",
+    "declared": "zeropo",
+    "title": "zeropo",
+    "stale_abc_c": true,
+    "blob_sha": "dbcc739ad0afcffcf3d06e1bfe85ade028e3f816"
+  },
+  {
+    "path": "commands/gia/acec.md",
+    "declared": "&acec",
+    "title": "&acec",
+    "stale_abc_c": true,
+    "blob_sha": "fb2c22a0f28c5be13346c5627310ce521bd73d57"
+  },
+  {
+    "path": "commands/gia/add1hot.md",
+    "declared": "&add1hot",
+    "title": "&add1hot",
+    "stale_abc_c": true,
+    "blob_sha": "5960cabfaa9ad67654871ae9699b696a41883250"
+  },
+  {
+    "path": "commands/gia/addflop.md",
+    "declared": "&addflop",
+    "title": "&addflop",
+    "stale_abc_c": true,
+    "blob_sha": "cbca2d8f67b0fdf7b675f44b02cee0ceb8348b9c"
+  },
+  {
+    "path": "commands/gia/adv_sim_gen.md",
+    "declared": "&adv_sim_gen",
+    "title": "&adv_sim_gen",
+    "stale_abc_c": true,
+    "blob_sha": "e7b4447415dc2ab2006201dd769781c2ca583af0"
+  },
+  {
+    "path": "commands/gia/andcare.md",
+    "declared": "&andcare",
+    "title": "&andcare",
+    "stale_abc_c": true,
+    "blob_sha": "3728e3ccec926bf708773cbee2a925997cf897fc"
+  },
+  {
+    "path": "commands/gia/anorm.md",
+    "declared": "&anorm",
+    "title": "&anorm",
+    "stale_abc_c": true,
+    "blob_sha": "aa0cbda14acaacd63e1c4697787dfe8c24124608"
+  },
+  {
+    "path": "commands/gia/append.md",
+    "declared": "&append",
+    "title": "&append",
+    "stale_abc_c": true,
+    "blob_sha": "a44edf5f4c1fa2a73a33f30ec4e2e966c73a2a03"
+  },
+  {
+    "path": "commands/gia/b.md",
+    "declared": "&b",
+    "title": "&b",
+    "stale_abc_c": true,
+    "blob_sha": "ceabd2a0018fb89181bf231df0a5a605cbb3946a"
+  },
+  {
+    "path": "commands/gia/bidec.md",
+    "declared": "&bidec",
+    "title": "&bidec",
+    "stale_abc_c": true,
+    "blob_sha": "adf264089f3856eb2b137b6ff6492c9e19b83083"
+  },
+  {
+    "path": "commands/gia/blut.md",
+    "declared": "&blut",
+    "title": "&blut",
+    "stale_abc_c": true,
+    "blob_sha": "25037edab391f5d67ad5c2ae96634fae1b9e3e9f"
+  },
+  {
+    "path": "commands/gia/bmc.md",
+    "declared": "&bmc",
+    "title": "&bmc",
+    "stale_abc_c": true,
+    "blob_sha": "13f7018caed0d1282bf47329a668f750e572ea71"
+  },
+  {
+    "path": "commands/gia/bmci.md",
+    "declared": "&bmci",
+    "title": "&bmci",
+    "stale_abc_c": true,
+    "blob_sha": "ee9d38e953b3531c86ece4a0f914d7e8828de7ec"
+  },
+  {
+    "path": "commands/gia/bmcs.md",
+    "declared": "&bmcs",
+    "title": "&bmcs",
+    "stale_abc_c": true,
+    "blob_sha": "454380febbbd3138a455f7e4cd39071cc7833b52"
+  },
+  {
+    "path": "commands/gia/bmiter.md",
+    "declared": "&bmiter",
+    "title": "&bmiter",
+    "stale_abc_c": true,
+    "blob_sha": "fe6fe7598de0f9e27b2fb79d9024ae25ac41e0e0"
+  },
+  {
+    "path": "commands/gia/cec.md",
+    "declared": "&cec",
+    "title": "&cec",
+    "stale_abc_c": true,
+    "blob_sha": "01a98f9f2c0729b554cc8851a984d0c06922b134"
+  },
+  {
+    "path": "commands/gia/cexinfo.md",
+    "declared": "&cexinfo",
+    "title": "&cexinfo",
+    "stale_abc_c": true,
+    "blob_sha": "6fa0677d99c09148f2197f9b033b17faac4888ee"
+  },
+  {
+    "path": "commands/gia/cfraig.md",
+    "declared": "&cfraig",
+    "title": "&cfraig",
+    "stale_abc_c": true,
+    "blob_sha": "f45e17d2e25731dcae2fe28a2f1b941815d025df"
+  },
+  {
+    "path": "commands/gia/cfs.md",
+    "declared": "&cfs",
+    "title": "&cfs",
+    "stale_abc_c": true,
+    "blob_sha": "ffd237802a06e92eea6c757bcc11336c5c6a7c6b"
+  },
+  {
+    "path": "commands/gia/chainbmc.md",
+    "declared": "&chainbmc",
+    "title": "&chainbmc",
+    "stale_abc_c": true,
+    "blob_sha": "d2cb3f5720eda38f3fb6c2e38034fd92ea3a6142"
+  },
+  {
+    "path": "commands/gia/choice.md",
+    "declared": "&choice",
+    "title": "&choice",
+    "stale_abc_c": true,
+    "blob_sha": "b063cc9e9cfb37ba456609f88cc24c346e7f4fcc"
+  },
+  {
+    "path": "commands/gia/cof.md",
+    "declared": "&cof",
+    "title": "&cof",
+    "stale_abc_c": true,
+    "blob_sha": "912a0c883fe403da90123cc5533b8ace324efa7b"
+  },
+  {
+    "path": "commands/gia/cofs.md",
+    "declared": "&cofs",
+    "title": "&cofs",
+    "stale_abc_c": true,
+    "blob_sha": "53b474eb6dc5ef9e9b02bf7eca562b72c5083fab"
+  },
+  {
+    "path": "commands/gia/compare.md",
+    "declared": "&compare",
+    "title": "&compare",
+    "stale_abc_c": true,
+    "blob_sha": "cb97997de728b7d9c309e63563053c7cd590f19f"
+  },
+  {
+    "path": "commands/gia/compress3rs.md",
+    "declared": "&compress3rs",
+    "title": "&compress3rs",
+    "stale_abc_c": true,
+    "blob_sha": "c7fa71bd01be9597cd151f73598c18b6da9669fa"
+  },
+  {
+    "path": "commands/gia/cone.md",
+    "declared": "&cone",
+    "title": "&cone",
+    "stale_abc_c": true,
+    "blob_sha": "e3c509b8ed94abf48534f8b0d383325feac41ff5"
+  },
+  {
+    "path": "commands/gia/cut.md",
+    "declared": "&cut",
+    "title": "&cut",
+    "stale_abc_c": true,
+    "blob_sha": "951e356913d676fd13c8d7dffd7bd395af4d2805"
+  },
+  {
+    "path": "commands/gia/cuts.md",
+    "declared": "&cuts",
+    "title": "&cuts",
+    "stale_abc_c": true,
+    "blob_sha": "b05ca01d171e15cfe534940d4d1a742d7e380057"
+  },
+  {
+    "path": "commands/gia/dc2.md",
+    "declared": "&dc2",
+    "title": "&dc2",
+    "stale_abc_c": true,
+    "blob_sha": "edddae28f713449cfb66a31de8c864f16a0a8b0e"
+  },
+  {
+    "path": "commands/gia/dch.md",
+    "declared": "&dch",
+    "title": "&dch",
+    "stale_abc_c": true,
+    "blob_sha": "f3037a994fb4fb35c75f0b5620d6718e4da901ba"
+  },
+  {
+    "path": "commands/gia/deepsyn.md",
+    "declared": "&deepsyn",
+    "title": "&deepsyn",
+    "stale_abc_c": true,
+    "blob_sha": "701d7b4e4c413a70e203d4eadf3fc3ace195e67a"
+  },
+  {
+    "path": "commands/gia/demiter.md",
+    "declared": "&demiter",
+    "title": "&demiter",
+    "stale_abc_c": true,
+    "blob_sha": "fe5985976f1c8a2e036c8b97a85e68f1f4a8f9d2"
+  },
+  {
+    "path": "commands/gia/divide.md",
+    "declared": "&divide",
+    "title": "&divide",
+    "stale_abc_c": true,
+    "blob_sha": "60f1e6ffd0bd07f89494faeebc18bf971bbe87cb"
+  },
+  {
+    "path": "commands/gia/dsd.md",
+    "declared": "&dsd",
+    "title": "&dsd",
+    "stale_abc_c": true,
+    "blob_sha": "1372fe49c2c642e478a0475db31b53433c4dfca6"
+  },
+  {
+    "path": "commands/gia/dsdb.md",
+    "declared": "&dsdb",
+    "title": "&dsdb",
+    "stale_abc_c": true,
+    "blob_sha": "7085f7dbdcf0c77f5366d40ee72383b6f5a0ea8b"
+  },
+  {
+    "path": "commands/gia/dsdinfo.md",
+    "declared": "&dsdinfo",
+    "title": "&dsdinfo",
+    "stale_abc_c": true,
+    "blob_sha": "3812be70f19e14e4fb24e3615e0e3662894ed4a4"
+  },
+  {
+    "path": "commands/gia/edge.md",
+    "declared": "&edge",
+    "title": "&edge",
+    "stale_abc_c": true,
+    "blob_sha": "2f1bea369629426ca72d059047e49935bf8f2c76"
+  },
+  {
+    "path": "commands/gia/equiv.md",
+    "declared": "&equiv",
+    "title": "&equiv",
+    "stale_abc_c": true,
+    "blob_sha": "a0ec2d2ebdbe5eb506d7c8432162584e4503ca54"
+  },
+  {
+    "path": "commands/gia/equiv2.md",
+    "declared": "&equiv2",
+    "title": "&equiv2",
+    "stale_abc_c": true,
+    "blob_sha": "0c7592af46d392a2624696c6f053d490544e852a"
+  },
+  {
+    "path": "commands/gia/equiv3.md",
+    "declared": "&equiv3",
+    "title": "&equiv3",
+    "stale_abc_c": true,
+    "blob_sha": "2ed9b9076b85a198e64a80ef656cd39871c9af7f"
+  },
+  {
+    "path": "commands/gia/equiv_filter.md",
+    "declared": "&equiv_filter",
+    "title": "&equiv_filter",
+    "stale_abc_c": true,
+    "blob_sha": "9bd227f95817f0984b6d69afa0130973c737ee2d"
+  },
+  {
+    "path": "commands/gia/equiv_mark.md",
+    "declared": "&equiv_mark",
+    "title": "&equiv_mark",
+    "stale_abc_c": true,
+    "blob_sha": "875b288c364837233e62d076002a20e9dc42be09"
+  },
+  {
+    "path": "commands/gia/eslim.md",
+    "declared": "&eslim",
+    "title": "&eslim",
+    "stale_abc_c": true,
+    "blob_sha": "248d4e0e8a82221361d02e55bdab8ae56fa6e0fd"
+  },
+  {
+    "path": "commands/gia/esop.md",
+    "declared": "&esop",
+    "title": "&esop",
+    "stale_abc_c": true,
+    "blob_sha": "f4db90443806bb9f655904f28d567a7a8f0caf17"
+  },
+  {
+    "path": "commands/gia/exmap.md",
+    "declared": "&exmap",
+    "title": "&exmap",
+    "stale_abc_c": true,
+    "blob_sha": "3adc8d0317c15b06338adc7a3892261421bd5041"
+  },
+  {
+    "path": "commands/gia/exorcism.md",
+    "declared": "&exorcism",
+    "title": "&exorcism",
+    "stale_abc_c": true,
+    "blob_sha": "cd69be0576c870773233a214b30f4815369c9c32"
+  },
+  {
+    "path": "commands/gia/extract.md",
+    "declared": "&extract",
+    "title": "&extract",
+    "stale_abc_c": true,
+    "blob_sha": "202d9b8ed02f22fb863e392cf5adca48b86d01d8"
+  },
+  {
+    "path": "commands/gia/fadds.md",
+    "declared": "&fadds",
+    "title": "&fadds",
+    "stale_abc_c": true,
+    "blob_sha": "0f5974d335bc05532d692fe5226b99ef87030cdd"
+  },
+  {
+    "path": "commands/gia/false.md",
+    "declared": "&false",
+    "title": "&false",
+    "stale_abc_c": true,
+    "blob_sha": "5f8e5a021d4f356d0a2dcbc7e54ed6cff0906a23"
+  },
+  {
+    "path": "commands/gia/fftest.md",
+    "declared": "&fftest",
+    "title": "&fftest",
+    "stale_abc_c": true,
+    "blob_sha": "f117fa6a32d7ebddea8a97215234b5b36bfc39a1"
+  },
+  {
+    "path": "commands/gia/filter.md",
+    "declared": "&filter",
+    "title": "&filter",
+    "stale_abc_c": true,
+    "blob_sha": "e7cfe4ed224648279d2c1d5dedf066ab61d9026f"
+  },
+  {
+    "path": "commands/gia/flow.md",
+    "declared": "&flow",
+    "title": "&flow",
+    "stale_abc_c": true,
+    "blob_sha": "99e856cfffacab1f75ee1d4306aa2284d33442fd"
+  },
+  {
+    "path": "commands/gia/flow2.md",
+    "declared": "&flow2",
+    "title": "&flow2",
+    "stale_abc_c": true,
+    "blob_sha": "ac08534a66f8f1286e6e7240172ff2c75ce6187d"
+  },
+  {
+    "path": "commands/gia/flow3.md",
+    "declared": "&flow3",
+    "title": "&flow3",
+    "stale_abc_c": true,
+    "blob_sha": "656002f7d6e809105701d95af71115715866b271"
+  },
+  {
+    "path": "commands/gia/force.md",
+    "declared": "&force",
+    "title": "&force",
+    "stale_abc_c": true,
+    "blob_sha": "59639ea17efd520d1d8b2b5f6dcf43f8150ac41a"
+  },
+  {
+    "path": "commands/gia/fraig.md",
+    "declared": "&fraig",
+    "title": "&fraig",
+    "stale_abc_c": true,
+    "blob_sha": "96d606b6627c52f03165f8490a3adf26f6074846"
+  },
+  {
+    "path": "commands/gia/funabs.md",
+    "declared": "&funabs",
+    "title": "&funabs",
+    "stale_abc_c": true,
+    "blob_sha": "b222803ccd8d2eb61076f0529e83cefb1c45e7ea"
+  },
+  {
+    "path": "commands/gia/funtrace.md",
+    "declared": "&funtrace",
+    "title": "&funtrace",
+    "stale_abc_c": true,
+    "blob_sha": "b7feb1440bc12e6e504b3c45accde17c9a703457"
+  },
+  {
+    "path": "commands/gia/fx.md",
+    "declared": "&fx",
+    "title": "&fx",
+    "stale_abc_c": true,
+    "blob_sha": "247d10fb0ba3b128e47d9ec151b871f6c7fb155f"
+  },
+  {
+    "path": "commands/gia/gen.md",
+    "declared": "&gen",
+    "title": "&gen",
+    "stale_abc_c": true,
+    "blob_sha": "d4995e21d99e5dab9427b3ce8510a5b4a23d995d"
+  },
+  {
+    "path": "commands/gia/gen_hie.md",
+    "declared": "&gen_hie",
+    "title": "&gen_hie",
+    "stale_abc_c": true,
+    "blob_sha": "291f73d08f618b725cd3c57291fa40529feda738"
+  },
+  {
+    "path": "commands/gia/genadder.md",
+    "declared": "&genadder",
+    "title": "&genadder",
+    "stale_abc_c": true,
+    "blob_sha": "8b2e3f9fabd4cdb294ef91263dd2f60fbfbe962e"
+  },
+  {
+    "path": "commands/gia/gencex.md",
+    "declared": "&gencex",
+    "title": "&gencex",
+    "stale_abc_c": true,
+    "blob_sha": "3dd9c671b7e0590b719b3015d969459e57f86647"
+  },
+  {
+    "path": "commands/gia/gencomp.md",
+    "declared": "&gencomp",
+    "title": "&gencomp",
+    "stale_abc_c": true,
+    "blob_sha": "bbfda35b6efbd3492655a7c4badb183786a54c6e"
+  },
+  {
+    "path": "commands/gia/genlutcas.md",
+    "declared": "&genlutcas",
+    "title": "&genlutcas",
+    "stale_abc_c": true,
+    "blob_sha": "a6bb0a3001dd8cea439646c4267993ddf9e740f3"
+  },
+  {
+    "path": "commands/gia/genmux.md",
+    "declared": "&genmux",
+    "title": "&genmux",
+    "stale_abc_c": true,
+    "blob_sha": "502f99202f86807e3a9ea711a9da807d8db660ae"
+  },
+  {
+    "path": "commands/gia/genneuron.md",
+    "declared": "&genneuron",
+    "title": "&genneuron",
+    "stale_abc_c": true,
+    "blob_sha": "9d1ad56d1f746dc85892ac8b502a7d3efc2a2c38"
+  },
+  {
+    "path": "commands/gia/genprefix.md",
+    "declared": "&genprefix",
+    "title": "&genprefix",
+    "stale_abc_c": true,
+    "blob_sha": "f5d547b74cdc2d0ac0254ce53e37f242c59c6dc6"
+  },
+  {
+    "path": "commands/gia/genqbf.md",
+    "declared": "&genqbf",
+    "title": "&genqbf",
+    "stale_abc_c": true,
+    "blob_sha": "cb5c5c15b88279e3aad2747e6a348879a2d5d6af"
+  },
+  {
+    "path": "commands/gia/genrel.md",
+    "declared": "&genrel",
+    "title": "&genrel",
+    "stale_abc_c": true,
+    "blob_sha": "2a146b3e4d3c41ca1cf7282606da5a77db82b304"
+  },
+  {
+    "path": "commands/gia/gensorter.md",
+    "declared": "&gensorter",
+    "title": "&gensorter",
+    "stale_abc_c": true,
+    "blob_sha": "1dc7817846a8f024471d4664917ae29b237ace94"
+  },
+  {
+    "path": "commands/gia/get.md",
+    "declared": "&get",
+    "title": "&get",
+    "stale_abc_c": true,
+    "blob_sha": "3b4396627cb894891ee1da8abbe202721f8f7de8"
+  },
+  {
+    "path": "commands/gia/glucose.md",
+    "declared": "&glucose",
+    "title": "&glucose",
+    "stale_abc_c": true,
+    "blob_sha": "4fc04a9b937b8a4dde93c491a493cc889b17c626"
+  },
+  {
+    "path": "commands/gia/glucose2.md",
+    "declared": "&glucose2",
+    "title": "&glucose2",
+    "stale_abc_c": true,
+    "blob_sha": "0da1d30b1616cb7d883e76a8a401f04f5d235cc9"
+  },
+  {
+    "path": "commands/gia/gprove.md",
+    "declared": "&gprove",
+    "title": "&gprove",
+    "stale_abc_c": true,
+    "blob_sha": "2b100caec3305e330f82e69e15404077c690ac29"
+  },
+  {
+    "path": "commands/gia/homoqbf.md",
+    "declared": "&homoqbf",
+    "title": "&homoqbf",
+    "stale_abc_c": true,
+    "blob_sha": "ecc3201d55f56002c99a9a67bd90bcc72056cf78"
+  },
+  {
+    "path": "commands/gia/icec.md",
+    "declared": "&icec",
+    "title": "&icec",
+    "stale_abc_c": true,
+    "blob_sha": "172995418b264db20f94cd4ceccf0091736a325d"
+  },
+  {
+    "path": "commands/gia/icheck.md",
+    "declared": "&icheck",
+    "title": "&icheck",
+    "stale_abc_c": true,
+    "blob_sha": "1a9a0fb0e2c758a92bd7d79778d7bb0299289f3c"
+  },
+  {
+    "path": "commands/gia/if.md",
+    "declared": "&if",
+    "title": "&if",
+    "stale_abc_c": true,
+    "blob_sha": "e901fe7d1e04c5d25c70f21f947dcedc745e2bff"
+  },
+  {
+    "path": "commands/gia/if2.md",
+    "declared": "&if2",
+    "title": "&if2",
+    "stale_abc_c": true,
+    "blob_sha": "21511ea202d589a63792061b07b56d150adcfb65"
+  },
+  {
+    "path": "commands/gia/iff.md",
+    "declared": "&iff",
+    "title": "&iff",
+    "stale_abc_c": true,
+    "blob_sha": "9142b01ec18a8bc80b082260bb19d72964ac5919"
+  },
+  {
+    "path": "commands/gia/iiff.md",
+    "declared": "&iiff",
+    "title": "&iiff",
+    "stale_abc_c": true,
+    "blob_sha": "3f5ddc65e1c24a1658121b5747975d08041063f9"
+  },
+  {
+    "path": "commands/gia/init1.md",
+    "declared": "&init1",
+    "title": "&init1",
+    "stale_abc_c": true,
+    "blob_sha": "0597f933bd0898ca72af13a089e86081f9875721"
+  },
+  {
+    "path": "commands/gia/inse.md",
+    "declared": "&inse",
+    "title": "&inse",
+    "stale_abc_c": true,
+    "blob_sha": "91a6c08f64aa1befd3a88ddbc4831080cb1d68c1"
+  },
+  {
+    "path": "commands/gia/iso.md",
+    "declared": "&iso",
+    "title": "&iso",
+    "stale_abc_c": true,
+    "blob_sha": "26866fc3c55a8771e5f04e2a6d62ddd53e802938"
+  },
+  {
+    "path": "commands/gia/isonpn.md",
+    "declared": "&isonpn",
+    "title": "&isonpn",
+    "stale_abc_c": true,
+    "blob_sha": "db1ae605c9ca20c341e2d030c2894f13ba336dda"
+  },
+  {
+    "path": "commands/gia/isost.md",
+    "declared": "&isost",
+    "title": "&isost",
+    "stale_abc_c": true,
+    "blob_sha": "7d1d9cafd8dcdc5ee91805376e48be767fcd8cb5"
+  },
+  {
+    "path": "commands/gia/iwls21test.md",
+    "declared": "&iwls21test",
+    "title": "&iwls21test",
+    "stale_abc_c": true,
+    "blob_sha": "45e54bbf331e823390b4bfecea96d9b464382270"
+  },
+  {
+    "path": "commands/gia/jf.md",
+    "declared": "&jf",
+    "title": "&jf",
+    "stale_abc_c": true,
+    "blob_sha": "44deac8995fa586bfabad020d20d42901cb28d60"
+  },
+  {
+    "path": "commands/gia/kf.md",
+    "declared": "&kf",
+    "title": "&kf",
+    "stale_abc_c": true,
+    "blob_sha": "b08755fe02e6163a99fbbaad09ff164f88ccf907"
+  },
+  {
+    "path": "commands/gia/kissat.md",
+    "declared": "&kissat",
+    "title": "&kissat",
+    "stale_abc_c": true,
+    "blob_sha": "b8e2098d26c48dbd6856616c4e6752b9d40240d6"
+  },
+  {
+    "path": "commands/gia/lcorr.md",
+    "declared": "&lcorr",
+    "title": "&lcorr",
+    "stale_abc_c": true,
+    "blob_sha": "96ad3ef42b8677fa7b198e2405fda9ea375de234"
+  },
+  {
+    "path": "commands/gia/lf.md",
+    "declared": "&lf",
+    "title": "&lf",
+    "stale_abc_c": true,
+    "blob_sha": "525d8d01818b0dbe9144f6f53b2776a9f38274a0"
+  },
+  {
+    "path": "commands/gia/load.md",
+    "declared": "&load",
+    "title": "&load",
+    "stale_abc_c": true,
+    "blob_sha": "d1c57abf3d19c8f6aae6575184d57b78e1919824"
+  },
+  {
+    "path": "commands/gia/load2.md",
+    "declared": "&load2",
+    "title": "&load2",
+    "stale_abc_c": true,
+    "blob_sha": "a4193d29d99ca44fc4afe7ef9c94bd37ef09381b"
+  },
+  {
+    "path": "commands/gia/loadaig.md",
+    "declared": "&loadaig",
+    "title": "&loadaig",
+    "stale_abc_c": true,
+    "blob_sha": "787c303802a667c101e7016cf85ce816196e9cd7"
+  },
+  {
+    "path": "commands/gia/lut.md",
+    "declared": "&lut",
+    "title": "&lut",
+    "stale_abc_c": true,
+    "blob_sha": "978ace17d514366c9d4d08ea3bf836ee251072a2"
+  },
+  {
+    "path": "commands/gia/mf.md",
+    "declared": "&mf",
+    "title": "&mf",
+    "stale_abc_c": true,
+    "blob_sha": "bc9d2b4a25fa8047d0fac3e23fb8b99e994beb3b"
+  },
+  {
+    "path": "commands/gia/mfs.md",
+    "declared": "&mfs",
+    "title": "&mfs",
+    "stale_abc_c": true,
+    "blob_sha": "a34415bbe73d7743cbd9b7c8d7dc9fac68158445"
+  },
+  {
+    "path": "commands/gia/mfsd.md",
+    "declared": "&mfsd",
+    "title": "&mfsd",
+    "stale_abc_c": true,
+    "blob_sha": "6cf76bfef8306c266e4f8fee166ca646aab8dcc0"
+  },
+  {
+    "path": "commands/gia/miter.md",
+    "declared": "&miter",
+    "title": "&miter",
+    "stale_abc_c": true,
+    "blob_sha": "e9ad1cc821965456f1b5a046a340524e4147dbfa"
+  },
+  {
+    "path": "commands/gia/miter2.md",
+    "declared": "&miter2",
+    "title": "&miter2",
+    "stale_abc_c": true,
+    "blob_sha": "c3cc3a990850eaec2cd99698fd53868ffcc2112f"
+  },
+  {
+    "path": "commands/gia/move_names.md",
+    "declared": "&move_names",
+    "title": "&move_names",
+    "stale_abc_c": true,
+    "blob_sha": "4897df5b092a18fdbd919bd99dc53bdddc9fbf06"
+  },
+  {
+    "path": "commands/gia/mprove.md",
+    "declared": "&mprove",
+    "title": "&mprove",
+    "stale_abc_c": true,
+    "blob_sha": "8885528c2da5fe3511e20dc7c62debda1bd1b856"
+  },
+  {
+    "path": "commands/gia/muxdec.md",
+    "declared": "&muxdec",
+    "title": "&muxdec",
+    "stale_abc_c": true,
+    "blob_sha": "6ab6aec1212b07173b4583dc18e65b71700f2f71"
+  },
+  {
+    "path": "commands/gia/muxpos.md",
+    "declared": "&muxpos",
+    "title": "&muxpos",
+    "stale_abc_c": true,
+    "blob_sha": "6586f002b269cc8ea01d527c7989cae65958c138"
+  },
+  {
+    "path": "commands/gia/muxstr.md",
+    "declared": "&muxstr",
+    "title": "&muxstr",
+    "stale_abc_c": true,
+    "blob_sha": "7227e38774abaaedaeb8abeb490131bc29e5d337"
+  },
+  {
+    "path": "commands/gia/nf.md",
+    "declared": "&nf",
+    "title": "&nf",
+    "stale_abc_c": true,
+    "blob_sha": "61b349a778c786219f9a0ca94b6d662ffaa5e5ab"
+  },
+  {
+    "path": "commands/gia/odc.md",
+    "declared": "&odc",
+    "title": "&odc",
+    "stale_abc_c": true,
+    "blob_sha": "3b818efd1b53a43e1bc595d39006d67f08d223f8"
+  },
+  {
+    "path": "commands/gia/of.md",
+    "declared": "&of",
+    "title": "&of",
+    "stale_abc_c": true,
+    "blob_sha": "77faf8f7044bd50a5e5d58503193a0ec4a3a1684"
+  },
+  {
+    "path": "commands/gia/pack.md",
+    "declared": "&pack",
+    "title": "&pack",
+    "stale_abc_c": true,
+    "blob_sha": "e8b1c294cb2c93c7574a6cba4a030ad7bb7f7bbe"
+  },
+  {
+    "path": "commands/gia/permute.md",
+    "declared": "&permute",
+    "title": "&permute",
+    "stale_abc_c": true,
+    "blob_sha": "4d8a2599e6ee1beaad15c99e6447c0d21a24084f"
+  },
+  {
+    "path": "commands/gia/pfan.md",
+    "declared": "&pfan",
+    "title": "&pfan",
+    "stale_abc_c": true,
+    "blob_sha": "aefd2fd2599b45fb2e350357f47f00466d5f40d0"
+  },
+  {
+    "path": "commands/gia/pms.md",
+    "declared": "&pms",
+    "title": "&pms",
+    "stale_abc_c": true,
+    "blob_sha": "1cc9e0969cf2b6fd87f6411097375242d7167488"
+  },
+  {
+    "path": "commands/gia/polyn.md",
+    "declared": "&polyn",
+    "title": "&polyn",
+    "stale_abc_c": true,
+    "blob_sha": "144f470c2b5cb59fbb4f9ac35424176a173d07da"
+  },
+  {
+    "path": "commands/gia/popart.md",
+    "declared": "&popart",
+    "title": "&popart",
+    "stale_abc_c": true,
+    "blob_sha": "d30217d5ace372507140573fd73bd8a0ddf4fc26"
+  },
+  {
+    "path": "commands/gia/posplit.md",
+    "declared": "&posplit",
+    "title": "&posplit",
+    "stale_abc_c": true,
+    "blob_sha": "2d20cb2098aa588bd6057ea8c252cc75a790cb58"
+  },
+  {
+    "path": "commands/gia/poxsim.md",
+    "declared": "&poxsim",
+    "title": "&poxsim",
+    "stale_abc_c": true,
+    "blob_sha": "362ddb3c41e8472911df405e129c9821cb488cdb"
+  },
+  {
+    "path": "commands/gia/print_truth.md",
+    "declared": "&print_truth",
+    "title": "&print_truth",
+    "stale_abc_c": true,
+    "blob_sha": "e6ffb14271a2775625a3080a96f65ac429a356e3"
+  },
+  {
+    "path": "commands/gia/prodadd.md",
+    "declared": "&prodadd",
+    "title": "&prodadd",
+    "stale_abc_c": true,
+    "blob_sha": "78931f00986b5e7345f4b1233adce0741dec8c84"
+  },
+  {
+    "path": "commands/gia/profile.md",
+    "declared": "&profile",
+    "title": "&profile",
+    "stale_abc_c": true,
+    "blob_sha": "2bb97b00d169f1c1f16cd43abb3a68078e591b3e"
+  },
+  {
+    "path": "commands/gia/ps.md",
+    "declared": "&ps",
+    "title": "&ps",
+    "stale_abc_c": true,
+    "blob_sha": "85611d7261e0eba98c443c044f4d2464a0808612"
+  },
+  {
+    "path": "commands/gia/psig.md",
+    "declared": "&psig",
+    "title": "&psig",
+    "stale_abc_c": true,
+    "blob_sha": "ffe13793fc187ec1a6061c21371d3b93571356dc"
+  },
+  {
+    "path": "commands/gia/put.md",
+    "declared": "&put",
+    "title": "&put",
+    "stale_abc_c": true,
+    "blob_sha": "9a1976a762ed388aae820d665eb41e65e76142e7"
+  },
+  {
+    "path": "commands/gia/putontop.md",
+    "declared": "&putontop",
+    "title": "&putontop",
+    "stale_abc_c": true,
+    "blob_sha": "2dce5885f7142008969674befd7028d7aab01c3e"
+  },
+  {
+    "path": "commands/gia/qbf.md",
+    "declared": "&qbf",
+    "title": "&qbf",
+    "stale_abc_c": true,
+    "blob_sha": "38d827932f19118dd886d90f69bf0a3503a0a5ab"
+  },
+  {
+    "path": "commands/gia/qvar.md",
+    "declared": "&qvar",
+    "title": "&qvar",
+    "stale_abc_c": true,
+    "blob_sha": "f8211dd95ba824288352b8b6c27943b427146551"
+  },
+  {
+    "path": "commands/gia/r.md",
+    "declared": "&r",
+    "title": "&r",
+    "stale_abc_c": true,
+    "blob_sha": "b36f7c0338fb0fe19b891e1739665a3571009429"
+  },
+  {
+    "path": "commands/gia/randsyn.md",
+    "declared": "&randsyn",
+    "title": "&randsyn",
+    "stale_abc_c": true,
+    "blob_sha": "1f64959879d586e42332b02e9f6e0fd41e954de1"
+  },
+  {
+    "path": "commands/gia/read.md",
+    "declared": "&read",
+    "title": "&read",
+    "stale_abc_c": true,
+    "blob_sha": "8afe6649aacf0b1add1748d7c37023ffc53617b9"
+  },
+  {
+    "path": "commands/gia/read_blif.md",
+    "declared": "&read_blif",
+    "title": "&read_blif",
+    "stale_abc_c": true,
+    "blob_sha": "df2ca559bc6d21b8cb995b4a176fb787b5cade1b"
+  },
+  {
+    "path": "commands/gia/read_cblif.md",
+    "declared": "&read_cblif",
+    "title": "&read_cblif",
+    "stale_abc_c": true,
+    "blob_sha": "8ac7a71f3299ff772a4508747d2aef803e900cb8"
+  },
+  {
+    "path": "commands/gia/read_gig.md",
+    "declared": "&read_gig",
+    "title": "&read_gig",
+    "stale_abc_c": true,
+    "blob_sha": "a57d7313a00f901ae7c982e698292a9891b871e1"
+  },
+  {
+    "path": "commands/gia/read_mm.md",
+    "declared": "&read_mm",
+    "title": "&read_mm",
+    "stale_abc_c": true,
+    "blob_sha": "fb66aff89acfcf53e407eeb5a53a3b355742c414"
+  },
+  {
+    "path": "commands/gia/read_stg.md",
+    "declared": "&read_stg",
+    "title": "&read_stg",
+    "stale_abc_c": true,
+    "blob_sha": "56afc0788e9bfe440531aa631a078e3a304251e6"
+  },
+  {
+    "path": "commands/gia/read_ver.md",
+    "declared": "&read_ver",
+    "title": "&read_ver",
+    "stale_abc_c": true,
+    "blob_sha": "0e17c0620e1f556ab86be97d15c7546034bf9dfc"
+  },
+  {
+    "path": "commands/gia/reduce.md",
+    "declared": "&reduce",
+    "title": "&reduce",
+    "stale_abc_c": true,
+    "blob_sha": "a791881ee41d4928b9773b0ae197d2749e337283"
+  },
+  {
+    "path": "commands/gia/reshape.md",
+    "declared": "&reshape",
+    "title": "&reshape",
+    "stale_abc_c": true,
+    "blob_sha": "f4e253614ea4ec55e718c9b73a0778219b9609a1"
+  },
+  {
+    "path": "commands/gia/resim.md",
+    "declared": "&resim",
+    "title": "&resim",
+    "stale_abc_c": true,
+    "blob_sha": "b25e4944748f4f4b1426fb396f3ea12b71d9f10c"
+  },
+  {
+    "path": "commands/gia/resub.md",
+    "declared": "&resub",
+    "title": "&resub",
+    "stale_abc_c": true,
+    "blob_sha": "d8881fd5a69460431083592cf59ca5b956d39abc"
+  },
+  {
+    "path": "commands/gia/resyn3.md",
+    "declared": "&resyn3",
+    "title": "&resyn3",
+    "stale_abc_c": true,
+    "blob_sha": "a340c0c0ab2afcae05cafd7f5e37983435415cae"
+  },
+  {
+    "path": "commands/gia/resyn3rs.md",
+    "declared": "&resyn3rs",
+    "title": "&resyn3rs",
+    "stale_abc_c": true,
+    "blob_sha": "5214e9a5bbc80618c2027ac36760b2da621ec5d3"
+  },
+  {
+    "path": "commands/gia/retime.md",
+    "declared": "&retime",
+    "title": "&retime",
+    "stale_abc_c": true,
+    "blob_sha": "41a51f26f55241e89cda693ad5ab165ab2fb34a8"
+  },
+  {
+    "path": "commands/gia/reveng.md",
+    "declared": "&reveng",
+    "title": "&reveng",
+    "stale_abc_c": true,
+    "blob_sha": "dbaf94f6574e5e36e09bcfb464d2f2eac87bd7c6"
+  },
+  {
+    "path": "commands/gia/rewire.md",
+    "declared": "&rewire",
+    "title": "&rewire",
+    "stale_abc_c": true,
+    "blob_sha": "754bf3baf4d6947cd8af897789cf208a1f6827e2"
+  },
+  {
+    "path": "commands/gia/rrr.md",
+    "declared": "&rrr",
+    "title": "&rrr",
+    "stale_abc_c": true,
+    "blob_sha": "d1aed5c82548f1b9707d13468d64abad5af1223c"
+  },
+  {
+    "path": "commands/gia/sat.md",
+    "declared": "&sat",
+    "title": "&sat",
+    "stale_abc_c": true,
+    "blob_sha": "a18416c822b5698ec124ee202f3bb6e7203bbf76"
+  },
+  {
+    "path": "commands/gia/sat3.md",
+    "declared": "&sat3",
+    "title": "&sat3",
+    "stale_abc_c": true,
+    "blob_sha": "869740ca03b1c4319c21b08069fabd7aa0d75968"
+  },
+  {
+    "path": "commands/gia/satclp.md",
+    "declared": "&satclp",
+    "title": "&satclp",
+    "stale_abc_c": true,
+    "blob_sha": "824eb154c76ed345cc6e176c5db90a842ab7359a"
+  },
+  {
+    "path": "commands/gia/satenum.md",
+    "declared": "&satenum",
+    "title": "&satenum",
+    "stale_abc_c": true,
+    "blob_sha": "ac49e53b2159e7b61f020a1a3149a3c281a6ceee"
+  },
+  {
+    "path": "commands/gia/satfx.md",
+    "declared": "&satfx",
+    "title": "&satfx",
+    "stale_abc_c": true,
+    "blob_sha": "2a42dd6a8686acb2b10870bff9fe2827ce3631dc"
+  },
+  {
+    "path": "commands/gia/satlut.md",
+    "declared": "&satlut",
+    "title": "&satlut",
+    "stale_abc_c": true,
+    "blob_sha": "15411345a20f2ee9a421cfe580551332f9618744"
+  },
+  {
+    "path": "commands/gia/satoko.md",
+    "declared": "&satoko",
+    "title": "&satoko",
+    "stale_abc_c": true,
+    "blob_sha": "ecbd56e05403d5202eb81d076b6f13944e83f2ae"
+  },
+  {
+    "path": "commands/gia/satsyn.md",
+    "declared": "&satsyn",
+    "title": "&satsyn",
+    "stale_abc_c": true,
+    "blob_sha": "724a3f8d82055e4a79fd01972adfa2734e800041"
+  },
+  {
+    "path": "commands/gia/sattest.md",
+    "declared": "&sattest",
+    "title": "&sattest",
+    "stale_abc_c": true,
+    "blob_sha": "1d94bb2329b59fdf8de46c8abd1c7d737d05f051"
+  },
+  {
+    "path": "commands/gia/save.md",
+    "declared": "&save",
+    "title": "&save",
+    "stale_abc_c": true,
+    "blob_sha": "08aa30fd1a2fac14eaefdd13736d2433e617e065"
+  },
+  {
+    "path": "commands/gia/save2.md",
+    "declared": "&save2",
+    "title": "&save2",
+    "stale_abc_c": true,
+    "blob_sha": "16a5fd9093ed697be575be7baea20b2bff7cf6ed"
+  },
+  {
+    "path": "commands/gia/saveaig.md",
+    "declared": "&saveaig",
+    "title": "&saveaig",
+    "stale_abc_c": true,
+    "blob_sha": "54e5a14ac244311558fa466cb255b18b4397e698"
+  },
+  {
+    "path": "commands/gia/scl.md",
+    "declared": "&scl",
+    "title": "&scl",
+    "stale_abc_c": true,
+    "blob_sha": "47a64e68b3d1fe5521fd632fc0ae2f8f7b9bee5b"
+  },
+  {
+    "path": "commands/gia/scorr.md",
+    "declared": "&scorr",
+    "title": "&scorr",
+    "stale_abc_c": true,
+    "blob_sha": "c6f0537acdf2bf242ea5b9b24c264491c2cf15b6"
+  },
+  {
+    "path": "commands/gia/semi.md",
+    "declared": "&semi",
+    "title": "&semi",
+    "stale_abc_c": true,
+    "blob_sha": "260882e03f4e358866fbd900cb2982ba20657d6f"
+  },
+  {
+    "path": "commands/gia/show.md",
+    "declared": "&show",
+    "title": "&show",
+    "stale_abc_c": true,
+    "blob_sha": "bf1ab355343b3e0f3f326da1fa378f6aaaeb5785"
+  },
+  {
+    "path": "commands/gia/shrink.md",
+    "declared": "&shrink",
+    "title": "&shrink",
+    "stale_abc_c": true,
+    "blob_sha": "eded37b3a2dc5804f33a26d976bb8c29e0d8ff23"
+  },
+  {
+    "path": "commands/gia/sif.md",
+    "declared": "&sif",
+    "title": "&sif",
+    "stale_abc_c": true,
+    "blob_sha": "ce4399f3047f2b1579f5b7bc6885e4798dfa04d1"
+  },
+  {
+    "path": "commands/gia/sim.md",
+    "declared": "&sim",
+    "title": "&sim",
+    "stale_abc_c": true,
+    "blob_sha": "2bc089a0d2083d648392b8d549876766ab274cd0"
+  },
+  {
+    "path": "commands/gia/sim2.md",
+    "declared": "&sim2",
+    "title": "&sim2",
+    "stale_abc_c": true,
+    "blob_sha": "69bdd0dd9b446cb1250ada21364e934af1ab131d"
+  },
+  {
+    "path": "commands/gia/sim3.md",
+    "declared": "&sim3",
+    "title": "&sim3",
+    "stale_abc_c": true,
+    "blob_sha": "69f931821e29d25c378109cd8e8b6521850feb11"
+  },
+  {
+    "path": "commands/gia/sim_gen.md",
+    "declared": "&sim_gen",
+    "title": "&sim_gen",
+    "stale_abc_c": true,
+    "blob_sha": "2214ddd060ada81f7896cd1b3b5c9a9ee268da68"
+  },
+  {
+    "path": "commands/gia/sim_print.md",
+    "declared": "&sim_print",
+    "title": "&sim_print",
+    "stale_abc_c": true,
+    "blob_sha": "026157c4f5d782542affbe35aa19835613d1fcca"
+  },
+  {
+    "path": "commands/gia/sim_read.md",
+    "declared": "&sim_read",
+    "title": "&sim_read",
+    "stale_abc_c": true,
+    "blob_sha": "75f8ea16b9fd7868aba516d76e2f91d22ef3fecf"
+  },
+  {
+    "path": "commands/gia/sim_write.md",
+    "declared": "&sim_write",
+    "title": "&sim_write",
+    "stale_abc_c": true,
+    "blob_sha": "228ae3992b5a278630543023d90bc61fd9c4d2bc"
+  },
+  {
+    "path": "commands/gia/simap.md",
+    "declared": "&simap",
+    "title": "&simap",
+    "stale_abc_c": true,
+    "blob_sha": "08792266cf5a3801b7181658a9c740210e3d2fac"
+  },
+  {
+    "path": "commands/gia/simrsb.md",
+    "declared": "&simrsb",
+    "title": "&simrsb",
+    "stale_abc_c": true,
+    "blob_sha": "694193dcb2ca8dec1a537589221840a1bacebc00"
+  },
+  {
+    "path": "commands/gia/slice.md",
+    "declared": "&slice",
+    "title": "&slice",
+    "stale_abc_c": true,
+    "blob_sha": "b5a05d2fdeb7e8539583fbb321ede2a0f22f616c"
+  },
+  {
+    "path": "commands/gia/sopb.md",
+    "declared": "&sopb",
+    "title": "&sopb",
+    "stale_abc_c": true,
+    "blob_sha": "2d001ac3db6f32b80d929ef84a82268322c69321"
+  },
+  {
+    "path": "commands/gia/speci.md",
+    "declared": "&speci",
+    "title": "&speci",
+    "stale_abc_c": true,
+    "blob_sha": "bfe2a262384d726b96bdfeb681b89e4d8c0fa84a"
+  },
+  {
+    "path": "commands/gia/speedup.md",
+    "declared": "&speedup",
+    "title": "&speedup",
+    "stale_abc_c": true,
+    "blob_sha": "a6c566bc4965277947ab4f613caf10cf6d5fb5d1"
+  },
+  {
+    "path": "commands/gia/splitprove.md",
+    "declared": "&splitprove",
+    "title": "&splitprove",
+    "stale_abc_c": true,
+    "blob_sha": "d25f5942fc6925e569ad54b39990f132cc264dd8"
+  },
+  {
+    "path": "commands/gia/splitsat.md",
+    "declared": "&splitsat",
+    "title": "&splitsat",
+    "stale_abc_c": true,
+    "blob_sha": "df0f0235d472f466e78aaf5a0e62e951525d5b87"
+  },
+  {
+    "path": "commands/gia/sprove.md",
+    "declared": "&sprove",
+    "title": "&sprove",
+    "stale_abc_c": true,
+    "blob_sha": "174ca1e51f9907238058d7ea4a64398236fa11b7"
+  },
+  {
+    "path": "commands/gia/srm.md",
+    "declared": "&srm",
+    "title": "&srm",
+    "stale_abc_c": true,
+    "blob_sha": "add4ffdf69b36d31cff138c551d0f958dd90101b"
+  },
+  {
+    "path": "commands/gia/srm2.md",
+    "declared": "&srm2",
+    "title": "&srm2",
+    "stale_abc_c": true,
+    "blob_sha": "e45b625dc014e027a383a2d377cd97a1855c12cd"
+  },
+  {
+    "path": "commands/gia/st.md",
+    "declared": "&st",
+    "title": "&st",
+    "stale_abc_c": true,
+    "blob_sha": "9f99f714a8772b3089597524912e5da9ae09913b"
+  },
+  {
+    "path": "commands/gia/status.md",
+    "declared": "&status",
+    "title": "&status",
+    "stale_abc_c": true,
+    "blob_sha": "f369398b0d4fdadd822d6d5c0438c3779f221c9b"
+  },
+  {
+    "path": "commands/gia/stochsyn.md",
+    "declared": "&stochsyn",
+    "title": "&stochsyn",
+    "stale_abc_c": true,
+    "blob_sha": "36eef5035e236099e7eefb59526a0c4b9c252975"
+  },
+  {
+    "path": "commands/gia/store.md",
+    "declared": "&store",
+    "title": "&store",
+    "stale_abc_c": true,
+    "blob_sha": "87a705b4b016f4974c1c0781dfaf97b30f8ea500"
+  },
+  {
+    "path": "commands/gia/str_eco.md",
+    "declared": "&str_eco",
+    "title": "&str_eco",
+    "stale_abc_c": true,
+    "blob_sha": "e8c2adddec26bffcec8d1abd1dc89e3cbce3593a"
+  },
+  {
+    "path": "commands/gia/struct.md",
+    "declared": "&struct",
+    "title": "&struct",
+    "stale_abc_c": true,
+    "blob_sha": "34c8877714db52aa51faf9b8394a6c44b8c82df3"
+  },
+  {
+    "path": "commands/gia/sweep.md",
+    "declared": "&sweep",
+    "title": "&sweep",
+    "stale_abc_c": true,
+    "blob_sha": "aa635af528e797f9df23488182e703b7764f43d6"
+  },
+  {
+    "path": "commands/gia/symfun.md",
+    "declared": "&symfun",
+    "title": "&symfun",
+    "stale_abc_c": true,
+    "blob_sha": "b05945f0af081f84f7cf3c51da1eee146f9e374f"
+  },
+  {
+    "path": "commands/gia/syn2.md",
+    "declared": "&syn2",
+    "title": "&syn2",
+    "stale_abc_c": true,
+    "blob_sha": "3151b41c5d615cb9b9a886c1c1ca2f8b8d6b5443"
+  },
+  {
+    "path": "commands/gia/syn3.md",
+    "declared": "&syn3",
+    "title": "&syn3",
+    "stale_abc_c": true,
+    "blob_sha": "6144462efc88c7de0e168eea6d76254ec9f82040"
+  },
+  {
+    "path": "commands/gia/syn4.md",
+    "declared": "&syn4",
+    "title": "&syn4",
+    "stale_abc_c": true,
+    "blob_sha": "924a6379bf85e3bd36945df2c71399b9e447e39a"
+  },
+  {
+    "path": "commands/gia/synch2.md",
+    "declared": "&synch2",
+    "title": "&synch2",
+    "stale_abc_c": true,
+    "blob_sha": "bf22e240569406af207051714784a45bcd6fe69b"
+  },
+  {
+    "path": "commands/gia/test.md",
+    "declared": "&test",
+    "title": "&test",
+    "stale_abc_c": true,
+    "blob_sha": "13641614ddeb6a728dd05ab5078728e96c847e7d"
+  },
+  {
+    "path": "commands/gia/times.md",
+    "declared": "&times",
+    "title": "&times",
+    "stale_abc_c": true,
+    "blob_sha": "107b8ce61745be810c3549a8c6c1a298566259a4"
+  },
+  {
+    "path": "commands/gia/topand.md",
+    "declared": "&topand",
+    "title": "&topand",
+    "stale_abc_c": true,
+    "blob_sha": "b31a3430b86c9985186c2b8991bf32f7b31a8c91"
+  },
+  {
+    "path": "commands/gia/trace.md",
+    "declared": "&trace",
+    "title": "&trace",
+    "stale_abc_c": true,
+    "blob_sha": "b788aafeed40d4450a4b5c1c66a300af74683e0f"
+  },
+  {
+    "path": "commands/gia/transduction.md",
+    "declared": "&transduction",
+    "title": "&transduction",
+    "stale_abc_c": true,
+    "blob_sha": "4b682d65b66dac6d3d212542641cb2b9e96e2f63"
+  },
+  {
+    "path": "commands/gia/transtoch.md",
+    "declared": "&transtoch",
+    "title": "&transtoch",
+    "stale_abc_c": true,
+    "blob_sha": "261fa74cff46cb6e590014cafdf53497374acbda"
+  },
+  {
+    "path": "commands/gia/trim.md",
+    "declared": "&trim",
+    "title": "&trim",
+    "stale_abc_c": true,
+    "blob_sha": "37bdc0bbda32c7e645c070043c9eb2637ad0d1c4"
+  },
+  {
+    "path": "commands/gia/ttopt.md",
+    "declared": "&ttopt",
+    "title": "&ttopt",
+    "stale_abc_c": true,
+    "blob_sha": "d56b5097899bfa8651438ef42dcdffebf3fb2834"
+  },
+  {
+    "path": "commands/gia/uif.md",
+    "declared": "&uif",
+    "title": "&uif",
+    "stale_abc_c": true,
+    "blob_sha": "813ced48b437822b7e3fb83f8e6c4635701105f0"
+  },
+  {
+    "path": "commands/gia/unate.md",
+    "declared": "&unate",
+    "title": "&unate",
+    "stale_abc_c": true,
+    "blob_sha": "1f8e2a9e62f1938a28ed3b3546745222e78e433f"
+  },
+  {
+    "path": "commands/gia/undo.md",
+    "declared": "&undo",
+    "title": "&undo",
+    "stale_abc_c": true,
+    "blob_sha": "509c2378806ab25605141b72bc4a112f8ac91985"
+  },
+  {
+    "path": "commands/gia/unmap.md",
+    "declared": "&unmap",
+    "title": "&unmap",
+    "stale_abc_c": true,
+    "blob_sha": "d6411837ba7fc8e1787b1efee638d388d8097f41"
+  },
+  {
+    "path": "commands/gia/verify.md",
+    "declared": "&verify",
+    "title": "&verify",
+    "stale_abc_c": true,
+    "blob_sha": "36ea51e014634ec067f50815e01734529151296b"
+  },
+  {
+    "path": "commands/gia/w.md",
+    "declared": "&w",
+    "title": "&w",
+    "stale_abc_c": true,
+    "blob_sha": "3206e91aa70adcf60ce093e2b49a033644a67c86"
+  },
+  {
+    "path": "commands/gia/window.md",
+    "declared": "&window",
+    "title": "&window",
+    "stale_abc_c": true,
+    "blob_sha": "29f46e8e100ef55737daafc651ba50f6ac3a1b35"
+  },
+  {
+    "path": "commands/gia/wlut.md",
+    "declared": "&wlut",
+    "title": "&wlut",
+    "stale_abc_c": true,
+    "blob_sha": "4623ba739abc1eb8205a01fd981f112bc0f75714"
+  },
+  {
+    "path": "commands/gia/write.md",
+    "declared": "&write",
+    "title": "&write",
+    "stale_abc_c": true,
+    "blob_sha": "72c6842626de5f06e46bd7d0c925956f19411d28"
+  },
+  {
+    "path": "commands/gia/write_cnf.md",
+    "declared": "&write_cnf",
+    "title": "&write_cnf",
+    "stale_abc_c": true,
+    "blob_sha": "f99daab180dac10b3356059be3c279f9315b850f"
+  },
+  {
+    "path": "commands/gia/write_mm.md",
+    "declared": "&write_mm",
+    "title": "&write_mm",
+    "stale_abc_c": true,
+    "blob_sha": "dd29a12aa7ff04367da56f72aa3efecae062a101"
+  },
+  {
+    "path": "commands/gia/write_resub.md",
+    "declared": "&write_resub",
+    "title": "&write_resub",
+    "stale_abc_c": true,
+    "blob_sha": "262c43a1341b1ca519a7dccb0dac881d0c394696"
+  },
+  {
+    "path": "commands/gia/write_truth.md",
+    "declared": "&write_truth",
+    "title": "&write_truth",
+    "stale_abc_c": true,
+    "blob_sha": "f522aa322722b1857e7369f56602b163097d1d9d"
+  },
+  {
+    "path": "commands/gia/write_truths.md",
+    "declared": "&write_truths",
+    "title": "&write_truths",
+    "stale_abc_c": true,
+    "blob_sha": "c26d21f01925459c27f2f1894d2d93983b014e76"
+  },
+  {
+    "path": "commands/gia/write_ver.md",
+    "declared": "&write_ver",
+    "title": "&write_ver",
+    "stale_abc_c": true,
+    "blob_sha": "ff43871a3b9c27bbc929829fca84f9ef856429a6"
+  },
+  {
+    "path": "commands/io/bb2wb.md",
+    "declared": "bb2wb",
+    "title": "&bb2wb",
+    "stale_abc_c": true,
+    "blob_sha": "7e46a3ea87d5c1b7c6eba4d9e0cf2cd38581cecb"
+  },
+  {
+    "path": "commands/io/dump_genlib.md",
+    "declared": "dump_genlib",
+    "title": "&dump_genlib",
+    "stale_abc_c": false,
+    "blob_sha": "d5d1464c983b75172776bbb22599cb6284b2571d"
+  },
+  {
+    "path": "commands/io/pipe_read.md",
+    "declared": "|read",
+    "title": "&|read",
+    "stale_abc_c": false,
+    "blob_sha": "743dda4bc7442e9c282b209db74e039a329145ad"
+  },
+  {
+    "path": "commands/io/pipe_write.md",
+    "declared": "|write",
+    "title": "&|write",
+    "stale_abc_c": false,
+    "blob_sha": "ca0c460d8499ab614b6b1a04c498f3ca8a803bc6"
+  },
+  {
+    "path": "commands/io/print_constr.md",
+    "declared": "print_constr",
+    "title": "&print_constr",
+    "stale_abc_c": false,
+    "blob_sha": "dcd4518463a997049e6fdb3cc603fa22eb42b13a"
+  },
+  {
+    "path": "commands/io/print_lib.md",
+    "declared": "print_lib",
+    "title": "&print_lib",
+    "stale_abc_c": false,
+    "blob_sha": "62d6a2b428b2a4f3f6a8283e5a35cac5b402d51a"
+  },
+  {
+    "path": "commands/io/read.md",
+    "declared": "read",
+    "title": "&read",
+    "stale_abc_c": false,
+    "blob_sha": "aa93a0a48cf35d8f9ee2fe2fb44c6e4a15ad1519"
+  },
+  {
+    "path": "commands/io/read_aiger.md",
+    "declared": "read_aiger",
+    "title": "&read_aiger",
+    "stale_abc_c": false,
+    "blob_sha": "c75a037a9db6627d66aa50e9143892a33826a5a3"
+  },
+  {
+    "path": "commands/io/read_baf.md",
+    "declared": "read_baf",
+    "title": "&read_baf",
+    "stale_abc_c": false,
+    "blob_sha": "bdae2dc1ca0fbe4700150576f68491a60632c301"
+  },
+  {
+    "path": "commands/io/read_bblif.md",
+    "declared": "read_bblif",
+    "title": "&read_bblif",
+    "stale_abc_c": false,
+    "blob_sha": "d38b705e129c40df191d7ac3eab43a27487933ac"
+  },
+  {
+    "path": "commands/io/read_bench.md",
+    "declared": "read_bench",
+    "title": "&read_bench",
+    "stale_abc_c": false,
+    "blob_sha": "efdf5cf7ffa3dc4ba692b5ee499facdb37089099"
+  },
+  {
+    "path": "commands/io/read_blif.md",
+    "declared": "read_blif",
+    "title": "&read_blif",
+    "stale_abc_c": false,
+    "blob_sha": "43f8af462b3fdca2d392b2ff1d64c9bf5d19ea65"
+  },
+  {
+    "path": "commands/io/read_blif_mv.md",
+    "declared": "read_blif_mv",
+    "title": "&read_blif_mv",
+    "stale_abc_c": false,
+    "blob_sha": "c146fef8413cc1a1a1a2a57c9401150d3f9d71b6"
+  },
+  {
+    "path": "commands/io/read_cex.md",
+    "declared": "read_cex",
+    "title": "&read_cex",
+    "stale_abc_c": false,
+    "blob_sha": "31d696b85b42fcd9de1d56017d5f194218d7a5e0"
+  },
+  {
+    "path": "commands/io/read_cnf.md",
+    "declared": "read_cnf",
+    "title": "&read_cnf",
+    "stale_abc_c": false,
+    "blob_sha": "a510123a9de5575561c1856dc37bd8d8d74e7839"
+  },
+  {
+    "path": "commands/io/read_constr.md",
+    "declared": "read_constr",
+    "title": "&read_constr",
+    "stale_abc_c": false,
+    "blob_sha": "4c75d8153653ea925ec8bb7db5efd18d9262b492"
+  },
+  {
+    "path": "commands/io/read_eqn.md",
+    "declared": "read_eqn",
+    "title": "&read_eqn",
+    "stale_abc_c": false,
+    "blob_sha": "4f57173607e08988c8ea754d18cdc64d257e3aab"
+  },
+  {
+    "path": "commands/io/read_fins.md",
+    "declared": "read_fins",
+    "title": "&read_fins",
+    "stale_abc_c": false,
+    "blob_sha": "a44e81ec946c4b02c2fd48d79aa6fc7368507211"
+  },
+  {
+    "path": "commands/io/read_formula.md",
+    "declared": "read_formula",
+    "title": "&read_formula",
+    "stale_abc_c": false,
+    "blob_sha": "fdf42ea13fe9f0d30786e4ac59afc30592872ad0"
+  },
+  {
+    "path": "commands/io/read_genlib.md",
+    "declared": "read_genlib",
+    "title": "&read_genlib",
+    "stale_abc_c": true,
+    "blob_sha": "66182ad14ee1c796b033b52ffdaf330a7d258a6c"
+  },
+  {
+    "path": "commands/io/read_init.md",
+    "declared": "read_init",
+    "title": "&read_init",
+    "stale_abc_c": false,
+    "blob_sha": "827c07e87c99d02fe9a7bab887fba56767db5110"
+  },
+  {
+    "path": "commands/io/read_json.md",
+    "declared": "read_json",
+    "title": "&read_json",
+    "stale_abc_c": false,
+    "blob_sha": "a2c1c135002743302a7e262c84beaa2ea2149db8"
+  },
+  {
+    "path": "commands/io/read_jsonc.md",
+    "declared": "read_jsonc",
+    "title": "&read_jsonc",
+    "stale_abc_c": false,
+    "blob_sha": "de79ef4406523b7a25f9c8b02d8016a396dde503"
+  },
+  {
+    "path": "commands/io/read_lib.md",
+    "declared": "read_lib",
+    "title": "&read_lib",
+    "stale_abc_c": false,
+    "blob_sha": "6f9d7b1d20459a7d6f1c7bd4f0e07fe009c851f2"
+  },
+  {
+    "path": "commands/io/read_library.md",
+    "declared": "read_library",
+    "title": "&read_library",
+    "stale_abc_c": true,
+    "blob_sha": "66642386b30e77bbf50638d71165db26439c268a"
+  },
+  {
+    "path": "commands/io/read_mm.md",
+    "declared": "read_mm",
+    "title": "&read_mm",
+    "stale_abc_c": false,
+    "blob_sha": "82de4224b101d4c108ad6e55ddfa353df5f661c2"
+  },
+  {
+    "path": "commands/io/read_pla.md",
+    "declared": "read_pla",
+    "title": "&read_pla",
+    "stale_abc_c": false,
+    "blob_sha": "314528b09643ca5e8360a5202ce27e304da1517d"
+  },
+  {
+    "path": "commands/io/read_plamo.md",
+    "declared": "read_plamo",
+    "title": "&read_plamo",
+    "stale_abc_c": false,
+    "blob_sha": "475361d1f975bed91aaee6d17ca4073a9ab4aa59"
+  },
+  {
+    "path": "commands/io/read_profile.md",
+    "declared": "read_profile",
+    "title": "&read_profile",
+    "stale_abc_c": true,
+    "blob_sha": "8d0e544565b37c05782c32ef6fe04906ba08ac6a"
+  },
+  {
+    "path": "commands/io/read_rom.md",
+    "declared": "read_rom",
+    "title": "&read_rom",
+    "stale_abc_c": false,
+    "blob_sha": "5432e13d4bf1f5dd208dafb4173b56d9190467a7"
+  },
+  {
+    "path": "commands/io/read_scl.md",
+    "declared": "read_scl",
+    "title": "&read_scl",
+    "stale_abc_c": false,
+    "blob_sha": "30840d74a6a5cdf9ad06a967e79e0f6e90767f0e"
+  },
+  {
+    "path": "commands/io/read_sf.md",
+    "declared": "read_sf",
+    "title": "&read_sf",
+    "stale_abc_c": false,
+    "blob_sha": "f470a64a5cca987f4a877bd691197b082c4087b4"
+  },
+  {
+    "path": "commands/io/read_status.md",
+    "declared": "read_status",
+    "title": "&read_status",
+    "stale_abc_c": false,
+    "blob_sha": "3bc3dc790f48d1398200e9b0a0f352d06ea8e9ab"
+  },
+  {
+    "path": "commands/io/read_super.md",
+    "declared": "read_super",
+    "title": "&read_super",
+    "stale_abc_c": true,
+    "blob_sha": "8be70627649662d0e05896e10a357ae8ccf39562"
+  },
+  {
+    "path": "commands/io/read_truth.md",
+    "declared": "read_truth",
+    "title": "&read_truth",
+    "stale_abc_c": false,
+    "blob_sha": "c06930ea2fbc51b08091ab5231f662b549480431"
+  },
+  {
+    "path": "commands/io/read_verilog.md",
+    "declared": "read_verilog",
+    "title": "&read_verilog",
+    "stale_abc_c": false,
+    "blob_sha": "93da01e87c8c3da8c125ee4f41d5179040ae8d2f"
+  },
+  {
+    "path": "commands/io/rec_dump3.md",
+    "declared": "rec_dump3",
+    "title": "&rec_dump3",
+    "stale_abc_c": true,
+    "blob_sha": "f769b5f80d003a964eb342dce572c90ab9d247a3"
+  },
+  {
+    "path": "commands/io/rec_merge3.md",
+    "declared": "rec_merge3",
+    "title": "&rec_merge3",
+    "stale_abc_c": true,
+    "blob_sha": "15b95e6673ca5087f2967f3d823625d2be322a9d"
+  },
+  {
+    "path": "commands/io/send_aig.md",
+    "declared": "send_aig",
+    "title": "send_aig",
+    "stale_abc_c": true,
+    "blob_sha": "91927b451c581c6007c43736bbb3f80eeeae1f48"
+  },
+  {
+    "path": "commands/io/send_status.md",
+    "declared": "send_status",
+    "title": "send_status",
+    "stale_abc_c": true,
+    "blob_sha": "bbe8248561f0929fcde57c24e3425b6431cb4046"
+  },
+  {
+    "path": "commands/io/write.md",
+    "declared": "write",
+    "title": "&write",
+    "stale_abc_c": false,
+    "blob_sha": "f3db843829b7d85adf63b47cf3568af57fa28463"
+  },
+  {
+    "path": "commands/io/write_aiger.md",
+    "declared": "write_aiger",
+    "title": "&write_aiger",
+    "stale_abc_c": false,
+    "blob_sha": "b85f1ec5129b159141a8acaa1707ad757b3c6b43"
+  },
+  {
+    "path": "commands/io/write_aiger_cex.md",
+    "declared": "write_aiger_cex",
+    "title": "&write_aiger_cex",
+    "stale_abc_c": false,
+    "blob_sha": "5524112f9e9d5217d5ee86e640d76d397864f70f"
+  },
+  {
+    "path": "commands/io/write_baf.md",
+    "declared": "write_baf",
+    "title": "&write_baf",
+    "stale_abc_c": false,
+    "blob_sha": "d67d959df3bba6d17891253390fc71fc0bcb76a8"
+  },
+  {
+    "path": "commands/io/write_bblif.md",
+    "declared": "write_bblif",
+    "title": "&write_bblif",
+    "stale_abc_c": false,
+    "blob_sha": "952f5be92c9012d3e0e883766dae17bd29ef09c5"
+  },
+  {
+    "path": "commands/io/write_bench.md",
+    "declared": "write_bench",
+    "title": "&write_bench",
+    "stale_abc_c": false,
+    "blob_sha": "b16ff73d391a136079c5ad3ce2532f1793f07932"
+  },
+  {
+    "path": "commands/io/write_blif.md",
+    "declared": "write_blif",
+    "title": "&write_blif",
+    "stale_abc_c": false,
+    "blob_sha": "3f2f06639ccdf7582ac8d2d18020c60d0fd50c7e"
+  },
+  {
+    "path": "commands/io/write_blif_mv.md",
+    "declared": "write_blif_mv",
+    "title": "&write_blif_mv",
+    "stale_abc_c": false,
+    "blob_sha": "0e89257556fe6c736b4a7e64b6141edb71b1c4c0"
+  },
+  {
+    "path": "commands/io/write_book.md",
+    "declared": "write_book",
+    "title": "&write_book",
+    "stale_abc_c": false,
+    "blob_sha": "a5249ac4175446bf49bd3a36335ccab0b08dd059"
+  },
+  {
+    "path": "commands/io/write_cellnet.md",
+    "declared": "write_cellnet",
+    "title": "&write_cellnet",
+    "stale_abc_c": false,
+    "blob_sha": "82fba86fef6cb4e5ae7b2aa49bf254dc5edeee31"
+  },
+  {
+    "path": "commands/io/write_cex.md",
+    "declared": "write_cex",
+    "title": "&write_cex",
+    "stale_abc_c": false,
+    "blob_sha": "0aedc5d4892c807d0375ae199f650d1b5cb679fa"
+  },
+  {
+    "path": "commands/io/write_cnf.md",
+    "declared": "write_cnf",
+    "title": "&write_cnf",
+    "stale_abc_c": false,
+    "blob_sha": "4cfc18b2332032058ef29a0c40eb4772eb0f92f7"
+  },
+  {
+    "path": "commands/io/write_constr.md",
+    "declared": "write_constr",
+    "title": "&write_constr",
+    "stale_abc_c": false,
+    "blob_sha": "58729fc8803079240fbee0b4ea01f69d4efb197f"
+  },
+  {
+    "path": "commands/io/write_dot.md",
+    "declared": "write_dot",
+    "title": "&write_dot",
+    "stale_abc_c": false,
+    "blob_sha": "fef059f00cf0dfad8c2c47b487bdd98463c8a84f"
+  },
+  {
+    "path": "commands/io/write_edgelist.md",
+    "declared": "write_edgelist",
+    "title": "&write_edgelist",
+    "stale_abc_c": false,
+    "blob_sha": "f323cbb9efce296f551f8d73ab990052fdb5da3d"
+  },
+  {
+    "path": "commands/io/write_eqn.md",
+    "declared": "write_eqn",
+    "title": "&write_eqn",
+    "stale_abc_c": false,
+    "blob_sha": "8d1ab5d799ff104b6f1668d5f8473fcb015e22d3"
+  },
+  {
+    "path": "commands/io/write_genlib.md",
+    "declared": "write_genlib",
+    "title": "&write_genlib",
+    "stale_abc_c": true,
+    "blob_sha": "1c254ed442b243426972e7dbf50c5e52843da050"
+  },
+  {
+    "path": "commands/io/write_gml.md",
+    "declared": "write_gml",
+    "title": "&write_gml",
+    "stale_abc_c": false,
+    "blob_sha": "0720ea8271a65338b4755f800cc084fa23ee21fa"
+  },
+  {
+    "path": "commands/io/write_hie.md",
+    "declared": "write_hie",
+    "title": "&write_hie",
+    "stale_abc_c": false,
+    "blob_sha": "e1b2ccde706dae65f936343a4eebbe4b2dfc32fe"
+  },
+  {
+    "path": "commands/io/write_hmetis.md",
+    "declared": "write_hmetis",
+    "title": "&write_hmetis",
+    "stale_abc_c": false,
+    "blob_sha": "a54539f8d866e71f809323c69ff1eae52a0f5c9b"
+  },
+  {
+    "path": "commands/io/write_json.md",
+    "declared": "write_json",
+    "title": "&write_json",
+    "stale_abc_c": false,
+    "blob_sha": "c881f6ba576e4efd0eda406708699f381800fffe"
+  },
+  {
+    "path": "commands/io/write_jsonc.md",
+    "declared": "write_jsonc",
+    "title": "&write_jsonc",
+    "stale_abc_c": false,
+    "blob_sha": "8d8029a5d5b5b8a220d5d33fdf65815e826e92aa"
+  },
+  {
+    "path": "commands/io/write_lib.md",
+    "declared": "write_lib",
+    "title": "&write_lib",
+    "stale_abc_c": false,
+    "blob_sha": "3ea0fde340bcf625b1c358098411fa9feb3ca0d4"
+  },
+  {
+    "path": "commands/io/write_library.md",
+    "declared": "write_library",
+    "title": "&write_library",
+    "stale_abc_c": true,
+    "blob_sha": "1eea64d175de89afbd23a8583fec5e2c6f865582"
+  },
+  {
+    "path": "commands/io/write_mm.md",
+    "declared": "write_mm",
+    "title": "&write_mm",
+    "stale_abc_c": false,
+    "blob_sha": "531f67369f833a5d941965e83d2fb8cf30c313d5"
+  },
+  {
+    "path": "commands/io/write_ntk.md",
+    "declared": "write_ntk",
+    "title": "&write_ntk",
+    "stale_abc_c": false,
+    "blob_sha": "a2da329ac39de4cd408f85945e09aad8e0743eb9"
+  },
+  {
+    "path": "commands/io/write_pla.md",
+    "declared": "write_pla",
+    "title": "&write_pla",
+    "stale_abc_c": false,
+    "blob_sha": "27dc44ef3bf679802d7c1a6f02493c7daa40cfa5"
+  },
+  {
+    "path": "commands/io/write_profile.md",
+    "declared": "write_profile",
+    "title": "&write_profile",
+    "stale_abc_c": true,
+    "blob_sha": "c0a6e0c74188e90695a663480755b7b5adf92a02"
+  },
+  {
+    "path": "commands/io/write_scl.md",
+    "declared": "write_scl",
+    "title": "&write_scl",
+    "stale_abc_c": false,
+    "blob_sha": "8e0e64a18395abf363ec6d2cc04fc55116be2015"
+  },
+  {
+    "path": "commands/io/write_smv.md",
+    "declared": "write_smv",
+    "title": "&write_smv",
+    "stale_abc_c": false,
+    "blob_sha": "2737d33ab9490aadd0031fdcadc900af29c82673"
+  },
+  {
+    "path": "commands/io/write_sorter_cnf.md",
+    "declared": "write_sorter_cnf",
+    "title": "&write_sorter_cnf",
+    "stale_abc_c": false,
+    "blob_sha": "e9e669a3625342a41936dfff841b36862bf4f1bb"
+  },
+  {
+    "path": "commands/io/write_status.md",
+    "declared": "write_status",
+    "title": "&write_status",
+    "stale_abc_c": false,
+    "blob_sha": "defa08fcc1eb0c7d5123a26a7ae13e068af18de4"
+  },
+  {
+    "path": "commands/io/write_truth.md",
+    "declared": "write_truth",
+    "title": "&write_truth",
+    "stale_abc_c": false,
+    "blob_sha": "e32b50d1ecb613e573c8e5e629002bdc1f5de1b5"
+  },
+  {
+    "path": "commands/io/write_verilog.md",
+    "declared": "write_verilog",
+    "title": "&write_verilog",
+    "stale_abc_c": false,
+    "blob_sha": "f13c9368a283a5ab8c68d2bfdd83121713210957"
+  },
+  {
+    "path": "commands/mapping/amap.md",
+    "declared": "amap",
+    "title": "&amap",
+    "stale_abc_c": true,
+    "blob_sha": "9bc5666ef5cd4923cfb1fb973bda9208284a9fbc"
+  },
+  {
+    "path": "commands/mapping/atmap.md",
+    "declared": "atmap",
+    "title": "&atmap",
+    "stale_abc_c": true,
+    "blob_sha": "396a5b4332b42aa25ecb1fc751c23f3d2ff2ed80"
+  },
+  {
+    "path": "commands/mapping/attach.md",
+    "declared": "attach",
+    "title": "&attach",
+    "stale_abc_c": true,
+    "blob_sha": "ad09de79054f3944c36fd954500c87978373d2f4"
+  },
+  {
+    "path": "commands/mapping/bms_ps.md",
+    "declared": "bms_ps",
+    "title": "&bms_ps",
+    "stale_abc_c": true,
+    "blob_sha": "4e0c992119734f6f6bc78f5cb098ed69c96babde"
+  },
+  {
+    "path": "commands/mapping/bms_start.md",
+    "declared": "bms_start",
+    "title": "&bms_start",
+    "stale_abc_c": true,
+    "blob_sha": "4d8b06884e2e85d1a579e1a2116ee77c0936110d"
+  },
+  {
+    "path": "commands/mapping/bms_stop.md",
+    "declared": "bms_stop",
+    "title": "&bms_stop",
+    "stale_abc_c": true,
+    "blob_sha": "3287c7edee8492d478b0a2beffd16a75ce41de6f"
+  },
+  {
+    "path": "commands/mapping/buffer.md",
+    "declared": "buffer",
+    "title": "&buffer",
+    "stale_abc_c": false,
+    "blob_sha": "b2054e8c42d3178c83e706e6d1ae5098a3f8b843"
+  },
+  {
+    "path": "commands/mapping/capo.md",
+    "declared": "capo",
+    "title": "&capo",
+    "stale_abc_c": false,
+    "blob_sha": "60f68e7031762c84757a7df69132b2646f3a7835"
+  },
+  {
+    "path": "commands/mapping/fpga.md",
+    "declared": "fpga",
+    "title": "&fpga",
+    "stale_abc_c": true,
+    "blob_sha": "97d5736817c52dc1eb3b3b5d52ccf94de4f6b0e6"
+  },
+  {
+    "path": "commands/mapping/if.md",
+    "declared": "if",
+    "title": "&if",
+    "stale_abc_c": true,
+    "blob_sha": "99f9ff37ea5e6a70234286c8187da7302ddfb014"
+  },
+  {
+    "path": "commands/mapping/ifif.md",
+    "declared": "ifif",
+    "title": "&ifif",
+    "stale_abc_c": true,
+    "blob_sha": "82d48a6be40122ad0286a2d5803e8c8855f9bb11"
+  },
+  {
+    "path": "commands/mapping/leak2area.md",
+    "declared": "leak2area",
+    "title": "&leak2area",
+    "stale_abc_c": false,
+    "blob_sha": "64396aa8b485bfaa1bcca120cac349c6a38a7d3e"
+  },
+  {
+    "path": "commands/mapping/map.md",
+    "declared": "map",
+    "title": "&map",
+    "stale_abc_c": true,
+    "blob_sha": "c22c46952d7c4b2a220a55c0cd3f7270d1662b0c"
+  },
+  {
+    "path": "commands/mapping/minsize.md",
+    "declared": "minsize",
+    "title": "&minsize",
+    "stale_abc_c": false,
+    "blob_sha": "c52af38d056d122bc08bc4c57c89d6e3a9ae3eae"
+  },
+  {
+    "path": "commands/mapping/phase_map.md",
+    "declared": "phase_map",
+    "title": "&phase_map",
+    "stale_abc_c": true,
+    "blob_sha": "55bb800d0acd1f3f9edc7a8424fa74c5da9badba"
+  },
+  {
+    "path": "commands/mapping/print_buf.md",
+    "declared": "print_buf",
+    "title": "&print_buf",
+    "stale_abc_c": false,
+    "blob_sha": "86532af50fa48232e1c5d7089078d1e22ca02497"
+  },
+  {
+    "path": "commands/mapping/print_gs.md",
+    "declared": "print_gs",
+    "title": "&print_gs",
+    "stale_abc_c": false,
+    "blob_sha": "9002e8d6398391495302bbb94b4e0dabc437e844"
+  },
+  {
+    "path": "commands/mapping/reset_constr.md",
+    "declared": "reset_constr",
+    "title": "&reset_constr",
+    "stale_abc_c": false,
+    "blob_sha": "036a8385578ada3f662e2a6fddd9d7f50cd15f14"
+  },
+  {
+    "path": "commands/mapping/save.md",
+    "declared": "save",
+    "title": "save",
+    "stale_abc_c": true,
+    "blob_sha": "45d8cfd415712168fb47e20176bd30935321c817"
+  },
+  {
+    "path": "commands/mapping/smap.md",
+    "declared": "smap",
+    "title": "&smap",
+    "stale_abc_c": true,
+    "blob_sha": "d6ed411329e13ab2e60d9952572f3fac12f49d1c"
+  },
+  {
+    "path": "commands/mapping/stime.md",
+    "declared": "stime",
+    "title": "&stime",
+    "stale_abc_c": false,
+    "blob_sha": "6cec6f356f1b09825e04a494e41b4243b95332a7"
+  },
+  {
+    "path": "commands/mapping/stochmap.md",
+    "declared": "stochmap",
+    "title": "&stochmap",
+    "stale_abc_c": true,
+    "blob_sha": "1d8ebedb9124e13572b6239d864f6911870af68a"
+  },
+  {
+    "path": "commands/mapping/super.md",
+    "declared": "super",
+    "title": "&super",
+    "stale_abc_c": true,
+    "blob_sha": "7a1ca4a47cbdaa7b80641bf6c47a189604fb6fec"
+  },
+  {
+    "path": "commands/mapping/super2.md",
+    "declared": "super2",
+    "title": "&super2",
+    "stale_abc_c": true,
+    "blob_sha": "ae97f4fdff3769c2a0728982033f6bddd0dfe7b9"
+  },
+  {
+    "path": "commands/mapping/superc.md",
+    "declared": "superc",
+    "title": "&superc",
+    "stale_abc_c": true,
+    "blob_sha": "66f772844306a68545f1493f2d5026a185cbfd4d"
+  },
+  {
+    "path": "commands/mapping/supercl.md",
+    "declared": "supercl",
+    "title": "&supercl",
+    "stale_abc_c": true,
+    "blob_sha": "683ba641208af7f11f9ddc5236683d249fead48c"
+  },
+  {
+    "path": "commands/mapping/unbuffer.md",
+    "declared": "unbuffer",
+    "title": "&unbuffer",
+    "stale_abc_c": false,
+    "blob_sha": "6e26cd4a0a8e8bcd6358d5940b988cb207d459b9"
+  },
+  {
+    "path": "commands/mapping/unmap.md",
+    "declared": "unmap",
+    "title": "&unmap",
+    "stale_abc_c": true,
+    "blob_sha": "c304f070ae0d1e4e0ce70e75362ec1803f18cb22"
+  },
+  {
+    "path": "commands/mapping/upsize.md",
+    "declared": "upsize",
+    "title": "&upsize",
+    "stale_abc_c": false,
+    "blob_sha": "04faf6d67373cc58a3ccc3348c95746c29a138e4"
+  },
+  {
+    "path": "commands/misc/abcrc.md",
+    "declared": "abcrc",
+    "title": "&abcrc",
+    "stale_abc_c": false,
+    "blob_sha": "b98e2f2ce2dd398b777939991ad329bd88bb8ee6"
+  },
+  {
+    "path": "commands/misc/addbuffs.md",
+    "declared": "addbuffs",
+    "title": "&addbuffs",
+    "stale_abc_c": true,
+    "blob_sha": "9373dc1fe20f669d5af4104d61b4bcf9fd1ae477"
+  },
+  {
+    "path": "commands/misc/aig.md",
+    "declared": "aig",
+    "title": "&aig",
+    "stale_abc_c": true,
+    "blob_sha": "8aa33212556fe7c87f46f0d1f161f73613ffd0ef"
+  },
+  {
+    "path": "commands/misc/aigaug.md",
+    "declared": "aigaug",
+    "title": "&aigaug",
+    "stale_abc_c": true,
+    "blob_sha": "813a08016a7bf104436b6ade806bf90b20138451"
+  },
+  {
+    "path": "commands/misc/alias.md",
+    "declared": "alias",
+    "title": "&alias",
+    "stale_abc_c": false,
+    "blob_sha": "da30b4db85a0bac9dbd261c1a3a916092d7d555a"
+  },
+  {
+    "path": "commands/misc/append.md",
+    "declared": "append",
+    "title": "&append",
+    "stale_abc_c": true,
+    "blob_sha": "337e952080a0f9bd6bc4c579b1f164bca323b18d"
+  },
+  {
+    "path": "commands/misc/backup.md",
+    "declared": "backup",
+    "title": "&backup",
+    "stale_abc_c": true,
+    "blob_sha": "849a248b2f9ede41339c1214a0f369b912c2d83d"
+  },
+  {
+    "path": "commands/misc/bottommost.md",
+    "declared": "bottommost",
+    "title": "&bottommost",
+    "stale_abc_c": true,
+    "blob_sha": "8f15d1bb69fdeabde03a971d748c704899c3ac66"
+  },
+  {
+    "path": "commands/misc/bseval.md",
+    "declared": "bseval",
+    "title": "&bseval",
+    "stale_abc_c": true,
+    "blob_sha": "9332194c184bf9d805f54e36a023e2cace4a7c20"
+  },
+  {
+    "path": "commands/misc/clockgate.md",
+    "declared": "clockgate",
+    "title": "&clockgate",
+    "stale_abc_c": true,
+    "blob_sha": "eb0cd9533dc6fe4c13801acc602122ef1fc47b42"
+  },
+  {
+    "path": "commands/misc/comb.md",
+    "declared": "comb",
+    "title": "&comb",
+    "stale_abc_c": true,
+    "blob_sha": "b5c59bcbe506d004705d3b8a7ecef938f5544c6c"
+  },
+  {
+    "path": "commands/misc/cone.md",
+    "declared": "cone",
+    "title": "&cone",
+    "stale_abc_c": true,
+    "blob_sha": "c631ccb51563f4746b6ea3cb78840f848925bb8b"
+  },
+  {
+    "path": "commands/misc/dsd.md",
+    "declared": "dsd",
+    "title": "&dsd",
+    "stale_abc_c": true,
+    "blob_sha": "86733f87e35f161d2b04e825649351b6f8dfd7e8"
+  },
+  {
+    "path": "commands/misc/dsd_filter.md",
+    "declared": "dsd_filter",
+    "title": "&dsd_filter",
+    "stale_abc_c": true,
+    "blob_sha": "77ca1b2843e57b67933903e162de20d3be34dca8"
+  },
+  {
+    "path": "commands/misc/dsd_free.md",
+    "declared": "dsd_free",
+    "title": "&dsd_free",
+    "stale_abc_c": true,
+    "blob_sha": "a36b6ddd76fea5321cd9c66d4362a513800d550f"
+  },
+  {
+    "path": "commands/misc/dsd_load.md",
+    "declared": "dsd_load",
+    "title": "&dsd_load",
+    "stale_abc_c": true,
+    "blob_sha": "a359d7cec864bf76410fbc5695373dd903a5d140"
+  },
+  {
+    "path": "commands/misc/dsd_match.md",
+    "declared": "dsd_match",
+    "title": "&dsd_match",
+    "stale_abc_c": true,
+    "blob_sha": "7403ac45e9e359537e37cbc6556045e4917106c4"
+  },
+  {
+    "path": "commands/misc/dsd_merge.md",
+    "declared": "dsd_merge",
+    "title": "&dsd_merge",
+    "stale_abc_c": true,
+    "blob_sha": "80b1346d977d08cf50eb899422f246081d73af7a"
+  },
+  {
+    "path": "commands/misc/dsd_ps.md",
+    "declared": "dsd_ps",
+    "title": "&dsd_ps",
+    "stale_abc_c": true,
+    "blob_sha": "bb9ae83e2c38abb16c594e71aa4ea1772cb4ffdb"
+  },
+  {
+    "path": "commands/misc/dsd_save.md",
+    "declared": "dsd_save",
+    "title": "&dsd_save",
+    "stale_abc_c": true,
+    "blob_sha": "8d2d39e2dd72d54046c561313ac1954fa20cb1e9"
+  },
+  {
+    "path": "commands/misc/echo.md",
+    "declared": "echo",
+    "title": "&echo",
+    "stale_abc_c": false,
+    "blob_sha": "63ccc7985d9f57eaecd5d40a70dad89fba6009e5"
+  },
+  {
+    "path": "commands/misc/empty.md",
+    "declared": "empty",
+    "title": "&empty",
+    "stale_abc_c": false,
+    "blob_sha": "f5c30cbc3ed28ef0ed02c92fab053e47774006e1"
+  },
+  {
+    "path": "commands/misc/faultclasses.md",
+    "declared": "faultclasses",
+    "title": "&faultclasses",
+    "stale_abc_c": true,
+    "blob_sha": "a6a95949116f81d73cb5b7aaaa720d759bf65ab8"
+  },
+  {
+    "path": "commands/misc/genat.md",
+    "declared": "genat",
+    "title": "genat",
+    "stale_abc_c": true,
+    "blob_sha": "e14f511504a632481d119b6bff9f0e2657712329"
+  },
+  {
+    "path": "commands/misc/genfsm.md",
+    "declared": "genfsm",
+    "title": "genfsm",
+    "stale_abc_c": true,
+    "blob_sha": "94c18f69a620d706cc1a0d7dcfe4efd5a84856db"
+  },
+  {
+    "path": "commands/misc/genpop.md",
+    "declared": "genpop",
+    "title": "genpop",
+    "stale_abc_c": true,
+    "blob_sha": "c3b9d3a8ba592f4db0a56ce28d639465c5947c43"
+  },
+  {
+    "path": "commands/misc/gentf.md",
+    "declared": "gentf",
+    "title": "gentf",
+    "stale_abc_c": true,
+    "blob_sha": "49e02fd90c05cd9376db0a43a87a47c9cda29974"
+  },
+  {
+    "path": "commands/misc/help.md",
+    "declared": "help",
+    "title": "&help",
+    "stale_abc_c": false,
+    "blob_sha": "edb62a017f9446ea0972bcaa52d1b9b31e5ccfaf"
+  },
+  {
+    "path": "commands/misc/hi.md",
+    "declared": "hi",
+    "title": "&hi",
+    "stale_abc_c": false,
+    "blob_sha": "e4b4b9d8d2eb734ba816decc54fa1f111b36b8f7"
+  },
+  {
+    "path": "commands/misc/history.md",
+    "declared": "history",
+    "title": "&history",
+    "stale_abc_c": false,
+    "blob_sha": "ece9e9c15391feb58ff28ae5ff419d731e7cd86f"
+  },
+  {
+    "path": "commands/misc/load_plugin.md",
+    "declared": "load_plugin",
+    "title": "load_plugin",
+    "stale_abc_c": false,
+    "blob_sha": "1485392c578cb23272a3f484295c02ba699f041d"
+  },
+  {
+    "path": "commands/misc/minisat.md",
+    "declared": "minisat",
+    "title": "minisat",
+    "stale_abc_c": true,
+    "blob_sha": "4dcbb18b17c738d3585aa3338ace9305d76fadec"
+  },
+  {
+    "path": "commands/misc/minisimp.md",
+    "declared": "minisimp",
+    "title": "minisimp",
+    "stale_abc_c": true,
+    "blob_sha": "6110f7bef7a83b96e44248871fba4c2b692af920"
+  },
+  {
+    "path": "commands/misc/miter.md",
+    "declared": "miter",
+    "title": "&miter",
+    "stale_abc_c": true,
+    "blob_sha": "cc730ab5387a38e8a3742ef0a190972c3ff85ed8"
+  },
+  {
+    "path": "commands/misc/multi.md",
+    "declared": "multi",
+    "title": "&multi",
+    "stale_abc_c": true,
+    "blob_sha": "d442ca05a488fce45bf890bcffb5df1baf2e1d10"
+  },
+  {
+    "path": "commands/misc/mux_struct.md",
+    "declared": "mux_struct",
+    "title": "&mux_struct",
+    "stale_abc_c": true,
+    "blob_sha": "e3b1bb333090b904f62b70d474e43518e870f5cf"
+  },
+  {
+    "path": "commands/misc/mvsis.md",
+    "declared": "mvsis",
+    "title": "mvsis",
+    "stale_abc_c": false,
+    "blob_sha": "a86e65246d616d5c2eef927bfb8c17532364ff12"
+  },
+  {
+    "path": "commands/misc/orchestrate.md",
+    "declared": "orchestrate",
+    "title": "&orchestrate",
+    "stale_abc_c": true,
+    "blob_sha": "0ada147d49ed7a1ea03d5f1dda78766fb2979172"
+  },
+  {
+    "path": "commands/misc/pf.md",
+    "declared": "pf",
+    "title": "&pf",
+    "stale_abc_c": true,
+    "blob_sha": "31449784d5f99399f0b99a75bfd9fba19917ee65"
+  },
+  {
+    "path": "commands/misc/pfan.md",
+    "declared": "pfan",
+    "title": "&pfan",
+    "stale_abc_c": true,
+    "blob_sha": "1cdd193cb48090978073231eeef343bc7bc029d5"
+  },
+  {
+    "path": "commands/misc/pg.md",
+    "declared": "pg",
+    "title": "&pg",
+    "stale_abc_c": true,
+    "blob_sha": "00e8c921a0ad038eed0d7adb4ec0b67ea0139ab2"
+  },
+  {
+    "path": "commands/misc/print_auto.md",
+    "declared": "print_auto",
+    "title": "&print_auto",
+    "stale_abc_c": true,
+    "blob_sha": "2fc8f1e19b4bdb859082c7bc066ab4ececd7f8db"
+  },
+  {
+    "path": "commands/misc/print_cone.md",
+    "declared": "print_cone",
+    "title": "&print_cone",
+    "stale_abc_c": true,
+    "blob_sha": "060bafde4d42babd8df233988180b771ee41c85b"
+  },
+  {
+    "path": "commands/misc/print_delay.md",
+    "declared": "print_delay",
+    "title": "&print_delay",
+    "stale_abc_c": true,
+    "blob_sha": "d8f19769d0a82bd07bbc487daae444e63d3b3970"
+  },
+  {
+    "path": "commands/misc/print_dsd.md",
+    "declared": "print_dsd",
+    "title": "&print_dsd",
+    "stale_abc_c": true,
+    "blob_sha": "896388dbe8800d9031c2f0171d523293659bba53"
+  },
+  {
+    "path": "commands/misc/print_exdc.md",
+    "declared": "print_exdc",
+    "title": "&print_exdc",
+    "stale_abc_c": true,
+    "blob_sha": "618ca205ff5a18a519161e3b9acf98e2cc2a81f5"
+  },
+  {
+    "path": "commands/misc/print_factor.md",
+    "declared": "print_factor",
+    "title": "&print_factor",
+    "stale_abc_c": true,
+    "blob_sha": "7b15c0532224de52e54cd4f9355864627f33f6c5"
+  },
+  {
+    "path": "commands/misc/print_fanio.md",
+    "declared": "print_fanio",
+    "title": "&print_fanio",
+    "stale_abc_c": true,
+    "blob_sha": "69edb9965764ea0924ada07af964281f465e3cd9"
+  },
+  {
+    "path": "commands/misc/print_gates.md",
+    "declared": "print_gates",
+    "title": "&print_gates",
+    "stale_abc_c": true,
+    "blob_sha": "f55274904a3261c4dd447d833988e7b4823baac6"
+  },
+  {
+    "path": "commands/misc/print_io.md",
+    "declared": "print_io",
+    "title": "&print_io",
+    "stale_abc_c": true,
+    "blob_sha": "bf7bcc7a4c84c76ff1e81fc4ab77302144ef55a8"
+  },
+  {
+    "path": "commands/misc/print_kmap.md",
+    "declared": "print_kmap",
+    "title": "&print_kmap",
+    "stale_abc_c": true,
+    "blob_sha": "f29775d7169882207a7608d7abe2d1373d914247"
+  },
+  {
+    "path": "commands/misc/print_latch.md",
+    "declared": "print_latch",
+    "title": "&print_latch",
+    "stale_abc_c": true,
+    "blob_sha": "966a89c2f8f3e676873f3f747fbed30eebca1f7b"
+  },
+  {
+    "path": "commands/misc/print_level.md",
+    "declared": "print_level",
+    "title": "&print_level",
+    "stale_abc_c": true,
+    "blob_sha": "e2eabdf2b62fae18b22b9da372a1f33c0a298505"
+  },
+  {
+    "path": "commands/misc/print_mffc.md",
+    "declared": "print_mffc",
+    "title": "&print_mffc",
+    "stale_abc_c": true,
+    "blob_sha": "d534fe534e8aa733dfd6ed07f6c769003843baf6"
+  },
+  {
+    "path": "commands/misc/print_mint.md",
+    "declared": "print_mint",
+    "title": "&print_mint",
+    "stale_abc_c": true,
+    "blob_sha": "21125d475ab87d29def56ecd24c16f96e92c6995"
+  },
+  {
+    "path": "commands/misc/print_miter.md",
+    "declared": "print_miter",
+    "title": "&print_miter",
+    "stale_abc_c": true,
+    "blob_sha": "2c67ba02ab4c5fdfc6fc23be1768f85d846a58d1"
+  },
+  {
+    "path": "commands/misc/print_npn.md",
+    "declared": "print_npn",
+    "title": "&print_npn",
+    "stale_abc_c": true,
+    "blob_sha": "b72772bdb7e3cfbfbc0ef22a1cf5fd9cc9bb487c"
+  },
+  {
+    "path": "commands/misc/print_sharing.md",
+    "declared": "print_sharing",
+    "title": "&print_sharing",
+    "stale_abc_c": true,
+    "blob_sha": "1868b7311a3ae006b25f8c9cc6081d7eabf38063"
+  },
+  {
+    "path": "commands/misc/print_stats.md",
+    "declared": "print_stats",
+    "title": "&print_stats",
+    "stale_abc_c": true,
+    "blob_sha": "d3bbfc041d35f85858610066b8addd8dc182749b"
+  },
+  {
+    "path": "commands/misc/print_status.md",
+    "declared": "print_status",
+    "title": "&print_status",
+    "stale_abc_c": true,
+    "blob_sha": "33af938549a4bc6d68010e646f943454f6544aef"
+  },
+  {
+    "path": "commands/misc/print_supp.md",
+    "declared": "print_supp",
+    "title": "&print_supp",
+    "stale_abc_c": true,
+    "blob_sha": "4255f6b38b78052f8a25af1e546c5bf1c6f2af36"
+  },
+  {
+    "path": "commands/misc/print_symm.md",
+    "declared": "print_symm",
+    "title": "&print_symm",
+    "stale_abc_c": true,
+    "blob_sha": "3861b0135933f021db07936df03d809daa35a9b8"
+  },
+  {
+    "path": "commands/misc/print_unate.md",
+    "declared": "print_unate",
+    "title": "&print_unate",
+    "stale_abc_c": true,
+    "blob_sha": "8eed771d40e443db50d560f01d2e3ffcf02ff02b"
+  },
+  {
+    "path": "commands/misc/print_xcut.md",
+    "declared": "print_xcut",
+    "title": "&print_xcut",
+    "stale_abc_c": true,
+    "blob_sha": "703cc296b2335a9ef727856f2e01ce1a40a6a8f8"
+  },
+  {
+    "path": "commands/misc/ps.md",
+    "declared": "ps",
+    "title": "&ps",
+    "stale_abc_c": true,
+    "blob_sha": "8f82ef621ef159ed5470cd4d3b89ec47c7ec893d"
+  },
+  {
+    "path": "commands/misc/psu.md",
+    "declared": "psu",
+    "title": "&psu",
+    "stale_abc_c": true,
+    "blob_sha": "3b03e480028bdcdf1c6536a8570be1db67652222"
+  },
+  {
+    "path": "commands/misc/quit.md",
+    "declared": "quit",
+    "title": "&quit",
+    "stale_abc_c": false,
+    "blob_sha": "7da65b5544e572855590ec955dff8c2771be3980"
+  },
+  {
+    "path": "commands/misc/recall.md",
+    "declared": "recall",
+    "title": "&recall",
+    "stale_abc_c": false,
+    "blob_sha": "b18015a70db76a3190b4a83a83bc9e5ea887c3d5"
+  },
+  {
+    "path": "commands/misc/renode.md",
+    "declared": "renode",
+    "title": "&renode",
+    "stale_abc_c": true,
+    "blob_sha": "0c1b8edebd9c9fd019a833729c1a2926ec9121e7"
+  },
+  {
+    "path": "commands/misc/runeco.md",
+    "declared": "runeco",
+    "title": "&runeco",
+    "stale_abc_c": true,
+    "blob_sha": "a46c9cfedaaba968c8ba6e6559ddad5a3d6917bd"
+  },
+  {
+    "path": "commands/misc/rungen.md",
+    "declared": "rungen",
+    "title": "&rungen",
+    "stale_abc_c": true,
+    "blob_sha": "52f71f35980fc64e1ed9d301e1c573b3cac42d7d"
+  },
+  {
+    "path": "commands/misc/runsat.md",
+    "declared": "runsat",
+    "title": "&runsat",
+    "stale_abc_c": true,
+    "blob_sha": "5283319ed171c15597c99ec70b4761b853b70347"
+  },
+  {
+    "path": "commands/misc/runscript.md",
+    "declared": "runscript",
+    "title": "&runscript",
+    "stale_abc_c": true,
+    "blob_sha": "8f71f0822298a1ffe08ac60e8aaa61252a9bafbf"
+  },
+  {
+    "path": "commands/misc/satclp.md",
+    "declared": "satclp",
+    "title": "&satclp",
+    "stale_abc_c": true,
+    "blob_sha": "53fb3dbd058bd7490a20b45be0eeb62687b5bda2"
+  },
+  {
+    "path": "commands/misc/scrgen.md",
+    "declared": "scrgen",
+    "title": "&scrgen",
+    "stale_abc_c": false,
+    "blob_sha": "fdea1ccc62d23ada9ddb41d64124149007c3d1fd"
+  },
+  {
+    "path": "commands/misc/set.md",
+    "declared": "set",
+    "title": "&set",
+    "stale_abc_c": false,
+    "blob_sha": "1f3016c55421a384897eb3d9a3804f1a8ea2cfaa"
+  },
+  {
+    "path": "commands/misc/short_names.md",
+    "declared": "short_names",
+    "title": "&short_names",
+    "stale_abc_c": true,
+    "blob_sha": "13a819f6dc932a4e9e3ed949a7d5cdcfa32624b0"
+  },
+  {
+    "path": "commands/misc/show.md",
+    "declared": "show",
+    "title": "&show",
+    "stale_abc_c": true,
+    "blob_sha": "99be5a3c6d356376e202974ff297c3c459f81caf"
+  },
+  {
+    "path": "commands/misc/show_bdd.md",
+    "declared": "show_bdd",
+    "title": "&show_bdd",
+    "stale_abc_c": true,
+    "blob_sha": "8bc99dd710ee6a6f29d71aeeb38e0f6d9481d4cb"
+  },
+  {
+    "path": "commands/misc/show_cut.md",
+    "declared": "show_cut",
+    "title": "&show_cut",
+    "stale_abc_c": true,
+    "blob_sha": "a4a7ddd4065f9cf979be9f60846f1da7cf871600"
+  },
+  {
+    "path": "commands/misc/sis.md",
+    "declared": "sis",
+    "title": "sis",
+    "stale_abc_c": false,
+    "blob_sha": "ef4ecf32f02a1a3a9331e7bb570636382c01d209"
+  },
+  {
+    "path": "commands/misc/sleep.md",
+    "declared": "sleep",
+    "title": "&sleep",
+    "stale_abc_c": false,
+    "blob_sha": "be34ba9ad7a45a6a326078b540cbf48411b52075"
+  },
+  {
+    "path": "commands/misc/solver.md",
+    "declared": "&solver",
+    "title": "&solver",
+    "stale_abc_c": false,
+    "blob_sha": "6e9d280ae9c9f7ede9aefa996bb45cc51c95b5d4"
+  },
+  {
+    "path": "commands/misc/solver2.md",
+    "declared": "&solver2",
+    "title": "&solver2",
+    "stale_abc_c": false,
+    "blob_sha": "1f9d84d48fd040a83a33e40aad5fa1b8eb9c137b"
+  },
+  {
+    "path": "commands/misc/source.md",
+    "declared": "source",
+    "title": "&source",
+    "stale_abc_c": false,
+    "blob_sha": "a43e32bfe54a1333de21640c958de0bf157aa738"
+  },
+  {
+    "path": "commands/misc/starter.md",
+    "declared": "starter",
+    "title": "starter",
+    "stale_abc_c": false,
+    "blob_sha": "1888ba256a4c60f52339f06b5e821c4037b38a15"
+  },
+  {
+    "path": "commands/misc/testcolor.md",
+    "declared": "testcolor",
+    "title": "testcolor",
+    "stale_abc_c": true,
+    "blob_sha": "90ee2122d6362d9e7a7cdf2d8092004501854c71"
+  },
+  {
+    "path": "commands/misc/testdec.md",
+    "declared": "testdec",
+    "title": "&testdec",
+    "stale_abc_c": true,
+    "blob_sha": "d590232efbf3b5b840a9df385256f24e9caad19d"
+  },
+  {
+    "path": "commands/misc/testnpn.md",
+    "declared": "testnpn",
+    "title": "&testnpn",
+    "stale_abc_c": true,
+    "blob_sha": "7fc9cebdedef06d20c5de4bd952ac29334e71d8e"
+  },
+  {
+    "path": "commands/misc/testrand.md",
+    "declared": "testrand",
+    "title": "&testrand",
+    "stale_abc_c": true,
+    "blob_sha": "5faac9f06d22076900e8351d412903fce2435aaf"
+  },
+  {
+    "path": "commands/misc/testsupp.md",
+    "declared": "testsupp",
+    "title": "&testsupp",
+    "stale_abc_c": true,
+    "blob_sha": "114120afc1e9e2d4f7c351e4006345e6569fddc8"
+  },
+  {
+    "path": "commands/misc/testtruth.md",
+    "declared": "testtruth",
+    "title": "&testtruth",
+    "stale_abc_c": true,
+    "blob_sha": "db893e0eb582f3173c757459770b376c2511659a"
+  },
+  {
+    "path": "commands/misc/time.md",
+    "declared": "time",
+    "title": "&time",
+    "stale_abc_c": false,
+    "blob_sha": "76787067855f7898e8758b12ad8c4511bda33751"
+  },
+  {
+    "path": "commands/misc/topand.md",
+    "declared": "topand",
+    "title": "&topand",
+    "stale_abc_c": true,
+    "blob_sha": "039349d0ac29a95a854ab35033455c0c2e63cd06"
+  },
+  {
+    "path": "commands/misc/topmost.md",
+    "declared": "topmost",
+    "title": "&topmost",
+    "stale_abc_c": true,
+    "blob_sha": "b1fe04d2c2ab4676f4aba72a60bcc783b85f2919"
+  },
+  {
+    "path": "commands/misc/trace.md",
+    "declared": "trace",
+    "title": "&trace",
+    "stale_abc_c": true,
+    "blob_sha": "d5f7c85cab27c052d826933d33c1c64e54f40fe7"
+  },
+  {
+    "path": "commands/misc/trim.md",
+    "declared": "trim",
+    "title": "&trim",
+    "stale_abc_c": true,
+    "blob_sha": "75dd7fa4effa5ab86ee8c3097f7168f7cd414726"
+  },
+  {
+    "path": "commands/misc/unalias.md",
+    "declared": "unalias",
+    "title": "&unalias",
+    "stale_abc_c": false,
+    "blob_sha": "bba34e82230b4b81e0d23fdcb3cbb0ab0925bf79"
+  },
+  {
+    "path": "commands/misc/undo.md",
+    "declared": "undo",
+    "title": "&undo",
+    "stale_abc_c": false,
+    "blob_sha": "e714739818eefeb3e3adfe370a6bd5761b749009"
+  },
+  {
+    "path": "commands/misc/unset.md",
+    "declared": "unset",
+    "title": "&unset",
+    "stale_abc_c": false,
+    "blob_sha": "3977a13902bb00e6c2196940eeab68e4a6fe08c6"
+  },
+  {
+    "path": "commands/misc/version.md",
+    "declared": "version",
+    "title": "&version",
+    "stale_abc_c": false,
+    "blob_sha": "245801a2c07346e8c9f5377e5e92320ff690b0f6"
+  },
+  {
+    "path": "commands/misc/wrap.md",
+    "declared": "wrap",
+    "title": "wrap",
+    "stale_abc_c": true,
+    "blob_sha": "b5948c71f0d9443cdb2bbb739124ca9ce6e14a8b"
+  },
+  {
+    "path": "commands/optimization/atmap.md",
+    "declared": "atmap",
+    "title": "&atmap",
+    "stale_abc_c": true,
+    "blob_sha": "61f6dafb5f02a20b2018d3aa2d0ae046c4d83133"
+  },
+  {
+    "path": "commands/optimization/autotuner.md",
+    "declared": "autotuner",
+    "title": "&autotuner",
+    "stale_abc_c": false,
+    "blob_sha": "c0f025dab001fa86a7290739dd8c7850a93d7548"
+  },
+  {
+    "path": "commands/optimization/bidec.md",
+    "declared": "bidec",
+    "title": "&bidec",
+    "stale_abc_c": true,
+    "blob_sha": "62cd708149cc549c99e2eb0e1149b873a7fe0d94"
+  },
+  {
+    "path": "commands/optimization/cascade.md",
+    "declared": "cascade",
+    "title": "&cascade",
+    "stale_abc_c": true,
+    "blob_sha": "552a04b3381aefa821581b9351394da7e013e9e0"
+  },
+  {
+    "path": "commands/optimization/clockgate.md",
+    "declared": "clockgate",
+    "title": "&clockgate",
+    "stale_abc_c": true,
+    "blob_sha": "5d81d12d634604719eade1f03abc9c31ee0b0c53"
+  },
+  {
+    "path": "commands/optimization/clp.md",
+    "declared": "clp",
+    "title": "&clp",
+    "stale_abc_c": true,
+    "blob_sha": "9adf1b19c7a9705f240f64ee84470b9610050c58"
+  },
+  {
+    "path": "commands/optimization/collapse.md",
+    "declared": "collapse",
+    "title": "&collapse",
+    "stale_abc_c": true,
+    "blob_sha": "a4995b03f25e5fdd37c3c130dc7b9c9750e8cc39"
+  },
+  {
+    "path": "commands/optimization/compress.md",
+    "declared": "compress",
+    "title": "&compress",
+    "stale_abc_c": true,
+    "blob_sha": "446b2ff553b0be255f29b7592b3d16fc75a58df0"
+  },
+  {
+    "path": "commands/optimization/compress2.md",
+    "declared": "compress2",
+    "title": "&compress2",
+    "stale_abc_c": true,
+    "blob_sha": "53a0a6c9bcbe0c1a5fb4a629788932c965725a8c"
+  },
+  {
+    "path": "commands/optimization/cover.md",
+    "declared": "cover",
+    "title": "&cover",
+    "stale_abc_c": true,
+    "blob_sha": "369c192999b30d8e63f03197ed31b65892800038"
+  },
+  {
+    "path": "commands/optimization/cretime.md",
+    "declared": "cretime",
+    "title": "&cretime",
+    "stale_abc_c": true,
+    "blob_sha": "9c8916543732b0b0aa851f19399f833e7a09d354"
+  },
+  {
+    "path": "commands/optimization/cycle.md",
+    "declared": "cycle",
+    "title": "&cycle",
+    "stale_abc_c": true,
+    "blob_sha": "67dc7b7431c61bda6ae577b1ee24ed3c7559ce5d"
+  },
+  {
+    "path": "commands/optimization/dc2.md",
+    "declared": "dc2",
+    "title": "&dc2",
+    "stale_abc_c": true,
+    "blob_sha": "a23319a4608f8ec059d9094bc1b8b2b6d9e47cfd"
+  },
+  {
+    "path": "commands/optimization/dch.md",
+    "declared": "dch",
+    "title": "&dch",
+    "stale_abc_c": true,
+    "blob_sha": "585cfc9efde10d3163812c55db462a2d69bd34a0"
+  },
+  {
+    "path": "commands/optimization/dchoice.md",
+    "declared": "dchoice",
+    "title": "&dchoice",
+    "stale_abc_c": true,
+    "blob_sha": "4a9ff0f89f3fa2811e8f1ecea8cfe7a1252e5c8b"
+  },
+  {
+    "path": "commands/optimization/dfraig.md",
+    "declared": "dfraig",
+    "title": "&dfraig",
+    "stale_abc_c": true,
+    "blob_sha": "185ccdada4581390ee4112af56f233963cd107f1"
+  },
+  {
+    "path": "commands/optimization/dnsize.md",
+    "declared": "dnsize",
+    "title": "&dnsize",
+    "stale_abc_c": false,
+    "blob_sha": "33d14e8383a8310077984bd2fc45e2506cc40595"
+  },
+  {
+    "path": "commands/optimization/dress.md",
+    "declared": "dress",
+    "title": "&dress",
+    "stale_abc_c": true,
+    "blob_sha": "f5bb44a893326d936db54bea22c6285b6cf684f8"
+  },
+  {
+    "path": "commands/optimization/dretime.md",
+    "declared": "dretime",
+    "title": "&dretime",
+    "stale_abc_c": true,
+    "blob_sha": "ab5e43816e207cecfbbfb91a5b2b7b67410a46f6"
+  },
+  {
+    "path": "commands/optimization/drf.md",
+    "declared": "drf",
+    "title": "&drf",
+    "stale_abc_c": true,
+    "blob_sha": "a5ecb2cfe7200fec573f2268ba7049d4af701ac3"
+  },
+  {
+    "path": "commands/optimization/dump_equiv.md",
+    "declared": "dump_equiv",
+    "title": "&dump_equiv",
+    "stale_abc_c": true,
+    "blob_sha": "3920fd45c5c251a932cd5edfa423dbd969e70108"
+  },
+  {
+    "path": "commands/optimization/espresso.md",
+    "declared": "espresso",
+    "title": "espresso",
+    "stale_abc_c": true,
+    "blob_sha": "3a0015eed0ee3c0e4c254e99f4d672ddd4081a06"
+  },
+  {
+    "path": "commands/optimization/exact.md",
+    "declared": "exact",
+    "title": "&exact",
+    "stale_abc_c": true,
+    "blob_sha": "01ab5d784425eab46bc160af353a8c3b10e11b8a"
+  },
+  {
+    "path": "commands/optimization/expand.md",
+    "declared": "expand",
+    "title": "expand",
+    "stale_abc_c": true,
+    "blob_sha": "1b68b654edf5b538efeb22ce2b7abf684f33b768"
+  },
+  {
+    "path": "commands/optimization/ext_seq_dcs.md",
+    "declared": "ext_seq_dcs",
+    "title": "ext_seq_dcs",
+    "stale_abc_c": true,
+    "blob_sha": "00087f17f57719fd684875cd25e84c193b509d06"
+  },
+  {
+    "path": "commands/optimization/extract.md",
+    "declared": "extract",
+    "title": "&extract",
+    "stale_abc_c": true,
+    "blob_sha": "b65ee41d65290a93ca23cdbbc5de62a5033e7aae"
+  },
+  {
+    "path": "commands/optimization/fraig.md",
+    "declared": "fraig",
+    "title": "&fraig",
+    "stale_abc_c": true,
+    "blob_sha": "e759ca0b4aa92ebe99900d1aa120d92227809e26"
+  },
+  {
+    "path": "commands/optimization/fraig_clean.md",
+    "declared": "fraig_clean",
+    "title": "&fraig_clean",
+    "stale_abc_c": true,
+    "blob_sha": "945c5e1c3b9b8caf466e6a6ddf9e4681c1eedd7e"
+  },
+  {
+    "path": "commands/optimization/fraig_restore.md",
+    "declared": "fraig_restore",
+    "title": "&fraig_restore",
+    "stale_abc_c": true,
+    "blob_sha": "6d0d8288e7a1a633d4a965b8f581b4c4ce1a8514"
+  },
+  {
+    "path": "commands/optimization/fraig_store.md",
+    "declared": "fraig_store",
+    "title": "&fraig_store",
+    "stale_abc_c": true,
+    "blob_sha": "1cb2cf6281db81df4f23286fa169659ee40a718a"
+  },
+  {
+    "path": "commands/optimization/fraig_sweep.md",
+    "declared": "fraig_sweep",
+    "title": "&fraig_sweep",
+    "stale_abc_c": true,
+    "blob_sha": "be24648cdb688fa023bf27308cd7f0d0e5d07b25"
+  },
+  {
+    "path": "commands/optimization/fraig_trust.md",
+    "declared": "fraig_trust",
+    "title": "&fraig_trust",
+    "stale_abc_c": true,
+    "blob_sha": "9de4eba2c9643b5c46c7e382973be6139c3ed42e"
+  },
+  {
+    "path": "commands/optimization/fretime.md",
+    "declared": "fretime",
+    "title": "&fretime",
+    "stale_abc_c": true,
+    "blob_sha": "6240a8ef0248301c44ac00ff2f83a97fff05e423"
+  },
+  {
+    "path": "commands/optimization/fx.md",
+    "declared": "fx",
+    "title": "&fx",
+    "stale_abc_c": true,
+    "blob_sha": "9fb247d55af3bb5d3ffa075d0ceac9c260157fac"
+  },
+  {
+    "path": "commands/optimization/fxch.md",
+    "declared": "fxch",
+    "title": "&fxch",
+    "stale_abc_c": true,
+    "blob_sha": "80267dad1e4b19efacb9e71bbc6a088686a3fd4a"
+  },
+  {
+    "path": "commands/optimization/glitch.md",
+    "declared": "glitch",
+    "title": "&glitch",
+    "stale_abc_c": true,
+    "blob_sha": "7fb0cfa3e837d280338a4a59bef342a6ce9a6f95"
+  },
+  {
+    "path": "commands/optimization/ifraig.md",
+    "declared": "ifraig",
+    "title": "&ifraig",
+    "stale_abc_c": true,
+    "blob_sha": "2ee06f4861743d8e8ebf021b4d6f5a152d646879"
+  },
+  {
+    "path": "commands/optimization/inter.md",
+    "declared": "inter",
+    "title": "inter",
+    "stale_abc_c": true,
+    "blob_sha": "3dcbc60e0cc77d9eb87d5bd0e4364474d0acc901"
+  },
+  {
+    "path": "commands/optimization/logicpush.md",
+    "declared": "logicpush",
+    "title": "&logicpush",
+    "stale_abc_c": true,
+    "blob_sha": "dcc71199b211854553d1b61ec4b6bf710be0ecfe"
+  },
+  {
+    "path": "commands/optimization/lutcas.md",
+    "declared": "lutcas",
+    "title": "&lutcas",
+    "stale_abc_c": true,
+    "blob_sha": "0e964a4cd9d5eee9bb1ddd5423ca0893fccbf782"
+  },
+  {
+    "path": "commands/optimization/lutcasdec.md",
+    "declared": "lutcasdec",
+    "title": "&lutcasdec",
+    "stale_abc_c": true,
+    "blob_sha": "fca5f90b9c21e7a0fa657d6b1c54460b1a4e29db"
+  },
+  {
+    "path": "commands/optimization/lutexact.md",
+    "declared": "lutexact",
+    "title": "&lutexact",
+    "stale_abc_c": true,
+    "blob_sha": "80109a9c3298527b7438f0324409ad19b306bbd5"
+  },
+  {
+    "path": "commands/optimization/lutmin.md",
+    "declared": "lutmin",
+    "title": "&lutmin",
+    "stale_abc_c": true,
+    "blob_sha": "f4463ce59ad9aaa6b237fb71fc0b17e1cc5fe819"
+  },
+  {
+    "path": "commands/optimization/lutpack.md",
+    "declared": "lutpack",
+    "title": "&lutpack",
+    "stale_abc_c": true,
+    "blob_sha": "de2247bbbc3b480610127813f9f2eeae6c66ac51"
+  },
+  {
+    "path": "commands/optimization/majexact.md",
+    "declared": "majexact",
+    "title": "&majexact",
+    "stale_abc_c": true,
+    "blob_sha": "ba1c2da4aaed50137be669134fbcb927190fcec5"
+  },
+  {
+    "path": "commands/optimization/majgen.md",
+    "declared": "majgen",
+    "title": "&majgen",
+    "stale_abc_c": true,
+    "blob_sha": "1558458ea1eb7518ed6c68ab54a17930d5de54e0"
+  },
+  {
+    "path": "commands/optimization/maxsize.md",
+    "declared": "maxsize",
+    "title": "&maxsize",
+    "stale_abc_c": false,
+    "blob_sha": "9f18ac944d8fc4e19d23ebaa59e3a94ff1ac87db"
+  },
+  {
+    "path": "commands/optimization/merge.md",
+    "declared": "merge",
+    "title": "&merge",
+    "stale_abc_c": true,
+    "blob_sha": "7a3daba1ecdd54d50eacc35a08f04129199e0215"
+  },
+  {
+    "path": "commands/optimization/mfs.md",
+    "declared": "mfs",
+    "title": "&mfs",
+    "stale_abc_c": true,
+    "blob_sha": "8aa5db4eb40eacc46226adaf7fd4186b967057fd"
+  },
+  {
+    "path": "commands/optimization/mfs2.md",
+    "declared": "mfs2",
+    "title": "&mfs2",
+    "stale_abc_c": true,
+    "blob_sha": "5a9de23217eda29d66089f6bf3ea45ece952b2a5"
+  },
+  {
+    "path": "commands/optimization/mfs3.md",
+    "declared": "mfs3",
+    "title": "&mfs3",
+    "stale_abc_c": true,
+    "blob_sha": "a93da9258a1e56e91ed7296a180ea3a69c09d0cd"
+  },
+  {
+    "path": "commands/optimization/mfse.md",
+    "declared": "mfse",
+    "title": "&mfse",
+    "stale_abc_c": true,
+    "blob_sha": "334c41c51926f977fb594a739940c16258df4179"
+  },
+  {
+    "path": "commands/optimization/netexact.md",
+    "declared": "netexact",
+    "title": "&netexact",
+    "stale_abc_c": true,
+    "blob_sha": "518b5b6acc7025f70920e6463573d1d6fa40e114"
+  },
+  {
+    "path": "commands/optimization/nodedup.md",
+    "declared": "nodedup",
+    "title": "nodedup",
+    "stale_abc_c": true,
+    "blob_sha": "159181c28f1c08b10abd5725124c5ece76ca6afa"
+  },
+  {
+    "path": "commands/optimization/orchestrate.md",
+    "declared": "orchestrate",
+    "title": "&orchestrate",
+    "stale_abc_c": true,
+    "blob_sha": "64e84204469b707fbbac73b317db7e0b63691aeb"
+  },
+  {
+    "path": "commands/optimization/pipe.md",
+    "declared": "pipe",
+    "title": "&pipe",
+    "stale_abc_c": true,
+    "blob_sha": "e70072fe1713614d1ca9c40a623ea2df85abe69b"
+  },
+  {
+    "path": "commands/optimization/powerdown.md",
+    "declared": "powerdown",
+    "title": "&powerdown",
+    "stale_abc_c": true,
+    "blob_sha": "75c190e31928f01909d15b7da0f2960963dbdba5"
+  },
+  {
+    "path": "commands/optimization/restructure.md",
+    "declared": "restructure",
+    "title": "&restructure",
+    "stale_abc_c": true,
+    "blob_sha": "49ab43f87506f6ce83f359c622969095ed03ed9d"
+  },
+  {
+    "path": "commands/optimization/resyn.md",
+    "declared": "resyn",
+    "title": "&resyn",
+    "stale_abc_c": true,
+    "blob_sha": "66c51211be3a2e660296a26857d78c6d20f08977"
+  },
+  {
+    "path": "commands/optimization/resyn2.md",
+    "declared": "resyn2",
+    "title": "&resyn2",
+    "stale_abc_c": true,
+    "blob_sha": "a1ec272a963afb5bbf44b63fb8c91ba2934dc335"
+  },
+  {
+    "path": "commands/optimization/resyn3.md",
+    "declared": "resyn3",
+    "title": "&resyn3",
+    "stale_abc_c": true,
+    "blob_sha": "a4e9fcaeb366ff240fdc63dc545ce6205554eb0e"
+  },
+  {
+    "path": "commands/optimization/retime.md",
+    "declared": "retime",
+    "title": "&retime",
+    "stale_abc_c": true,
+    "blob_sha": "4a855acda1351563c27ccda5ae28f921c4178740"
+  },
+  {
+    "path": "commands/optimization/sgen.md",
+    "declared": "sgen",
+    "title": "&sgen",
+    "stale_abc_c": false,
+    "blob_sha": "270e9f30d85cdd487573ea217e9e50167a22b0d9"
+  },
+  {
+    "path": "commands/optimization/sparsify.md",
+    "declared": "sparsify",
+    "title": "&sparsify",
+    "stale_abc_c": true,
+    "blob_sha": "77bc8e31f58ce092fc6af97e261bd02efe605678"
+  },
+  {
+    "path": "commands/optimization/speedup.md",
+    "declared": "speedup",
+    "title": "&speedup",
+    "stale_abc_c": true,
+    "blob_sha": "ead4e02708b0a2f95ed5e14fca954914ab7a053f"
+  },
+  {
+    "path": "commands/optimization/synch.md",
+    "declared": "synch",
+    "title": "&synch",
+    "stale_abc_c": true,
+    "blob_sha": "5dd736a1e2404cfbff03ecafc3bdd3412c1f2dbe"
+  },
+  {
+    "path": "commands/optimization/testexact.md",
+    "declared": "testexact",
+    "title": "&testexact",
+    "stale_abc_c": true,
+    "blob_sha": "45ca3ec66b631f173c0f648c0ea7f1798c3a61fd"
+  },
+  {
+    "path": "commands/optimization/topoexact.md",
+    "declared": "topoexact",
+    "title": "&topoexact",
+    "stale_abc_c": true,
+    "blob_sha": "121c6cb9f7b745cc5fc5afffa3406f8ed26b7032"
+  },
+  {
+    "path": "commands/optimization/twoexact.md",
+    "declared": "twoexact",
+    "title": "&twoexact",
+    "stale_abc_c": true,
+    "blob_sha": "9304f98fbd2c0207057b748519be0af7ccc8a39b"
+  },
+  {
+    "path": "commands/optimization/varmin.md",
+    "declared": "varmin",
+    "title": "&varmin",
+    "stale_abc_c": true,
+    "blob_sha": "935639e539405acfec4a304cf1c36f7899e82975"
+  },
+  {
+    "path": "commands/optimization/xec.md",
+    "declared": "xec",
+    "title": "&xec",
+    "stale_abc_c": true,
+    "blob_sha": "bfafb09cfd6ed9238859dd2622b54abf9c96d95a"
+  }
+]

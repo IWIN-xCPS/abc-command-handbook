@@ -1,0 +1,10 @@
+﻿path,declared,title,stale_abc_c,blob_sha,canonical,title_conflict,in_catalog,route,primary
+commands/aig/restructure.md,restructure,&restructure,True,57ea87dfd16825772ad63f4ac9543981f6e04b69,,True,False,hold,
+commands/gia/cut.md,&cut,&cut,True,951e356913d676fd13c8d7dffd7bd395af4d2805,,False,False,hold,
+commands/gia/lut.md,&lut,&lut,True,978ace17d514366c9d4d08ea3bf836ee251072a2,,False,False,hold,
+commands/gia/mfsd.md,&mfsd,&mfsd,True,6cf76bfef8306c266e4f8fee166ca646aab8dcc0,,False,False,hold,
+commands/mapping/fpga.md,fpga,&fpga,True,97d5736817c52dc1eb3b3b5d52ccf94de4f6b0e6,,True,False,hold,
+commands/mapping/smap.md,smap,&smap,True,d6ed411329e13ab2e60d9952572f3fac12f49d1c,,True,False,hold,
+commands/optimization/mfs3.md,mfs3,&mfs3,True,a93da9258a1e56e91ed7296a180ea3a69c09d0cd,,True,False,hold,
+commands/optimization/mfse.md,mfse,&mfse,True,334c41c51926f977fb594a739940c16258df4179,,True,False,hold,
+commands/optimization/restructure.md,restructure,&restructure,True,49ab43f87506f6ce83f359c622969095ed03ed9d,,True,False,hold,

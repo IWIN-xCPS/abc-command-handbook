@@ -1,0 +1,187 @@
+name	topic	recipe	zh	en
+&abs	abstraction	H;&abs -F 3	用增量 SAT 在有界深度内选择需要保留的寄存器。默认保留原图，指定 `-d` 才将抽象模型放回 GIA 工作区。	Use incremental SAT to select registers to keep within a depth bound. Add `-d` to replace the current GIA with the abstraction.
+&abs_create	abstraction	Q;&abs_create 0;&abs_derive;&ps	按从零开始的寄存器编号创建保留表。用逗号分隔多个编号，再用 `&abs_derive` 查看实际模型。	Mark the registers to retain by zero-based index. Separate indices with commas and use `&abs_derive` to inspect the model.
+&abs_derive	abstraction	Q;&abs_create 1;&abs_derive;&ps	按已有的寄存器表生成抽象电路。未保留的状态位可作为自由输入，使模型容许更多行为。	Build a circuit from the register map. Omitted state bits can become free inputs, allowing additional behaviors.
+&abs_refine	abstraction	!&abs_refine -M 2	用抽象模型的反例定位需要恢复的寄存器。要求当前原图、抽象表和反例相互对应。	Use an abstract counterexample to identify registers to restore. The original graph, abstraction map and trace must correspond.
+&fla	abstraction	H;&fla -F 3	结合寄存器抽象和 PDR2 验证坏输出。先把初态归一为全零，并处理单独的约束输出。	Combine register abstraction with PDR2 to check bad outputs. Normalize initialization to zero and handle separate constraint outputs first.
+&fla_gla	abstraction	Q;&abs_create 0;&fla_gla;&gla_derive;&ps	把保留寄存器的范围展开为门级抽象表。转换后原寄存器表被释放。	Expand a retained-register selection into a gate abstraction map. The original register map is released.
+&gla	abstraction	H;&gla -F 3	在各帧共用一份门级抽象表，用证明与反例逐步决定哪些逻辑必须保留。	Use one gate map across time frames and refine the retained logic using proofs and counterexamples.
+&gla_derive	abstraction	H;&abs_create 0;&fla_gla;&gla_derive;&ps	依据已有门级表生成抽象 GIA。可用 `&ps` 对照保留的逻辑和新增的自由输入。	Derive an abstract GIA from a gate map. Inspect the retained logic and additional free inputs with `&ps`.
+&gla_fla	abstraction	H;&abs_create 0;&fla_gla;&gla_fla;&abs_derive;&ps	把门级抽象转成寄存器级选择，以便按整个位的状态边界重建模型。	Convert a gate abstraction into a register selection for rebuilding the model at whole state-bit boundaries.
+&gla_refine	abstraction	!&gla_refine -F 0	根据当前反例细化门级抽象。通过起始帧限定追查范围，检查抽象是否漏掉关键逻辑。	Refine the gate abstraction against the current trace. Choose a starting frame to investigate logic the abstraction may have omitted.
+&gla_shrink	abstraction	H;&gla -F 3;&gla_shrink -F 3	尝试删除现有门级抽象表中的冗余对象。先核对抽象图和计划验证的帧数。	Try to remove redundant objects from an existing gate abstraction. Check the graph and intended horizon first.
+&gla_vta	abstraction	H;&gla -F 3;&gla_vta -F 3;&ps	将共用的门表扩展成逐帧抽象。入口还会检查会话记录的帧数，仅给 `-F` 可能仍无法转换。	Expand a shared gate map into frame-specific selections. The handler also checks the session’s frame count, so `-F` alone may be insufficient.
+&kissat	sat	V;&kissat	当前 GIA 默认经内置 Kissat 接口求解。直接提供 DIMACS 路径时，程序另行查找外部 Kissat 可执行文件。	The current GIA uses Kissat’s integrated API by default. A DIMACS filename instead selects the external Kissat executable.
+&sat3	sat	G;&sat3 -s	用 SAT3 求解 GIA。指定 `-s` 会逐个提取输出锥，入口只把分拆设置传给求解过程。	Run SAT3 on a GIA. The `-s` flag extracts one cone per output. Splitting is the only parsed setting forwarded to the solver.
+&satoko	sat	G;&satoko -s	用 Satoko 检查当前 GIA 的输出，也可直接给 DIMACS 文件。分拆模式便于定位可满足的输出。	Check GIA outputs with Satoko or supply a DIMACS file directly. Split the query to identify satisfiable outputs.
+&solver	sat	!V;&solver	将当前 GIA 写入临时 AIGER 文件，把路径作为最后一个参数交给外部 solver。只在可信且支持该接口的环境使用。	Pass the current GIA to an external solver via a temporary AIGER file appended as the last argument. Use only in a trusted, supported environment.
+&solver2	sat	!&solver2 problem.cnf	把指定参数直接交给外部 solver。输入文件由调用方提供，命令不会导出当前图。	Forward arguments directly to an external solver. Supply the input file yourself because this command does not export the graph.
+&vta	abstraction	H;&vta -F 3	允许同一个门在不同帧分别保留或抽象。适合检查单输出时序电路中依赖关系随时间变化的情形。	Let each time frame retain a different set of gates. This suits a single-output sequential design whose dependencies change over time.
+&vta_gla	abstraction	H;&vta -F 3;&vta_gla;&ps	将逐帧的门选择合成一份固定门级抽象表，供需要统一结构的流程使用。	Consolidate frame-specific gate selections into a fixed gate map for flows requiring one structure.
+absec	seqproof	absec -m -F 3 examples/flows/safe.blif examples/flows/safe.blif	将时序电路按指定帧数展开后做组合等价检查。比较两个文件须加 `-m`，默认模式依赖当前 miter，空会话下可能异常退出。	Unroll sequential designs for a specified frame count and check combinational equivalence. Use `-m` for two files. The default expects the current miter and may crash in an empty session.
+addflop	stateQ	A;addflop;print_stats	给没有寄存器的 AIG 加一个占位寄存器，便于测试需要时序输入的流程。	Add a dummy register to a register-free AIG to exercise flows that require sequential input.
+addpi	logic	read_truth 0;addpi;print_stats	网络没有主输入时补一个占位输入。已有输入的网络保持原接口。	Supply a dummy input when the network has no primary inputs. Existing input interfaces stay unchanged.
+aig	logic	L;aig;print_stats	把各个逻辑节点的局部函数转成 AIG，保留节点边界。若要全网结构哈希，请用 `strash`。	Convert each node’s local function to an AIG while keeping node boundaries. Use `strash` for network-wide structural hashing.
+allexact	exact	allexact -I 3 -K 2 -N 2 80	给定输入数、单门宽度和节点预算，搜索实现十六进制真值表的电路。用 `-e` 可枚举多个解。	Search for an implementation of a hexadecimal truth table under fixed input count, gate width and node budget. Use `-e` to enumerate solutions.
+andexact	exact	!andexact -N 4 -M 3 8000	用二输入门精确合成目标函数，`-a` 限定只使用与门。使用三输入真值表 `80` 时可能异常退出。	Synthesize a function with two-input gates, optionally restricted to ANDs with `-a`. The three-input table `80` can cause an abnormal exit.
+andpos	miter	A;andpos;print_stats	将组合 AIG 的多个主输出合并为一个与信号。后续 SAT 查询要求所有原输出同时为真。	Conjoin the primary outputs of a combinational AIG. A subsequent SAT query requires all original outputs to hold together.
+append	aig	A;append examples/flows/and.blif;print_stats	在当前 AIG 中接入另一份组合逻辑，按名复用已有输入并追加输出，便于同时观察两组函数。	Append combinational logic to the current AIG, reusing named inputs and adding outputs so both sets of functions can be observed.
+atmap	lut	atmap -X 4 -Y 8	按位权列数和每列位数描述矩形加法树，用广义并行计数器逐层压缩并统计 LUT 成本。	Specify a rectangular adder tree by rank count and bits per rank. Compress successive layers with generalized parallel counters and inspect LUT costs.
+autotuner	script	!autotuner -N 5 -C tuning.txt -F designs.txt	根据配置与设计文件清单试验多组优化方案。先检查配置里将执行的命令和计算预算。	Try optimization settings against designs listed in a file. Review the configured commands and computation budget first.
+backup	state	A;backup;balance;restore;print_stats	复制当前网络到单独的备份槽，便于实验后用 `restore` 取回。再次备份会覆盖前一份。	Copy the network to a dedicated backup slot for later `restore`. A new backup overwrites that slot.
+bb2wb	io	!bb2wb blocks.blif placeholder.blif	把黑盒替换成采用与函数的白盒，便于测试完整连接关系。占位逻辑无法保证原模块功能。	Replace black boxes with AND-based white boxes for connectivity experiments. Placeholder logic does not guarantee the original module behavior.
+bdd	logic	L;bdd;print_stats	将节点的局部函数转成二元决策图，便于后续按变量分支分析逻辑。	Convert local node functions to binary decision diagrams for subsequent variable-based analysis.
+bidec	logic	L;aig;bidec;print_stats	对已有局部 AIG 的节点尝试二分解，将复杂函数拆为两个子函数再组合。	Try bi-decomposition on nodes with local AIG functions, expressing a complex function as a combination of two subfunctions.
+blockpo	stateQ	S;blockpo -F 2;print_stats	添加启动延迟链并与输出相与，使前几帧输出为零。帮助中的 true 与实际门控逻辑相反。	Gate outputs with a startup delay chain to hold them low for the first frames. The help’s “true” conflicts with the implemented gating.
+bm	proof	!bm -P reference.blif candidate.blif	检查两个布尔网络在端口置换下能否匹配。`-P` 只置换输入，此版本在比较简单与门和或门时曾触发断言。	Check whether two networks match under port permutations. The input-only mode `-P` triggered an assertion in this build when comparing a simple AND with an OR.
+bm2	proof	bm2 examples/flows/and.blif examples/flows/and.blif	在输入和输出两侧寻找可使网络对应的排列，先确保两边端口数量分别一致。	Look for input and output permutations that align two networks. First check that the respective port counts agree.
+bmc2	seqproof	S;bmc2 -F 3	按需展开时序逻辑并检查坏输出。用 `-S` 跳到指定起始帧时，要先确认更早的帧已被检查。	Unroll sequential logic on demand to test bad outputs. Check earlier frames separately if starting later with `-S`.
+bmc3	seqproof	S;bmc3 -F 3	动态展开并逐帧求解，可跟踪多个输出各自的反例。独立约束输出需要先折入性质。	Unroll dynamically and solve by frame, with support for tracking counterexamples across outputs. Fold separate constraints into the property first.
+bms_ps	rec	bms_start;bms_ps;bms_stop	查看已启动的精确综合记录器统计，检查最优实现的积累情况。	Inspect the running exact-synthesis manager’s statistics to track recorded optimum implementations.
+bms_start	rec	bms_start;bms_ps;bms_stop	启动记录最优网络的管理器，可从已有记录文件恢复条目。	Start the manager that records optimum networks and optionally load previous entries from a file.
+bms_stop	rec	bms_start;bms_stop	停止最优网络记录器。若要保留条目，在停止时给出输出文件名。	Stop the optimum-network manager. Supply an output filename on shutdown to preserve entries.
+bottommost	aig	A;bottommost -N 2;print_stats	保留组合 AIG 靠近输入的若干层，便于单独研究底层逻辑。结果会替换当前网络。	Keep levels nearest the inputs of a combinational AIG for isolated analysis. The extracted network replaces the current one.
+capo	place	!A;capo -help	把当前设计交给外部 Capo 做布局。先核实本地安装以及接口所需的中间文件。	Send the design to the external Capo placer. Check the local installation and intermediate-file requirements first.
+care_set	logic	D;care_set examples/flows/or.blif	从文件载入关心条件，标记优化时需要维持功能的输入区域。核对两份电路的输入对应关系。	Load a care condition identifying input regions where behavior must be preserved. Verify input correspondence between the designs.
+casexact	exact	!casexact -N 4 -K 3 -M 2 8000	精确搜索单轨 LUT 级联，每级只向后传递一个结果。使用三输入真值表 `80` 时可能异常退出。	Search for a single-rail LUT cascade in which each stage passes one result forward. The three-input table `80` can cause an abnormal exit.
+cexcut	witness	S;bmc -F 3;cexcut -F 0 -G 2;print_stats	从当前反例的选定帧提取坏状态逻辑，生成可继续分析的新网络。	Extract bad-state logic from selected frames of the current counterexample and install a new network for analysis.
+cexload	witness	S;bmc -F 3;cexsave;cexload	从内部保存槽复制反例到当前会话，便于再次分析此前找到的轨迹。	Copy the stored counterexample into the active slot to revisit an earlier trace.
+cexmerge	witness	!cexmerge -F 1 -G 4	用一条较短的当前反例替换已存反例中的一段，合并后的轨迹写回保存槽。	Use a shorter current trace to replace part of a saved counterexample. The merged trace goes back into storage.
+cexsave	witness	S;bmc -F 3;cexsave	将当前时序反例复制到独立保存槽，供后续加载或合并。	Copy the current sequential counterexample to a separate slot for later loading or merging.
+clockgate	stateQ	F;clockgate;print_stats	利用寄存器更新对输出不可观测的条件生成时钟门控。可另给关心网络限制分析范围。	Derive clock gating where register updates are unobservable at outputs. An optional care network restricts the analysis.
+cof	logic	L;cof a 0;print_stats	把指定输入或逻辑节点固定为 0 或 1，观察该取值下剩余电路的功能。	Fix an input or logic node to 0 or 1 to study the remaining circuit under that assignment.
+comb	stateQ	S;comb;print_stats	在寄存器边界切开时序网络，把当前状态作为输入、下一状态作为输出。用 `-L` 也可给组合网络添加锁存器。	Cut at registers to expose present state as inputs and next state as outputs. Use `-L` to add latches to a combinational network.
+cone	logic	L;cone match;print_stats	只保留驱动指定信号所需的逻辑。定位某个输出的问题时，可先抽取它的扇入锥。	Keep the logic needed to drive a selected signal. Extract an output’s fanin cone to isolate its behavior.
+constr	seqproof	A;constr -N 1;print_stats	管理验证约束。用 `-N` 指定末尾几个输出为约束时，先核对输出顺序和有效极性。	Manage verification constraints. Before tagging the last outputs with `-N`, check output order and active polarity.
+cover	logic	A;cover;print_stats	将 AIG 分解成局部积之和或异或积之和，适合考察双层逻辑覆盖与共享。	Decompose an AIG into local sums or exclusive sums of products to study two-level covers and sharing.
+cretime	retime	read examples/flows/safe.blif;cretime;print_stats	在带寄存器的逻辑网络上利用等价类做前向重定时，观察状态边界能推进到哪里。	Use equivalence classes for forward retiming of a sequential logic network and inspect how far register boundaries can move.
+cubeenum	generator	!cubeenum	枚举二阶魔方从初始布局可达的状态，适合作为状态空间遍历实验。	Enumerate configurations reachable from the starting arrangement of a 2×2×2 puzzle cube to study state-space traversal.
+cubes	logic	L;cubes;print_stats	把节点的积之和展开成独立的乘积节点与求和节点，便于观察各输入模式的实现代价。	Expose products and sums in local SOPs as separate nodes to inspect the cost of individual input patterns.
+cut	aig	A;cut -K 4	枚举 AIG 中叶节点数量受限的可行割，用于分析哪些逻辑锥可由单个 LUT 覆盖。	Enumerate cuts with bounded leaf count in an AIG to see which cones can fit into one LUT.
+cycle	stateQ	S;cycle -F 2;print_stats	仿真若干周期后把到达的状态设为新初态。AIG 默认使用随机二值输入，`-x` 改用未知值。	Simulate several cycles and use the resulting state as the new initialization. AIG inputs default to random binary values. Use `-x` for unknowns.
+dcec	proof	dcec examples/flows/and.blif examples/flows/or.blif	通过 DAR 路径检查组合等价性。可直接比较两个设计，也可用 `-m` 检查已有的差异电路。	Use the DAR combinational equivalence checker on two designs, or select `-m` for an existing difference circuit.
+debug	debug	!read examples/flows/safe.blif;debug	将自动调试流程接到内置重定时检查函数，适合缩小触发重定时问题的逻辑网络。	Run automated debugging with the built-in retiming check to isolate a smaller logic network that reproduces a retiming issue.
+demiter	miter	!miter first.aig second.aig;demiter	尝试把时序差异电路拆回左右两路。成对输出尚未异或时用 `-d`。	Try to separate a sequential comparison circuit into its two sides. Use `-d` when paired outputs have yet to be XORed.
+dframes	seqproof	S;dframes -N 1 -F 3 -i;print_stats	展开时序逻辑并化简，可设置展开前缀长度。指定 `-i` 后首帧使用电路初态。	Unroll and simplify sequential logic with a chosen prefix length. Use `-i` to initialize the first frame from the design.
+double	logic	L;double;print_stats	在一个网络内并排放置两份 SOP 电路，便于构造双副本实验。	Place two parallel copies of an SOP circuit in one network for experiments requiring duplicate logic.
+dprove	seqproof	F;dprove -T 3	在已有时序 miter 上尝试证明坏输出不可达，可结合多种时序化简和验证过程。	Try to prove bad outputs unreachable in a sequential miter by combining sequential simplification and verification passes.
+dretime	retime	F;dretime;print_stats	移动时序 AIG 中的寄存器边界，尝试减少寄存器或向前推动寄存器。变换后核对初始行为。	Move register boundaries in a sequential AIG to reduce register count or push registers forward. Check initial behavior afterward.
+dropsat	witness	!bmc3 -az -F 5;dropsat	根据逐输出反例数组把已找到反例的输出置零并清理逻辑，让后续求解集中于剩余目标。	Use per-output counterexamples to force already refuted outputs low and clean up their logic, leaving other targets for further solving.
+dsat	sat	D;dsat	在单输出组合 AIG 上查找输出为 1 的赋值。若输入是差异电路，满足赋值就是区分两侧实现的反例。	Find a satisfying input for a single-output combinational AIG. For a difference circuit the model distinguishes the implementations.
+dualrail	stateQ	S;dualrail;print_stats	用双轨编码表示逻辑值，构造可检查输出是否为未知值 X 的 miter。	Encode logic values on two rails and construct a miter that can detect an unknown X at the outputs.
+eco	debug	-	尝试生成局部补丁，让已有电路满足修改后的规格。	Try to generate a local patch that makes an existing circuit satisfy a revised specification.
+enlarge	seqproof	F;enlarge -F 2;print_stats	把若干步内能到达目标的前驱状态并入验证目标，改变后续可达性搜索的起点。	Enlarge a verification target with states that can reach it within several steps, changing the starting set for reachability analysis.
+espresso	pla	espresso examples/lab/logic.pla	把 PLA 文件交给 Espresso 做双层逻辑最小化，从输出覆盖表观察哪些输入模式能合并。	Minimize two-level logic with Espresso on a PLA file. Inspect the resulting cover for merged input patterns.
+exdc_free	logic	D;exdc_set examples/flows/or.blif;exdc_free;print_stats	移除附在当前网络上的外部无关项，便于恢复按完整输入空间检查的流程。	Remove the external don’t-care network to resume checks over the full input space.
+exdc_get	logic	D;exdc_set examples/flows/or.blif;exdc_get;print_stats	将附属的外部无关项电路取出作为当前网络，便于单独检查哪些输入被排除。	Promote the attached external don’t-care circuit to the current network to inspect excluded inputs.
+exdc_set	logic	D;exdc_set examples/flows/or.blif;print_stats	从文件附加外部无关项。被标记的输入可允许实现差异，使用前先验证标记范围。	Attach external don’t-cares from a file. Marked inputs may permit implementation differences, so verify the mask first.
+expand	logic	read examples/flows/and.blif;expand;print_stats	在不覆盖必须为零区域的前提下扩大单层 SOP 的输入立方。省略文件时使用当前函数的补集作为零集。	Expand cubes in a single-level SOP without entering the off-set. Omitting the file uses the current function’s complement as the off-set.
+ext_seq_dcs	stateQ	F;ext_seq_dcs;print_stats	将时序 AIG 的不可达状态提取为外部无关项。改变复位条件后需重新评估这些状态。	Extract unreachable states of a sequential AIG as external don’t-cares. Reevaluate them if reset conditions change.
+extwin	stateQ	F;extwin -N 4 -D 2;print_stats	从时序 AIG 中按中心对象编号和半径提取局部窗口，供独立优化或验证。	Extract a local window around an object ID and radius in a sequential AIG for separate optimization or verification.
+fold	seqproof	A;addflop;constr -N 1;fold;print_stats	将单独列出的约束折入时序性质，使后续检查能在约束有效的轨迹上分析坏输出。	Fold separate constraints into a sequential property so later checks can analyze bad outputs on admissible traces.
+fold2	seqproof	!read constrained.aig;fold2	通过另一条实现将约束输出折入时序 AIG。帮助首行误写成 `fold`，实际命令为 `fold2`。	Fold constraint outputs into a sequential AIG through an alternative implementation. The help synopsis prints `fold` for the command `fold2`.
+frames	seqproof	S;frames -F 3 -i;print_stats	把连续多拍的寄存器转移展开成组合逻辑。指定 `-i` 固定初态，便于分析复位后的行为。	Unroll multiple register transitions into combinational logic. Use `-i` to fix the initial state for post-reset analysis.
+fretime	retime	F;fretime;print_stats	利用网络流寻找减少寄存器数量的重定时方案。带等价选择的图需要先消除选择节点。	Use network flow to seek a retiming with fewer registers. Resolve structural choices before applying it.
+funenum	exact	!funenum -I 3 -S 3 -M 3	在受限的中间支持集和门数下枚举小函数的最小二输入门实现，观察门数增长能覆盖哪些函数。	Enumerate minimum two-input-gate implementations of small functions under support and gate limits to study coverage by size.
+gen	generator	gen -a -N 4 adder.blif;print_stats	按指定规模生成规则测试电路，例如串行进位加法器、乘法器或排序网络。	Generate a regular test circuit of a chosen size, such as a ripple-carry adder, multiplier or sorting network.
+genat	generator	genat 3 2 1;print_stats	按各列的位数生成加法树，写入 `out.blif` 并读回当前网络。	Generate an adder tree from bit counts per column, write `out.blif` and load it as the current network.
+genfsm	generator	genfsm -I 3 -O 1 -S 4 -L 8 machine.kiss	按输入、输出、状态和转移行数生成随机 KISS 状态机文件，适合测试有限状态机工具。	Generate a random KISS machine with chosen input, output, state and transition counts for testing finite-state tools.
+genpop	generator	!genpop -N 10 -K 6 pop.v	用计数型 LUT 构造级联网络，研究输入中 1 的个数如何分阶段编码。	Construct a cascade of population-count LUTs to study how stages encode the number of asserted inputs.
+gentf	generator	gentf -W 3 1 1 1 2;print_stats	按输入权值和末尾的阈值构造逻辑，`-W` 指定计算位宽。	Build threshold logic from input weights followed by a threshold. Set the arithmetic width with `-W`.
+ind	seqproof	F;ind -F 3	只检查 k 步归纳的归纳步骤。要证明从复位出发的安全性，还需独立验证初始若干拍。	Check the inductive step of k-induction. Establish the initial cycles separately to prove safety from reset.
+indcut	seqproof	F;indcut -F 2	从局部割提取辅助性质以加强 k 步归纳，尝试排除妨碍证明的伪状态。	Strengthen k-induction with properties extracted from local cuts to exclude spurious states that obstruct proof.
+init	stateQ	S;init -S 01;print_stats	按统一策略或逐位字符串重设锁存器初态。字符串长度必须等于锁存器数。	Reset latch initialization uniformly or with a bit string whose length matches the latch count.
+inswin	stateQ	!F;inswin -N 4 -D 2 window.blif	将外部修改过的时序窗口插回 AIG。中心对象和半径应与提取时匹配。	Insert an externally modified sequential window back into an AIG. Match the extraction center and radius.
+int	seqproof	F;int -F 4	从不可满足的展开问题提取插值式，逐步近似可达状态以证明安全性质。	Extract interpolants from unsatisfiable unrollings to approximate reachable states and prove safety.
+inter	proof	read examples/flows/and.blif;strash -i;write_blif off.blif;inter examples/flows/and.blif off.blif;print_stats	构造覆盖一集且避开零集的插值电路。省略文件时，默认把当前网络和它的补集配成两侧。	Build an interpolant covering the on-set and avoiding the off-set. With no files the current network and its complement form the pair.
+iprove	proof	miter -i examples/flows/and.blif examples/flows/or.blif;iprove	在组合差异电路上结合改写与 SAT 求解。若输出表示蕴含违例，无解即可证明蕴含成立。	Combine rewriting and SAT on a combinational miter. If the output encodes an implication violation, unsatisfiability proves the implication.
+iso	stateQ	A;addflop;iso;print_stats	比较各输出的时序影响锥，删除结构同构的重复输出，减少待检性质数量。	Compare sequential cones of influence and remove structurally isomorphic outputs to reduce the property count.
+kcs	seqproof	!read liveness.aig;kcs	用 k-Liveness 将活性验证转成对重复访问次数的逐步检查，关注各个 k 值下的证明状态。	Apply k-Liveness to check repeated visits under increasing bounds. Inspect the proof status at each k.
+l2s	seqproof	!read properties.aig;l2s	用额外输入和影子寄存器记录候选循环，将活性违例转成可由安全验证器检查的目标。	Capture potential loops using extra input and shadow registers, converting liveness violations into safety targets.
+l2ssim	seqproof	!read properties.aig;l2ssim	使用带仿真处理的活性转安全变换，先确认设计中的活性和公平性输出能被识别。	Run the simulation-oriented liveness-to-safety transformation. First ensure the design’s liveness and fairness outputs are recognized.
+l3s	seqproof	!read properties.aig;l3s	把活性检查转成安全检查。多性质模式可保留各个活性目标的独立输出，便于定位失败性质。	Convert liveness checks to safety checks. In the multi-property mode each liveness target can have its own output to localize failures.
+lcorr	stateQ	F;lcorr;print_stats	用一步归纳寻找始终取相同值的寄存器，合并可证明的对应关系以缩小时序电路。	Use one-step induction to identify matching register values and reduce the sequential circuit by merging proven correspondences.
+load	state	M;save;load;print_stats	取回 `save` 选出的最佳映射网络。该槽与普通 `backup` 备份分开。	Retrieve the best mapped network selected by `save`. Its slot is separate from the ordinary `backup` copy.
+load_plugin	shell	!load_plugin tools/plugin Demo	查询可信外部插件提供的命令，将它们注册到指定分组。加载过程会执行插件程序。	Query a trusted external plugin and register its commands under a chosen section. Loading executes the plugin program.
+logic	logic	A;logic;print_stats	把结构哈希后的 AIG 转成以积之和表示节点函数的逻辑网络，供要求 SOP 输入的命令使用。	Convert a strashed AIG into a logic network with sum-of-products node functions for commands requiring SOP input.
+lutexact	exact	!lutexact -N 4 -M 2 -K 3 8000	给定 LUT 数量和宽度，搜索能实现目标真值表的网络。调节规模上限可研究小函数的实现成本。	Search for a LUT network implementing a truth table under fixed size and width. Vary the bounds to study small-function costs.
+lutexact2	exact	!lutexact2 -N 4 -M 2 -K 3 8000	对一般 LUT 拓扑做精确综合，找到解后可替换当前网络。先保存需要保留的设计。	Synthesize a general LUT topology exactly. A solution can replace the current network, so save any design you need first.
+majexact	exact	majexact -I 3 -N 1	用指定数量的三输入多数门实现奇数输入的多数函数。输入规模和门数是两个独立参数。	Build an odd-input majority function from a chosen number of three-input majority gates. Set input count and gate count separately.
+majexact2	exact	!majexact2 -N 1 E8	为单调函数搜索正极性的三输入多数门网络。十六进制真值表 `E8` 表示三输入多数函数。	Search for positive three-input majority networks for monotone functions. The hexadecimal table `E8` represents three-input majority.
+majgen	generator	!majgen -N 5	按变量数上限枚举多数门网络。需要离线分析生成的函数时可选文件导出。	Enumerate majority networks up to a variable bound. Optionally dump generated functions for offline analysis.
+match	seqproof	!match original.aig optimized.aig	通过仿真寻找两个时序电路的结构对应与差异区域，适合在正式等价验证前定位变化。	Use simulation to locate structural correspondences and changed regions between sequential designs before formal equivalence checking.
+minisat	sat	-	从 ABC 调用 MiniSat，判断一组布尔约束能否同时成立。	Invoke MiniSat from ABC to check whether a set of Boolean constraints can hold at the same time.
+minisimp	sat	-	原本用于在求解前简化 CNF 公式。	Originally intended to simplify a CNF formula before solving it.
+miter2	miter	!L;miter2 nodes.txt	按文件列出的内部节点名称构造专用 miter。先从带有原始名称的 BLIF 逻辑网络开始。	Construct a specialized miter using internal node names from a file. Start with a BLIF logic network retaining those names.
+move_names	io	D;move_names examples/flows/and.blif;print_stats	从另一网络移植输入、输出和锁存器名称。数量匹配只说明能配对，还要核对位序。	Transfer input, output and latch names from another network. Matching counts permit pairing, but verify bit order too.
+muxes	logic	L;bdd;muxes;print_stats	将局部 BDD 的变量分支实现成多路选择器，观察决策图如何对应硬件。	Implement local BDD decision branches as multiplexers to study how a decision diagram maps to hardware.
+mvsis	shell	!L;mvsis fullsimp	通过临时 BLIF 与外部 MVSIS 交换网络并调用其命令。需要本地可用且可信的 MVSIS。	Exchange the network with an external MVSIS process through BLIF and invoke its command. Use a trusted local installation.
+nck	seqproof	!read stabilization.aig;nck	为稳定性分析构造组合信号。某些路径会从标准输入读取参数 k，批处理前应确认交互需求。	Build combinational signals for stabilization analysis. Some paths read k from standard input, so check interaction requirements before batching.
+netexact	exact	!netexact -C *222****** -E 10 E8 96	用配置串限制网络结构，为多个同输入规模的真值表共同搜索实现，考察输出间逻辑共享。	Use a configuration string to constrain joint synthesis of truth tables with equal input counts and explore sharing across outputs.
+node	logic	L;node parity;print_stats	只提取指定节点的局部函数，以其直接扇入为接口。若要保留上游逻辑，应使用 `cone`。	Extract one node’s local function with its immediate fanins as the interface. Use `cone` to retain upstream logic.
+nodedup	logic	L;nodedup -N 2;print_stats	复制高扇出内部节点来分摊负载，观察扇出降低与逻辑数量增加之间的取舍。	Duplicate high-fanout internal nodes to distribute load and inspect the tradeoff between fanout and logic count.
+npnload	rec	!npnload functions.npn	从已有文件加载六输入函数库，供后续按输入置换和极性归类时复用。	Load a saved six-input function library for reuse in permutation and polarity classification.
+npnsave	rec	!npnsave functions.npn	将当前六输入函数库写入文件，以便后续会话通过 `npnload` 读取。	Write the current six-input function library to a file for later sessions to read with `npnload`.
+onehot	stateQ	read examples/flows/safe.blif;onehot;print_stats	将时序逻辑网络的自然二进制状态编码转换为独热编码，以更多寄存器换取不同的译码逻辑。	Convert binary states of a sequential logic network to one-hot encoding, trading more registers for different decoding logic.
+order	logic	L;order -v	为组合输入计算静态变量顺序，或从文件读取指定次序，用于控制后续 BDD 构造。	Compute a static combinational input order or read an explicit order from a file to guide later BDD construction.
+orpos	miter	A;orpos;print_stats	将多个输出取或形成单一目标。任意一个原输出为 1 时，新目标就能被触发。	Combine outputs into one disjunctive target. Any asserted original output activates it.
+outdec	logic	D;outdec -L 2;print_stats	对 AIG 的第一个输出做质蕴含项分解。此实现只处理含一个或两个文字的项。	Decompose the first AIG output using prime implicants. This implementation supports terms with one or two literals.
+pathenum	generator	pathenum -N 3	枚举方格上不重复访问顶点的路径。先用小网格观察规模增长对枚举成本的影响。	Enumerate self-avoiding paths on a square grid. Start small to observe how enumeration cost grows.
+pdr2	seqproof	F;pdr2 -T 3	用另一套性质导向可达性引擎检查时序安全。可先限制总时间，再调整归纳与泛化策略。	Check sequential safety with an alternative property-directed reachability engine. Start with a time limit before tuning induction and generalization.
+permute	aig	A;permute -S 3;print_stats	随机重排图的接口或节点，用固定种子复现实验。按位置比较前要恢复对应顺序。	Randomly permute interfaces or nodes using a fixed seed for repeatability. Restore correspondence before positional comparison.
+phase	stateQ	!read periodic.aig;phase -F 2	利用周期相位对时序图进行抽象。若在新图上找到反例，可用 `-c` 将轨迹换回原图的时间尺度。	Abstract periodic phases of a sequential graph. Use `-c` to translate a trace from the transformed graph to the original time scale.
+pipe	stateQ	L;pipe -L 1;print_stats	在组合逻辑网络的每个输入插入指定级数的寄存器。比较输出时应计入新增流水线延迟。	Insert register stages at every input of a combinational logic network. Account for the added latency when comparing outputs.
+psat	sat	D;psat	把组合 AIG 的满足性问题按分区处理，便于试验分区规模对求解的影响。	Solve a combinational AIG using partitions to explore the effect of partition size on SAT solving.
+putontop	logic	!read lower.blif;putontop upper.blif	将文件中组合网络的输入接到当前组合网络的输出，形成级联。先检查中间接口是否相容。	Cascade combinational networks by connecting the file’s inputs to the current outputs. Verify the intermediate interface first.
+qreach	seqproof	F;qrel;qreach -I 8;print_stats	对组合转移关系反复做像运算，计算不可达状态。输入应为成对的当前和下一状态变量。	Iterate image computations on a combinational transition relation to derive unreachable states. Supply paired present- and next-state variables.
+qrel	stateQ	F;qrel;print_stats	把时序网络转成描述合法状态转移的组合关系，默认消去主输入变量。	Convert a sequential network into a combinational relation of allowed state transitions. Primary inputs are quantified out by default.
+qvar	aig	D;qvar -I 0;print_stats	对指定变量做布尔量化。存在量化将两个余因子取或，全称量化则取与。	Quantify a selected variable. Existential quantification ORs its two cofactors and universal quantification ANDs them.
+range	logic	A;range;print_stats	将 AIG 能产生的输出组合编码为一个节点，便于判断哪些输出模式可以同时出现。	Encode the AIG’s attainable output combinations as one node to study which output patterns can occur together.
+reach	seqproof	F;reach -T 3	用 BDD 表示状态集合并向前探索可达状态，检查能否到达时序 miter 的错误输出。	Represent state sets with BDDs and explore reachability to check whether a sequential miter can signal failure.
+reconcile	witness	!reconcile original.aig reparam.aig	把输入重参数化模型上的反例映射回原始设计。要求两者之间没有额外的时序综合变换。	Map a counterexample from an input-reparameterized model back to the original design. No further sequential synthesis should intervene.
+removepo	logic	A;zeropo -N 0;removepo -N 0;print_stats	按从零开始的编号移除已固定为常量的输出。默认检查常量 0，`-z` 改查常量 1。	Remove a constant output by zero-based index. The default tests for constant 0 and `-z` selects constant 1.
+reorder	logic	L;bdd;reorder;print_stats	用筛选法重新排列节点局部 BDD 的变量顺序，尝试减少决策图节点数量。	Reorder local BDD variables by sifting to try to reduce decision-diagram size.
+restore	state	A;backup;balance;restore;print_stats	从 `backup` 槽取回网络副本，适合在同一初始设计上重复比较不同优化。	Recover a network copy from the `backup` slot to compare alternative passes from the same starting design.
+retime	retime	F;retime -M 5;print_stats	按选定模式移动寄存器以优化时延或寄存器数量。重定时后需要核对逐拍行为。	Move registers using a selected mode to optimize delay or register count. Check cycle-by-cycle behavior afterward.
+satoko	sat	satoko examples/lab/tiny.cnf	读取 DIMACS 文件并直接调用 Satoko 求解，便于脱离当前网络检查现有 CNF。	Read a DIMACS file and invoke Satoko directly to check an existing CNF independently of the current network.
+saucy3	proof	D;saucy3	分析布尔函数的对称性，寻找交换后仍保持功能的输入。可指定单一输出缩小分析范围。	Analyze functional symmetry to find interchangeable inputs. Restrict analysis to one output if needed.
+save	state	M;save;load;print_stats	将当前映射设计与已保存候选比较，只在更优时更新记录。用 `-a` 优先考虑面积。	Compare the mapped design with the saved candidate and update the slot on improvement. Use `-a` to prioritize area.
+scleanup	stateQ	F;scleanup;print_stats	清理时序 AIG 中的冗余寄存器和无用逻辑。对照前后寄存器数和节点数判断变化。	Clean redundant registers and unused logic from a sequential AIG. Compare register and node counts before and after.
+scorr	seqproof	F;scorr -F 2;print_stats	用多步归纳验证时序等价候选，合并在可达状态下行为相同的内部信号。	Use multi-step induction to validate sequential equivalences and merge internal signals that agree on reachable states.
+send_aig	verifylog	!G;send_aig	在桥接模式中将当前图发送给宿主进程。普通交互会话没有这一通道。	Send the current graph to the host process in bridge mode. Ordinary interactive sessions lack this channel.
+send_status	verifylog	!send_status	在桥接会话中把当前求解状态及可用反例交给宿主。普通终端查看结果可用 `print_status`。	Report the current verification status and available trace to the host in bridge mode. For terminal inspection use `print_status`.
+senseinput	support	A;senseinput	在约束条件下分析输出对输入的敏感性，要求组合 AIG 至少有两个输出。	Check how outputs respond to input changes under a constraint. Supply a combinational AIG with at least two outputs.
+short_names	io	A;short_names;print_io	用短字符串重命名输入、输出和锁存器。若后续仍按原端口名配对，可用 `-k` 保留输入输出名称。	Shorten input, output and latch names. Keep port names with `-k` if later checks match them by name.
+sim	sim	S;sim -F 4	用随机输入仿真多拍，尝试快速触发坏输出。仿真没有找到反例时仍需正式证明。	Simulate random inputs for several cycles to expose a bad output quickly. A clean run still needs a formal proof.
+sim3	sim	S;sim3 -F 4 -N 3	随机仿真时序 miter，可指定种子重复实验。多输出模式下能继续寻找其他输出的反例。	Simulate a sequential miter using a chosen random seed for repeatability. Multi-output mode can keep searching after finding one failure.
+simsec	seqproof	simsec -m examples/flows/safe.blif examples/flows/safe.blif	利用结构相似性检查两个时序实现的等价性，适合内部仍有大量对应逻辑的设计。	Exploit structural similarity to check sequential equivalence when two implementations retain substantial matching logic.
+sis	shell	!L;sis sweep	将网络经 BLIF 交给外部 SIS 执行命令再读回。需要可信的本地 SIS 安装。	Send a BLIF network to an external SIS command and reload the result. Use a trusted local SIS installation.
+sop	logic	L;bdd;sop;print_stats	把节点局部函数转换成积之和，便于按立方检查覆盖范围或进一步拆分大节点。	Convert local node functions to sums of products for cube inspection or further splitting of large nodes.
+splitsop	logic	A;collapse;sop;splitsop -N 3;print_stats	将积项数量超过阈值的 SOP 节点拆成较小节点，观察局部规模和逻辑深度如何变化。	Split SOP nodes exceeding a product-term limit into smaller nodes and inspect changes in local size and depth.
+ssweep	seqproof	F;ssweep -F 1;print_stats	用 k 步归纳检验并合并时序 AIG 中的等价信号，可分别设置初始前缀和归纳深度。	Check and merge equivalent sequential AIG signals with k-induction. Configure the initial prefix and induction depth separately.
+starter	script	!starter -P 2 jobs.txt	按指定并发度执行文件中列出的命令行。先检查任务文件可信且各任务的输出路径互不冲突。	Run command lines from a file with a chosen concurrency limit. Verify that the file is trusted and jobs use separate outputs.
+swappos	io	A;swappos -N 2;print_io	将第 0 个输出的驱动与指定输出的驱动互换，便于把待分析目标放到首位。	Swap the drivers of output 0 and an indexed output to put the target of interest first.
+symfun	truth	symfun 000111;print_stats	按输入中 1 的个数指定对称函数的输出。例如 `000111` 在五个输入中至少三个为 1 时取真。	Define a symmetric function by input Hamming weight. For example, `000111` is true when at least three of five inputs are true.
+synch	stateQ	!read machine.aig;synch	寻找把不同可能初态带到同一状态的同步输入序列，并将该序列应用到时序网络。	Find and apply an input sequence that synchronizes possible initial states of a sequential network.
+tempor	seqproof	F;tempor -F 2;print_stats	分离启动阶段与后续时序行为，便于分别检查初始化前缀和剩余性质。	Separate startup behavior from later sequential behavior to check the initialization prefix and remaining property separately.
+test	debug	-	供开发者临时试验内部算法的入口。	A placeholder for trying internal algorithms during development.
+testcex	witness	S;bmc -F 3;testcex -a	在目标图上回放当前反例，检查它实际触发的输出。默认检查 GIA，`-a` 切换到普通 AIG。	Replay a trace against a graph to check which output it triggers. The default checks the GIA and `-a` selects the regular AIG.
+testcolor	display	testcolor	调用内置颜色输出测试，检查终端能否正常显示带颜色的消息。	Run the built-in color test to check terminal rendering of colored messages.
+testexact	debug	!testexact 8-2-1.bool	读取精确综合解文件并运行内置检查，适合核验保存的候选实现。	Run the built-in check on an exact-synthesis solution file to inspect a saved candidate implementation.
+testscorr	debug	!testscorr design.aig equivalents.txt	在文件给出的时序电路上运行等价类计算，把结果写到另一文件，供离线分析。	Compute sequential equivalences from a design file and write the results to a separate file for offline analysis.
+testssw	debug	!testssw -F 2 design.aig	从文件启动时序归纳扫描测试，便于对固定输入比较不同归纳深度。	Start a sequential sweeping test from a file to compare induction depths on a fixed input.
+topand	miter	D;topand;print_stats	沿单输出组合 miter 顶端的与结构拆分目标。要求输出直接由未取反的与节点驱动。	Split a single-output combinational miter along its top AND structure. The output must have an uncomplemented AND driver.
+topmost	aig	A;topmost -N 2;print_stats	只保留组合 AIG 最靠近输出的若干层，把截断边界作为新输入。	Keep levels nearest the combinational AIG outputs and expose the cut boundary as new inputs.
+topoexact	exact	!D;topoexact topology.blif	以当前 AIG 为功能目标，在指定 BLIF 拓扑中搜索满足目标的节点函数。	Use the current AIG as the functional target and synthesize node functions within a fixed BLIF topology.
+trim	aig	A;zeropo -N 0;trim;print_stats	移除常量输出和无扇出的输入。清理后端口数量与编号可能变化。	Remove constant outputs and unused inputs. Port counts and indices can change after trimming.
+twoexact	exact	!twoexact -I 4 -N 3 8000	使用二输入门精确实现给定函数，可提供结构提示以限制搜索范围。	Synthesize a function exactly with two-input gates. Optional structural guidance restricts the search.
+twoexact2	exact	!twoexact2 -N 3 8000	从真值表或当前网络构造二输入门综合问题，成功时用找到的实现更新当前网络。	Build a two-input-gate synthesis problem from a truth table or current network and install the implementation on success.
+undc	stateQ	read examples/flows/bug.blif;init -d;undc;print_stats	用自由输入表示初态未指定的寄存器，使验证时能明确选择这些初始值。	Represent unspecified register initial values with free inputs so verification can choose them explicitly.
+unfold	seqproof	!read folded.aig;unfold	从差异逻辑中识别隐含约束，恢复为独立输出，便于检查约束与目标的分界。	Identify hidden constraints in a miter and expose them as separate outputs for inspection.
+unfold2	seqproof	!read folded.aig;unfold2	在时序 AIG 中提取尚未单列的约束。使用功能提取时，先将多个目标合并为单输出。	Recover implicit constraints in a sequential AIG. Combine multiple targets into one output before functional extraction.
+unpermute	aig	A;permute -S 3;unpermute;print_stats	恢复最近一次置换前的输入、输出和寄存器顺序，便于与原始设计按位置比对。	Restore input, output and register order from before the last permutation for positional comparison with the original.
+wrap	files	wrap examples/flows/and.blif wrapped.txt	把文本的各行包装成 C 语言打印语句写入另一文件。嵌入代码前需自行核对引号和格式字符。	Wrap input lines as C print statements in a separate file. Review quotes and format characters before embedding them into code.
+xsat	sat	xsat examples/lab/tiny.cnf	直接读取 DIMACS 文件并求解，适合对已导出的 CNF 单独检查可满足性。	Read and solve a DIMACS file directly to check satisfiability of an exported CNF independently.
+xsim	sim	S;xsim -F 3 -i	用 0、1 和未知值 X 仿真时序 AIG，观察输入或状态的不确定性如何传播。	Simulate a sequential AIG with 0, 1 and unknown X to track uncertainty from inputs or state.
+zero	stateQ	S;init -S 01;zero;print_stats	调整时序 AIG 的状态极性以使用全零初态，便于交给要求零初始化的求解器。	Adjust register polarity for zero initialization before using solvers that require an all-zero starting state.
+zeropo	logic	A;zeropo -N 1;print_stats	把指定输出的驱动信号换成常量 0，保留输出位置。加 `-o` 可改接常量 1。	Tie an indexed output to constant 0 while retaining its position. Use `-o` for constant 1.

@@ -1,0 +1,200 @@
+/* Interactive ABC tutorials. All selectors are scoped to these six figures. */
+.abc-tutorial {
+ --tu-first:var(--accent);
+ --tu-second:#127465;
+ --tu-soft:#e0f2ee;
+ --tu-alert:#a03f23;
+ --tu-wash:#ffede3;
+ --tu-pad:clamp(12px, 2.2vw, 21px);
+ container-type:inline-size;
+ color:var(--ink);
+ background:var(--soft);
+ border:1px solid var(--line);
+ border-radius:11px;
+ margin:18px 0 24px;
+ min-width:0;
+ max-width:100%;
+ font-size:14px;
+ font-variant-numeric:tabular-nums;
+ line-height:1.55;
+}
+html[data-theme=dark] .abc-tutorial {
+ --tu-second:#75d8bf;
+ --tu-soft:#163f39;
+ --tu-alert:#ffbd9c;
+ --tu-wash:#4c2c24;
+}
+.abc-tutorial .tu-toolbar,
+.abc-tutorial .tu-note,
+.abc-tutorial .tu-options,
+.abc-tutorial .tu-cycles,
+.abc-tutorial .tu-cycles>div {
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ gap:6px 12px;
+}
+.abc-tutorial .tu-toolbar,
+.abc-tutorial .tu-note {justify-content:space-between}
+.abc-tutorial .tu-toolbar {padding:14px var(--tu-pad) 9px}
+.abc-tutorial .tu-toolbar strong {font-size:16px;letter-spacing:-.015em}
+.abc-tutorial .tu-kicker {font-weight:600;color:var(--tu-second);font-size:12.5px}
+.abc-tutorial .tu-controls {padding:0 var(--tu-pad) 12px}
+.abc-tutorial .tu-controls,.abc-tutorial .tu-rows,.abc-tutorial .tu-formula,.abc-tutorial .tu-path {
+ font:14px/1.5 var(--mono);
+}
+.abc-tutorial .tu-options {gap:5px}
+.abc-tutorial button {color:var(--ink);cursor:pointer;font:inherit;line-height:1.45}
+.abc-tutorial .tu-options button {
+ border:1px solid var(--line);
+ padding:6px 11px;
+ min-width:36px;
+ min-height:34px;
+ border-radius:7px;
+}
+.abc-tutorial .tu-options button:hover,.abc-tutorial .tu-rows button:hover {background:var(--tint)}
+.abc-tutorial .tu-options button[aria-pressed=true] {
+ color:var(--accent);
+ background:var(--tint);
+ border-color:var(--accent);
+ box-shadow:inset 0 0 0 .5px var(--accent);
+ font-weight:600;
+}
+.abc-tutorial .tu-head,.abc-tutorial .tu-rows button,.abc-tutorial .tu-path {
+ width:100%;
+ display:grid;
+ grid-template-columns:minmax(132px,1.25fr) 1fr 1fr;
+ gap:14px;
+ text-align:left;
+ align-items:center;
+ min-width:0;
+ padding:9px var(--tu-pad);
+}
+.abc-tutorial .tu-head {
+ font-size:13px;
+ font-weight:600;
+ color:var(--sub);
+ padding-top:6px;
+ padding-bottom:6px;
+ border-top:1px solid var(--line);
+}
+.abc-tutorial .tu-rows button {
+ min-height:41px;
+ border-top:1px solid var(--line);
+}
+.abc-tutorial .tu-rows button[aria-pressed=true] {
+ background:var(--tint);
+ box-shadow:inset 3px 0 var(--accent);
+}
+.abc-tutorial .tu-rows button[aria-pressed=true]>span:first-child,
+.abc-tutorial .tu-truth .tu-head .tu-active {color:var(--accent);font-weight:700}
+.abc-tutorial .tu-rows button:focus-visible {outline-offset:-3px}
+.abc-tutorial .tu-graph .tu-head span:nth-child(2),.abc-tutorial .tu-value:nth-child(2) {color:var(--tu-first)}
+.abc-tutorial .tu-graph .tu-head span:last-child,.abc-tutorial .tu-value:last-child {color:var(--tu-second)}
+.abc-tutorial .tu-value {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.abc-tutorial .tu-value b {order:2;min-width:4ch;text-align:right}
+.abc-tutorial[data-tutorial=map] .tu-value b {min-width:7ch}
+.abc-tutorial .tu-value>i {
+ display:block;
+ flex:1;
+ height:7px;
+ border-radius:7px;
+ background-color:var(--line);
+}
+.abc-tutorial .tu-value>i>i {display:block;height:100%;border-radius:inherit;background:currentColor}
+.abc-tutorial .tu-note {
+ padding:12px var(--tu-pad) 0;
+ border-top:1px solid var(--line);
+}
+.abc-tutorial .tu-note span {color:var(--tu-second);font-size:13px;font-weight:600}
+.abc-tutorial figcaption {
+ text-align:left;
+ margin:0;
+ padding:5px var(--tu-pad) 12px;
+ color:var(--sub);
+ font-size:13px;
+ line-height:1.6;
+}
+.abc-tutorial .tu-command {white-space:nowrap}
+.abc-tutorial .tu-formula {display:flex;gap:3px 20px;flex-wrap:wrap;padding:0 var(--tu-pad) 12px;color:var(--accent)}
+.abc-tutorial .tu-truth .tu-head,.abc-tutorial .tu-truth .tu-rows button {
+ grid-template-columns:1.45fr repeat(5,1fr);
+ text-align:center;
+ gap:5px;
+ padding-block:5px;
+}
+.abc-tutorial .tu-truth .tu-rows button span {padding:4px 1px;border-radius:5px}
+.abc-tutorial .tu-truth .tu-rows .tu-target {outline:1px solid var(--accent);outline-offset:-1px}
+.abc-tutorial .tu-truth .tu-rows .tu-hit {color:var(--tu-second);font-weight:700;background:var(--tu-soft);outline-color:var(--tu-second)}
+.abc-tutorial .tu-cycles {gap:10px 28px}
+.abc-tutorial .tu-cycles>div {gap:9px}
+.abc-tutorial .tu-cycles b {font-size:15px}
+.abc-tutorial .tu-timeline .tu-head,.abc-tutorial .tu-path {
+ grid-template-columns:1.35fr repeat(3,1fr);
+ gap:10px;
+ text-align:center;
+}
+.abc-tutorial .tu-timeline .tu-head span:first-child,.abc-tutorial .tu-path span {text-align:left}
+.abc-tutorial .tu-path {border-top:1px solid var(--line);padding-bottom:6px}
+.abc-tutorial .tu-path b {
+ color:var(--accent);
+ background:var(--tint);
+ border:1px solid var(--line);
+ border-radius:6px;
+ letter-spacing:.1em;
+ padding:5px;
+ position:relative;
+ margin-inline:5px;
+}
+.abc-tutorial .tu-path b+b:before {
+ content:'→';
+ color:var(--sub);
+ position:absolute;
+ left:-19px;
+ font-weight:400;
+ letter-spacing:normal;
+}
+.abc-tutorial .tu-path .tu-bad {color:var(--tu-alert);background:var(--tu-wash);border-color:currentColor}
+.abc-tutorial .tu-rule {padding:2px var(--tu-pad) 12px;color:var(--sub);font:13.5px/1.5 var(--mono)}
+.abc-tutorial details {border-top:1px solid var(--line);margin:0}
+.abc-tutorial summary {
+ color:var(--accent);
+ cursor:pointer;
+ font-size:13px;
+ padding:9px var(--tu-pad);
+ overflow-wrap:anywhere;
+}
+.abc-tutorial .tu-record,.abc-tutorial .tu-still>p {padding:0 var(--tu-pad) 12px;margin:0}
+.abc-tutorial .tu-record .tu-options {margin:0 0 10px;font:13px/1.5 var(--mono)}
+.abc-tutorial .tu-record pre {
+ color:var(--ink);
+ background:transparent;
+ border:1px solid var(--line);
+ border-radius:7px;
+ padding:10px 12px;
+ overflow:auto;
+ white-space:pre-wrap;
+ overflow-wrap:anywhere;
+ max-height:255px;
+ font:13px/1.65 var(--mono);
+ margin:0;
+}
+.abc-tutorial .tu-still img {width:100%;height:auto;display:block;border-radius:6px}
+@container (max-width:550px) {
+ .abc-tutorial .tu-head,.abc-tutorial .tu-rows button {gap:10px;grid-template-columns:1.1fr 1fr 1fr}
+ .abc-tutorial .tu-head {font-size:12px}
+ .abc-tutorial .tu-graph .tu-head span:not(:first-child) {text-align:right}
+ .abc-tutorial .tu-value {display:block;text-align:right}
+ .abc-tutorial .tu-value>i {height:5px;margin-top:4px}
+ .abc-tutorial .tu-rows,.abc-tutorial .tu-path,.abc-tutorial .tu-controls {font-size:13px}
+ .abc-tutorial .tu-options button {padding-inline:8px}
+ .abc-tutorial .tu-formula {font-size:13px}
+ .abc-tutorial .tu-timeline .tu-head,.abc-tutorial .tu-path {grid-template-columns:5.8em repeat(3,1fr);gap:10px}
+ .abc-tutorial .tu-path b {padding-inline:1px}
+ .abc-tutorial .tu-controls.tu-cycles {gap:8px 16px}
+}
+@media print {
+ .abc-tutorial {break-inside:avoid}
+ .abc-tutorial .tu-evidence,.abc-tutorial .tu-still>summary {display:none}
+ .abc-tutorial .tu-still::details-content {display:block!important;content-visibility:visible!important}
+}

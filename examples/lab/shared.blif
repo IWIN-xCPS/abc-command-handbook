@@ -1,0 +1,14 @@
+.model shared
+.inputs a b c d
+.outputs y ac bd
+.names a b ab
+11 1
+.names c d cd
+11 1
+.names ab cd y
+11 1
+.names a c ac
+11 1
+.names b d bd
+11 1
+.end

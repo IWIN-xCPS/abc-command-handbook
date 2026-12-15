@@ -1,0 +1,34 @@
+{
+  "baseline": "564d3abc8d9b6d68d37e4a588318a4a951d14708",
+  "old": "8710c4cbdc94d0f309f8ee3fa4f0933a8da3d589",
+  "files": 591,
+  "distinct_filenames": 519,
+  "distinct_declared": 561,
+  "collision_groups": 69,
+  "collision_files": 141,
+  "collision_kind": {
+    "merge": 26,
+    "separate": 39,
+    "split+merge": 3,
+    "hold": 1
+  },
+  "stale_abc_c": 486,
+  "title_conflict": 327,
+  "unknown": 9,
+  "registered": 814,
+  "rc": 112,
+  "canonical": 827,
+  "kinds": {
+    "builtin": 799,
+    "script": 28
+  },
+  "legacy_targets": 539,
+  "duplicates": 42,
+  "redundant": 43,
+  "old_gaps": 288,
+  "filled": 288,
+  "status": {
+    "bilingual": 827,
+    "missing": 0
+  }
+}

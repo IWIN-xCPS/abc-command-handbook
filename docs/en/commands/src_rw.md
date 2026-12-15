@@ -1,0 +1,48 @@
+# `src_rw`
+
+Run three rewrites with relaxed level limits. The last two allow zero gain to change the structure available to later searches.
+
+## When to use
+
+Before running the example · [`read`](read.md)
+
+Run `alias src_rw` to see the commands in this script.
+
+## Quick start
+
+```abc
+read examples/pilot.blif
+src_rw
+print_stats
+```
+
+Example output
+
+```text
+pilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  5
+```
+
+## How it works
+
+The three rewrites here reduce depth from 7 to 5 while retaining 20 ANDs. Relaxing the depth constraint permits deeper replacements but the result may also become shallower.
+
+```text
+st
+rw -l
+rwz -l
+rwz -l
+```
+
+## Options
+
+This sequence is defined in `abc.rc`. To change a parameter, expand it and edit the individual step before replaying.
+
+## Pitfalls
+
+Inspect alias expansions, paths and possible overwrites before running. Replay one step at a time and record statistics when debugging.
+
+## Source and further reading
+
+[Script definition](https://github.com/berkeley-abc/abc/blob/564d3abc8d9b6d68d37e4a588318a4a951d14708/abc.rc#L131)
+
+[`strash`](strash.md) · [`rewrite`](rewrite.md) · [`alias`](alias.md) · [`source`](source.md) · [`resyn2`](resyn2.md) · [`read`](read.md) · [Glossary](../glossary.md)

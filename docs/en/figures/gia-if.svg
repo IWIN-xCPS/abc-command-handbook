@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 207" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Covering a four-input AND</title>
+<rect width="640" height="207" rx="9" fill="#f4f8fd"/>
+<text x="30" y="31" text-anchor="start" font-weight="700" fill="#1455bb" font-size="21">K = 3</text>
+<text x="320" y="31" text-anchor="middle" font-weight="650" fill="#142f4b" font-size="19">z = (a ∧ b) ∧ (c ∧ d)</text>
+<text x="46" y="67" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="18">a</text>
+<circle cx="68" cy="61" r="3" fill="#1455bb"/>
+<text x="46" y="101" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="18">b</text>
+<circle cx="68" cy="95" r="3" fill="#1455bb"/>
+<text x="46" y="135" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="18">c</text>
+<circle cx="68" cy="129" r="3" fill="#1455bb"/>
+<text x="46" y="169" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="18">d</text>
+<circle cx="68" cy="163" r="3" fill="#1455bb"/>
+<path d="M68 61H150 M68 95H150" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="150.0" y="51.0" width="108" height="54" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="204" y="83.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">LUT 1</text>
+<path d="M258 78H336V86H370" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M68 129H310V112H370 M68 163H331V138H370" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="370.0" y="63.0" width="114" height="98" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="427" y="117.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">LUT 2</text>
+<path d="M484 112H564" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="586" y="118" text-anchor="middle" font-weight="700" fill="#142f4b" font-size="19">z</text>
+<text x="320" y="198" text-anchor="middle" font-weight="550" fill="#506d85" font-size="16">2 LUTs · 2 levels</text>
+</svg>

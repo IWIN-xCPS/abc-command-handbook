@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 211" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Miter comparing AND and OR</title>
+<rect width="640" height="211" rx="9" fill="#f4f8fd"/>
+<text x="34" y="33" text-anchor="start" font-weight="650" fill="#142f4b" font-size="19">a = 1    b = 0</text>
+<text x="40" y="81" text-anchor="middle" font-weight="550" fill="#506d85" font-size="17">a, b</text>
+<path d="M69 75H115M229 75H313V98H367" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="115.0" y="52.0" width="114" height="46" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="172" y="81.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">a ∧ b</text>
+<text x="269" y="65" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="19">0</text>
+<text x="40" y="155" text-anchor="middle" font-weight="550" fill="#506d85" font-size="17">a, b</text>
+<path d="M69 149H115M229 149H313V126H367" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="115.0" y="126.0" width="114" height="46" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="172" y="155.6" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="20">a ∨ b</text>
+<text x="269" y="139" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="19">1</text>
+<path d="M463 112H528" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="367.0" y="83.5" width="96" height="57" rx="7" stroke="#142f4b" stroke-width="1.7" fill="#fff"/>
+<text x="415" y="117.61" text-anchor="middle" font-weight="650" fill="#142f4b" font-size="17">XOR</text>
+<rect x="528.0" y="89.0" width="76" height="46" rx="7" stroke="#a64127" stroke-width="1.7" fill="#fff"/>
+<text x="566" y="117.61" text-anchor="middle" font-weight="650" fill="#a64127" font-size="17">m = 1</text>
+<text x="323" y="197" text-anchor="middle" font-weight="650" fill="#a64127" font-size="17">Mismatch · this input is a counterexample</text>
+</svg>

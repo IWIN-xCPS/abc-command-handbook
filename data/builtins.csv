@@ -1,0 +1,815 @@
+﻿name,canonical,id,visible,source,line,guard,group,handler,change_flag
+%abs,%abs,word-abs,True,src/base/wlc/wlcCom.c,86,,Word level,Abc_CommandAbs,0
+%abs2,%abs2,word-abs2,True,src/base/wlc/wlcCom.c,88,,Word level,Abc_CommandAbs2,0
+%blast,%blast,word-blast,True,src/base/wlc/wlcCom.c,91,,Word level,Abc_CommandBlast,0
+%blastmem,%blastmem,word-blastmem,True,src/base/wlc/wlcCom.c,92,,Word level,Abc_CommandBlastMem,0
+%collapse,%collapse,word-collapse,True,src/base/wln/wlnCom.c,59,,Word level,Abc_CommandCollapse,0
+%cone,%cone,word-cone,True,src/base/wlc/wlcCom.c,85,,Word level,Abc_CommandCone,0
+%gen,%gen,word-gen,True,src/base/wlc/wlcCom.c,83,,Word level,Abc_CommandGenWlc,0
+%graft,%graft,word-graft,True,src/base/wln/wlnCom.c,57,,Word level,Abc_CommandGraft,0
+%hierarchy,%hierarchy,word-hierarchy,True,src/base/wln/wlnCom.c,58,,Word level,Abc_CommandHierarchy,0
+%memabs,%memabs,word-memabs,True,src/base/wlc/wlcCom.c,89,,Word level,Abc_CommandMemAbs,0
+%memabs2,%memabs2,word-memabs2,True,src/base/wlc/wlcCom.c,90,,Word level,Abc_CommandMemAbs2,0
+%pdra,%pdra,word-pdra,True,src/base/wlc/wlcCom.c,87,,Word level,Abc_CommandPdrAbs,0
+%print,%print,word-print,True,src/base/wln/wlnCom.c,61,,Word level,Abc_CommandPrint,0
+%profile,%profile,word-profile,True,src/base/wlc/wlcCom.c,95,,Word level,Abc_CommandProfile,0
+%ps,%ps,word-ps,True,src/base/wlc/wlcCom.c,84,,Word level,Abc_CommandPs,0
+%read,%read,word-read,True,src/base/wlc/wlcCom.c,81,,Word level,Abc_CommandReadWlc,0
+%retime,%retime,word-retime,True,src/base/wlc/wlcCom.c,94,,Word level,Abc_CommandRetime,0
+%short_names,%short_names,word-short_names,True,src/base/wlc/wlcCom.c,96,,Word level,Abc_CommandShortNames,0
+%show,%show,word-show,True,src/base/wlc/wlcCom.c,97,,Word level,Abc_CommandShow,0
+%test,%test,word-test,True,src/base/wlc/wlcCom.c,98,,Word level,Abc_CommandTest,0
+%ufar,%ufar,word-ufar,True,src/opt/ufar/UfarCmd.cpp,308,,Word level,Abc_CommandProveUsingUif,0
+%write,%write,word-write,True,src/base/wlc/wlcCom.c,82,,Word level,Abc_CommandWriteWlc,0
+&abs,&abs,gia-abs,True,src/base/abcc/abcAbstract.c,98,,Abstraction,Abs2_Command,0
+&abs_create,&abs_create,gia-abs_create,True,src/base/abcc/abcAbstract.c,100,,Abstraction,Abc_CommandAbc9AbsCreate,0
+&abs_derive,&abs_derive,gia-abs_derive,True,src/base/abcc/abcAbstract.c,101,,Abstraction,Abc_CommandAbc9AbsDerive,0
+&abs_refine,&abs_refine,gia-abs_refine,True,src/base/abcc/abcAbstract.c,102,,Abstraction,Abc_CommandAbc9AbsRefine,0
+&acec,&acec,gia-acec,True,src/base/abcc/abcCec.c,131,,ABC9,Abc_CommandAbc9Acec,0
+&acec2,&acec2,gia-acec2,True,src/base/abcc/abcCec.c,132,,ABC9,Abc_CommandAbc9Acec2,0
+&add1hot,&add1hot,gia-add1hot,True,src/base/abcc/abcSeq.c,129,,ABC9,Abc_CommandAbc9Add1Hot,0
+&addflop,&addflop,gia-addflop,True,src/base/abcc/abcSeq.c,142,,ABC9,Abc_CommandAbc9AddFlop,0
+&adv_sim_gen,&adv_sim_gen,gia-adv_sim_gen,True,src/base/abcc/abcSim.c,115,,ABC9,Abc_CommandAbc9AdvGenSim,0
+&andcare,&andcare,gia-andcare,True,src/base/abcc/abcNet.c,171,,ABC9,Abc_CommandAbc9AndCare,0
+&anorm,&anorm,gia-anorm,True,src/base/abcc/abcArith.c,79,,ABC9,Abc_CommandAbc9Anorm,0
+&append,&append,gia-append,True,src/base/abcc/abcNet.c,162,,ABC9,Abc_CommandAbc9Append,0
+&atree,&atree,gia-atree,True,src/base/abcc/abcArith.c,76,,ABC9,Abc_CommandAbc9ATree,0
+&atree2,&atree2,gia-atree2,True,src/base/abcc/abcArith.c,77,,ABC9,Abc_CommandAbc9ATree2,0
+&b,&b,gia-b,True,src/base/abcc/abcRewrite.c,130,,ABC9,Abc_CommandAbc9Balance,0
+&back_reach,&back_reach,gia-back_reach,True,src/base/abcc/abcVerify.c,121,,ABC9,Abc_CommandAbc9BackReach,0
+&bcore,&bcore,gia-bcore,True,src/base/abcc/abcVerify.c,146,,ABC9,Abc_CommandAbc9BCore,0
+&bidec,&bidec,gia-bidec,True,src/base/abcc/abcLogic.c,158,,ABC9,Abc_CommandAbc9Bidec,0
+&blut,&blut,gia-blut,True,src/base/abcc/abcRewrite.c,131,,ABC9,Abc_CommandAbc9BalanceLut,0
+&bmc,&bmc,gia-bmc,True,src/base/abcc/abcVerify.c,140,,ABC9,Abc_CommandAbc9Bmc,0
+&bmc3,&bmc3,gia-bmc3,True,src/base/abcc/abcVerify.c,142,,ABC9,Abc_CommandAbc9Bmc3,0
+&bmci,&bmci,gia-bmci,True,src/base/abcc/abcVerify.c,148,,ABC9,Abc_CommandAbc9Bmci,0
+&bmcs,&bmcs,gia-bmcs,True,src/base/abcc/abcVerify.c,141,,ABC9,Abc_CommandAbc9SBmc,0
+&bmiter,&bmiter,gia-bmiter,True,src/base/abcc/abcCec.c,133,,ABC9,Abc_CommandAbc9BMiter,0
+&brecover,&brecover,gia-brecover,True,src/base/abcc/abcCec.c,134,,ABC9,Abc_CommandAbc9BRecover,0
+&bsfind,&bsfind,gia-bsfind,True,src/base/abcc/abcArith.c,90,,ABC9,Abc_CommandAbc9BsFind,0
+&catbtor,&catbtor,gia-catbtor,True,src/base/abcc/abcIo.c,103,,ABC9,Abc_CommandAbc9CatBtor,0
+&cec,&cec,gia-cec,True,src/base/abcc/abcCec.c,120,,ABC9,Abc_CommandAbc9Cec,0
+&cexinfo,&cexinfo,gia-cexinfo,True,src/base/abcc/abcSim.c,119,,ABC9,Abc_CommandAbc9CexInfo,0
+&cfraig,&cfraig,gia-cfraig,True,src/base/abcc/abcSweep.c,131,,ABC9,Abc_CommandAbc9CFraig,0
+&cfs,&cfs,gia-cfs,True,src/base/abcc/abcSim.c,127,,ABC9,Abc_CommandAbc9Cfs,0
+&chainbmc,&chainbmc,gia-chainbmc,True,src/base/abcc/abcVerify.c,145,,ABC9,Abc_CommandAbc9ChainBmc,0
+&choice,&choice,gia-choice,True,src/base/abcc/abcSweep.c,129,,ABC9,Abc_CommandAbc9Choice,0
+&cof,&cof,gia-cof,True,src/base/abcc/abcNet.c,157,,ABC9,Abc_CommandAbc9Cof,0
+&cofs,&cofs,gia-cofs,True,src/base/abcc/abcNet.c,158,,ABC9,Abc_CommandAbc9Cofs,0
+&compare,&compare,gia-compare,True,src/base/abcc/abcCec.c,127,,ABC9,Abc_CommandAbc9Compare,0
+&compress3rs,&compress3rs,gia-compress3rs,True,src/base/abcc/abcRewrite.c,126,,ABC9,Abc_CommandAbc9Compress3rs,0
+&cone,&cone,gia-cone,True,src/base/abcc/abcNet.c,165,,ABC9,Abc_CommandAbc9Cone,0
+&cuts,&cuts,gia-cuts,True,src/base/abcc/abcLogic.c,174,,ABC9,Abc_CommandAbc9Cuts,0
+&cycle,&cycle,gia-cycle,True,src/base/abcc/abcSeq.c,141,,ABC9,Abc_CommandAbc9Cycle,0
+&dc2,&dc2,gia-dc2,True,src/base/abcc/abcRewrite.c,127,,ABC9,Abc_CommandAbc9Dc2,0
+&dc3,&dc3,gia-dc3,True,src/base/abcc/abcRewrite.c,128,,ABC9,Abc_CommandAbc9Dc3,0
+&dch,&dch,gia-dch,True,src/base/abcc/abcSweep.c,140,,ABC9,Abc_CommandAbc9Dch,0
+&dch2,&dch2,gia-dch2,True,src/base/abcc/abcSweep.c,141,,ABC9,Abc_CommandAbc9Dch2,0
+&decla,&decla,gia-decla,True,src/base/abcc/abcArith.c,80,,ABC9,Abc_CommandAbc9Decla,0
+&decpla,&decpla,gia-decpla,True,src/bool/decpla/decplaCom.c,157,,ABC9,Decpla_Command,0
+&deepsyn,&deepsyn,gia-deepsyn,True,src/base/abcc/abcRewrite.c,149,,ABC9,Abc_CommandAbc9DeepSyn,0
+&demiter,&demiter,gia-demiter,True,src/base/abcc/abcCec.c,130,,ABC9,Abc_CommandAbc9Demiter,0
+&dfs,&dfs,gia-dfs,True,src/base/abcc/abcNet.c,160,,ABC9,Abc_CommandAbc9Dfs,0
+&dg,&dg,gia-dg,True,src/base/abcc/abcLogic.c,163,,ABC9,Abc_CommandAbc9DecGraph,0
+&dg2,&dg2,gia-dg2,True,src/base/abcc/abcLogic.c,164,,ABC9,Abc_CommandAbc9DecGraph2,0
+&divide,&divide,gia-divide,True,src/base/abcc/abcNet.c,172,,ABC9,Abc_CommandAbc9Divide,0
+&drf,&drf,gia-drf,True,src/base/abcc/abcRewrite.c,139,,ABC9,Abc_CommandAbc9Drf,0
+&drw,&drw,gia-drw,True,src/base/abcc/abcRewrite.c,136,,ABC9,Abc_CommandAbc9Drw,0
+&drwsat,&drwsat,gia-drwsat,True,src/base/abcc/abcRewrite.c,137,,ABC9,Abc_CommandAbc9Drwsat,0
+&dsd,&dsd,gia-dsd,True,src/base/abcc/abcLogic.c,157,,ABC9,Abc_CommandAbc9Dsd,0
+&dsdb,&dsdb,gia-dsdb,True,src/base/abcc/abcLogic.c,162,,ABC9,Abc_CommandAbc9Dsdb,0
+&dsdinfo,&dsdinfo,gia-dsdinfo,True,src/base/abcc/abcLogic.c,172,,ABC9,Abc_CommandAbc9DsdInfo,0
+&edge,&edge,gia-edge,True,src/base/abcc/abcMapLut.c,127,,ABC9,Abc_CommandAbc9Edge,0
+&embed,&embed,gia-embed,True,src/base/abcc/abcMapCell.c,89,,ABC9,Abc_CommandAbc9Embed,0
+&enable,&enable,gia-enable,True,src/base/abcc/abcSeq.c,132,,ABC9,Abc_CommandAbc9Enable,0
+&equiv,&equiv,gia-equiv,True,src/base/abcc/abcSweep.c,125,,ABC9,Abc_CommandAbc9Equiv,0
+&equiv2,&equiv2,gia-equiv2,True,src/base/abcc/abcSweep.c,126,,ABC9,Abc_CommandAbc9Equiv2,0
+&equiv3,&equiv3,gia-equiv3,True,src/base/abcc/abcSweep.c,127,,ABC9,Abc_CommandAbc9Equiv3,0
+&equiv_filter,&equiv_filter,gia-equiv_filter,True,src/base/abcc/abcSweep.c,137,,ABC9,Abc_CommandAbc9EquivFilter,0
+&equiv_mark,&equiv_mark,gia-equiv_mark,True,src/base/abcc/abcSweep.c,136,,ABC9,Abc_CommandAbc9EquivMark,0
+&era,&era,gia-era,True,src/base/abcc/abcSim.c,118,,ABC9,Abc_CommandAbc9Era,0
+&eslim,&eslim,gia-eslim,True,src/base/abcc/abcResub.c,82,,ABC9,Abc_CommandAbc9eSLIM,0
+&eslim2,&eslim2,gia-eslim2,True,src/base/abcc/abcResub.c,83,,ABC9,Abc_CommandAbc9eSLIM2,0
+&esop,&esop,gia-esop,True,src/base/abcc/abcLogic.c,168,,ABC9,Abc_CommandAbc9Esop,0
+&exmap,&exmap,gia-exmap,True,src/base/abcc/abcExact.c,81,,ABC9,Abc_CommandAbc9Exmap,0
+&exorcism,&exorcism,gia-exorcism,True,src/base/abcc/abcLogic.c,169,,ABC9,Abc_CommandAbc9Exorcism,0
+&extract,&extract,gia-extract,True,src/base/abcc/abcLogic.c,160,,ABC9,Abc_CommandAbc9Extract,0
+&fadds,&fadds,gia-fadds,True,src/base/abcc/abcArith.c,75,,ABC9,Abc_CommandAbc9Fadds,0
+&false,&false,gia-false,True,src/base/abcc/abcMapLut.c,109,,ABC9,Abc_CommandAbc9False,0
+&fftest,&fftest,gia-fftest,True,src/base/abcc/abcSim.c,120,,ABC9,Abc_CommandAbc9FFTest,0
+&filter,&filter,gia-filter,True,src/base/abcc/abcSweep.c,134,,ABC9,Abc_CommandAbc9Filter,0
+&fla,&fla,gia-fla,True,src/base/abcc/abcAbstract.c,99,,Abstraction,Abc_CommandAbc9Fla,0
+&fla_gla,&fla_gla,gia-fla_gla,True,src/base/abcc/abcAbstract.c,110,,Abstraction,Abc_CommandAbc9Fla2Gla,0
+&flow,&flow,gia-flow,True,src/base/abcc/abcMapLut.c,110,,ABC9,Abc_CommandAbc9Flow,0
+&flow2,&flow2,gia-flow2,True,src/base/abcc/abcMapLut.c,111,,ABC9,Abc_CommandAbc9Flow2,0
+&flow3,&flow3,gia-flow3,True,src/base/abcc/abcMapLut.c,112,,ABC9,Abc_CommandAbc9Flow3,0
+&force,&force,gia-force,True,src/base/abcc/abcMapCell.c,88,,ABC9,Abc_CommandAbc9Force,0
+&fraig,&fraig,gia-fraig,True,src/base/abcc/abcSweep.c,130,,ABC9,Abc_CommandAbc9Fraig,0
+&frames,&frames,gia-frames,True,src/base/abcc/abcSeq.c,130,,ABC9,Abc_CommandAbc9Frames,0
+&funabs,&funabs,gia-funabs,True,src/base/abcc/abcLogic.c,171,,ABC9,Abc_CommandAbc9FunAbs,0
+&funtrace,&funtrace,gia-funtrace,True,src/base/abcc/abcLogic.c,173,,ABC9,Abc_CommandAbc9FunTrace,0
+&fx,&fx,gia-fx,True,src/base/abcc/abcLogic.c,159,,ABC9,Abc_CommandAbc9Fx,0
+&gen,&gen,gia-gen,True,src/base/abcc/abcGen.c,88,,ABC9,Abc_CommandAbc9Gen,0
+&gen_hie,&gen_hie,gia-gen_hie,True,src/base/abcc/abcGen.c,89,,ABC9,Abc_CommandAbc9GenHie,0
+&genadder,&genadder,gia-genadder,True,src/base/abcc/abcArith.c,85,,ABC9,Abc_CommandAbc9GenAdder,0
+&gencex,&gencex,gia-gencex,True,src/base/abcc/abcSim.c,128,,ABC9,Abc_CommandAbc9GenCex,0
+&gencomp,&gencomp,gia-gencomp,True,src/base/abcc/abcArith.c,82,,ABC9,Abc_CommandAbc9GenComp,0
+&genlutcas,&genlutcas,gia-genlutcas,True,src/base/abcc/abcGen.c,86,,ABC9,Abc_CommandAbc9GenLutCas,0
+&genmux,&genmux,gia-genmux,True,src/base/abcc/abcGen.c,91,,ABC9,Abc_CommandAbc9GenMux,0
+&genneuron,&genneuron,gia-genneuron,True,src/base/abcc/abcArith.c,84,,ABC9,Abc_CommandAbc9GenNeuron,0
+&genprefix,&genprefix,gia-genprefix,True,src/base/abcc/abcArith.c,86,,ABC9,Abc_CommandAbc9GenPrefix,0
+&genqbf,&genqbf,gia-genqbf,True,src/base/abcc/abcAbstract.c,97,,ABC9,Abc_CommandAbc9GenQbf,0
+&genrel,&genrel,gia-genrel,True,src/base/abcc/abcGen.c,90,,ABC9,Abc_CommandAbc9GenRel,0
+&gensorter,&gensorter,gia-gensorter,True,src/base/abcc/abcArith.c,83,,ABC9,Abc_CommandAbc9GenSorter,0
+&get,&get,gia-get,True,src/base/abcc/abcIo.c,82,,ABC9,Abc_CommandAbc9Get,0
+&gla,&gla,gia-gla,True,src/base/abcc/abcAbstract.c,106,,Abstraction,Abc_CommandAbc9Gla,0
+&gla_derive,&gla_derive,gia-gla_derive,True,src/base/abcc/abcAbstract.c,103,,Abstraction,Abc_CommandAbc9GlaDerive,0
+&gla_fla,&gla_fla,gia-gla_fla,True,src/base/abcc/abcAbstract.c,111,,Abstraction,Abc_CommandAbc9Gla2Fla,0
+&gla_refine,&gla_refine,gia-gla_refine,True,src/base/abcc/abcAbstract.c,104,,Abstraction,Abc_CommandAbc9GlaRefine,0
+&gla_shrink,&gla_shrink,gia-gla_shrink,True,src/base/abcc/abcAbstract.c,105,,Abstraction,Abc_CommandAbc9GlaShrink,0
+&gla_vta,&gla_vta,gia-gla_vta,True,src/base/abcc/abcAbstract.c,109,,Abstraction,Abc_CommandAbc9Gla2Vta,0
+&glucose,&glucose,gia-glucose,True,src/sat/glucose/AbcGlucoseCmd.cpp,60,,ABC9,Abc_CommandGlucose,0
+&glucose2,&glucose2,gia-glucose2,True,src/sat/glucose2/AbcGlucoseCmd2.cpp,60,,ABC9,Abc_CommandGlucose,0
+&gprove,&gprove,gia-gprove,True,src/base/abcc/abcVerify.c,134,,ABC9,Abc_CommandAbc9GroupProve,0
+&homoqbf,&homoqbf,gia-homoqbf,True,src/base/abcc/abcSat.c,92,,ABC9,Abc_CommandAbc9HomoQbf,0
+&icec,&icec,gia-icec,True,src/base/abcc/abcCec.c,121,,ABC9,Abc_CommandAbc9ICec,0
+&icheck,&icheck,gia-icheck,True,src/base/abcc/abcVerify.c,147,,ABC9,Abc_CommandAbc9ICheck,0
+&if,&if,gia-if,True,src/base/abcc/abcMapLut.c,113,,ABC9,Abc_CommandAbc9If,0
+&if2,&if2,gia-if2,True,src/base/abcc/abcMapLut.c,116,,ABC9,Abc_CommandAbc9If2,0
+&if2old,&if2old,gia-if2old,True,src/base/abcc/abcMapLut.c,119,,ABC9,Abc_CommandAbc9If2Old,0
+&if3,&if3,gia-if3,True,src/base/abcc/abcMapLut.c,117,,ABC9,Abc_CommandAbc9If3,0
+&if4,&if4,gia-if4,True,src/base/abcc/abcMapLut.c,118,,ABC9,Abc_CommandAbc9If4,0
+&iff,&iff,gia-iff,True,src/base/abcc/abcMapLut.c,114,,ABC9,Abc_CommandAbc9Iff,0
+&iiff,&iiff,gia-iiff,True,src/base/abcc/abcMapLut.c,115,,ABC9,Abc_CommandAbc9Iiff,0
+&init1,&init1,gia-init1,True,src/base/abcc/abcSeq.c,143,,ABC9,Abc_CommandAbc9Init1,0
+&inse,&inse,gia-inse,True,src/base/abcc/abcSim.c,121,,ABC9,Abc_CommandAbc9Inse,0
+&int,&int,gia-int,True,src/base/abcc/abcVerify.c,144,,ABC9,Abc_CommandAbc9Int,0
+&int2,&int2,gia-int2,True,src/base/abcc/abcVerify.c,143,,ABC9,Abc_CommandAbc9Int2,0
+&iso,&iso,gia-iso,True,src/base/abcc/abcCec.c,123,,ABC9,Abc_CommandAbc9Iso,0
+&isonpn,&isonpn,gia-isonpn,True,src/base/abcc/abcCec.c,124,,ABC9,Abc_CommandAbc9IsoNpn,0
+&isost,&isost,gia-isost,True,src/base/abcc/abcCec.c,125,,ABC9,Abc_CommandAbc9IsoSt,0
+&itpsimp,&itpsimp,gia-itpsimp,True,src/base/abcc/abcRewrite.c,138,,ABC9,Abc_CommandAbc9ItpSimp,0
+&iwls21test,&iwls21test,gia-iwls21test,True,src/base/abcc/abcSim.c,109,,ABC9,Abc_CommandAbc9Iwls21Test,0
+&jf,&jf,gia-jf,True,src/base/abcc/abcMapLut.c,121,,ABC9,Abc_CommandAbc9Jf,0
+&kf,&kf,gia-kf,True,src/base/abcc/abcMapLut.c,122,,ABC9,Abc_CommandAbc9Kf,0
+&kind,&kind,gia-kind,True,src/base/abcc/abcVerify.c,136,,ABC9,Abc_CommandAbc9Kind,0
+&kissat,&kissat,gia-kissat,True,src/base/abcc/abcSat.c,85,,Verification,Abc_CommandAbc9Kissat,0
+&lcorr,&lcorr,gia-lcorr,True,src/base/abcc/abcSeq.c,135,,ABC9,Abc_CommandAbc9Lcorr,0
+&lf,&lf,gia-lf,True,src/base/abcc/abcMapLut.c,123,,ABC9,Abc_CommandAbc9Lf,0
+&lms,&lms,gia-lms,True,src/base/abcc/abcSweep.c,115,,ABC9,Abc_CommandLmsTarget,0
+&lms2,&lms2,gia-lms2,True,src/base/abcc/abcSweep.c,116,,ABC9,Abc_CommandLmsTwo,0
+&lneteval,&lneteval,gia-lneteval,True,src/base/abcc/abcSim.c,117,,ABC9,Abc_CommandAbc9LNetEval,0
+&lnetmap,&lnetmap,gia-lnetmap,True,src/base/abcc/abcMapLut.c,130,,ABC9,Abc_CommandAbc9LNetMap,0
+&lnetopt,&lnetopt,gia-lnetopt,True,src/base/abcc/abcRewrite.c,140,,ABC9,Abc_CommandAbc9LNetOpt,0
+&lnetread,&lnetread,gia-lnetread,True,src/base/abcc/abcIo.c,101,,ABC9,Abc_CommandAbc9LNetRead,0
+&lnetsim,&lnetsim,gia-lnetsim,True,src/base/abcc/abcSim.c,116,,ABC9,Abc_CommandAbc9LNetSim,0
+&load,&load,gia-load,True,src/base/abcc/abcIo.c,88,,ABC9,Abc_CommandAbc9Load,0
+&load2,&load2,gia-load2,True,src/base/abcc/abcIo.c,89,,ABC9,Abc_CommandAbc9Load2,0
+&loadaig,&loadaig,gia-loadaig,True,src/base/abcc/abcIo.c,90,,ABC9,Abc_CommandAbc9LoadAig,0
+&lutabsorb,&lutabsorb,gia-lutabsorb,True,src/base/abcc/abcMapLut.c,129,,ABC9,Abc_CommandAbc9LutAbsorb,0
+&maxi,&maxi,gia-maxi,True,src/base/abcc/abcSim.c,122,,ABC9,Abc_CommandAbc9Maxi,0
+&mesh,&mesh,gia-mesh,True,src/base/abcc/abcGen.c,85,,ABC9,Abc_CommandAbc9Mesh,0
+&mf,&mf,gia-mf,True,src/base/abcc/abcMapLut.c,124,,ABC9,Abc_CommandAbc9Mf,0
+&mfs,&mfs,gia-mfs,True,src/base/abcc/abcResub.c,79,,ABC9,Abc_CommandAbc9Mfs,0
+&mfs2,&mfs2,gia-mfs2,True,src/base/abcc/abcResub.c,81,,ABC9,Abc_CommandAbc9Mfsd,0
+&mfs3,&mfs3,gia-mfs3,True,src/base/abcc/abcResub.c,80,,ABC9,Abc_CommandAbc9Mfs3,0
+&miter,&miter,gia-miter,True,src/base/abcc/abcCec.c,118,,ABC9,Abc_CommandAbc9Miter,0
+&miter2,&miter2,gia-miter2,True,src/base/abcc/abcCec.c,119,,ABC9,Abc_CommandAbc9Miter2,0
+&mlgen,&mlgen,gia-mlgen,True,src/base/abcc/abcSim.c,107,,ABC9,Abc_CommandAbc9MLGen,0
+&mltest,&mltest,gia-mltest,True,src/base/abcc/abcSim.c,108,,ABC9,Abc_CommandAbc9MLTest,0
+&move_names,&move_names,gia-move_names,True,src/base/abcc/abcIo.c,84,,ABC9,Abc_CommandAbc9MoveNames,0
+&mprove,&mprove,gia-mprove,True,src/base/abcc/abcVerify.c,135,,ABC9,Abc_CommandAbc9MultiProve,0
+&mulbox,&mulbox,gia-mulbox,True,src/base/abcc/abcNet.c,152,,ABC9,Abc_CommandAbc9MulBox,0
+&mulfind,&mulfind,gia-mulfind,True,src/base/abcc/abcArith.c,88,,ABC9,Abc_CommandAbc9MulFind,0
+&mulfind3,&mulfind3,gia-mulfind3,True,src/base/abcc/abcArith.c,89,,ABC9,Abc_CommandAbc9MulFind3,0
+&mulmatch,&mulmatch,gia-mulmatch,True,src/base/abcc/abcArith.c,87,,ABC9,Abc_CommandAbc9MulMatch,0
+&muxdec,&muxdec,gia-muxdec,True,src/base/abcc/abcNet.c,151,,ABC9,Abc_CommandAbc9MuxDec,0
+&muxpos,&muxpos,gia-muxpos,True,src/base/abcc/abcNet.c,149,,ABC9,Abc_CommandAbc9MuxPos,0
+&muxprep,&muxprep,gia-muxprep,True,src/base/abcc/abcNet.c,153,,ABC9,Abc_CommandAbc9MuxPrep,0
+&muxstr,&muxstr,gia-muxstr,True,src/base/abcc/abcNet.c,150,,ABC9,Abc_CommandAbc9MuxStr,0
+&nf,&nf,gia-nf,True,src/base/abcc/abcMapCell.c,93,,ABC9,Abc_CommandAbc9Nf,0
+&nf2,&nf2,gia-nf2,True,src/base/abcc/abcMapCell.c,90,,ABC9,Abc_CommandAbc9Nf2,0
+&nf3,&nf3,gia-nf3,True,src/base/abcc/abcMapCell.c,91,,ABC9,Abc_CommandAbc9Nf3,0
+&nf4,&nf4,gia-nf4,True,src/base/abcc/abcMapCell.c,92,,ABC9,Abc_CommandAbc9Nf4,0
+&odc,&odc,gia-odc,True,src/base/abcc/abcLogic.c,170,,ABC9,Abc_CommandAbc9Odc,0
+&of,&of,gia-of,True,src/base/abcc/abcMapLut.c,125,,ABC9,Abc_CommandAbc9Of,0
+&pack,&pack,gia-pack,True,src/base/abcc/abcMapLut.c,126,,ABC9,Abc_CommandAbc9Pack,0
+&permute,&permute,gia-permute,True,src/base/abcc/abcNet.c,164,,ABC9,Abc_CommandAbc9Permute,0
+&pfan,&pfan,gia-pfan,True,src/base/abcc/abcPrint.c,126,,ABC9,Abc_CommandAbc9PFan,0
+&pipe,&pipe,gia-pipe,True,src/base/abcc/abcSeq.c,144,,ABC9,Abc_CommandAbc9Pipeline,0
+&pms,&pms,gia-pms,True,src/base/abcc/abcPrint.c,127,,ABC9,Abc_CommandAbc9Pms,0
+&polyn,&polyn,gia-polyn,True,src/base/abcc/abcArith.c,78,,ABC9,Abc_CommandAbc9Polyn,0
+&popart,&popart,gia-popart,True,src/base/abcc/abcNet.c,167,,ABC9,Abc_CommandAbc9PoPart,0
+&posplit,&posplit,gia-posplit,True,src/base/abcc/abcNet.c,163,,ABC9,Abc_CommandAbc9Posplit,0
+&poxsim,&poxsim,gia-poxsim,True,src/base/abcc/abcSim.c,123,,ABC9,Abc_CommandAbc9PoXsim,0
+&print_path,&print_path,gia-print_path,True,src/base/abcc/abcPrint.c,135,,ABC9,Abc_CommandAbc9PrintPath,0
+&print_truth,&print_truth,gia-print_truth,True,src/base/abcc/abcPrint.c,131,,ABC9,Abc_CommandAbc9PrintTruth,0
+&prodadd,&prodadd,gia-prodadd,True,src/base/abcc/abcArith.c,81,,ABC9,Abc_CommandAbc9ProdAdd,0
+&profile,&profile,gia-profile,True,src/base/abcc/abcPrint.c,130,,ABC9,Abc_CommandAbc9MuxProfile,0
+&ps,&ps,gia-ps,True,src/base/abcc/abcPrint.c,125,,ABC9,Abc_CommandAbc9Ps,0
+&psig,&psig,gia-psig,True,src/base/abcc/abcPrint.c,128,,ABC9,Abc_CommandAbc9PSig,0
+&put,&put,gia-put,True,src/base/abcc/abcIo.c,83,,ABC9,Abc_CommandAbc9Put,0
+&putontop,&putontop,gia-putontop,True,src/base/abcc/abcNet.c,169,,ABC9,Abc_CommandAbc9PutOnTop,0
+&qbf,&qbf,gia-qbf,True,src/base/abcc/abcSat.c,91,,ABC9,Abc_CommandAbc9Qbf,0
+&qvar,&qvar,gia-qvar,True,src/base/abcc/abcLogic.c,165,,ABC9,Abc_CommandAbc9QVar,0
+&r,&read,gia-read,True,src/base/abcc/abcIo.c,91,,ABC9,Abc_CommandAbc9Read,0
+&randsyn,&randsyn,gia-randsyn,True,src/base/abcc/abcRewrite.c,150,,ABC9,Abc_CommandAbc9RandSyn,0
+&reachm,&reachm,gia-reachm,True,src/base/abcc/abcVerify.c,123,#ifdef ABC_USE_CUDD,ABC9,Abc_CommandAbc9ReachM,0
+&reachn,&reachn,gia-reachn,True,src/base/abcc/abcVerify.c,129,#ifdef ABC_USE_CUDD,ABC9,Abc_CommandAbc9ReachN,0
+&reachp,&reachp,gia-reachp,True,src/base/abcc/abcVerify.c,126,#ifdef ABC_USE_CUDD,ABC9,Abc_CommandAbc9ReachP,0
+&reachy,&reachy,gia-reachy,True,src/base/abcc/abcVerify.c,132,#ifdef ABC_USE_CUDD,ABC9,Abc_CommandAbc9ReachY,0
+&read,&read,gia-read,True,src/base/abcc/abcIo.c,92,,ABC9,Abc_CommandAbc9Read,0
+&read_blif,&read_blif,gia-read_blif,True,src/base/abcc/abcIo.c,93,,ABC9,Abc_CommandAbc9ReadBlif,0
+&read_cblif,&read_cblif,gia-read_cblif,True,src/base/abcc/abcIo.c,94,,ABC9,Abc_CommandAbc9ReadCBlif,0
+&read_gig,&read_gig,gia-read_gig,True,src/base/io/io.c,141,,I/O,IoCommandReadGig,0
+&read_mm,&read_mm,gia-read_mm,True,src/base/io/io.c,147,,I/O,IoCommandReadMMGia,1
+&read_stg,&read_stg,gia-read_stg,True,src/base/abcc/abcIo.c,95,,ABC9,Abc_CommandAbc9ReadStg,0
+&read_ver,&read_ver,gia-read_ver,True,src/base/abcc/abcIo.c,96,,ABC9,Abc_CommandAbc9ReadVer,0
+&reduce,&reduce,gia-reduce,True,src/base/abcc/abcSweep.c,135,,ABC9,Abc_CommandAbc9Reduce,0
+&regio,&regio,gia-regio,True,src/base/abcc/abcSeq.c,146,,ABC9,Abc_CommandAbc9Regio,0
+&reshape,&reshape,gia-reshape,True,src/base/abcc/abcRewrite.c,132,,ABC9,Abc_CommandAbc9Reshape,0
+&resim,&resim,gia-resim,True,src/base/abcc/abcSim.c,114,,ABC9,Abc_CommandAbc9Resim,0
+&resub,&resub,gia-resub,True,src/base/abcc/abcResub.c,78,,ABC9,Abc_CommandAbc9Resub,0
+&resyn3,&resyn3,gia-resyn3,True,src/base/abcc/abcRewrite.c,124,,ABC9,Abc_CommandAbc9Resyn3,0
+&resyn3rs,&resyn3rs,gia-resyn3rs,True,src/base/abcc/abcRewrite.c,125,,ABC9,Abc_CommandAbc9Resyn3rs,0
+&retime,&retime,gia-retime,True,src/base/abcc/abcSeq.c,131,,ABC9,Abc_CommandAbc9Retime,0
+&reveng,&reveng,gia-reveng,True,src/base/abcc/abcCec.c,128,,ABC9,Abc_CommandAbc9RevEng,0
+&rewire,&rewire,gia-rewire,True,src/base/abcc/abcRewrite.c,147,,ABC9,Abc_CommandAbc9Rewire,0
+&rewire2,&rewire2,gia-rewire2,True,src/base/abcc/abcRewrite.c,148,,ABC9,Abc_CommandAbc9Rewire2,0
+&rex2gia,&rex2gia,gia-rex2gia,True,src/base/abcc/abcNet.c,154,,ABC9,Abc_CommandAbc9Rex2Gia,0
+&rexwalk,&rexwalk,gia-rexwalk,True,src/base/abcc/abcRewrite.c,123,,ABC9,Abc_CommandAbc9RexWalk,0
+&rpm,&rpm,gia-rpm,True,src/base/abcc/abcSweep.c,142,,ABC9,Abc_CommandAbc9Rpm,0
+&rrr,&rrr,gia-rrr,True,src/base/abcc/abcRewrite.c,145,,ABC9,Abc_CommandAbc9Rrr,0
+&rrr2,&rrr2,gia-rrr2,True,src/base/abcc/abcRewrite.c,146,,ABC9,Abc_CommandAbc9Rrr2,0
+&sat,&sat,gia-sat,True,src/base/abcc/abcSat.c,87,,ABC9,Abc_CommandAbc9Sat,0
+&sat3,&sat3,gia-sat3,True,src/base/abcc/abcSat.c,84,,Verification,Abc_CommandAbc9Sat3,0
+&satclp,&satclp,gia-satclp,True,src/base/abcc/abcLogic.c,167,,ABC9,Abc_CommandAbc9SatClp,0
+&satenum,&satenum,gia-satenum,True,src/base/abcc/abcSat.c,88,,ABC9,Abc_CommandAbc9SatEnum,0
+&satfx,&satfx,gia-satfx,True,src/base/abcc/abcLogic.c,166,,ABC9,Abc_CommandAbc9SatFx,0
+&satlut,&satlut,gia-satlut,True,src/base/abcc/abcMapLut.c,128,,ABC9,Abc_CommandAbc9SatLut,0
+&satoko,&satoko,gia-satoko,True,src/base/abcc/abcSat.c,83,,Verification,Abc_CommandAbc9Satoko,0
+&satsyn,&satsyn,gia-satsyn,True,src/base/abcc/abcRewrite.c,151,,ABC9,Abc_CommandAbc9SatSyn,0
+&sattest,&sattest,gia-sattest,True,src/base/abcc/abcSat.c,90,,ABC9,Abc_CommandAbc9SatTest,0
+&save,&save,gia-save,True,src/base/abcc/abcIo.c,85,,ABC9,Abc_CommandAbc9Save,0
+&save2,&save2,gia-save2,True,src/base/abcc/abcIo.c,86,,ABC9,Abc_CommandAbc9Save2,0
+&saveaig,&saveaig,gia-saveaig,True,src/base/abcc/abcIo.c,87,,ABC9,Abc_CommandAbc9SaveAig,0
+&scl,&scl,gia-scl,True,src/base/abcc/abcSeq.c,134,,ABC9,Abc_CommandAbc9Scl,0
+&scmap,&scmap,gia-scmap,True,src/base/abcc/abcMapCell.c,94,,ABC9,Abc_CommandAbc9Scmap,0
+&scorr,&scorr,gia-scorr,True,src/base/abcc/abcSeq.c,136,,ABC9,Abc_CommandAbc9Scorr,0
+&scorr2,&scorr2,gia-scorr2,True,src/base/abcc/abcSeq.c,137,,ABC9,Abc_CommandAbc9Scorr2,0
+&scorr3,&scorr3,gia-scorr3,True,src/base/abcc/abcSeq.c,138,,ABC9,Abc_CommandAbc9Scorr3,0
+&scorr4,&scorr4,gia-scorr4,True,src/base/abcc/abcSeq.c,139,,ABC9,Abc_CommandAbc9Scorr4,0
+&sec,&sec,gia-sec,True,src/base/sn/snCom.c,1119,,ABC9,Sn_CommandSec,0
+&semi,&semi,gia-semi,True,src/base/abcc/abcSweep.c,128,,ABC9,Abc_CommandAbc9Semi,0
+&setregnum,&setregnum,gia-setregnum,True,src/base/abcc/abcSeq.c,128,,ABC9,Abc_CommandAbc9SetRegNum,0
+&show,&show,gia-show,True,src/base/abcc/abcPrint.c,133,,ABC9,Abc_CommandAbc9Show,0
+&shrink,&shrink,gia-shrink,True,src/base/abcc/abcRewrite.c,129,,ABC9,Abc_CommandAbc9Shrink,0
+&sif,&sif,gia-sif,True,src/base/abcc/abcMapLut.c,120,,ABC9,Abc_CommandAbc9Sif,0
+&sim,&sim,gia-sim,True,src/base/abcc/abcSim.c,103,,ABC9,Abc_CommandAbc9Sim,0
+&sim2,&sim2,gia-sim2,True,src/base/abcc/abcSim.c,104,,ABC9,Abc_CommandAbc9Sim2,0
+&sim3,&sim3,gia-sim3,True,src/base/abcc/abcSim.c,105,,ABC9,Abc_CommandAbc9Sim3,0
+&sim4,&sim4,gia-sim4,True,src/base/abcc/abcSim.c,106,,ABC9,Abc_CommandAbc9Sim4,0
+&sim_gen,&sim_gen,gia-sim_gen,True,src/base/abcc/abcSim.c,113,,ABC9,Abc_CommandAbc9GenSim,0
+&sim_print,&sim_print,gia-sim_print,True,src/base/abcc/abcSim.c,112,,ABC9,Abc_CommandAbc9PrintSim,0
+&sim_read,&sim_read,gia-sim_read,True,src/base/abcc/abcSim.c,110,,ABC9,Abc_CommandAbc9ReadSim,0
+&sim_write,&sim_write,gia-sim_write,True,src/base/abcc/abcSim.c,111,,ABC9,Abc_CommandAbc9WriteSim,0
+&simap,&simap,gia-simap,True,src/base/abcc/abcMapCell.c,95,,ABC9,Abc_CommandAbc9Simap,0
+&simrsb,&simrsb,gia-simrsb,True,src/base/abcc/abcResub.c,77,,ABC9,Abc_CommandAbc9SimRsb,0
+&slice,&slice,gia-slice,True,src/base/abcc/abcNet.c,166,,ABC9,Abc_CommandAbc9Slice,0
+&solver,&solver,gia-solver,True,src/base/cmd/cmd.c,127,,Various,CmdCommandSolver,0
+&solver2,&solver2,gia-solver2,True,src/base/cmd/cmd.c,128,,Various,CmdCommandSolver2,0
+&sopb,&sopb,gia-sopb,True,src/base/abcc/abcLogic.c,161,,ABC9,Abc_CommandAbc9Sopb,0
+&speci,&speci,gia-speci,True,src/base/abcc/abcSweep.c,124,,ABC9,Abc_CommandAbc9SpecI,0
+&speedup,&speedup,gia-speedup,True,src/base/abcc/abcSweep.c,139,,ABC9,Abc_CommandAbc9Speedup,0
+&splitprove,&splitprove,gia-splitprove,True,src/base/abcc/abcCec.c,129,,ABC9,Abc_CommandAbc9SplitProve,0
+&splitsat,&splitsat,gia-splitsat,True,src/base/abcc/abcSat.c,89,,ABC9,Abc_CommandAbc9SplitSat,0
+&sprove,&sprove,gia-sprove,True,src/base/abcc/abcVerify.c,137,,ABC9,Abc_CommandAbc9SProve,0
+&sprove2,&sprove2,gia-sprove2,True,src/base/abcc/abcVerify.c,139,,ABC9,Abc_CommandAbc9SProve2,0
+&sresub,&sresub,gia-sresub,True,src/base/abcc/abcSeq.c,140,,ABC9,Abc_CommandAbc9Sresub,0
+&srm,&srm,gia-srm,True,src/base/abcc/abcSweep.c,132,,ABC9,Abc_CommandAbc9Srm,0
+&srm2,&srm2,gia-srm2,True,src/base/abcc/abcSweep.c,133,,ABC9,Abc_CommandAbc9Srm2,0
+&st,&st,gia-st,True,src/base/abcc/abcNet.c,155,,ABC9,Abc_CommandAbc9Strash,0
+&status,&status,gia-status,True,src/base/abcc/abcPrint.c,129,,ABC9,Abc_CommandAbc9Status,0
+&stochsyn,&stochsyn,gia-stochsyn,True,src/base/abcc/abcRewrite.c,152,,ABC9,Abc_CommandAbc9StochSyn,0
+&store,&store,gia-store,True,src/base/abcc/abcCec.c,126,,ABC9,Abc_CommandAbc9Store,0
+&str_eco,&str_eco,gia-str_eco,True,src/base/abcc/abcCec.c,135,,ABC9,Abc_CommandAbc9StrEco,0
+&struct,&struct,gia-struct,True,src/base/abcc/abcPrint.c,134,,ABC9,Abc_CommandAbc9Struct,0
+&super_prove,&super_prove,gia-super_prove,True,src/base/abcc/abcVerify.c,138,,ABC9,Abc_CommandAbc9SuperProve,0
+&sweep,&sweep,gia-sweep,True,src/base/abcc/abcSweep.c,138,,ABC9,Abc_CommandAbc9Sweep,0
+&symfun,&symfun,gia-symfun,True,src/base/abcc/abcGen.c,84,,ABC9,Abc_CommandAbc9SymFun,0
+&syn2,&syn2,gia-syn2,True,src/base/abcc/abcRewrite.c,133,,ABC9,Abc_CommandAbc9Syn2,0
+&syn3,&syn3,gia-syn3,True,src/base/abcc/abcRewrite.c,134,,ABC9,Abc_CommandAbc9Syn3,0
+&syn4,&syn4,gia-syn4,True,src/base/abcc/abcRewrite.c,135,,ABC9,Abc_CommandAbc9Syn4,0
+&synch2,&synch2,gia-synch2,True,src/base/abcc/abcSeq.c,133,,ABC9,Abc_CommandAbc9Synch2,0
+&test,&test,gia-test,True,src/base/abcc/abcGen.c,92,,ABC9,Abc_CommandAbc9Test,0
+&times,&times,gia-times,True,src/base/abcc/abcNet.c,161,,ABC9,Abc_CommandAbc9Times,0
+&topand,&topand,gia-topand,True,src/base/abcc/abcNet.c,156,,ABC9,Abc_CommandAbc9Topand,0
+&trace,&trace,gia-trace,True,src/base/abcc/abcMapLut.c,132,,ABC9,Abc_CommandAbc9Trace,0
+&transduction,&transduction,gia-transduction,True,src/base/abcc/abcRewrite.c,142,,ABC9,Abc_CommandAbc9Transduction,0
+&transtoch,&transtoch,gia-transtoch,True,src/base/abcc/abcRewrite.c,144,,ABC9,Abc_CommandAbc9TranStoch,0
+&transtoch2,&transtoch2,gia-transtoch2,True,src/base/abcc/abcRewrite.c,143,,ABC9,Abc_CommandAbc9TranStoch2,0
+&trim,&trim,gia-trim,True,src/base/abcc/abcNet.c,159,,ABC9,Abc_CommandAbc9Trim,0
+&ttopt,&ttopt,gia-ttopt,True,src/base/abcc/abcRewrite.c,141,,ABC9,Abc_CommandAbc9Ttopt,0
+&uif,&uif,gia-uif,True,src/base/abcc/abcAbstract.c,96,,ABC9,Abc_CommandAbc9Uif,0
+&unate,&unate,gia-unate,True,src/base/abcc/abcPrint.c,132,,ABC9,Abc_CommandAbc9Unate,0
+&undo,&undo,gia-undo,True,src/base/abcc/abcIo.c,102,,ABC9,Abc_CommandAbc9Undo,0
+&unmap,&unmap,gia-unmap,True,src/base/abcc/abcMapLut.c,131,,ABC9,Abc_CommandAbc9Unmap,0
+&unpipe,&unpipe,gia-unpipe,True,src/base/abcc/abcSeq.c,145,,ABC9,Abc_CommandAbc9Unpipeline,0
+&verify,&verify,gia-verify,True,src/base/abcc/abcCec.c,122,,ABC9,Abc_CommandAbc9Verify,0
+&vta,&vta,gia-vta,True,src/base/abcc/abcAbstract.c,107,,Abstraction,Abc_CommandAbc9Vta,0
+&vta_gla,&vta_gla,gia-vta_gla,True,src/base/abcc/abcAbstract.c,108,,Abstraction,Abc_CommandAbc9Vta2Gla,0
+&w,&write,gia-write,True,src/base/abcc/abcIo.c,98,,ABC9,Abc_CommandAbc9Write,0
+&window,&window,gia-window,True,src/base/abcc/abcNet.c,170,,ABC9,Abc_CommandAbc9Window,0
+&wlut,&wlut,gia-wlut,True,src/base/abcc/abcIo.c,100,,ABC9,Abc_CommandAbc9WriteLut,0
+&write,&write,gia-write,True,src/base/abcc/abcIo.c,99,,ABC9,Abc_CommandAbc9Write,0
+&write_cnf,&write_cnf,gia-write_cnf,True,src/base/io/io.c,162,,I/O,IoCommandWriteCnf2,0
+&write_mm,&write_mm,gia-write_mm,True,src/base/io/io.c,183,,I/O,IoCommandWriteMMGia,0
+&write_resub,&write_resub,gia-write_resub,True,src/base/io/io.c,181,,I/O,IoCommandWriteResub,0
+&write_truth,&write_truth,gia-write_truth,True,src/base/io/io.c,175,,I/O,IoCommandWriteTruths,0
+&write_truths,&write_truth,gia-write_truth,True,src/base/io/io.c,176,,I/O,IoCommandWriteTruths,0
+&write_ver,&write_ver,gia-write_ver,True,src/base/abcc/abcIo.c,97,,ABC9,Abc_CommandAbc9WriteVer,0
+@aig_cost,@aig_cost,sn-aig_cost,True,src/base/sn/snCom.c,1123,,New word level,Sn_CommandAigCost,0
+@blast,@blast,sn-blast,True,src/base/sn/snCom.c,1137,,New word level,Sn_CommandBlast,0
+@check,@check,sn-check,True,src/base/sn/snCom.c,1122,,New word level,Sn_CommandCheck,0
+@collapse,@collapse,sn-collapse,True,src/base/sn/snCom.c,1125,,New word level,Sn_CommandCollapse,0
+@lower_mem,@lower_mem,sn-lower_mem,True,src/base/sn/snCom.c,1130,,New word level,Sn_CommandLowerMem,0
+@map_add,@map_add,sn-map_add,True,src/base/sn/snCom.c,1132,,New word level,Sn_CommandMapAdd,0
+@map_cell,@map_cell,sn-map_cell,True,src/base/sn/snCom.c,1141,,New word level,Sn_CommandMapCell,0
+@map_dff,@map_dff,sn-map_dff,True,src/base/sn/snCom.c,1133,,New word level,Sn_CommandMapDff,0
+@map_dsp,@map_dsp,sn-map_dsp,True,src/base/sn/snCom.c,1131,,New word level,Sn_CommandMapDsp,0
+@map_ff,@map_ff,sn-map_ff,True,src/base/sn/snCom.c,1134,,New word level,Sn_CommandMapFf,0
+@map_lut,@map_lut,sn-map_lut,True,src/base/sn/snCom.c,1142,,New word level,Sn_CommandMapLut,0
+@map_mem,@map_mem,sn-map_mem,True,src/base/sn/snCom.c,1129,,New word level,Sn_CommandMapMem,0
+@map_srl,@map_srl,sn-map_srl,True,src/base/sn/snCom.c,1135,,New word level,Sn_CommandMapSrl,0
+@opt_arith,@opt_arith,sn-opt_arith,True,src/base/sn/snCom.c,1126,,New word level,Sn_CommandOptArith,0
+@opt_mux,@opt_mux,sn-opt_mux,True,src/base/sn/snCom.c,1136,,New word level,Sn_CommandOptMux,0
+@opt_mux4,@opt_mux4,sn-opt_mux4,True,src/base/sn/snCom.c,1127,,New word level,Sn_CommandOptMux4,0
+@partition,@partition,sn-partition,True,src/base/sn/snCom.c,1124,,New word level,Sn_CommandPartition,0
+@ps,@ps,sn-ps,True,src/base/sn/snCom.c,1144,,New word level,Sn_CommandPs,0
+@put,@put,sn-put,True,src/base/sn/snCom.c,1139,,New word level,Sn_CommandPut,0
+@read,@read,sn-read,True,src/base/sn/snCom.c,1121,,New word level,Sn_CommandRead,0
+@read_lib,@read_lib,sn-read_lib,True,src/base/sn/snCom.c,1140,,New word level,Sn_CommandReadLib,0
+@retime,@retime,sn-retime,True,src/base/sn/snCom.c,1128,,New word level,Sn_CommandRetime,0
+@slang,@slang,sn-slang,True,src/base/sn/snCom.c,1120,,New word level,Sn_CommandSlang,0
+@status,@status,sn-status,True,src/base/sn/snCom.c,1145,,New word level,Sn_CommandStatus,0
+@stitch,@stitch,sn-stitch,True,src/base/sn/snCom.c,1138,,New word level,Sn_CommandStitch,0
+@write,@write,sn-write,True,src/base/sn/snCom.c,1143,,New word level,Sn_CommandWrite,0
+abcrc,abcrc,abcrc,True,src/base/cmd/cmd.c,99,,Basic,CmdCommandAbcrc,0
+absec,absec,absec,True,src/base/abcc/abcVerify.c,111,,Verification,Abc_CommandAbSec,0
+addbuffs,addbuffs,addbuffs,True,src/base/abcc/abcMapCell.c,78,,Synthesis,Abc_CommandAddBuffs,1
+addflop,addflop,addflop,True,src/base/abcc/abcSeq.c,102,,Various,Abc_CommandAddFlop,1
+addpi,addpi,addpi,True,src/base/abcc/abcNet.c,120,,Various,Abc_CommandAddPi,1
+agr,agr,agr,True,src/opt/agr/agrCommand.cpp,215,,Physical synthesis,Agr_Command,1
+aig,aig,aig,True,src/base/abcc/abcNet.c,125,,Various,Abc_CommandAig,0
+aigaug,aigaug,aigaug,True,src/base/abcc/abcRewrite.c,114,,Synthesis,Abc_CommandAIGAugmentation,1
+aigsim,aigsim,aigsim,True,src/base/abcc/abcSim.c,93,,New AIG,Abc_CommandAigSim,0
+alias,alias,alias,True,src/base/cmd/cmd.c,102,,Basic,CmdCommandAlias,0
+allexact,allexact,allexact,True,src/base/abcc/abcExact.c,76,,Exact synthesis,Abc_CommandAllExact,0
+amap,amap,amap,True,src/base/abcc/abcMapCell.c,80,,SC mapping,Abc_CommandAmap,1
+andexact,andexact,andexact,True,src/base/abcc/abcExact.c,75,,Exact synthesis,Abc_CommandAndExact,0
+andpos,andpos,andpos,True,src/base/abcc/abcNet.c,115,,Various,Abc_CommandAndPos,1
+append,append,append,True,src/base/abcc/abcNet.c,121,,Various,Abc_CommandAppend,1
+atmap,atmap,atmap,True,src/base/abcc/abcArith.c,74,,Sequential,Abc_CommandATMap,0
+attach,attach,attach,True,src/base/abcc/abcMapCell.c,84,,SC mapping,Abc_CommandAttach,1
+autotuner,autotuner,autotuner,True,src/base/cmd/cmd.c,126,,Various,CmdCommandAutoTuner,0
+b,balance,balance,True,src/base/abcc/abcRewrite.c,103,,Synthesis,Abc_CommandBalance,1
+backup,backup,backup,True,src/base/abcc/abcIo.c,78,,Various,Abc_CommandBackup,0
+balance,balance,balance,True,src/base/abcc/abcRewrite.c,104,,Synthesis,Abc_CommandBalance,1
+bb2wb,bb2wb,bb2wb,True,src/base/abcc/abcNet.c,142,,Various,Abc_CommandBb2Wb,0
+bdd,bdd,bdd,True,src/base/abcc/abcNet.c,124,,Various,Abc_CommandBdd,0
+bidec,bidec,bidec,True,src/base/abcc/abcLogic.c,135,,Various,Abc_CommandBidec,1
+blockpo,blockpo,blockpo,True,src/base/abcc/abcAbstract.c,95,,Verification,Abc_CommandBlockPo,1
+bm,bm,bm,True,src/base/abcc/abcCec.c,114,,Verification,Abc_CommandBm,1
+bm2,bm2,bm2,True,src/base/abcc/abcCec.c,115,,Verification,Abc_CommandBm2,1
+bmc,bmc,bmc,True,src/base/abcc/abcVerify.c,113,,Verification,Abc_CommandBmc,0
+bmc2,bmc2,bmc2,True,src/base/abcc/abcVerify.c,114,,Verification,Abc_CommandBmc2,0
+bmc3,bmc3,bmc3,True,src/base/abcc/abcVerify.c,115,,Verification,Abc_CommandBmc3,1
+bms_ps,bms_ps,bms_ps,True,src/base/abcc/abcExact.c,67,,Exact synthesis,Abc_CommandBmsPs,0
+bms_start,bms_start,bms_start,True,src/base/abcc/abcExact.c,65,,Exact synthesis,Abc_CommandBmsStart,0
+bms_stop,bms_stop,bms_stop,True,src/base/abcc/abcExact.c,66,,Exact synthesis,Abc_CommandBmsStop,0
+bottommost,bottommost,bottommost,True,src/base/abcc/abcNet.c,132,,Various,Abc_CommandBottommost,1
+bseval,bseval,bseval,True,src/base/abcc/abcMapLut.c,101,,Synthesis,Abc_CommandBsEval,0
+buffer,buffer,buffer,True,src/map/scl/scl.c,117,,SCL mapping,Scl_CommandBuffer,1
+capo,capo,capo,True,src/base/cmd/cmd.c,124,,Various,CmdCommandCapo,0
+care_set,care_set,care_set,True,src/base/abcc/abcNet.c,140,,Various,Abc_CommandCareSet,1
+cascade,cascade,cascade,True,src/base/abcc/abcMapLut.c,97,,Synthesis,Abc_CommandCascade,1
+casexact,casexact,casexact,True,src/base/abcc/abcExact.c,74,,Exact synthesis,Abc_CommandCasExact,1
+cec,cec,cec,True,src/base/abcc/abcCec.c,107,,Verification,Abc_CommandCec,0
+cexcut,cexcut,cexcut,True,src/base/abcc/abcSim.c,100,,Verification,Abc_CommandCexCut,0
+cexload,cexload,cexload,True,src/base/abcc/abcSim.c,99,,Verification,Abc_CommandCexLoad,0
+cexmerge,cexmerge,cexmerge,True,src/base/abcc/abcSim.c,101,,Verification,Abc_CommandCexMerge,0
+cexsave,cexsave,cexsave,True,src/base/abcc/abcSim.c,98,,Verification,Abc_CommandCexSave,0
+cleanup,cleanup,cleanup,True,src/base/abcc/abcRewrite.c,106,,Synthesis,Abc_CommandCleanup,1
+clockgate,clockgate,clockgate,True,src/base/abcc/abcSeq.c,125,,Sequential,Abc_CommandClockGate,1
+clp,collapse,collapse,True,src/base/abcc/abcLogic.c,114,,Synthesis,Abc_CommandCollapse,1
+cof,cof,cof,True,src/base/abcc/abcNet.c,130,,Various,Abc_CommandCof,1
+collapse,collapse,collapse,True,src/base/abcc/abcLogic.c,115,,Synthesis,Abc_CommandCollapse,1
+comb,comb,comb,True,src/base/abcc/abcNet.c,113,,Various,Abc_CommandComb,1
+cone,cone,cone,True,src/base/abcc/abcNet.c,127,,Various,Abc_CommandCone,1
+constr,constr,constr,True,src/base/abcc/abcAbstract.c,86,,Verification,Abc_CommandConstr,0
+cover,cover,cover,True,src/base/abcc/abcLogic.c,142,,Various,Abc_CommandCover,1
+cretime,cretime,cretime,True,src/base/abcc/abcSeq.c,115,,Sequential,Abc_CommandCRetime,1
+csweep,csweep,csweep,True,src/base/abcc/abcSweep.c,104,,New AIG,Abc_CommandCSweep,1
+cubeenum,cubeenum,cubeenum,True,src/base/abcc/abcGen.c,81,,Sequential,Abc_CommandCubeEnum,0
+cubes,cubes,cubes,True,src/base/abcc/abcLogic.c,137,,Various,Abc_CommandCubes,1
+cut,cut,cut,True,src/base/abcc/abcLogic.c,140,,Various,Abc_CommandCut,0
+cycle,cycle,cycle,True,src/base/abcc/abcSeq.c,122,,Sequential,Abc_CommandCycle,1
+daomap,daomap,daomap,True,src/base/abcc/abcMapLut.c,106,,FPGA mapping,Abc_CommandDaomap,1
+dc2,dc2,dc2,True,src/base/abcc/abcRewrite.c,118,,New AIG,Abc_CommandDc2,1
+dcec,dcec,dcec,True,src/base/abcc/abcCec.c,108,,Verification,Abc_CommandDCec,0
+dch,dch,dch,True,src/base/abcc/abcSweep.c,101,,New AIG,Abc_CommandDch,1
+dchoice,dchoice,dchoice,True,src/base/abcc/abcSweep.c,100,,New AIG,Abc_CommandDChoice,1
+debug,debug,debug,True,src/base/abcc/abcCec.c,112,,Verification,Abc_CommandDebug,0
+demiter,demiter,demiter,True,src/base/abcc/abcCec.c,105,,Various,Abc_CommandDemiter,1
+dfraig,dfraig,dfraig,True,src/base/abcc/abcSweep.c,103,,New AIG,Abc_CommandDFraig,1
+dframes,dframes,dframes,True,src/base/abcc/abcSeq.c,104,,Various,Abc_CommandDFrames,1
+dnsize,dnsize,dnsize,True,src/map/scl/scl.c,122,,SCL mapping,Scl_CommandDnsize,1
+double,double,double,True,src/base/abcc/abcNet.c,141,,Various,Abc_CommandDouble,1
+dprove,dprove,dprove,True,src/base/abcc/abcVerify.c,110,,Verification,Abc_CommandDProve,0
+dress,dress,dress,True,src/base/abcc/abcCec.c,106,,Fraiging,Abc_CommandFraigDress,1
+dretime,dretime,dretime,True,src/base/abcc/abcSeq.c,113,,Sequential,Abc_CommandDRetime,1
+drf,drf,drf,True,src/base/abcc/abcRewrite.c,117,,New AIG,Abc_CommandDRefactor,1
+dropsat,dropsat,dropsat,True,src/base/abcc/abcNet.c,119,,Various,Abc_CommandDropSat,1
+drw,drw,drw,True,src/base/abcc/abcRewrite.c,116,,New AIG,Abc_CommandDRewrite,1
+drwsat,drwsat,drwsat,True,src/base/abcc/abcRewrite.c,119,,New AIG,Abc_CommandDrwsat,1
+dsat,dsat,dsat,True,src/base/abcc/abcSat.c,80,,Verification,Abc_CommandDSat,0
+dsd,dsd,dsd,True,src/base/abcc/abcLogic.c,123,,Synthesis,Abc_CommandDisjoint,1
+dsd_filter,dsd_filter,dsd_filter,True,src/base/abcc/abcLogic.c,156,,DSD manager,Abc_CommandDsdFilter,0
+dsd_free,dsd_free,dsd_free,True,src/base/abcc/abcLogic.c,152,,DSD manager,Abc_CommandDsdFree,0
+dsd_load,dsd_load,dsd_load,True,src/base/abcc/abcLogic.c,151,,DSD manager,Abc_CommandDsdLoad,0
+dsd_match,dsd_match,dsd_match,True,src/base/abcc/abcLogic.c,154,,DSD manager,Abc_CommandDsdMatch,0
+dsd_merge,dsd_merge,dsd_merge,True,src/base/abcc/abcLogic.c,155,,DSD manager,Abc_CommandDsdMerge,0
+dsd_ps,dsd_ps,dsd_ps,True,src/base/abcc/abcLogic.c,153,,DSD manager,Abc_CommandDsdPs,0
+dsd_save,dsd_save,dsd_save,True,src/base/abcc/abcLogic.c,150,,DSD manager,Abc_CommandDsdSave,0
+dsec,dsec,dsec,True,src/base/abcc/abcVerify.c,109,,Verification,Abc_CommandDSec,0
+dualrail,dualrail,dualrail,True,src/base/abcc/abcAbstract.c,94,,Verification,Abc_CommandDualRail,1
+dump_equiv,dump_equiv,dump_equiv,True,src/base/abcc/abcSweep.c,111,,Fraiging,Abc_CommandDumpEquiv,0
+dump_genlib,dump_genlib,dump_genlib,True,src/map/scl/scl.c,111,,SCL mapping,Scl_CommandDumpGen,0
+echo,echo,echo,True,src/base/cmd/cmd.c,97,,Basic,CmdCommandEcho,0
+eco,eco,eco,True,src/base/abcc/abcCec.c,113,,Verification,Abc_CommandEco,0
+eliminate,eliminate,eliminate,True,src/base/abcc/abcLogic.c,122,,Synthesis,Abc_CommandEliminate,1
+elslim,elslim,elslim,True,src/base/abcc/abcResub.c,84,,Synthesis,Abc_CommandAbc9elSLIM,1
+elslim2,elslim2,elslim2,True,src/base/abcc/abcResub.c,85,,Synthesis,Abc_CommandAbc9elSLIM2,1
+emap,emap,emap,True,src/map/emap/emap.c,40,,SC mapping,Emap_Command,1
+empty,empty,empty,True,src/base/cmd/cmd.c,110,,Basic,CmdCommandEmpty,0
+enlarge,enlarge,enlarge,True,src/base/abcc/abcAbstract.c,84,,Verification,Abc_CommandEnlarge,1
+espresso,espresso,espresso,True,src/base/abcc/abcLogic.c,141,,Various,Abc_CommandEspresso,0
+exact,exact,exact,True,src/base/abcc/abcExact.c,64,,Synthesis,Abc_CommandExact,1
+exdc_free,exdc_free,exdc_free,True,src/base/abcc/abcNet.c,137,,Various,Abc_CommandExdcFree,1
+exdc_get,exdc_get,exdc_get,True,src/base/abcc/abcNet.c,138,,Various,Abc_CommandExdcGet,1
+exdc_set,exdc_set,exdc_set,True,src/base/abcc/abcNet.c,139,,Various,Abc_CommandExdcSet,1
+expand,expand,expand,True,src/base/abcc/abcLogic.c,138,,Various,Abc_CommandExpand,1
+ext_seq_dcs,ext_seq_dcs,ext_seq_dcs,True,src/base/abcc/abcAbstract.c,83,,Various,Abc_CommandExtSeqDcs,0
+extract,extract,extract,True,src/base/abcc/abcLogic.c,132,,Synthesis,Abc_CommandExtract,1
+extwin,extwin,extwin,True,src/base/abcc/abcSeq.c,126,,Sequential,Abc_CommandExtWin,1
+faultclasses,faultclasses,faultclasses,True,src/base/abcc/abcSim.c,92,,Synthesis,Abc_CommandFaultClasses,0
+fold,fold,fold,True,src/base/abcc/abcAbstract.c,88,,Verification,Abc_CommandFold,1
+fold2,fold2,fold2,True,src/base/abcc/abcAbstract.c,90,,Verification,Abc_CommandFold2,1
+fraig,fraig,fraig,True,src/base/abcc/abcSweep.c,105,,Fraiging,Abc_CommandFraig,1
+fraig_clean,fraig_clean,fraig_clean,True,src/base/abcc/abcSweep.c,109,,Fraiging,Abc_CommandFraigClean,0
+fraig_restore,fraig_restore,fraig_restore,True,src/base/abcc/abcSweep.c,108,,Fraiging,Abc_CommandFraigRestore,1
+fraig_store,fraig_store,fraig_store,True,src/base/abcc/abcSweep.c,107,,Fraiging,Abc_CommandFraigStore,0
+fraig_sweep,fraig_sweep,fraig_sweep,True,src/base/abcc/abcSweep.c,110,,Fraiging,Abc_CommandFraigSweep,1
+fraig_trust,fraig_trust,fraig_trust,True,src/base/abcc/abcSweep.c,106,,Fraiging,Abc_CommandFraigTrust,1
+frames,frames,frames,True,src/base/abcc/abcSeq.c,103,,Various,Abc_CommandFrames,1
+fretime,fretime,fretime,True,src/base/abcc/abcSeq.c,114,,Sequential,Abc_CommandFlowRetime,1
+funenum,funenum,funenum,True,src/base/abcc/abcGen.c,83,,Sequential,Abc_CommandFunEnum,0
+fx,fx,fx,True,src/base/abcc/abcLogic.c,119,,Synthesis,Abc_CommandFastExtract,1
+fx2,fx2,fx2,True,src/base/abcc/abcLogic.c,120,,Synthesis,Abc_CommandFastExtract2,1
+fxch,fxch,fxch,True,src/base/abcc/abcLogic.c,121,,Synthesis,Abc_CommandFxch,1
+gen,gen,gen,True,src/base/abcc/abcGen.c,72,,Various,Abc_CommandGen,0
+genat,genat,genat,True,src/base/abcc/abcGen.c,74,,Various,Abc_CommandGenAT,0
+genfsm,genfsm,genfsm,True,src/base/abcc/abcGen.c,76,,Various,Abc_CommandGenFsm,0
+genpop,genpop,genpop,True,src/base/abcc/abcGen.c,75,,Various,Abc_CommandGenPop,0
+gentf,gentf,gentf,True,src/base/abcc/abcGen.c,73,,Various,Abc_CommandGenTF,0
+glitch,glitch,glitch,True,src/base/abcc/abcMapCell.c,76,,Synthesis,Abc_CommandGlitch,0
+help,help,help,True,src/base/cmd/cmd.c,104,,Basic,CmdCommandHelp,0
+hi,history,history,True,src/base/cmd/cmd.c,101,,Basic,CmdCommandHistory,0
+history,history,history,True,src/base/cmd/cmd.c,100,,Basic,CmdCommandHistory,0
+icut,icut,icut,True,src/base/abcc/abcLogic.c,149,,New AIG,Abc_CommandICut,0
+if,if,if,True,src/base/abcc/abcMapLut.c,105,,FPGA mapping,Abc_CommandIf,1
+ifif,ifif,ifif,True,src/base/abcc/abcMapLut.c,107,,FPGA mapping,Abc_CommandIfif,1
+ifraig,ifraig,ifraig,True,src/base/abcc/abcSweep.c,102,,New AIG,Abc_CommandIFraig,1
+ind,ind,ind,True,src/base/abcc/abcVerify.c,118,,Verification,Abc_CommandInduction,0
+indcut,indcut,indcut,True,src/base/abcc/abcVerify.c,117,,Verification,Abc_CommandIndcut,0
+init,init,init,True,src/base/abcc/abcSeq.c,107,,Sequential,Abc_CommandInit,1
+inswin,inswin,inswin,True,src/base/abcc/abcSeq.c,127,,Sequential,Abc_CommandInsWin,1
+int,int,int,True,src/base/abcc/abcVerify.c,116,,Verification,Abc_CommandBmcInter,1
+inter,inter,inter,True,src/base/abcc/abcLogic.c,143,,Various,Abc_CommandInter,1
+inv_check,inv_check,inv_check,True,src/base/wlc/wlcCom.c,102,,Word level,Abc_CommandInvCheck,0
+inv_get,inv_get,inv_get,True,src/base/wlc/wlcCom.c,103,,Word level,Abc_CommandInvGet,0
+inv_min,inv_min,inv_min,True,src/base/wlc/wlcCom.c,105,,Word level,Abc_CommandInvMin,0
+inv_print,inv_print,inv_print,True,src/base/wlc/wlcCom.c,101,,Word level,Abc_CommandInvPrint,0
+inv_ps,inv_ps,inv_ps,True,src/base/wlc/wlcCom.c,100,,Word level,Abc_CommandInvPs,0
+inv_put,inv_put,inv_put,True,src/base/wlc/wlcCom.c,104,,Word level,Abc_CommandInvPut,0
+iprove,iprove,iprove,True,src/base/abcc/abcCec.c,111,,Verification,Abc_CommandIProve,1
+iresyn,iresyn,iresyn,True,src/base/abcc/abcRewrite.c,120,,New AIG,Abc_CommandIResyn,1
+irw,irw,irw,True,src/base/abcc/abcRewrite.c,115,,New AIG,Abc_CommandIRewrite,1
+irws,irws,irws,True,src/base/abcc/abcSeq.c,105,,New AIG,Abc_CommandIRewriteSeq,1
+isat,isat,isat,True,src/base/abcc/abcSat.c,77,,New AIG,Abc_CommandISat,1
+iso,iso,iso,True,src/base/abcc/abcCec.c,117,,Verification,Abc_CommandIso,1
+istrash,istrash,istrash,True,src/base/abcc/abcNet.c,146,,New AIG,Abc_CommandIStrash,1
+kcs,kcs,kcs,True,src/base/abcc/abcAbstract.c,115,,Liveness,Abc_CommandCS_kLiveness,0
+l2s,l2s,l2s,True,src/base/abcc/abcAbstract.c,112,,Liveness,Abc_CommandAbcLivenessToSafety,0
+l2ssim,l2ssim,l2ssim,True,src/base/abcc/abcAbstract.c,113,,Liveness,Abc_CommandAbcLivenessToSafetySim,0
+l3s,l3s,l3s,True,src/base/abcc/abcAbstract.c,114,,Liveness,Abc_CommandAbcLivenessToSafetyWithLTL,0
+lcorr,lcorr,lcorr,True,src/base/abcc/abcSeq.c,120,,Sequential,Abc_CommandLcorr,1
+leak2area,leak2area,leak2area,True,src/map/scl/scl.c,108,,SCL mapping,Scl_CommandLeak2Area,0
+load,load,load,True,src/base/abcc/abcIo.c,81,,Various,Abc_CommandAbcLoad,0
+load_plugin,load_plugin,load_plugin,True,src/base/cmd/cmd.c,130,,Various,Cmd_CommandAbcLoadPlugIn,0
+logic,logic,logic,True,src/base/abcc/abcNet.c,112,,Various,Abc_CommandLogic,1
+logicpush,logicpush,logicpush,True,src/base/abcc/abcLogic.c,125,,Synthesis,Abc_CommandLogicPush,1
+ls,ls,ls,True,src/base/cmd/cmd.c,114,#if defined(WIN32),Basic,CmdCommandLs,0
+lutabsorb,lutabsorb,lutabsorb,True,src/base/abcc/abcMapLut.c,92,,Synthesis,Abc_CommandLutAbsorb,1
+lutcas,lutcas,lutcas,True,src/base/abcc/abcMapLut.c,100,,Synthesis,Abc_CommandLutCas,1
+lutcasdec,lutcasdec,lutcasdec,True,src/base/abcc/abcMapLut.c,98,,Synthesis,Abc_CommandLutCasDec,1
+lutcasdec2,lutcasdec2,lutcasdec2,True,src/base/abcc/abcMapLut.c,99,,Synthesis,Abc_CommandLutCasDec2,0
+lutexact,lutexact,lutexact,True,src/base/abcc/abcExact.c,72,,Exact synthesis,Abc_CommandLutExact,0
+lutexact2,lutexact2,lutexact2,True,src/base/abcc/abcExact.c,73,,Exact synthesis,Abc_CommandLutExact2,1
+lutmin,lutmin,lutmin,True,src/base/abcc/abcMapLut.c,95,,Synthesis,Abc_CommandLutmin,1
+lutpack,lutpack,lutpack,True,src/base/abcc/abcMapLut.c,94,,Synthesis,Abc_CommandLutpack,1
+lutresyn,lutresyn,lutresyn,True,src/base/abcc/abcMapLut.c,93,,Synthesis,Abc_CommandLutResyn,1
+majexact,majexact,majexact,True,src/base/abcc/abcExact.c,68,,Exact synthesis,Abc_CommandMajExact,0
+majexact2,majexact2,majexact2,True,src/base/abcc/abcExact.c,69,,Exact synthesis,Abc_CommandMajExact2,1
+majgen,majgen,majgen,True,src/base/abcc/abcExact.c,80,,Exact synthesis,Abc_CommandMajGen,0
+map,map,map,True,src/base/abcc/abcMapCell.c,79,,SC mapping,Abc_CommandMap,1
+match,match,match,True,src/base/abcc/abcCec.c,109,,Verification,Abc_CommandMatch,0
+maxsize,maxsize,maxsize,True,src/map/scl/scl.c,120,,SCL mapping,Scl_CommandMaxsize,1
+merge,merge,merge,True,src/base/abcc/abcLogic.c,126,,Synthesis,Abc_CommandMerge,1
+mfs,mfs,mfs,True,src/base/abcc/abcResub.c,71,,Synthesis,Abc_CommandMfs,1
+mfs2,mfs2,mfs2,True,src/base/abcc/abcResub.c,72,,Synthesis,Abc_CommandMfs2,1
+mfsmap,mfsmap,mfsmap,True,src/base/abcc/abcMapCell.c,75,,Synthesis,Abc_CommandMfs3,1
+minisat,minisat,minisat,True,src/base/abcc/abcSat.c,75,,Various,Abc_CommandMinisat,0
+minisimp,minisimp,minisimp,True,src/base/abcc/abcSat.c,76,,Various,Abc_CommandMinisimp,0
+minsize,minsize,minsize,True,src/map/scl/scl.c,119,,SCL mapping,Scl_CommandMinsize,1
+miter,miter,miter,True,src/base/abcc/abcCec.c,103,,Various,Abc_CommandMiter,1
+miter2,miter2,miter2,True,src/base/abcc/abcCec.c,104,,Various,Abc_CommandMiter2,1
+move_names,move_names,move_names,True,src/base/abcc/abcNet.c,136,,Various,Abc_CommandMoveNames,0
+multi,multi,multi,True,src/base/abcc/abcLogic.c,117,,Synthesis,Abc_CommandMulti,1
+mux_struct,mux_struct,mux_struct,True,src/base/abcc/abcRewrite.c,105,,Synthesis,Abc_CommandMuxStruct,1
+muxes,muxes,muxes,True,src/base/abcc/abcLogic.c,136,,Various,Abc_CommandMuxes,1
+mvsis,mvsis,mvsis,True,src/base/cmd/cmd.c,123,,Various,CmdCommandMvsis,1
+nck,nck,nck,True,src/base/abcc/abcGen.c,87,,Liveness,Abc_CommandNChooseK,0
+netexact,netexact,netexact,True,src/base/abcc/abcExact.c,78,,Exact synthesis,Abc_CommandNetExact,0
+node,node,node,True,src/base/abcc/abcNet.c,128,,Various,Abc_CommandNode,1
+nodedup,nodedup,nodedup,True,src/base/abcc/abcNet.c,144,,Various,Abc_CommandNodeDup,1
+npnload,npnload,npnload,True,src/base/abcc/abcLogic.c,147,,Various,Abc_CommandNpnLoad,0
+npnsave,npnsave,npnsave,True,src/base/abcc/abcLogic.c,148,,Various,Abc_CommandNpnSave,0
+onehot,onehot,onehot,True,src/base/abcc/abcSeq.c,110,,Sequential,Abc_CommandOneHot,1
+orchestrate,orchestrate,orchestrate,True,src/base/abcc/abcRewrite.c,113,,Synthesis,Abc_CommandOrchestrate,1
+order,order,order,True,src/base/abcc/abcNet.c,126,,Various,Abc_CommandOrder,0
+orpos,orpos,orpos,True,src/base/abcc/abcNet.c,114,,Various,Abc_CommandOrPos,1
+outdec,outdec,outdec,True,src/base/abcc/abcNet.c,143,,Various,Abc_CommandOutdec,1
+pa_place,pa_place,pa_place,True,src/opt/pa/paCommands.c,384,,Physical synthesis,Pa_CommandPlace,0
+pa_rf,pa_rf,pa_rf,True,src/opt/pa/paCommands.c,388,,Physical synthesis,Pa_CommandRefactor,1
+pa_rs,pa_rs,pa_rs,True,src/opt/pa/paCommands.c,386,,Physical synthesis,Pa_CommandResubstitute,1
+pa_rw,pa_rw,pa_rw,True,src/opt/pa/paCommands.c,387,,Physical synthesis,Pa_CommandRewrite,1
+pa_stats,pa_stats,pa_stats,True,src/opt/pa/paCommands.c,385,,Physical synthesis,Pa_CommandStats,0
+pa_strash,pa_strash,pa_strash,True,src/opt/pa/paCommands.c,389,,Physical synthesis,Pa_CommandStrash,1
+pathenum,pathenum,pathenum,True,src/base/abcc/abcGen.c,82,,Sequential,Abc_CommandPathEnum,0
+pdr,pdr,pdr,True,src/base/abcc/abcVerify.c,119,,Verification,Abc_CommandPdr,0
+pdr2,pdr2,pdr2,True,src/base/abcc/abcVerify.c,120,,Verification,Abc_CommandPdr2,0
+permute,permute,permute,True,src/base/abcc/abcNet.c,147,,Sequential,Abc_CommandPermute,1
+pf,print_factor,print_factor,True,src/base/abcc/abcPrint.c,100,,Printing,Abc_CommandPrintFactor,0
+pfan,print_fanio,print_fanio,True,src/base/abcc/abcPrint.c,97,,Printing,Abc_CommandPrintFanio,0
+pg,print_gates,print_gates,True,src/base/abcc/abcPrint.c,113,,Printing,Abc_CommandPrintGates,0
+phase,phase,phase,True,src/base/abcc/abcSeq.c,123,,Sequential,Abc_CommandDarPhase,1
+phase_map,phase_map,phase_map,True,src/base/abcc/abcMapCell.c,81,,SC mapping,Abc_CommandPhaseMap,1
+pipe,pipe,pipe,True,src/base/abcc/abcSeq.c,111,,Sequential,Abc_CommandPipe,1
+power,power,power,True,src/map/scl/scl.c,114,,SCL mapping,Scl_CommandPower,0
+powerdown,powerdown,powerdown,True,src/base/abcc/abcMapCell.c,77,,Synthesis,Abc_CommandPowerdown,1
+print_auto,print_auto,print_auto,True,src/base/abcc/abcPrint.c,111,,Printing,Abc_CommandPrintAuto,0
+print_box,print_box,print_box,True,src/map/if/ifCom.c,68,,FPGA mapping,If_CommandPrintBox,0
+print_buf,print_buf,print_buf,True,src/map/scl/scl.c,123,,SCL mapping,Scl_CommandPrintBuf,0
+print_cell,print_cell,print_cell,True,src/map/if/ifCom.c,65,,FPGA mapping,If_CommandPrintCell,0
+print_cone,print_cone,print_cone,True,src/base/abcc/abcPrint.c,118,,Printing,Abc_CommandPrintCone,0
+print_constr,print_constr,print_constr,True,src/map/scl/scl.c,126,,SCL mapping,Scl_CommandPrintConstr,0
+print_delay,print_delay,print_delay,True,src/base/abcc/abcPrint.c,121,,Printing,Abc_CommandPrintDelay,0
+print_dsd,print_dsd,print_dsd,True,src/base/abcc/abcPrint.c,117,,Printing,Abc_CommandPrintDsd,0
+print_exdc,print_exdc,print_exdc,True,src/base/abcc/abcPrint.c,94,,Printing,Abc_CommandPrintExdc,0
+print_factor,print_factor,print_factor,True,src/base/abcc/abcPrint.c,101,,Printing,Abc_CommandPrintFactor,0
+print_fanio,print_fanio,print_fanio,True,src/base/abcc/abcPrint.c,98,,Printing,Abc_CommandPrintFanio,0
+print_gates,print_gates,print_gates,True,src/base/abcc/abcPrint.c,114,,Printing,Abc_CommandPrintGates,0
+print_genlib,print_genlib,print_genlib,True,src/map/mio/mio.c,204,,SC mapping,Mio_CommandPrintGenlib,0
+print_gs,print_gs,print_gs,True,src/map/scl/scl.c,112,,SCL mapping,Scl_CommandPrintGS,0
+print_io,print_io,print_io,True,src/base/abcc/abcPrint.c,95,,Printing,Abc_CommandPrintIo,0
+print_kmap,print_kmap,print_kmap,True,src/base/abcc/abcPrint.c,112,,Printing,Abc_CommandPrintKMap,0
+print_latch,print_latch,print_latch,True,src/base/abcc/abcPrint.c,96,,Printing,Abc_CommandPrintLatch,0
+print_level,print_level,print_level,True,src/base/abcc/abcPrint.c,102,,Printing,Abc_CommandPrintLevel,0
+print_lib,print_lib,print_lib,True,src/map/scl/scl.c,107,,SCL mapping,Scl_CommandPrintLib,0
+print_library,print_genlib,print_genlib,True,src/map/mio/mio.c,212,,SC mapping,Mio_CommandPrintGenlib,0
+print_lut,print_lut,print_lut,True,src/map/if/ifCom.c,62,,FPGA mapping,If_CommandPrintLut,0
+print_mffc,print_mffc,print_mffc,True,src/base/abcc/abcPrint.c,99,,Printing,Abc_CommandPrintMffc,0
+print_mint,print_mint,print_mint,True,src/base/abcc/abcPrint.c,107,#ifdef ABC_USE_CUDD,Printing,Abc_CommandPrintMint,0
+print_miter,print_miter,print_miter,True,src/base/abcc/abcPrint.c,119,,Printing,Abc_CommandPrintMiter,0
+print_npn,print_npn,print_npn,True,src/base/abcc/abcPrint.c,105,,Printing,Abc_CommandPrintNpn,0
+print_profile,print_profile,print_profile,True,src/map/mio/mio.c,208,,SC mapping,Mio_CommandPrintProfile,0
+print_sharing,print_sharing,print_sharing,True,src/base/abcc/abcPrint.c,115,,Printing,Abc_CommandPrintSharing,0
+print_stats,print_stats,print_stats,True,src/base/abcc/abcPrint.c,93,,Printing,Abc_CommandPrintStats,0
+print_status,print_status,print_status,True,src/base/abcc/abcPrint.c,120,,Printing,Abc_CommandPrintStatus,0
+print_supp,print_supp,print_supp,True,src/base/abcc/abcPrint.c,104,,Printing,Abc_CommandPrintSupport,0
+print_symm,print_symm,print_symm,True,src/base/abcc/abcPrint.c,109,,Printing,Abc_CommandPrintSymms,0
+print_tim,print_tim,print_tim,True,src/map/if/ifCom.c,70,,FPGA mapping,If_CommandPrintTim,0
+print_unate,print_unate,print_unate,True,src/base/abcc/abcPrint.c,110,,Printing,Abc_CommandPrintUnate,0
+print_xcut,print_xcut,print_xcut,True,src/base/abcc/abcPrint.c,116,,Printing,Abc_CommandPrintXCut,0
+prove,prove,prove,True,src/base/abcc/abcCec.c,110,,Verification,Abc_CommandProve,1
+ps,print_stats,print_stats,True,src/base/abcc/abcPrint.c,92,,Printing,Abc_CommandPrintStats,0
+psat,psat,psat,True,src/base/abcc/abcSat.c,86,,Verification,Abc_CommandPSat,0
+psu,print_supp,print_supp,True,src/base/abcc/abcPrint.c,103,,Printing,Abc_CommandPrintSupport,0
+putontop,putontop,putontop,True,src/base/abcc/abcNet.c,122,,Various,Abc_CommandPutOnTop,1
+qbf,qbf,qbf,True,src/base/abcc/abcSat.c,78,,New AIG,Abc_CommandQbf,0
+qreach,qreach,qreach,True,src/base/abcc/abcVerify.c,108,,Various,Abc_CommandQuaReach,1
+qrel,qrel,qrel,True,src/base/abcc/abcLogic.c,145,,Various,Abc_CommandQuaRel,1
+quit,quit,quit,True,src/base/cmd/cmd.c,98,,Basic,CmdCommandQuit,0
+qvar,qvar,qvar,True,src/base/abcc/abcLogic.c,144,,Various,Abc_CommandQuaVar,1
+range,range,range,True,src/base/abcc/abcNet.c,129,,Various,Abc_CommandRange,1
+rd_inv,rd_inv,rd_inv,True,src/base/abcc/abcRewrite.c,111,,Synthesis,Abc_CommandRmInverter,1
+reach,reach,reach,True,src/base/abcc/abcVerify.c,107,,Various,Abc_CommandReach,0
+read,read,read,True,src/base/io/io.c,122,,I/O,IoCommandRead,1
+read_aiger,read_aiger,read_aiger,True,src/base/io/io.c,123,,I/O,IoCommandReadAiger,1
+read_baf,read_baf,read_baf,True,src/base/io/io.c,124,,I/O,IoCommandReadBaf,1
+read_bblif,read_bblif,read_bblif,True,src/base/io/io.c,125,,I/O,IoCommandReadBblif,1
+read_bench,read_bench,read_bench,True,src/base/io/io.c,128,,I/O,IoCommandReadBench,1
+read_blif,read_blif,read_blif,True,src/base/io/io.c,126,,I/O,IoCommandReadBlif,1
+read_blif_mv,read_blif_mv,read_blif_mv,True,src/base/io/io.c,127,,I/O,IoCommandReadBlifMv,1
+read_box,read_box,read_box,True,src/map/if/ifCom.c,67,,FPGA mapping,If_CommandReadBox,0
+read_cell,read_cell,read_cell,True,src/map/if/ifCom.c,64,,FPGA mapping,If_CommandReadCell,0
+read_cex,read_cex,read_cex,True,src/base/io/io.c,129,,I/O,IoCommandReadCex,1
+read_cnf,read_cnf,read_cnf,True,src/base/io/io.c,138,,I/O,IoCommandReadCnf,1
+read_constr,read_constr,read_constr,True,src/map/scl/scl.c,124,,SCL mapping,Scl_CommandReadConstr,0
+read_eqn,read_eqn,read_eqn,True,src/base/io/io.c,132,,I/O,IoCommandReadEqn,1
+read_fins,read_fins,read_fins,True,src/base/io/io.c,133,,I/O,IoCommandReadFins,0
+read_formula,read_formula,read_formula,True,src/base/io/io.c,130,,I/O,IoCommandReadDsd,1
+read_genlib,read_genlib,read_genlib,True,src/map/mio/mio.c,202,,SC mapping,Mio_CommandReadGenlib,0
+read_init,read_init,read_init,True,src/base/io/io.c,134,,I/O,IoCommandReadInit,1
+read_json,read_json,read_json,True,src/base/io/io.c,142,,I/O,IoCommandReadJson,0
+read_jsonc,read_jsonc,read_jsonc,True,src/base/io/io.c,143,,I/O,IoCommandReadJsonc,0
+read_lib,read_lib,read_lib,True,src/map/scl/scl.c,105,,SCL mapping,Scl_CommandReadLib,0
+read_library,read_genlib,read_genlib,True,src/map/mio/mio.c,210,,SC mapping,Mio_CommandReadGenlib,0
+read_lut,read_lut,read_lut,True,src/map/if/ifCom.c,61,,FPGA mapping,If_CommandReadLut,0
+read_mm,read_mm,read_mm,True,src/base/io/io.c,146,,I/O,IoCommandReadMM,1
+read_pla,read_pla,read_pla,True,src/base/io/io.c,135,,I/O,IoCommandReadPla,1
+read_plamo,read_plamo,read_plamo,True,src/base/io/io.c,136,,I/O,IoCommandReadPlaMo,1
+read_profile,read_profile,read_profile,True,src/map/mio/mio.c,206,,SC mapping,Mio_CommandReadProfile,0
+read_rom,read_rom,read_rom,True,src/base/io/io.c,145,,I/O,IoCommandReadRom,1
+read_scl,read_scl,read_scl,True,src/map/scl/scl.c,109,,SCL mapping,Scl_CommandReadScl,0
+read_sf,read_sf,read_sf,True,src/base/io/io.c,144,,I/O,IoCommandReadSF,0
+read_status,read_status,read_status,True,src/base/io/io.c,140,,I/O,IoCommandReadStatus,0
+read_super,read_super,read_super,True,src/map/mapper/mapper.c,50,,SC mapping,Map_CommandReadLibrary,0
+read_truth,read_truth,read_truth,True,src/base/io/io.c,137,,I/O,IoCommandReadTruth,1
+read_verilog,read_verilog,read_verilog,True,src/base/io/io.c,139,,I/O,IoCommandReadVerilog,1
+rec_add3,rec_add3,rec_add3,True,src/base/abcc/abcSweep.c,121,,Choicing,Abc_CommandRecAdd3,0
+rec_collect3,rec_collect3,rec_collect3,True,src/base/abcc/abcSweep.c,113,,Choicing,Abc_CommandRecCollect3,0
+rec_dump3,rec_dump3,rec_dump3,True,src/base/abcc/abcSweep.c,122,,Choicing,Abc_CommandRecDump3,0
+rec_embed3,rec_embed3,rec_embed3,True,src/base/abcc/abcSweep.c,117,,Choicing,Abc_CommandRecEmbed3,0
+rec_filter3,rec_filter3,rec_filter3,True,src/base/abcc/abcSweep.c,118,,Choicing,Abc_CommandRecFilter3,0
+rec_gen3,rec_gen3,rec_gen3,True,src/base/abcc/abcSweep.c,114,,Choicing,Abc_CommandRecGen3,0
+rec_merge3,rec_merge3,rec_merge3,True,src/base/abcc/abcSweep.c,123,,Choicing,Abc_CommandRecMerge3,0
+rec_ps3,rec_ps3,rec_ps3,True,src/base/abcc/abcSweep.c,120,,Choicing,Abc_CommandRecPs3,0
+rec_start3,rec_start3,rec_start3,True,src/base/abcc/abcSweep.c,112,,Choicing,Abc_CommandRecStart3,0
+rec_stop3,rec_stop3,rec_stop3,True,src/base/abcc/abcSweep.c,119,,Choicing,Abc_CommandRecStop3,0
+recall,recall,recall,True,src/base/cmd/cmd.c,109,,Basic,CmdCommandRecall,0
+reconcile,reconcile,reconcile,True,src/base/abcc/abcAbstract.c,92,#ifdef ABC_USE_CUDD,Verification,Abc_CommandReconcile,1
+refactor,refactor,refactor,True,src/base/abcc/abcRewrite.c,109,,Synthesis,Abc_CommandRefactor,1
+removepo,removepo,removepo,True,src/base/abcc/abcNet.c,118,,Various,Abc_CommandRemovePo,1
+renamefiles,renamefiles,renamefiles,True,src/base/cmd/cmd.c,113,#if defined(WIN32),Basic,CmdCommandRenameFiles,0
+renode,renode,renode,True,src/base/abcc/abcLogic.c,118,,Synthesis,Abc_CommandRenode,1
+reorder,reorder,reorder,True,src/base/abcc/abcLogic.c,134,,Various,Abc_CommandReorder,0
+reset_constr,reset_constr,reset_constr,True,src/map/scl/scl.c,127,,SCL mapping,Scl_CommandResetConstr,0
+restore,restore,restore,True,src/base/abcc/abcIo.c,79,,Various,Abc_CommandRestore,0
+resub,resub,resub,True,src/base/abcc/abcResub.c,73,,Synthesis,Abc_CommandResubstitute,1
+resub_check,resub_check,resub_check,True,src/base/abcc/abcResub.c,76,,Synthesis,Abc_CommandResubCheck,0
+resub_core,resub_core,resub_core,True,src/base/abcc/abcResub.c,75,,Synthesis,Abc_CommandResubCore,1
+resub_unate,resub_unate,resub_unate,True,src/base/abcc/abcResub.c,74,,Synthesis,Abc_CommandResubUnate,1
+retime,retime,retime,True,src/base/abcc/abcSeq.c,112,,Sequential,Abc_CommandRetime,1
+rewire,rewire,rewire,True,src/base/abcc/abcRewrite.c,122,,SC mapping,Abc_CommandRewire,1
+rewrite,rewrite,rewrite,True,src/base/abcc/abcRewrite.c,108,,Synthesis,Abc_CommandRewrite,1
+runeco,runeco,runeco,True,src/base/abcc/abcCec.c,100,,Synthesis,Abc_CommandRunEco,0
+runeco2,runeco2,runeco2,True,src/base/abcc/abcCec.c,101,,Synthesis,Acb_CommandRunEco2,0
+rungen,rungen,rungen,True,src/base/abcc/abcGen.c,70,,Synthesis,Abc_CommandRunGen,0
+runsat,runsat,runsat,True,src/base/abcc/abcSat.c,74,,Synthesis,Abc_CommandRunSat,0
+runscript,runscript,runscript,True,src/base/abcc/abcGen.c,71,,Synthesis,Abc_CommandRunScript,0
+sat,sat,sat,True,src/base/abcc/abcSat.c,79,,Verification,Abc_CommandSat,0
+satclp,satclp,satclp,True,src/base/abcc/abcLogic.c,116,,Synthesis,Abc_CommandSatClp,1
+satoko,satoko,satoko,True,src/base/abcc/abcSat.c,82,,Verification,Abc_CommandSatoko,0
+saucy3,saucy3,saucy3,True,src/base/abcc/abcCec.c,116,,Verification,Abc_CommandSaucy,1
+save,save,save,True,src/base/abcc/abcIo.c,80,,Various,Abc_CommandAbcSave,0
+scandir,scandir,scandir,True,src/base/cmd/cmd.c,112,#if defined(WIN32),Basic,CmdCommandScanDir,0
+scleanup,scleanup,scleanup,True,src/base/abcc/abcSeq.c,121,,Sequential,Abc_CommandSeqCleanup,1
+scorr,scorr,scorr,True,src/base/abcc/abcSeq.c,117,,Sequential,Abc_CommandSeqSweep2,1
+scrgen,scrgen,scrgen,True,src/base/cmd/cmd.c,115,#if defined(WIN32),Basic,CmdCommandScrGen,0
+send_aig,send_aig,send_aig,True,src/base/abcc/abcIo.c,76,,Various,Abc_CommandSendAig,0
+send_status,send_status,send_status,True,src/base/abcc/abcIo.c,77,,Various,Abc_CommandSendStatus,0
+senseinput,senseinput,senseinput,True,src/base/abcc/abcLogic.c,146,,Various,Abc_CommandSenseInput,1
+set,set,set,True,src/base/cmd/cmd.c,106,,Basic,CmdCommandSetVariable,0
+sgen,sgen,sgen,True,src/base/cmd/cmd.c,120,,Basic,CmdCommandSGen,0
+short_names,short_names,short_names,True,src/base/abcc/abcNet.c,135,,Various,Abc_CommandShortNames,0
+show,show,show,True,src/base/abcc/abcPrint.c,122,,Printing,Abc_CommandShow,0
+show_bdd,show_bdd,show_bdd,True,src/base/abcc/abcPrint.c,123,,Printing,Abc_CommandShowBdd,0
+show_cut,show_cut,show_cut,True,src/base/abcc/abcPrint.c,124,,Printing,Abc_CommandShowCut,0
+sim,sim,sim,True,src/base/abcc/abcSim.c,95,,Sequential,Abc_CommandSim,0
+sim3,sim3,sim3,True,src/base/abcc/abcSim.c,96,,Sequential,Abc_CommandSim3,0
+simsec,simsec,simsec,True,src/base/abcc/abcVerify.c,112,,Verification,Abc_CommandSimSec,0
+sis,sis,sis,True,src/base/cmd/cmd.c,122,,Various,CmdCommandSis,1
+sleep,sleep,sleep,True,src/base/cmd/cmd.c,96,,Basic,CmdCommandSleep,0
+sop,sop,sop,True,src/base/abcc/abcNet.c,123,,Various,Abc_CommandSop,0
+source,source,source,True,src/base/cmd/cmd.c,105,,Basic,CmdCommandSource,0
+sparsify,sparsify,sparsify,True,src/base/abcc/abcLogic.c,124,,Synthesis,Abc_CommandSparsify,1
+speedup,speedup,speedup,True,src/base/abcc/abcSweep.c,99,,Synthesis,Abc_CommandSpeedup,1
+splitsop,splitsop,splitsop,True,src/base/abcc/abcLogic.c,139,,Various,Abc_CommandSplitSop,1
+ssweep,ssweep,ssweep,True,src/base/abcc/abcSeq.c,116,,Sequential,Abc_CommandSeqSweep,1
+st,strash,strash,True,src/base/abcc/abcNet.c,110,,Synthesis,Abc_CommandStrash,1
+starter,starter,starter,True,src/base/cmd/cmd.c,125,,Various,CmdCommandStarter,0
+stime,stime,stime,True,src/map/scl/scl.c,113,,SCL mapping,Scl_CommandStime,0
+stochmap,stochmap,stochmap,True,src/base/abcc/abcMapCell.c,82,,SC mapping,Abc_CommandStochMap,1
+strash,strash,strash,True,src/base/abcc/abcNet.c,111,,Synthesis,Abc_CommandStrash,1
+super,super,super,True,src/map/super/super.c,50,,SC mapping,Super_CommandSupergates,0
+super2,super2,super2,True,src/map/super/super.c,51,,SC mapping,Super_CommandSupergatesAnd,0
+superc,superc,superc,True,src/base/abcc/abcMapCell.c,85,,SC mapping,Abc_CommandSuperChoice,1
+supercl,supercl,supercl,True,src/base/abcc/abcMapLut.c,102,,SC mapping,Abc_CommandSuperChoiceLut,1
+swappos,swappos,swappos,True,src/base/abcc/abcNet.c,117,,Various,Abc_CommandSwapPos,1
+sweep,sweep,sweep,True,src/base/abcc/abcRewrite.c,107,,Synthesis,Abc_CommandSweep,1
+symfun,symfun,symfun,True,src/base/abcc/abcGen.c,80,,Sequential,Abc_CommandSymFun,0
+synch,synch,synch,True,src/base/abcc/abcSeq.c,124,,Sequential,Abc_CommandSynch,1
+tempor,tempor,tempor,True,src/base/abcc/abcAbstract.c,85,,Verification,Abc_CommandTempor,1
+test,test,test,True,src/base/abcc/abcGen.c,78,,Various,Abc_CommandTest,0
+testcex,testcex,testcex,True,src/base/abcc/abcSim.c,97,,Verification,Abc_CommandTestCex,0
+testcolor,testcolor,testcolor,True,src/base/abcc/abcGen.c,77,,Various,Abc_CommandTestColor,0
+testdec,testdec,testdec,True,src/base/abcc/abcLogic.c,127,,Synthesis,Abc_CommandTestDec,0
+testexact,testexact,testexact,True,src/base/abcc/abcExact.c,79,,Exact synthesis,Abc_CommandTestExact,0
+testnpn,testnpn,testnpn,True,src/base/abcc/abcLogic.c,128,,Synthesis,Abc_CommandTestNpn,0
+testrand,testrand,testrand,True,src/base/abcc/abcGen.c,69,,Synthesis,Abc_CommandTestRand,0
+testrpo,testrpo,testrpo,True,src/base/abcc/abcLogic.c,129,,LogiCS,Abc_CommandTestRPO,0
+testscorr,testscorr,testscorr,True,src/base/abcc/abcSeq.c,119,,Sequential,Abc_CommandTestScorr,0
+testssw,testssw,testssw,True,src/base/abcc/abcSeq.c,118,,Sequential,Abc_CommandTestSeqSweep,0
+testsupp,testsupp,testsupp,True,src/base/abcc/abcLogic.c,131,,Synthesis,Abc_CommandTestSupp,0
+testtruth,testtruth,testtruth,True,src/base/abcc/abcLogic.c,130,,Synthesis,Abc_CommandTestTruth,0
+time,time,time,True,src/base/cmd/cmd.c,95,,Basic,CmdCommandTime,0
+timescale,timescale,timescale,True,src/base/abcc/abcMapCell.c,86,,SC mapping,Abc_CommandTimeScale,0
+topand,topand,topand,True,src/base/abcc/abcNet.c,133,,Various,Abc_CommandTopAnd,1
+topmost,topmost,topmost,True,src/base/abcc/abcNet.c,131,,Various,Abc_CommandTopmost,1
+topo,topo,topo,True,src/map/scl/scl.c,115,,SCL mapping,Scl_CommandTopo,1
+topoexact,topoexact,topoexact,True,src/base/abcc/abcExact.c,77,,Exact synthesis,Abc_CommandTopoExact,0
+trace,trace,trace,True,src/base/abcc/abcMapLut.c,96,,Synthesis,Abc_CommandTrace,0
+trim,trim,trim,True,src/base/abcc/abcNet.c,134,,Various,Abc_CommandTrim,1
+twoexact,twoexact,twoexact,True,src/base/abcc/abcExact.c,70,,Exact synthesis,Abc_CommandTwoExact,0
+twoexact2,twoexact2,twoexact2,True,src/base/abcc/abcExact.c,71,,Exact synthesis,Abc_CommandTwoExact2,1
+unalias,unalias,unalias,True,src/base/cmd/cmd.c,103,,Basic,CmdCommandUnalias,0
+unbuffer,unbuffer,unbuffer,True,src/map/scl/scl.c,116,,SCL mapping,Scl_CommandUnBuffer,1
+undc,undc,undc,True,src/base/abcc/abcSeq.c,109,,Sequential,Abc_CommandUndc,1
+undo,undo,undo,True,src/base/cmd/cmd.c,108,,Basic,CmdCommandUndo,0
+unfold,unfold,unfold,True,src/base/abcc/abcAbstract.c,87,,Verification,Abc_CommandUnfold,1
+unfold2,unfold2,unfold2,True,src/base/abcc/abcAbstract.c,89,,Verification,Abc_CommandUnfold2,1
+unmap,unmap,unmap,True,src/base/abcc/abcMapCell.c,83,,SC mapping,Abc_CommandUnmap,1
+unpermute,unpermute,unpermute,True,src/base/abcc/abcNet.c,148,,Sequential,Abc_CommandUnpermute,1
+unset,unset,unset,True,src/base/cmd/cmd.c,107,,Basic,CmdCommandUnsetVariable,0
+upsize,upsize,upsize,True,src/map/scl/scl.c,121,,SCL mapping,Scl_CommandUpsize,1
+varmin,varmin,varmin,True,src/base/abcc/abcLogic.c,133,,Synthesis,Abc_CommandVarMin,0
+version,version,version,True,src/base/cmd/cmd.c,119,,Basic,CmdCommandVersion,0
+wrap,wrap,wrap,True,src/base/abcc/abcNet.c,145,,Various,Abc_CommandWrap,0
+write,write,write,True,src/base/io/io.c,149,,I/O,IoCommandWrite,0
+write_aiger,write_aiger,write_aiger,True,src/base/io/io.c,151,,I/O,IoCommandWriteAiger,0
+write_aiger_cex,write_aiger_cex,write_aiger_cex,True,src/base/io/io.c,152,,I/O,IoCommandWriteAigerCex,0
+write_baf,write_baf,write_baf,True,src/base/io/io.c,153,,I/O,IoCommandWriteBaf,0
+write_bblif,write_bblif,write_bblif,True,src/base/io/io.c,154,,I/O,IoCommandWriteBblif,0
+write_bench,write_bench,write_bench,True,src/base/io/io.c,157,,I/O,IoCommandWriteBench,0
+write_blif,write_blif,write_blif,True,src/base/io/io.c,155,,I/O,IoCommandWriteBlif,0
+write_blif_mv,write_blif_mv,write_blif_mv,True,src/base/io/io.c,156,,I/O,IoCommandWriteBlifMv,0
+write_book,write_book,write_book,True,src/base/io/io.c,158,,I/O,IoCommandWriteBook,0
+write_box,write_box,write_box,True,src/map/if/ifCom.c,69,,FPGA mapping,If_CommandWriteBox,0
+write_cellnet,write_cellnet,write_cellnet,True,src/base/io/io.c,159,,I/O,IoCommandWriteCellNet,0
+write_cex,write_cex,write_cex,True,src/base/io/io.c,160,,I/O,IoCommandWriteCex,0
+write_cnf,write_cnf,write_cnf,True,src/base/io/io.c,161,,I/O,IoCommandWriteCnf,0
+write_constr,write_constr,write_constr,True,src/map/scl/scl.c,125,,SCL mapping,Scl_CommandWriteConstr,0
+write_dot,write_dot,write_dot,True,src/base/io/io.c,163,,I/O,IoCommandWriteDot,0
+write_edgelist,write_edgelist,write_edgelist,True,src/base/io/io.c,165,,I/O,IoCommandWriteEdgelist,0
+write_eqn,write_eqn,write_eqn,True,src/base/io/io.c,164,,I/O,IoCommandWriteEqn,0
+write_genlib,write_genlib,write_genlib,True,src/map/mio/mio.c,203,,SC mapping,Mio_CommandWriteGenlib,0
+write_gml,write_gml,write_gml,True,src/base/io/io.c,167,,I/O,IoCommandWriteGml,0
+write_hie,write_hie,write_hie,True,src/base/io/io.c,150,,I/O,IoCommandWriteHie,0
+write_hmetis,write_hmetis,write_hmetis,True,src/base/io/io.c,169,,I/O,IoCommandWriteHMetis,0
+write_json,write_json,write_json,True,src/base/io/io.c,179,,I/O,IoCommandWriteJson,0
+write_jsonc,write_jsonc,write_jsonc,True,src/base/io/io.c,180,,I/O,IoCommandWriteJsonC,0
+write_lib,write_lib,write_lib,True,src/map/scl/scl.c,106,,SCL mapping,Scl_CommandWriteLib,0
+write_library,write_genlib,write_genlib,True,src/map/mio/mio.c,211,,SC mapping,Mio_CommandWriteGenlib,0
+write_mm,write_mm,write_mm,True,src/base/io/io.c,182,,I/O,IoCommandWriteMM,0
+write_ntk,write_ntk,write_ntk,True,src/base/io/io.c,166,,I/O,IoCommandWriteNtk,0
+write_pla,write_pla,write_pla,True,src/base/io/io.c,170,,I/O,IoCommandWritePla,0
+write_profile,write_profile,write_profile,True,src/map/mio/mio.c,207,,SC mapping,Mio_CommandWriteProfile,0
+write_scl,write_scl,write_scl,True,src/map/scl/scl.c,110,,SCL mapping,Scl_CommandWriteScl,0
+write_smv,write_smv,write_smv,True,src/base/io/io.c,178,,I/O,IoCommandWriteSmv,0
+write_sorter_cnf,write_sorter_cnf,write_sorter_cnf,True,src/base/io/io.c,173,,I/O,IoCommandWriteSortCnf,0
+write_status,write_status,write_status,True,src/base/io/io.c,177,,I/O,IoCommandWriteStatus,0
+write_truth,write_truth,write_truth,True,src/base/io/io.c,174,,I/O,IoCommandWriteTruth,0
+write_verilog,write_verilog,write_verilog,True,src/base/io/io.c,171,,I/O,IoCommandWriteVerilog,0
+xec,xec,xec,True,src/base/abcc/abcCec.c,102,,Synthesis,Abc_CommandRunTest,0
+xsat,xsat,xsat,True,src/base/abcc/abcSat.c,81,,Verification,Abc_CommandXSat,0
+xsim,xsim,xsim,True,src/base/abcc/abcSim.c,94,,Sequential,Abc_CommandXsim,0
+zero,zero,zero,True,src/base/abcc/abcSeq.c,108,,Sequential,Abc_CommandZero,1
+zeropo,zeropo,zeropo,True,src/base/abcc/abcNet.c,116,,Various,Abc_CommandZeroPo,1
+|gen,|gen,pla-gen,True,src/base/pla/plaCom.c,62,,Two-level,Abc_CommandGen,0
+|merge,|merge,pla-merge,True,src/base/pla/plaCom.c,63,,Two-level,Abc_CommandMerge,0
+|ps,|ps,pla-ps,True,src/base/pla/plaCom.c,61,,Two-level,Abc_CommandPs,0
+|read,|read,pla-read,True,src/base/pla/plaCom.c,59,,Two-level,Abc_CommandReadPla,0
+|test,|test,pla-test,True,src/base/pla/plaCom.c,64,,Two-level,Abc_CommandTest,0
+|write,|write,pla-write,True,src/base/pla/plaCom.c,60,,Two-level,Abc_CommandWritePla,0

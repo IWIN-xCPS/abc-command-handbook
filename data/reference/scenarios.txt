@@ -1,0 +1,60 @@
+sgen~想先看一小段自动生成的综合流程长什么样时，先把规模调小。~Start with a small run to see the kinds of synthesis scripts the generator creates.
+print_npn~两个真值表看起来不同，可能只是输入顺序或信号极性变了。用它查看这些变体。~Use it to see which truth tables you can obtain by reordering inputs or inverting signals.
+read_plamo~多组输出共用一批输入条件时，用它读入 PLA 以保留这些共享关系。~Use this reader when several PLA outputs share the same input conditions.
+%hierarchy~要展开顶层逻辑，同时保留某些子模块的边界时使用。~Use it to preserve selected module boundaries while flattening the surrounding logic.
+%read~想保留加法、乘法等整字运算，准备继续做字级分析时使用。~Use it to keep operations such as addition and multiplication visible for word-level analysis.
+&splitsat~一个 SAT 问题求解很慢时，试试先固定少量变量，把它拆成几个子问题。~For a difficult SAT instance, try fixing a few variables to split the search into smaller problems.
+&srm2~比较两个分区时，用它把注意力集中在跨分区的候选等价关系上。~Use it to focus a comparison on candidate equivalences between two partitions.
+&uif~两个实例看不到内部逻辑，却应当在输入相同时给出相同结果，用它表达这个条件。~Use it when two black-box instances must agree whenever their inputs match.
+inv_check~拿到一个候选不变式后，检查它能否从当前状态一直保持到下一状态。~Check whether a candidate invariant is preserved from one state to the next.
+inv_print~想查明一个不变式具体排除了哪些寄存器取值时使用。~Use it to see which register assignments an invariant rules out.
+inv_ps~想知道精简后的不变式有没有变小，比较前后的子句数和文字数。~Compare clause and literal counts before and after minimizing an invariant.
+|gen~没有现成的 PLA 文件时，可以先生成一组小样本练习。~Generate a small example when you want to try PLA commands without an input file.
+atmap~要把多行部分积压缩成更少的行时，用它比较不同的计数器方案。~Compare counter choices for compressing several rows of partial products into fewer rows.
+bm2~两张网表的端口顺序不同、又不知道该怎么配对时，可以试着寻找对应关系。~Try it when two netlists have different port orders and the correspondence is unknown.
+bms_start~想连续尝试多种综合方案，并在过程中保留较好的网络时，先启动记录。~Start recording before trying several synthesis flows so you can retain good candidates.
+cexmerge~已经保存一条长反例，又找到能替换其中一段的短轨迹时使用。~Use it when a shorter trace can replace part of a saved counterexample.
+cubeenum~想观察从同一个初始状态出发，增加一步操作会多出多少种可能时使用。~Explore how many more positions become reachable with one extra move.
+dcec~想独立交叉检查一次组合等价结果时，可以与普通 `cec` 的结果对照。~Try it as a second combinational equivalence check alongside `cec`.
+funenum~想看看在指定门数预算内能实现哪些小函数时使用。~Explore which small functions fit within a given gate budget.
+gen~需要一个规模可调、方便比较优化前后差异的电路时使用。~Use it to make a circuit of a chosen size for comparing optimization results.
+genat~已知每一位上有多少个数需要相加时，用它生成相应的加法树。~Generate an adder tree when you know how many bits must be summed in each column.
+genfsm~要试读 KISS 文件或练习状态机分析时，可先造一个小状态机。~Generate a small state machine for trying a KISS reader or exploring state transitions.
+genpop~要统计输入里有多少位为 1，可以用它观察计数器如何逐级合并结果。~See how a population counter combines partial counts to count the input bits set to one.
+gentf~要实现“加权和达到阈值就输出 1”一类逻辑时使用。~Build logic that decides whether a weighted sum reaches a threshold.
+match~两个时序设计只改了一小块时，先找出可能变化的区域，再集中验证。~When two sequential designs differ only slightly, first locate the regions worth checking.
+netexact~多个输出共用输入时，看看它们能否共用一些门。~Look for gates that several outputs with common inputs can share.
+npnload~已有按输入排列和极性整理好的函数库，想在新会话中继续使用时运行。~Reuse a function library organized by input order and polarity in a new session.
+npnsave~结束会话前保存函数库，下一次可以直接载入。~Save the function library before ending a session so you can load it next time.
+simsec~两个时序电路仍保留大量相似结构时，用这些相似点帮助比较。~Take advantage of matching internal structures when comparing two sequential designs.
+testcolor~终端中某些文字看不清时，用色块检查前景色和背景色的搭配。~If messages are hard to read, inspect the combinations of foreground and background colors.
+testexact~拿到一个精确综合工具保存的解文件后，先检查候选实现。~Check a saved candidate before using the result of an exact synthesis run.
+testscorr~需要把时序等价类保存下来，交给另一个步骤分析时使用。~Save sequential equivalence classes for analysis in a later step.
+testssw~在同一个时序电路上改变归纳深度，观察能验证哪些等价关系。~Try different induction depths on the same circuit and compare which equivalences are proved.
+twoexact~知道目标函数、想用尽可能少的二输入门实现它时使用。~Look for a small implementation of a given function using two-input gates.
+twoexact2~想让新找到的二输入门实现直接成为当前电路时使用。~Use this search when you want the new two-input implementation to become the current network.
+xsat~已从电路导出 CNF 时，可以单独检查这份公式有没有解。~Check a CNF formula independently after exporting it from a circuit.
+&prodadd~想分别优化乘法器的部分积生成和求和逻辑时使用。~Study partial product generation and summation separately in a multiplier.
+&putontop~把前一级电路的输出接到下一级输入，组成一个更大的测试电路。~Build a larger test circuit by feeding the outputs of one stage into the next.
+&read_blif~BLIF 文件里有子模型，想看展开之后的整张图有多大时使用。~Inspect the size of a flattened BLIF design that contains submodels.
+&read_stg~已有状态转移关系，想观察状态编码怎样影响生成的时序电路时使用。~Study how a state encoding affects the circuit generated from a transition graph.
+&read_ver~网表包含多层模块，想在 GIA 中查看展开后的逻辑时使用。~Inspect the flattened logic of a hierarchical Verilog netlist in GIA.
+&rex2gia~想用一个时序电路识别符合表达式的输入序列时使用。~Build a sequential circuit that recognizes input sequences matching an expression.
+print_lut~想弄清映射器如何估算不同大小的查找表时，先查看当前库。~Check how the mapper costs LUTs of different sizes in the active library.
+read_cell~为 IF 映射器提供自定义单元的函数、面积和延迟。~Give the IF mapper your own cell functions, areas and delays.
+read_scl~同一套库要反复使用时，直接加载已经转换好的数据。~Reload a library you already converted for repeated use.
+super2~试着限制门的层数，观察还能用与门和反相器组合出哪些函数。~Limit the number of levels and see which functions AND gates and inverters can still implement.
+&catbtor~怀疑 BTOR 文件的节点引用有误时，先检查解析后的列表。~Inspect the parsed list if a BTOR file appears to reference the wrong node.
+&equiv_mark~比较电路已经有求解结果，想把这些信息标回原图时使用。~Transfer solver information from a comparison circuit back to the original graph.
+&homoqbf~想用量化求解器检查给定 LUT 资源能否完成编码时使用。~Prepare a quantified check of whether a given LUT budget can realize the encoding.
+dump_equiv~改名之后找不到原来的信号时，用等价关系追踪对应的内部逻辑。~Trace equivalent internal logic when signal names have changed.
+resub_unate~重代入时如果能利用输入的单调性，可以尝试缩小搜索范围。~Try narrowing a resubstitution search when you can exploit monotonicity.
+runeco~已有原实现、修改后的规格和候选信号代价，想寻找局部补丁时使用。~Look for a local patch given the original implementation, a revised specification and candidate signal costs.
+rungen~比较两个脚本时，用同一批随机函数作为输入。~Use the same set of random functions to compare two scripts.
+time~某一步明显变慢时，在它前后分别查看用时。~Check elapsed time around a step that seems slow.
+ls~读文件时找不到路径，先确认 ABC 当前能看到哪些文件。~Check which files ABC can see when it cannot find an input.
+read_cnf~手里有现成的 CNF，想把子句送入后续流程时使用。~Use it when the input to your next step is an existing CNF formula.
+read_formula~只有一个布尔表达式时，可以直接从公式开始。~Start from a Boolean expression when you have no netlist.
+read_json~其他工具导出了可识别的 JSON 数据时，用它把数据带入 ABC。~Import data exported by another tool in a supported JSON format.
+read_box~电路有需要保留边界的模块时，为映射和时序分析提供这些模块的描述。~Supply descriptions of module boundaries that mapping and timing analysis must preserve.
+mux_struct~在旧脚本里看到这条命令时，先确认有没有生成新的多路选择器结构。~Check for a new multiplexer structure before relying on this step in an older script.

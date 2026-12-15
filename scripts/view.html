@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ABC Command Handbook</title>
+<style>
+:root{--ink:#152b40;--sub:#4b647b;--tint:#e4effd;--accent:#115ad1;--line:#dae4ef;--soft:#f4f8fc;--mono:"Cascadia Mono","SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}html{scroll-padding-top:87px}body{margin:0;color:var(--ink);font:16px/1.85 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+a,button{color:var(--accent);text-decoration:none;cursor:pointer}button,select,input{font:inherit}a:hover{text-decoration:underline}button{background:none;border:0;padding:0}button:hover{color:#003c88}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #548ee2;outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}header>div,.grid{width:min(100%,1480px);margin:auto;display:flex;padding:0 4%}header>div{height:68px;align-items:center;gap:28px}
+.brand{display:flex;gap:11px;align-items:center;margin-right:auto;letter-spacing:-.45px;font-weight:690;font-size:19px;color:var(--ink)}.brand:hover{text-decoration:none}
+header a:not(.brand),header button{font-size:14px;font-weight:560;white-space:nowrap}header a{color:var(--sub)}header .current{color:var(--accent)}#lang{padding:4px 12px;border:1px solid var(--line);border-radius:6px}
+.grid{display:grid;grid-template-columns:210px minmax(0,1fr) 176px;gap:clamp(26px,4vw,78px)}
+nav,aside{position:sticky;top:69px;height:calc(100vh - 69px);overflow:auto;padding:34px 0 32px;scrollbar-width:thin}nav{border-right:1px solid var(--line);padding-right:20px}
+nav a{display:flex;align-items:center;justify-content:space-between;font:15px/1.4 var(--mono);padding:7px 12px;margin:1px 0;color:#36516a;border-radius:5px}
+nav a:hover,nav .current{background:var(--tint);text-decoration:none;color:var(--accent)}nav .current{font-weight:bold;box-shadow:inset 3px 0 var(--accent)}
+nav small{color:#567087;font-size:12px}nav p,aside strong{display:block;font-size:13px;margin:20px 0 6px;color:var(--sub);font-weight:600}nav p{padding-left:10px}nav p:first-child{margin-top:13px}
+#search,.filter input,select{padding:7px 10px;border:1px solid #bacddd;min-width:0;background:#fff;color:var(--ink);font-size:14px;border-radius:6px}#search{width:100%}
+aside{font-size:13.5px;line-height:1.6}aside strong{margin-top:3px;color:var(--ink)}aside a{display:block;color:var(--sub);padding:5px 0}aside a:hover,aside a.on{color:var(--accent)}
+aside .assets{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}aside .assets a,aside button{color:var(--accent);padding:5px 0;text-align:left}
+article{min-width:0;padding:34px 0 90px;overflow-wrap:anywhere}article.wide{grid-column:2/-1}
+h1,h2,h3{line-height:1.32}h1{font-size:34px;letter-spacing:-.75px;margin:12px 0 12px}h2{font-size:23px;font-weight:650;letter-spacing:-.3px;margin:36px 0 12px}h3{font-size:18px;margin:28px 0 6px}p{margin:10px 0 15px}li{margin:5px 0}ul{padding-left:1.3em}
+code{font-family:var(--mono);font-size:.92em;background:#edf3fa;padding:2px 4px;border-radius:4px}h1 code{padding:0;background:none;font-size:1.32em;letter-spacing:-2px}h1+p{font-size:18px;line-height:1.8;color:#344f67}
+.crumb{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;align-items:center;gap:8px}.crumb span{color:#899bad}.crumb a{color:var(--sub)}
+pre{padding:17px 20px;margin:0;overflow:auto;font:15px/1.63 var(--mono);white-space:pre}pre code{padding:0;background:none;color:inherit;font-size:inherit}pre span{color:#8ce4e1}
+.sample{background:#122d46;color:#f3f9ff;border-radius:9px;margin:16px 0;overflow:hidden}.toolbar{display:flex;align-items:center;gap:20px;background:#1c3c59;padding:8px 18px;font-size:13px;color:#cde1f5}.toolbar button{color:#fff}.toolbar div{margin-right:auto;font:13px var(--mono)}
+.result pre{background:#edf4fa;color:#203c54;font-size:13px;max-height:300px}.result div{font-size:13px;padding:8px 20px;background:#def4ed;color:#13584a}
+.scroll{overflow:auto;margin:12px 0 22px}table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.72;text-align:left}th{background:var(--soft);font-weight:600}th,td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top}td:first-child{min-width:82px}td code{white-space:nowrap}tr:hover td{background:#f8fbff}
+#diagram{width:100%;display:block;margin:22px 0 0;border-radius:8px;background:#eff5fc}figure{margin:0}figcaption{color:var(--sub);font-size:13px;text-align:center;margin-top:5px}
+.filter{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.filter input{flex:1;min-width:150px}.tiny{color:var(--sub);font-size:13px}.foot{margin-top:40px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
+#hamb{display:none}.verified{color:#137064}.note{border-left:3px solid #6c9cdf;background:var(--soft);padding:14px 20px;margin-top:20px;font-size:14px}#hint{font-size:13px;padding:10px}
+@media(min-width:1500px){.grid{grid-template-columns:230px minmax(0,1fr) 200px}}
+@media(max-width:1110px){.grid{grid-template-columns:195px minmax(0,1fr);gap:32px}aside{display:none}header>div,.grid{padding:0 3%}}
+@media(max-width:760px){header>div{height:58px;gap:13px}header .brand{font-size:16px;gap:6px}.brand svg{width:27px}header a:not(.brand),header button{font-size:13px}header .long,.brand span.long{display:none}.grid{display:block;padding:0 5%}#hamb{display:block;color:var(--ink);font-size:21px}nav{display:none;position:fixed;left:0;top:58px;height:calc(100dvh - 58px);width:265px;padding:20px;z-index:4;background:#fff;box-shadow:10px 10px 30px #132c4420}nav.show{display:block}article{padding-top:25px;font-size:15px}h1{font-size:29px}h1+p{font-size:16px}h2{font-size:21px}#lang{padding:3px 8px}.toolbar{gap:13px}td{min-width:105px}td:last-child{min-width:176px}.toolbar div{font-size:12px}#topIndex{margin-left:auto}}
+@media print{header,aside,nav,.toolbar,.foot,.filter{display:none!important}.grid{display:block}article{padding:0}.sample,.sample span{background:#eee;color:#000}.scroll,pre{overflow:visible;white-space:normal}pre code{white-space:pre-wrap}}
+/*DEPTH-CSS*/
+.snippet{margin:12px 0 18px;overflow:hidden;border-radius:9px;background:#122d46;color:#f3f9ff;min-width:0}
+article .snippet pre.script{background:#122d46;color:#f3f9ff;margin:0;padding:14px 18px;line-height:1.65;white-space:pre;overflow:auto;max-height:22rem}
+.snippet .toolbar{gap:8px;flex-wrap:wrap}
+.run-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:12px 0}
+.run-links button{padding:7px 12px;border-radius:6px;background:#1b58b9;color:white;font-weight:600}
+.run-links button:hover{background:#103d85}
+.extra-file{padding:7px 12px;border-left:3px solid #bb8b2b}
+.local-run{min-width:0;margin:12px 0}
+.local-run p.tiny{font-size:13px;line-height:1.6}
+@media print{.run-links{display:none}.snippet{break-inside:avoid}}
+
+/*TUTORIAL-CSS*/
+html{--paper:white;--bgcode:#edf3fa;--green:#137064;--orange:#945810}
+body,header,nav,#search,.filter input,select{background:var(--paper)}
+nav a,nav small,h1+p{color:var(--sub)}
+h1+p{max-width:52em}code{background:var(--bgcode)}
+#list a{overflow-wrap:anywhere;gap:8px}#resources{flex-wrap:wrap;margin:10px 0 4px}
+#resources a{font-size:13px}#hint a{display:block;font:inherit;margin:4px 0;padding:3px}
+article>pre{border-radius:8px;background:var(--soft);border:1px solid var(--line);font-size:14px;white-space:pre-wrap}
+h1 code{letter-spacing:-.035em}td code{white-space:normal}
+th .tiny{white-space:nowrap}#results table{table-layout:fixed}#results th:first-child{width:21%}#results th:nth-child(3){width:15%}#results th:last-child{width:14%}
+#results td{padding:12px 9px}#results small{display:block;font-size:12px;line-height:1.5;padding-top:5px;color:var(--sub)}
+#results a code{background:none;padding:0;font-size:15px;font-weight:600}
+.verified{color:var(--green)}.condition{color:var(--orange)}
+.crumb b{letter-spacing:.03em;font-weight:500}
+#theme{color:var(--sub);font-size:20px;display:flex;align-items:center;justify-content:center;width:26px;height:34px}
+#resources a,#hint a{color:var(--accent)}
+.boxlinks{display:flex;gap:16px;flex-wrap:wrap}.boxlinks a{padding:5px 0}
+.oldGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:9px;font:14px/1.55 var(--mono);background:var(--soft);padding:18px;border-radius:9px}
+.oldGrid code{padding:0}.trace svg,details svg{max-width:100%;height:auto}
+details summary{cursor:pointer}#extras{margin-top:32px}#extras a{padding:4px;display:inline-block}
+#search{position:sticky;top:0;z-index:3;box-shadow:0 -12px 0 8px var(--paper)}
+.foot{gap:18px;font:14px var(--mono)}.foot a:last-child{text-align:right}
+html[data-theme=dark]{color-scheme:dark;--ink:#e0eefb;--paper:#101b27;--sub:#acc0d5;--accent:#87bcff;--soft:#192a3b;--line:#34465b;--tint:#213b59;--bgcode:#213346;--green:#64d6bf;--orange:#fcc06c}
+[data-theme=dark] :is(.tune,.slide,.lab,.lesson,.more,.capture,.numbers,.result pre,tr:hover td){background:var(--soft);border-color:var(--line);color:var(--ink)}
+[data-theme=dark] :is(.slide output,.slide output b,.capture summary,button:hover,.pair label,.counter,.more summary){color:var(--ink)}
+[data-theme=dark] .switches button{background:var(--paper);color:var(--accent);border-color:var(--line)}
+[data-theme=dark] .switches [aria-pressed=true]{background:var(--accent);color:#102437}
+[data-theme=dark] :is(.result div,.lab .verified){background:#123d3d;color:#96f3dc}
+[data-theme=dark] .plot{background:#f4f8fd}
+[data-theme=dark] .diff{color:#ffbc9a}
+[data-theme=dark] :is(.filter input,#search,select){border-color:var(--line)}
+@media(max-width:930px){header>div{gap:17px}.brand{font-size:16px}}
+@media(max-width:760px){header>div{gap:10px}.brand{white-space:nowrap}#results table{min-width:0}#results tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}#results td{padding:4px 0;display:inline-block;min-width:0;width:auto;border:none}#results td:nth-child(2){display:block}#results td:nth-child(3){margin-right:15px;color:var(--sub)}#results thead{display:none}#results small{display:inline-block;margin-left:8px}h1 code{font-size:1.1em}.crumb{gap:6px}#resources a{font-size:14px}.filter select{flex:1;max-width:90%}.filter input{flex-basis:100%}.toolbar{gap:14px}.sample pre{font-size:13px}}
+@media(max-width:390px){header>div{gap:6px}.brand svg{display:none}#lang{font-size:12px}.brand{font-size:14px}}
+[data-theme=dark] .lab .stdout{background:var(--paper);color:var(--ink)}
+[data-theme=dark] .matrix :is(th,td):first-child{background:var(--soft)}
+.navTop{position:sticky;top:0;z-index:3;background:var(--paper);padding:4px 1px 6px;box-shadow:0 -10px 0 6px var(--paper)}
+.navTop #search{position:static;box-shadow:none}
+.navTop input:focus-visible{outline-offset:-2px}
+nav{scroll-padding-top:125px;overscroll-behavior:contain}
+nav a:focus-visible{outline-offset:-2px}
+#list small{max-width:50%;text-align:right}
+#list .unresolved{margin:10px 0;padding:7px 9px;background:var(--soft);font-weight:400}
+#list .unresolved a{padding:3px 0;font-family:inherit;color:var(--accent);font-size:13px}
+.filterInfo{display:flex;align-items:baseline;gap:16px}
+.filterInfo button{font-size:14px}
+.compactJumps{display:none}
+#shade{display:none}
+.skip{position:fixed;z-index:7;top:5px;left:5px;transform:translateY(-170%);padding:7px 16px;color:var(--accent);background:var(--paper);border:1px solid var(--line)}
+.skip:focus-visible{transform:none}
+article:focus,h1[tabindex]:focus,h2[tabindex]:focus,h3[tabindex]:focus{outline:none}
+.flagTable td:first-child code{white-space:nowrap}
+@media screen and (max-width:1110px){
+ .compactJumps{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;margin:14px 0}
+ .compactJumps button{min-height:34px}
+}
+@media screen and (max-width:760px){
+ #shade:not([hidden]){display:block;position:fixed;inset:59px 0 0;background:#0c213554;z-index:3}
+ nav{max-width:calc(100vw - 38px);padding:14px 16px 30px;height:calc(100dvh - 59px);top:59px}
+ #list a{min-height:41px}#resources a{padding-block:6px}
+ #search,.filter input,select{font-size:16px}
+ .filter select{font-size:14px;max-width:100%}
+ .toolbar{padding:5px 12px;gap:10px;flex-wrap:wrap}
+ .toolbar button{min-height:36px}
+ #hamb,#theme{min-width:28px;min-height:38px}
+ .foot a{padding:8px 0}
+}
+@media screen and (max-width:620px){
+ .flagTable,.flagTable tbody{display:block}
+ .flagTable thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .flagTable tr{display:flex;align-items:baseline;gap:7px 16px;flex-wrap:wrap;padding:14px 1px;border-bottom:1px solid var(--line)}
+ .flagTable td,.flagTable td:first-child,.flagTable td:last-child{min-width:0;max-width:100%;padding:0;border:0}
+ .flagTable td:first-child code{white-space:normal;word-break:keep-all;overflow-wrap:anywhere;font-size:14px;font-weight:600}
+ .flagTable .meaning{order:3;flex:0 0 100%}
+ .flagTable .initial{font-size:13px;color:var(--sub);margin-left:auto;text-align:right}
+ .flagTable .initial::before{content:attr(data-heading) ' · '}
+ .flagTable .noValue{display:none}
+}
+</style>
+<button class="skip" id="skip"></button>
+<header><div>
+<button id="hamb" aria-label="Menu" aria-controls="navigation" aria-expanded="false">☰</button>
+<a class="brand" href="#rewrite"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect fill="#155ace" width="36" height="36" rx="9"/><g stroke="#fff" stroke-width="2" fill="none"><path d="M6 11H15V24H6M15 18H26"/><circle cx="26" cy="18" r="2.5" fill="#155ace"/><path d="M12 6H19V12H25M12 30H19V24H25" opacity=".58"/></g></svg><span>ABC<span class="long"> Command</span> Handbook</span></a>
+<a id="topIndex" href="#index"></a><a id="topPaths" class="long" href="#paths"></a><a id="topLab" class="long" href="#lab"></a><a class="long" id="topStart" href="#start"></a><button id="theme"></button><button id="lang"></button>
+</div></header>
+<div id="shade" hidden></div>
+<div class="grid"><nav id="navigation"><div class="navTop"><input id="search" type="search" autocomplete="off" spellcheck="false" aria-controls="list" aria-keyshortcuts="/"><div id="resources"></div></div><div id="list"></div><div id="hint"></div></nav>
+<article tabindex="-1" role="main"></article><aside></aside></div>
+<script>
+const D=/*CATALOG*/;
+const $=s=>document.querySelector(s), art=$('article'), nav=$('nav'), rail=$('aside'), search=$('#search');
+let zh=true,key='rewrite',q='',observer;
+const t=(a,b)=>zh?a:b, esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const keys=new Map(D.items.map(r=>[r.id,r])), resolve=new Map(), corpus=new Map(), statuses=['tested','conditional','limited'];
+const core=new Set(D.core),raw=new Set([...D.raw,...D.aliases.map(a=>a.name)]),previous=new Set(D.previous.map(x=>x.name));
+const count=status=>D.items.filter(r=>r.verification===status).length;
+const first=md=>md.split('</p>')[0].split('<p>').at(-1);
+for(const r of D.items){
+ for(const k of [r.name,...r.other_names.split(' ').filter(Boolean)])resolve.set(k,r.id);
+ const v=D.docs[r.id],txt=[r.name,r.other_names,r.handler,r.group,v.zh,v.en].join(' ').replace(/<[^>]*>/g,' ').replaceAll('&amp;','&').toLowerCase();
+ corpus.set(r.id,txt);
+}
+for(const a of D.aliases)if(!a.unresolved&&resolve.has(a.canonical))resolve.set(a.name,resolve.get(a.canonical));
+function pref(k,v){try{if(v!==undefined)localStorage.setItem('handbook.'+k,v);return localStorage.getItem('handbook.'+k)}catch{return null}}
+zh=pref('lang')!=='en';
+function theme(v){
+ document.documentElement.dataset.theme=v;
+ $('#theme').textContent=v==='dark'?'☀':'☾';
+ $('#theme').title=v==='dark'?t('浅色模式','Light mode'):t('深色模式','Dark mode');
+ $('#theme').setAttribute('aria-label',$('#theme').title);
+}
+$('#theme').onclick=()=>{let v=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(v);pref('theme',v)};
+theme(pref('theme')||'light');
+const label=s=>({tested:t('有运行示例','Worked example'),conditional:t('需另做准备','Needs preparation'),limited:t('仅作说明','Reference only')})[s];
+const badge=r=>'<b class="'+(r.verification==='tested'?'verified':'condition')+'">'+label(r.verification)+'</b>';
+function archive(){
+ const a=document.createElement('a');a.download='examples.zip';a.href='data:application/zip;base64,'+D.archive;a.click()
+}
+function go(k){if(location.hash==='#'+k)render();else location.hash=k}
+const unavailable=new Map(D.aliases.filter(a=>a.unresolved).map(a=>[a.name,a.unresolved]));
+const missingNames=new Set([...D.unresolved.map(r=>r.declared),...[...unavailable.values()].flatMap(v=>v.split(' '))].filter(n=>!resolve.has(n)));
+function missingQuery(input){
+ const name=queryTokens(input)[0];
+ return unavailable.has(name)||missingNames.has(name)?name:''
+}
+function unresolvedNotice(input){
+ const name=missingQuery(input),missing=unavailable.get(name);
+ if(!name)return '';
+ if(!missing)return '<p class="unresolved"><code>'+esc(name)+'</code>'+t(' 在此构建中没有注册。',' is not registered in this build. ')+'<a href="#audit">'+t('查看覆盖说明','See coverage')+'</a></p>';
+ return '<p class="unresolved"><code>'+esc(name)+'</code>'+t(' 依赖本版缺少的命令 ',' requires commands missing from this build ')+
+   missing.split(' ').map(v=>'<code>'+esc(v)+'</code>').join(' · ')+' <a href="#audit">'+t('查看覆盖说明','See coverage')+'</a></p>'
+}
+function queryTokens(input){
+ // Accept a command line copied from the manual or a numbered ABC prompt.
+ return input.trim().replace(/^abc(?:\s+\d+)?\s*>\s*/i,'').toLowerCase().split(/[\s;]+/).filter(Boolean)
+}
+function match(q){
+ const parts=queryTokens(q),v=parts.join(' ');
+ if(!v)return D.order.map(k=>keys.get(k));
+ const target=resolve.get(parts[0]);
+ function score(r){
+  if(r.id===target)return 0;
+  if(r.name.toLowerCase().startsWith(v))return 2;
+  if(r.name.toLowerCase().includes(v))return 3;
+  if(r.other_names.toLowerCase().includes(v))return 4;
+  if(r.handler.toLowerCase().includes(v))return 5;
+  const guide=D.docs[r.id];
+  if(parts.every(p=>(first(guide.zh)+' '+first(guide.en)).toLowerCase().includes(p)))return 6;
+  return 7
+ }
+ return D.items.filter(r=>r.id===target||parts.every(p=>corpus.get(r.id).includes(p)))
+  .map(r=>[r,score(r)]).sort(([a,i],[b,j])=>i-j||core.has(b.id)-core.has(a.id)||a.name.length-b.name.length).map(([r])=>r)
+}
+function menu(){
+ const query=search.value.trim(),rows=match(query);
+ const section=(name,items,full=false)=>'<p>'+(full?'<button id="all">'+esc(name)+'</button>':esc(name))+'</p>'+items.map(r=>{
+  const token=queryTokens(query)[0],names=r.other_names.split(' ');
+  const short=names.includes(token)?token:names.find(a=>!D.aliases.some(b=>b.name===a&&b.kind==='preset'))||'';
+  return '<a href="#'+r.id+'" '+(key===r.id?'aria-current="page" ':'')+'class="'+(key===r.id?'current ':'')+(r.tier==='A'?'deep':'')+'" title="'+esc(r.name+' · '+label(r.verification))+'">'+esc(r.name)+'<small>'+esc(short)+'</small></a>'
+ }).join('');
+ let links='';
+ if(query){
+  links=unresolvedNotice(query)+section(t('展开全部结果','All results')+' · '+rows.length,rows.slice(0,32),true);
+  if(!rows.length)links+='<p>'+t('可尝试命令前缀，例如 &amp;if 或 %read。','Try a command prefix such as &amp;if or %read.')+'</p>'
+ }
+ else{
+  if(keys.has(key)&&!core.has(key)){
+   const r=keys.get(key),near=rows.filter(x=>x.group===r.group&&x.id!==key).slice(0,4);
+   links=section(r.group,[r,...near]);
+  }
+  const sections=[['逻辑优化','Synthesis',0,16],['读写与统计','Files and statistics',16,27],['结构选择与映射','Choices and mapping',27,42],['验证','Verification',42,50]];
+  for(let [cn,en,start,end] of sections)links+=section(t(cn,en),D.core.slice(start,end).map(k=>keys.get(k)));
+ }
+ $('#list').innerHTML=links;
+ $('#resources').innerHTML='<a href="#paths">'+t('学习路线','Paths')+'</a><a href="#glossary">'+t('术语','Glossary')+'</a><a href="#index">'+t('全部','All')+' 827</a>';
+ $('#hint').innerHTML='<div class="legend">'+t('图解与对照实验','Illustrated guides')+'</div>'+extras();
+ if($('#all'))$('#all').onclick=()=>openIndex(query);
+}
+function openIndex(query){
+ q=query;
+ if($('#iq')){
+  $('#iq').value=q;
+  for(const field of ['#st','#group','#tier'])$(field).value='';
+  $('#iq').oninput();drawer(false);$('#iq').focus();$('#iq').scrollIntoView({block:'center'})
+ }else go('index')
+}
+function saveFilters(values){
+ // Store filters on this history entry, keeping command links portable.
+ try{history.replaceState({...history.state,filters:{key,...values}},'')}catch{}
+}
+function filters(){
+ const saved=history.state?.filters;
+ return saved?.key===key?saved:{}
+}
+function extras(){
+ return [['start','运行示例','Run examples'],['lab','对照实验','Experiments'],['versions','版本对照','Version history'],['audit','手册说明','About the handbook']].map(([k,cn,en])=>'<a href="#'+k+'">'+t(cn,en)+'</a>').join('')
+}
+const rootUrl='https://github.com/berkeley-abc/abc/blob/'+D.pin+'/';
+function indexPage(){
+ const opts=(values,title)=>'<option value="">'+title+'</option>'+options(values.map(x=>[x,x]));
+ art.innerHTML=`<h1>${t('命令索引','Command index')}</h1><p>${t('输入命令、简写或想解决的问题，例如','Search by command, shortcut or task. Try')} <code>rwz</code> · <code>&amp;if</code> · <code>${t('反例','counterexample')}</code></p>
+ <div class="filter"><input id="iq" type="search" aria-label="Search" placeholder="${t('搜索全部内容','Search all guides')}"><select id="st" aria-label="Status"><option value="">${t('全部示例类型','All examples')}</option>${options(statuses.map(v=>[v,label(v)]))}</select><select id="group" aria-label="Group">${opts([...new Set(D.items.map(r=>r.group))].sort(),t('全部分类','All groups'))}</select><select id="tier" aria-label="Depth"><option value="">${t('全部篇幅','All guides')}</option>${options([['core',t('核心 50','Core 50')],['A',t('带图解','Illustrated')],['B',t('标准手册','Standard')],['C',t('速查','Quick reference')]])}</select></div>
+ <div class="filterInfo"><p class="tiny" id="n" aria-live="polite"></p><button id="resetIndex" hidden>${t('清除筛选','Clear filters')}</button></div><div id="results"></div><p><a href="#audit">${t('关于这本手册','About this handbook')}</a></p>`;
+ const saved=filters();
+ $('#iq').value=saved.query??q;
+ for(const field of ['st','group','tier'])$('#'+field).value=saved[field]||'';
+ for(const [id,cn,en] of [['iq','搜索所有条目','Search all guides'],['st','示例状态','Example status'],['group','命令分类','Command group'],['tier','手册层级','Guide depth']]){
+  $('#'+id).setAttribute('aria-label',t(cn,en))
+ }
+ function update(){
+  q=$('#iq').value;const g=$('#group').value,s=$('#st').value,level=$('#tier').value;
+  saveFilters({query:q,group:g,st:s,tier:level});
+  $('#resetIndex').hidden=!(q||g||s||level);
+  const rows=match(q).filter(r=>(!g||r.group===g)&&(!s||r.verification===s)&&(!level||(level==='core'?core.has(r.id):r.tier===level)));
+  $('#n').textContent=rows.length+' / 827';
+  $('#results').innerHTML=unresolvedNotice(q)+(rows.length?`<table><thead><tr><th>${t('命令与别名','Command')}</th><th>${t('适用场景','When to use')}</th><th>${t('分类','Group')}</th><th>${t('示例状态','Examples')}</th></tr></thead><tbody>`+rows.map(r=>`<tr><td><a href="#${r.id}"><code>${esc(r.name)}</code></a><small>${esc(r.other_names)}</small></td><td>${first(D.docs[r.id][viewLang()])}</td><td>${esc(r.group)}</td><td>${badge(r)}</td></tr>`).join('')+'</tbody></table>':t('没有匹配项。试试去掉筛选，或查看','No match. Clear filters or check ')+'<a href="#audit">'+t('未解析的别名','unresolved aliases')+'</a>');
+ }
+ $('#resetIndex').onclick=()=>openIndex('');
+ $('#iq').onkeydown=e=>{
+  if(e.isComposing||e.keyCode===229)return;
+  const link=$('#results tbody tr td:first-child a');
+  if(e.key==='ArrowDown'&&link){e.preventDefault();link.focus()}
+  if(e.key!=='Enter'||!q.trim())return;
+  e.preventDefault();
+  const missing=missingQuery(q),target=resolve.get(queryTokens(q)[0]);
+  if(missing)go(missing);
+  else if(link&&(link.hash==='#'+target||!$('#results tbody tr:nth-child(2)')))link.click();
+  else link?.focus()
+ };
+ $('#iq').oninput=$('#st').onchange=$('#tier').onchange=$('#group').onchange=update;update()
+}
+function versions(){
+ art.innerHTML=`<h1>${t('版本对照','Version comparison')}</h1><p>${t('当前手册基于 ABC 564d3abc。旧版只保存了名称清单，可查同名的当前手册。','The handbook targets ABC 564d3abc. The older snapshot provides a name list linked to matching current guides.')}</p>
+ <div class="filter"><select id="ver" aria-label="ABC version">${options([['diff',t('对照两份清单','Compare both')],['new','564d3abc · '+t('运行时','runtime')],['old','35c33757 · '+t('静态','static')]])}</select><input id="vq" type="search" aria-label="Filter" placeholder="${t('筛选名称','Filter names')}"></div><div id="diff"></div>
+ <p class="note">${t('清单保留别名和脚本，未按手册页去重。平台、编译选项与采集方法都会影响结果。只在一侧出现的名称不能直接判为新增或废弃。','These lists include alternate names and scripts. Platform, build options and collection method can differ. A one-sided match alone cannot establish introduction or removal.')}</p>`;
+ $('#ver').value=filters().version||'diff';
+ $('#vq').value=filters().query||'';
+ $('#ver').setAttribute('aria-label',t('ABC 版本','ABC version'));
+ $('#vq').setAttribute('aria-label',t('筛选名称','Filter names'));
+ function show(){
+  const v=$('#ver').value,x=$('#vq').value.trim().toLowerCase();
+  saveFilters({version:v,query:$('#vq').value});
+  const block=(s,g)=>{
+   const names=[...g].filter(k=>k.toLowerCase().includes(x)).sort();
+   return '<h2>'+s+' · '+names.length+'</h2><div class="oldGrid">'+names.map(n=>resolve.has(n)?'<a href="#'+resolve.get(n)+'">'+esc(n)+'</a>':'<code>'+esc(n)+'</code>').join('')+'</div>'
+  };
+  $('#diff').innerHTML=v==='diff'?block(t('仅在当前清单','Current list only'),[...raw].filter(k=>!previous.has(k)))+block(t('仅在旧清单','Earlier list only'),[...previous].filter(k=>!raw.has(k))):block(v==='new'?'564d3abc':'35c33757',v==='new'?raw:previous)
+ }
+ $('#ver').onchange=$('#vq').oninput=show;show()
+}
+function audit(){
+ art.innerHTML=`<h1>${t('关于这本手册','About this handbook')}</h1><p>${t('814 个内置注册名归并为 799 个命令。再计入 28 个可解析的独立脚本，得到 827 个规范条目。每个条目都有中文和英文两个视图。','814 built-in names resolve to 799 commands. Adding 28 distinct scripts with resolved commands gives 827 entries. Each entry has Chinese and English views.')}</p>
+ <h2>${t('示例怎么用','Using the examples')}</h2>
+ <p>${statuses.map(s=>label(s)+' '+count(s)).join(' · ')}</p>
+ <p>${t('带运行示例的页面可以展开输出，看看命令执行后发生了什么。&mulfind3、&trace、|merge 和 |test 只验证了空实现的返回行为。&semi 与 &speci 展示候选不足时提前停止的诊断。标为“需另做准备”的例子可能需要自己的文件、工具或更长的运行时间。“仅作说明”的页面帮你读懂旧脚本中的命令。','Open the output on a worked example to see what happened. The calls to &mulfind3, &trace, |merge and |test exercise no-op backends. The examples for &semi and &speci show early returns due to insufficient candidates. Some examples need your own files, tools or more time. Reference-only entries help you interpret older scripts.')}</p>
+ <h2>${t('手册层级','Guide depth')}</h2><p>${t('想看电路怎样变化，可以在索引中选“带图解”。想查一个参数，用“速查”或直接搜命令名。','Choose Illustrated in the index to see how circuits change. For a specific option, search for the command name.')}</p>
+ <h2>${t('未解析别名与脚本','Unresolved aliases and scripts')}</h2>
+ <ul>${D.aliases.filter(x=>x.unresolved).map(x=>'<li><code>'+esc(x.name)+'</code> · '+t('缺少 ','Missing ')+'<code>'+esc(x.unresolved)+'</code></li>').join('')}</ul>
+ <h2>${t('未匹配的旧稿名称','Unmatched legacy names')}</h2><p>${[...new Set(D.unresolved.map(x=>x.declared))].map(n=>'<code>'+esc(n)+'</code>').join(' ')}</p><div class="boxlinks">${extras()}</div>`
+ art.insertAdjacentHTML('beforeend','<details><summary>'+t('授权与版权声明','Licenses and notices')+'</summary><pre style="white-space:pre-wrap">'+esc(D.notices)+'</pre></details>');
+}
+function scriptCard(source,title='ABC'){
+ const card=document.createElement('div');
+ card.className='snippet';
+ card.innerHTML=`<div class="toolbar"><div>${esc(title)}</div><button type="button" class="snippet-copy" aria-live="polite">${t('复制','Copy')}</button></div><pre class="script"><code></code></pre>`;
+ const btn=card.querySelector('button'), code=card.querySelector('code');
+ code.textContent=source.trim();
+ btn.onclick=async()=>{
+  try{await navigator.clipboard.writeText(code.textContent);btn.textContent=t('已复制','Copied')}
+  catch{
+   const sel=getSelection(),range=document.createRange();range.selectNodeContents(code);sel.removeAllRanges();sel.addRange(range);
+   btn.textContent=t('已选中，手动复制','Selected for manual copy')
+  }
+  setTimeout(()=>btn.textContent=t('复制','Copy'),2000)
+ };
+ return card
+}
+function addExamples(container){
+ container.querySelectorAll('pre code.language-abc').forEach(c=>c.parentElement.replaceWith(scriptCard(c.textContent)))
+}
+function experimentCard(run){
+ const box=document.createElement('div');
+ box.className='local-run';
+ const extra=run.local.includes('i10.aig');
+ box.innerHTML=`<div class="run-links"><button type="button" onclick="archive()">↓ examples.zip</button><a href="#start">${t('在哪运行','Where to run')}</a></div>
+ <p class="tiny">${t('在解压目录启动 ABC，粘贴下面的命令。','Start ABC in the extracted folder and paste these commands.')}</p>
+ ${extra?`<p class="extra-file"><b>${t('另需输入文件','Additional input required')}</b> · <a href="https://github.com/berkeley-abc/abc/blob/${D.pin}/i10.aig" target="_blank" rel="noopener noreferrer">i10.aig ↗</a> ${t('下载原始文件，放在 abc.rc 旁。离线可改选 pilot。','Download the raw file next to abc.rc, or select pilot for an offline run.')}</p>`:''}`;
+ box.append(scriptCard(run.local,t('ABC · 试一试','ABC · Try it')));
+ return box
+}
+const firstRun=['read examples/pilot.blif','strash','print_stats','balance','print_stats','cec examples/pilot.blif'].join('\n');
+function start(){
+ art.innerHTML=`<h1>${t('运行示例','Run examples')}</h1>
+ <p>${t('一段电路有 20 个与节点，信号最长要走 7 层。能不能保持功能不变，让它少走几层？试试 <a href="#balance"><code>balance</code></a>。','A circuit has 20 AND nodes and a seven-level path. Can you shorten the path and keep the same function? Try <a href="#balance"><code>balance</code></a>.')}</p>
+ <h2>${t('看一遍命令','Follow the commands')}</h2>
+ <p>${t('前两行读入电路并把它转换成与反相图。两次 <code>print_stats</code> 分别显示优化前后的结果，最后用 <code>cec</code> 检查功能。','The first two lines load the circuit and convert it into an AND-inverter graph. The two <code>print_stats</code> calls show what changed. The final <code>cec</code> checks the result against the original.')}</p>
+ <div class="run-links"><button type="button" onclick="archive()">↓ examples.zip</button><a href="#paths">${t('更多例子','More examples')} →</a></div>
+ <div id="firstRun"></div>
+ <h2>${t('怎样看结果','Read the result')}</h2>
+ <div class="scroll"><table><thead><tr><th>${t('步骤','Stage')}</th><th>${t('与节点数','AND nodes')} · and</th><th>${t('层数','Levels')} · lev</th></tr></thead><tbody><tr><td>${t('优化前','Before')}</td><td>20</td><td>7</td></tr><tr><td>${t('执行','After')} <code>balance</code></td><td>20</td><td><strong>4</strong></td></tr></tbody></table></div>
+ <p>${t('<strong>最长路径少了 3 层。</strong> 把原本前后相接的与运算重新分组，一部分就能并行计算。与节点数仍为 20。日志里的 <code>Networks are equivalent</code> 表示两张电路对所有输入都给出相同的输出。','<strong>The longest path is three levels shorter.</strong> Regrouping AND operations lets some of them run in parallel. The count stays at 20. The message <code>Networks are equivalent</code> means the two circuits agree on every input.')}</p>
+ <h2>${t('自己试试','Try it yourself')}</h2>
+ <p>${t('解压示例包，在包含 <code>examples/</code> 的目录运行 <code>abc -s</code>。看到 ABC 提示符后粘贴上面的六行命令。','Extract the examples, run <code>abc -s</code> in the folder containing <code>examples/</code>, and paste the six lines at the ABC prompt.')}</p>
+ <details class="setup-help"><summary>${t('启动或读入遇到问题？','Trouble starting ABC or loading a file?')}</summary>
+ <p>${t('只看示例无需安装软件。要亲自运行，请先准备','You can read the examples without installing anything. To run them, get')} <a href="https://github.com/berkeley-abc/abc/tree/${D.pin}">Berkeley ABC ↗</a>${t('。若程序就在当前目录，PowerShell 中用 <code>.\\abc.exe -s</code>。找不到文件时检查 <code>examples/pilot.blif</code> 的路径。','. In PowerShell, use <code>.\\abc.exe -s</code> if the program is in the current directory. If the input is missing, check the path to <code>examples/pilot.blif</code>.')}</p>
+ <p>${t('其他示例若用到 <code>rwz</code> 或 <code>resyn2</code> 等简写，先输入 <code>source abc.rc</code>。每个示例用新会话运行。写文件的命令可能覆盖已有文件。','For shortcuts and scripts such as <code>rwz</code> and <code>resyn2</code>, enter <code>source abc.rc</code> first. Start a fresh session per example. Commands that write files can replace existing files.')}</p></details>
+ <p><a href="#balance">${t('了解平衡优化','How balancing works')}</a> · <a href="#cec">${t('了解等价检查','How equivalence checking works')}</a></p>`;
+ $('#firstRun').append(scriptCard(firstRun));
+}
+let extraRun=0;
+function moreLab(){
+ art.insertAdjacentHTML('beforeend',`<h2>${t('更多电路和流程','Explore more designs and flows')}</h2><section class="lab"><div class="labTitle"><strong>${t('普通网络与验证','Ordinary networks and verification')}</strong><button id="csv2">↓ CSV</button></div><div class="filter"><select id="run2" aria-label="Experiment">${options(D.tutorials.runs.map((r,i)=>[i,r.design+' · '+(r.case==='identical'?'miter -i':r.case)]))}</select></div><div id="log2"></div></section>`);
+ $('#csv2').onclick=()=>saveText('tutorials.csv',D.csv2);
+ $('#run2').value=String(extraRun);
+ function show(){
+  extraRun=Number($('#run2').value);
+  const r=D.tutorials.runs[extraRun],log=document.createElement('pre');
+  log.className='stdout';log.textContent=r.output;
+  $('#log2').replaceChildren(experimentCard(r),log)
+ }
+ $('#run2').onchange=show;show()
+}
+/*DEPTH-JS*/
+/*TUTORIAL-JS*/
+const sectionsByName=new Set(['index','start','audit','lab','glossary','paths','versions']);
+const narrow=matchMedia('(max-width:760px)');
+function drawer(open,returnFocus=false){
+ const visible=open&&narrow.matches;
+ nav.classList.toggle('show',visible);
+ $('#shade').hidden=!visible;
+ $('#hamb').setAttribute('aria-expanded',String(visible));
+ art.inert=visible;
+ if(open){
+  if(search.value)nav.scrollTop=0;
+  search.focus({preventScroll:true});search.select()
+ }else if(returnFocus)$('#hamb').focus({preventScroll:true})
+}
+function focusSection(heading){
+ heading.tabIndex=-1;
+ heading.focus({preventScroll:true});
+ heading.scrollIntoView()
+}
+function commandLayout(){
+ const headings=art.querySelectorAll('h2');
+ if(!art.querySelector('.jumps')){
+  const jumps=document.createElement('div');
+  jumps.className='compactJumps';
+  for(const i of [1,3,4]){
+   const button=document.createElement('button');
+   button.textContent=headings[i].textContent+' ↓';
+   button.onclick=()=>focusSection(headings[i]);jumps.append(button)
+  }
+  art.querySelector('h1+p').after(jumps)
+ }
+ // The core pages put the default in column two, most reference pages in three.
+ for(const table of art.querySelectorAll('.scroll table')){
+  const names=[...table.querySelectorAll('thead th')].map(e=>e.textContent.trim());
+  const initial=names.findIndex(v=>/^(?:初始值|默认值?|帮助默认值|Default|Reported default|Initial value)$/i.test(v));
+  if(names.length!==3||initial<1)continue;
+  table.classList.add('flagTable');
+  for(const row of table.querySelectorAll('tbody tr')){
+   const value=row.cells[initial];
+   value.classList.add('initial');value.dataset.heading=names[initial];
+   if(value.textContent.trim()==='—')value.classList.add('noValue');
+   row.cells[3-initial].classList.add('meaning')
+  }
+ }
+}
+function route(h){
+ if(!h)return 'rewrite';
+ if(keys.has(h)||sectionsByName.has(h))return h;
+ if(unavailable.has(h)||missingNames.has(h))return 'audit';
+ return resolve.get(h)||null
+}
+function render(target){
+ if(observer)observer.disconnect();
+ let h=typeof target==='string'?target:location.hash.slice(1);
+ if(!route(h)){try{h=decodeURIComponent(h)}catch{}}
+ key=route(h);
+ if(!key){q=h;key='index'}
+ drawer(false);document.documentElement.lang=zh?'zh-CN':'en';
+ $('#skip').textContent=t('跳到正文','Skip to content');
+ $('#hamb').setAttribute('aria-label',t('命令导航','Command navigation'));
+ nav.setAttribute('aria-label',t('搜索与命令列表','Search and commands'));
+ rail.setAttribute('aria-label',t('本页内容','On this page'));
+ search.placeholder=t('搜索命令与全文  /','Search all guides  /');search.setAttribute('aria-label',search.placeholder);
+ $('#lang').textContent=t('English','中文');$('#topIndex').textContent=t('命令索引','Index');$('#topPaths').textContent=t('学习路线','Paths');$('#topLab').textContent=t('对照实验','Lab');$('#topStart').textContent=t('运行示例','Run examples');
+ theme(document.documentElement.dataset.theme);menu();
+ art.className=['index','versions'].includes(key)?'wide':'';rail.hidden=!!art.className;
+ document.querySelectorAll('header a').forEach(a=>a.classList.toggle('current',a.hash==='#'+key&&!a.classList.contains('brand')));
+ if(key==='index')indexPage();
+ else if(key==='lab'){art.innerHTML=D.labGuide[viewLang()];addExamples(art);explore(key,art.querySelector('h2'));moreLab()}
+ else if(key==='glossary'||key==='paths'){art.innerHTML=D[key][viewLang()];addExamples(art)}
+ else if(key==='audit'){
+  audit();
+  if(missingQuery(h))art.querySelector('h1').insertAdjacentHTML('afterend',unresolvedNotice(h))
+ }
+ else if(key==='versions')versions();
+ else if(key==='start')start();
+ else{
+ const r=keys.get(key),v=D.docs[key],id=D.order.indexOf(key);
+ art.innerHTML=`<div class="crumb"><a href="#index">${esc(r.group)}</a><span>/</span><a href="#paths">${t('学习路线','Learning paths')}</a></div>`+v[viewLang()];
+ const presets=D.aliases.filter(a=>a.canonical===r.name&&a.kind==='preset'&&!a.unresolved&&!art.textContent.includes(a.expansion));
+ if(presets.length&&core.has(key))art.querySelectorAll('h2')[3].insertAdjacentHTML('afterend','<p class="tiny">abc.rc · '+presets.map(x=>'<code>'+esc(x.name)+'</code> → <code>'+esc(x.expansion)+'</code>').join('　')+'</p>');
+ if(key==='rewrite'&&!location.hash){
+  art.querySelector('.crumb').insertAdjacentHTML('afterend',`<div class="tiny"><a href="#start">${t('第一次使用 ABC？先跑一个小电路','New to ABC? Run a small circuit first')} →</a></div>`)
+ }
+ if(D.views.zh[key])enhance(key);
+ const img=art.querySelector('img[data-figure]');
+ if(img&&D.figures[viewLang()][key])img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(D.figures[viewLang()][key][0]);
+ enhanceTutorial(key);
+ art.querySelectorAll('pre code.language-abc').forEach((code,i)=>{
+ let test=D.tests.find(x=>x.id==key&&x.example==i+1),pre=code.parentElement,box=document.createElement('div');box.className='sample';pre.replaceWith(box);
+ box.innerHTML=`<div class="toolbar"><div>ABC · ${i+1}/${r.examples}</div><button class="log" aria-expanded="false">${t('查看输出','Show output')} ＋</button><button class="copy">${t('复制','Copy')}</button></div>`;
+ code.innerHTML=esc(test.code).split('\n').map(l=>l.replace(/^(\S+)/,'<span>$1</span>')).join('\n');
+ box.append(pre);
+ const e=document.createElement('div');e.className='result';e.hidden=true;e.innerHTML=`<div>${test.verdict?esc(test.verdict):t('运行结果','Output')}${test.appended?'<br>'+t('附加检查','Extra check')+' · '+esc(test.appended):''}</div><pre>${esc(test.output)}</pre>`;box.append(e);
+ const log=box.querySelector('.log');log.onclick=()=>{e.hidden=!e.hidden;log.setAttribute('aria-expanded',!e.hidden);log.textContent=e.hidden?t('查看输出 ＋','Show output ＋'):t('收起输出 −','Hide output −')};
+ const copy=box.querySelector('.copy');copy.onclick=async()=>{try{await navigator.clipboard.writeText(test.code);copy.textContent=t('已复制','Copied')}catch{let rng=document.createRange();rng.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(rng);copy.textContent=t('已选中','Selected')}setTimeout(()=>copy.textContent=t('复制','Copy'),1600)}
+ });
+
+ let step=i=>D.order[(id+i+D.order.length)%D.order.length];
+ art.insertAdjacentHTML('beforeend',`<div class="foot"><a href="#${step(-1)}">← ${esc(D.docs[step(-1)].name)}</a><a href="#${step(1)}">${esc(D.docs[step(1)].name)} →</a></div>`)
+ }
+ document.title=art.querySelector('h1').textContent+' · ABC Handbook';
+ const sections=[...art.querySelectorAll('h2, h3.experiment')];
+ rail.innerHTML='<strong>'+t('本页内容','On this page')+'</strong>'+sections.map((e,i)=>`<a href="#${key}" class="${e.tagName==='H3'?'sub':''}" data-idx="${i}">${esc([...e.childNodes].filter(n=>n.tagName!=='BUTTON').map(n=>n.textContent).join(''))}</a>`).join('')+`<div class="assets"><a href="#glossary">${t('术语速查','Glossary')}</a><a href="#lab">${t('对照实验','Experiments')}</a></div><div class="assets"><strong>${t('自己试试','Try it yourself')}</strong><button onclick="archive()">↓ examples.zip</button><br><a href="#start">${t('如何运行示例','Run the examples')}</a><a href="#audit">${t("手册说明","About the handbook")}</a></div>`;
+ const toc=[...rail.querySelectorAll('[data-idx]')];toc.forEach((a,i)=>a.onclick=e=>{e.preventDefault();focusSection(sections[i])});
+ observer=new IntersectionObserver(entries=>{for(let item of entries)if(item.isIntersecting)toc.forEach((x,i)=>x.classList.toggle('on',sections[i]===item.target))},{rootMargin:'-10% 0% -65% 0%'});
+ sections.forEach(x=>observer.observe(x));
+ document.querySelectorAll('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+ if(keys.has(key))commandLayout();
+ if(target?.type==='hashchange')art.focus({preventScroll:true});
+ window.scrollTo(0,0);
+ const active=$('#list a.current');
+ if(active&&!search.value.trim()&&(active.offsetTop>nav.scrollTop+nav.clientHeight-90||active.offsetTop<nav.scrollTop+60))nav.scrollTop=Math.max(0,active.offsetTop-140);
+}
+$('#lang').onclick=()=>{
+ const anchors='h2, h3.experiment, .sample, .lab, .flagTable tbody tr, #results tbody tr, details.capture';
+ const entries=[...art.querySelectorAll(anchors)];
+ const prev=entries.findLastIndex(s=>s.offsetHeight&&s.getBoundingClientRect().top<=110);
+ const top=entries[prev]?.getBoundingClientRect().top;
+ const logs=[...art.querySelectorAll('.sample .result')].map(e=>!e.hidden);
+ const expanded=[...art.querySelectorAll('details')].map(e=>e.open);
+ const offsets=[...art.querySelectorAll('pre')].map(e=>[e.scrollLeft,e.scrollTop]);
+ zh=!zh;pref('lang',viewLang());render();
+ art.querySelectorAll('details').forEach((e,i)=>e.open=!!expanded[i]);
+ art.querySelectorAll('.sample .log').forEach((b,i)=>{if(logs[i])b.click()});
+ art.querySelectorAll('pre').forEach((e,i)=>{if(offsets[i])e.scrollTo(...offsets[i])});
+ const translated=art.querySelectorAll(anchors)[prev];
+ if(translated?.offsetHeight)window.scrollBy(0,translated.getBoundingClientRect().top-Math.max(top,-translated.offsetHeight+130));
+};
+$('#skip').onclick=()=>{drawer(false);focusSection(art.querySelector('h1'))};
+$('#hamb').onclick=()=>drawer(!nav.classList.contains('show'),true);
+$('#shade').onclick=()=>drawer(false,true);
+narrow.addEventListener('change',()=>drawer(false));
+nav.onclick=e=>{if(e.target.closest('a'))drawer(false)};
+search.oninput=()=>{menu();nav.scrollTop=0};
+document.addEventListener('keydown',e=>{
+ if(e.isComposing||e.keyCode===229||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='/'&&!e.target.matches('input,select,textarea,[contenteditable]')){
+  e.preventDefault();drawer(true);return
+ }
+ if(e.key==='Escape'&&(nav.contains(e.target)||nav.classList.contains('show'))){
+  e.preventDefault();search.value='';menu();nav.scrollTop=0;
+  if(narrow.matches)drawer(false,true);
+  else if(e.target===search)search.blur();else search.focus();
+  return
+ }
+ if(!nav.contains(e.target))return;
+ if(e.target===search&&e.key==='Enter'){
+  e.preventDefault();
+  const v=search.value.trim().toLowerCase(),token=queryTokens(v)[0];
+  const links=nav.querySelectorAll('#list a');
+  const k=missingQuery(v)||resolve.get(token)||(links.length===1&&links[0].hash.slice(1));
+  if(v&&k){drawer(false);search.blur();go(k)}else openIndex(search.value);
+  return
+ }
+ if(!['ArrowDown','ArrowUp'].includes(e.key))return;
+ const links=[...nav.querySelectorAll('#list a')];
+ if(e.target!==search&&!links.includes(e.target))return;
+ e.preventDefault();
+ const next=e.target===search?(e.key==='ArrowDown'?0:links.length-1):links.indexOf(e.target)+(e.key==='ArrowDown'?1:-1);
+ const dest=links[next]||search;
+ dest.focus({preventScroll:true});
+ if(dest!==search)dest.scrollIntoView({block:'nearest'})
+});
+window.onhashchange=render;render();
+</script></html>

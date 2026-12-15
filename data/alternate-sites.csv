@@ -1,0 +1,4 @@
+﻿name,source,line,guard,group,handler,change_flag
+print_lut,src/map/fpga/fpga.c,70,,FPGA mapping,Fpga_CommandPrintLibrary,0
+read_lut,src/map/fpga/fpga.c,69,,FPGA mapping,Fpga_CommandReadLibrary,0
+scrgen,src/base/cmd/cmd.c,117,else #if defined(WIN32),Basic,CmdCommandScrGenLinux,0

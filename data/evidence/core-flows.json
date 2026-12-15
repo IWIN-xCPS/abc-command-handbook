@@ -1,0 +1,226 @@
+[
+  {
+    "id": "miter",
+    "example": 1,
+    "code": "miter examples/flows/and.blif examples/flows/or.blif\nprint_stats\nsat",
+    "appended": "",
+    "verdict": "The two-input, one-output XOR miter is satisfiable.",
+    "output": "======== ABC command line \"source abc.rc; miter examples/flows/and.blif examples/flows/or.blif; print_stats; sat\"\nLoading resource file \"abc.rc\".\ngate_gate_miter               : i/o =    2/    1  lat =    0  and =      5  lev =  3\nSATISFIABLE    Time =     0.01 sec\n"
+  },
+  {
+    "id": "miter",
+    "example": 2,
+    "code": "miter -i examples/flows/and.blif examples/flows/or.blif\nsat",
+    "appended": "",
+    "verdict": "The AND-to-OR implication has no violating input.",
+    "output": "======== ABC command line \"source abc.rc; miter -i examples/flows/and.blif examples/flows/or.blif; sat\"\nLoading resource file \"abc.rc\".\nUNSATISFIABLE  Time =     0.00 sec\n"
+  },
+  {
+    "id": "sat",
+    "example": 1,
+    "code": "read examples/flows/and.blif\nstrash\nsat\nwrite_cex sat.txt\nprint_status",
+    "appended": "",
+    "verdict": "SAT (status 0). The model written to sat.txt is 11.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/and.blif; strash; sat; write_cex sat.txt; print_status\"\nLoading resource file \"abc.rc\".\nSATISFIABLE    Time =     0.00 sec\nStatus = 0  Frames = -1   Cex is not defined.\n"
+  },
+  {
+    "id": "sat",
+    "example": 2,
+    "code": "miter -i examples/flows/and.blif examples/flows/or.blif\nsat -C 1000\nprint_status",
+    "appended": "",
+    "verdict": "UNSAT (status 1). No assignment violates AND implies OR.",
+    "output": "======== ABC command line \"source abc.rc; miter -i examples/flows/and.blif examples/flows/or.blif; sat -C 1000; print_status\"\nLoading resource file \"abc.rc\".\nUNSATISFIABLE  Time =     0.00 sec\nStatus = 1  Frames = -1   Cex is not defined.\n"
+  },
+  {
+    "id": "prove",
+    "example": 1,
+    "code": "miter examples/flows/and.blif examples/flows/or.blif\nprove -v",
+    "appended": "",
+    "verdict": "The XOR miter is SAT in the first direct solve.",
+    "output": "======== ABC command line \"source abc.rc; miter examples/flows/and.blif examples/flows/or.blif; prove -v\"\nLoading resource file \"abc.rc\".\nRESOURCE LIMITS: Iterations = 6. Rewriting = yes. Fraiging = yes.\nMiter = 5000 (2.0).  Rwr = 3 (1.0).  Fraig = 2 (8.0).  Last = 0.\nITERATION  1 : Confs =   5000. FraigBTL =   2. \nNodes =       5.  Levels =    3.  SAT solving =     0.00 sec\nSATISFIABLE    Time =     0.00 sec\n"
+  },
+  {
+    "id": "prove",
+    "example": 2,
+    "code": "miter -i examples/flows/and.blif examples/flows/or.blif\nprove -r -f\nprint_status",
+    "appended": "",
+    "verdict": "Direct SAT proves the implication miter UNSAT (status 1).",
+    "output": "======== ABC command line \"source abc.rc; miter -i examples/flows/and.blif examples/flows/or.blif; prove -r -f; print_status\"\nLoading resource file \"abc.rc\".\nUNSATISFIABLE  Time =     0.00 sec\nStatus = 1  Frames = -1   Cex is not defined.\n"
+  },
+  {
+    "id": "pdr",
+    "example": 1,
+    "code": "read examples/flows/safe.blif\nstrash\npdr -v -d -I proof.pla\nprint_status",
+    "appended": "",
+    "verdict": "Proved the interlock safe (status 1). The invariant excludes q=r=1 and was written to proof.pla.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/safe.blif; strash; pdr -v -d -I proof.pla; print_status\"\nLoading resource file \"abc.rc\".\nVarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 0. MonoCNF = no. SkipGen = no. SolveAll = no.\nFrame Clauses                                                     Max Queue Flops Cex      Time\n  1 : 0 1                                                                 1     2      0.00 sec\n  2 : 0 0 1                                                               0     2      0.00 sec\nInvariant F[1] : 1 clauses with 2 flops (out of 2) (cex = 0, ave = 2.00)\nVerification of invariant with 1 clauses was successful.  Time =     0.00 sec\nInductive invariant was written into file \"proof.pla\".\nDumped inductive invariant in file \"proof.pla\".\nBlock =    1  Oblig =     1  Clause =     1  Call =     7 (sat=42.9%)  Cex =   0  Start =   0\nSAT solving =     0.00 sec (  0.00 %)\n  unsat     =     0.00 sec (  0.00 %)\n  sat       =     0.00 sec (  0.00 %)\nGeneralize  =     0.00 sec (  0.00 %)\nPush clause =     0.00 sec (  0.00 %)\nTernary sim =     0.00 sec (  0.00 %)\nContainment =     0.00 sec (  0.00 %)\nCNF compute =     0.00 sec (  0.00 %)\nRefinement  =     0.00 sec (  0.00 %)\nTOTAL       =     0.01 sec (100.00 %)\nProperty proved.  Time =     0.02 sec\nStatus = 1  Frames = 1   Cex is not defined.\n"
+  },
+  {
+    "id": "pdr",
+    "example": 2,
+    "code": "read examples/flows/bug.blif\nstrash\npdr\nprint_status",
+    "appended": "",
+    "verdict": "Found a counterexample for output 0 at frame 2 (status 0).",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/bug.blif; strash; pdr; print_status\"\nLoading resource file \"abc.rc\".\nOutput 0 of miter \"pipeline\" was asserted in frame 2.  Time =     0.02 sec\nStatus = 0  Frames = 1   CEX: Po =   0  Frame =   2  FF = 2  PI = 1  Bit =       5  1s =       2 (66.67 %)\n"
+  },
+  {
+    "id": "bmc",
+    "example": 1,
+    "code": "read examples/flows/bug.blif\nstrash\nbmc -F 2 -v\nprint_status",
+    "appended": "",
+    "verdict": "Checked frames 0 and 1 without a witness. Status -1 is inconclusive despite the off-by-one summary.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/bug.blif; strash; bmc -F 2 -v; print_status\"\nLoading resource file \"abc.rc\".\nRunning \"bmc\". AIG:  PI/PO/Reg = 1/1/2.  Node =      1. Lev =     1.\nTime-frames (2):  PI/PO = 2/2.  Node =      0. Lev =     0.  Time =     0.00 sec\nCNF: Variables =      6. Clauses =       5. Literals =        9. Time =     0.01 sec\nSolving output  0 of frame   0 ... \nSolved  1 outputs of frame   0.  Conf =       0. Imp =          3. T =     0.00 sec\nSolving output  0 of frame   1 ... \nSolved  1 outputs of frame   1.  Conf =       0. Imp =          3. T =     0.00 sec\nNo output asserted in 3 frames. Resource limit reached (conf limit 0). Time =     0.01 sec\nStatus = -1  Frames = 2   Cex is not defined.\n"
+  },
+  {
+    "id": "bmc",
+    "example": 2,
+    "code": "read examples/flows/bug.blif\nstrash\nbmc -F 3\nprint_status",
+    "appended": "",
+    "verdict": "Found output 0 asserted at frame 2 (status 0).",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/bug.blif; strash; bmc -F 3; print_status\"\nLoading resource file \"abc.rc\".\nOutput 0 of miter \"pipeline\" was asserted in frame 2. Time =     0.01 sec\nStatus = 0  Frames = 2   CEX: Po =   0  Frame =   2  FF = 2  PI = 1  Bit =       5  1s =       2 (66.67 %)\n"
+  },
+  {
+    "id": "dsec",
+    "example": 1,
+    "code": "read examples/flows/safe.blif\nstrash\nwrite_aiger -s design.aig\ndsec examples/flows/safe.blif design.aig",
+    "appended": "",
+    "verdict": "The BLIF and its named sequential AIGER export are equivalent.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/safe.blif; strash; write_aiger -s design.aig; dsec examples/flows/safe.blif design.aig\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent.  Time =     0.01 sec\n"
+  },
+  {
+    "id": "dsec",
+    "example": 2,
+    "code": "dsec -F 4 examples/flows/safe.blif examples/flows/bug.blif",
+    "appended": "",
+    "verdict": "Simulation distinguishes the interlock from the pipeline.",
+    "output": "======== ABC command line \"source abc.rc; dsec -F 4 examples/flows/safe.blif examples/flows/bug.blif\"\nLoading resource file \"abc.rc\".\nNetworks are NOT EQUIVALENT after simulation.   Time =     0.02 sec\n"
+  },
+  {
+    "id": "gia-cec",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nwrite_aiger -s before.aig\nbalance\n&get\n&cec before.aig",
+    "appended": "",
+    "verdict": "The balanced GIA matches the reference AIGER file.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; write_aiger -s before.aig; balance; &get; &cec before.aig\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent.  Time =     0.02 sec\n"
+  },
+  {
+    "id": "gia-cec",
+    "example": 2,
+    "code": "read examples/flows/and.blif\nstrash\nwrite_aiger and.aig\nread examples/flows/or.blif\nstrash\nwrite_aiger or.aig\n&cec and.aig or.aig",
+    "appended": "",
+    "verdict": "Output pair 0 disproves equivalence of AND and OR.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/and.blif; strash; write_aiger and.aig; read examples/flows/or.blif; strash; write_aiger or.aig; &cec and.aig or.aig\"\nLoading resource file \"abc.rc\".\nDisproved at least one output of the miter (zero-based number 0).\nNetworks are NOT EQUIVALENT.  Time =     0.00 sec\nINPUT: a = 6'h22.  OUTPUT: z = 1'h0 (and), z = 1'h1 (or).\n"
+  },
+  {
+    "id": "read_blif",
+    "example": 1,
+    "code": "read_blif examples/pilot.blif\nprint_stats",
+    "appended": "",
+    "verdict": "Read 14 logic nodes and 19 cubes with 10 inputs and 3 outputs.",
+    "output": "======== ABC command line \"source abc.rc; read_blif examples/pilot.blif; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =    14  edge =     29  cube =    19  lev = 7\n"
+  },
+  {
+    "id": "read_blif",
+    "example": 2,
+    "code": "read_blif -a examples/pilot.blif\nprint_stats\ncec examples/pilot.blif",
+    "appended": "",
+    "verdict": "Direct AIG reading produced 20 AND nodes at level 7. CEC confirmed equivalence.",
+    "output": "======== ABC command line \"source abc.rc; read_blif -a examples/pilot.blif; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nAND nodes =     20.  Estimate =     39.\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "write_blif",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nbalance\nwrite_blif balanced.blif\ncec examples/pilot.blif balanced.blif",
+    "appended": "",
+    "verdict": "CEC confirmed that balanced.blif matches the original.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; balance; write_blif balanced.blif; cec examples/pilot.blif balanced.blif\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent.  Time =     0.01 sec\n"
+  },
+  {
+    "id": "write_blif",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nif -K 4\nwrite_blif lut4.blif\nread_blif lut4.blif\nprint_stats\ncec examples/pilot.blif",
+    "appended": "",
+    "verdict": "The reloaded 4-LUT network has 7 nodes, depth 3 and matches the original.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; if -K 4; write_blif lut4.blif; read_blif lut4.blif; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =     7  edge =     24  cube =    13  lev = 3\nNetworks are equivalent.  Time =     0.01 sec\n"
+  },
+  {
+    "id": "read_aiger",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nwrite_aiger -s named.aig\nread_aiger named.aig\nprint_stats\ncec examples/pilot.blif",
+    "appended": "",
+    "verdict": "The named AIGER file reloads with 20 AND nodes at depth 7 and matches the original.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; write_aiger -s named.aig; read_aiger named.aig; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nnamed                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "read_aiger",
+    "example": 2,
+    "code": "read examples/flows/safe.blif\nstrash\nwrite_aiger -s state.aig\nread_aiger state.aig\nprint_stats\npdr",
+    "appended": "",
+    "verdict": "Two latches survive the round trip. PDR proves the safety property.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/safe.blif; strash; write_aiger -s state.aig; read_aiger state.aig; print_stats; pdr\"\nLoading resource file \"abc.rc\".\nstate                         : i/o =    1/    1  lat =    2  and =      3  lev =  1\nInvariant F[1] : 1 clauses with 2 flops (out of 2) (cex = 0, ave = 2.00)\nVerification of invariant with 1 clauses was successful.  Time =     0.00 sec\nProperty proved.  Time =     0.01 sec\n"
+  },
+  {
+    "id": "write_aiger",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nbalance\nwrite_aiger -s optimized.aig\ncec examples/pilot.blif optimized.aig",
+    "appended": "",
+    "verdict": "CEC matches the named optimized AIGER export to the BLIF reference.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; balance; write_aiger -s optimized.aig; cec examples/pilot.blif optimized.aig\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent.  Time =     0.01 sec\n"
+  },
+  {
+    "id": "write_aiger",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nwrite_aiger unnamed.aig\nread_aiger unnamed.aig\nprint_stats\ncec -n examples/pilot.blif",
+    "appended": "",
+    "verdict": "The unnamed AIG retains 20 AND nodes. Positional CEC confirms equivalence.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; write_aiger unnamed.aig; read_aiger unnamed.aig; print_stats; cec -n examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nunnamed                       : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "read_verilog",
+    "example": 1,
+    "code": "read_verilog examples/flows/and.v\nprint_stats\ncec examples/flows/and.blif",
+    "appended": "",
+    "verdict": "Loaded gate2 with one node and verified it against the BLIF AND.",
+    "output": "======== ABC command line \"source abc.rc; read_verilog examples/flows/and.v; print_stats; cec examples/flows/and.blif\"\nLoading resource file \"abc.rc\".\ngate2                         : i/o =    2/    1  lat =    0  nd =     1  edge =      2  aig  =     1  lev = 1\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "read_verilog",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nwrite_verilog net.v\nread_verilog net.v\nstrash\nprint_stats\ncec examples/pilot.blif",
+    "appended": "",
+    "verdict": "The exported Verilog reloads to 20 AND nodes at depth 7 and matches the original.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; write_verilog net.v; read_verilog net.v; strash; print_stats; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  and =     20  lev =  7\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "write_verilog",
+    "example": 1,
+    "code": "read examples/pilot.blif\nstrash\nwrite_verilog network.v\nread_verilog network.v\ncec examples/pilot.blif",
+    "appended": "",
+    "verdict": "The regular Verilog export passes CEC after reloading.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; write_verilog network.v; read_verilog network.v; cec examples/pilot.blif\"\nLoading resource file \"abc.rc\".\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n"
+  },
+  {
+    "id": "write_verilog",
+    "example": 2,
+    "code": "read examples/pilot.blif\nstrash\nif -K 4\nwrite_verilog -K 4 lut.v\nprint_stats",
+    "appended": "",
+    "verdict": "The mapped network has 7 nodes at depth 3. The file contains seven lut4 instances.",
+    "output": "======== ABC command line \"source abc.rc; read examples/pilot.blif; strash; if -K 4; write_verilog -K 4 lut.v; print_stats\"\nLoading resource file \"abc.rc\".\npilot                         : i/o =   10/    3  lat =    0  nd =     7  edge =     24  aig  =    22  lev = 3\n"
+  },
+  {
+    "id": "write_cnf",
+    "example": 1,
+    "code": "read examples/flows/and.blif\nstrash\nwrite_cnf -v gate.cnf\nsat",
+    "appended": "",
+    "verdict": "The exported 5-variable, 5-clause formula is satisfiable. The network SAT result agrees.",
+    "output": "======== ABC command line \"source abc.rc; read examples/flows/and.blif; strash; write_cnf -v gate.cnf; sat\"\nLoading resource file \"abc.rc\".\ngate            : pi =     2  po =     1  and =       1  lev =   1\nCNF stats: Vars =      5. Clauses =       5. Literals =        9.   Time =     0.01 sec\nSATISFIABLE    Time =     0.00 sec\n"
+  },
+  {
+    "id": "write_cnf",
+    "example": 2,
+    "code": "miter -i examples/flows/and.blif examples/flows/or.blif\nwrite_cnf -f -v implication.cnf\nsat",
+    "appended": "",
+    "verdict": "The exported 5-variable, 7-clause implication formula is unsatisfiable. The network SAT result agrees.",
+    "output": "======== ABC command line \"source abc.rc; miter -i examples/flows/and.blif examples/flows/or.blif; write_cnf -f -v implication.cnf; sat\"\nLoading resource file \"abc.rc\".\ngate_gate_miter : pi =     2  po =     1  and =       3  lev =   2\nCNF stats: Vars =      5. Clauses =       7. Literals =       15.   Time =     0.00 sec\nUNSATISFIABLE  Time =     0.00 sec\n"
+  }
+]

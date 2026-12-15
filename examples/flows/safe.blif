@@ -1,0 +1,12 @@
+.model interlock
+.inputs en
+.outputs bad
+.latch nq q 0
+.latch nr r 0
+.names en r nq
+10 1
+.names en q nr
+00 1
+.names q r bad
+11 1
+.end

@@ -1,0 +1,108 @@
+.model adder8
+.inputs c0 a0 b0 a1 b1 a2 b2 a3 b3 a4 b4 a5 b5 a6 b6 a7 b7
+.outputs s0 s1 s2 s3 s4 s5 s6 s7 c8
+.names a0 b0 p0
+01 1
+10 1
+.names p0 c0 s0
+01 1
+10 1
+.names a0 b0 g0
+11 1
+.names p0 c0 t0
+11 1
+.names g0 t0 c1
+1- 1
+-1 1
+.names a1 b1 p1
+01 1
+10 1
+.names p1 c1 s1
+01 1
+10 1
+.names a1 b1 g1
+11 1
+.names p1 c1 t1
+11 1
+.names g1 t1 c2
+1- 1
+-1 1
+.names a2 b2 p2
+01 1
+10 1
+.names p2 c2 s2
+01 1
+10 1
+.names a2 b2 g2
+11 1
+.names p2 c2 t2
+11 1
+.names g2 t2 c3
+1- 1
+-1 1
+.names a3 b3 p3
+01 1
+10 1
+.names p3 c3 s3
+01 1
+10 1
+.names a3 b3 g3
+11 1
+.names p3 c3 t3
+11 1
+.names g3 t3 c4
+1- 1
+-1 1
+.names a4 b4 p4
+01 1
+10 1
+.names p4 c4 s4
+01 1
+10 1
+.names a4 b4 g4
+11 1
+.names p4 c4 t4
+11 1
+.names g4 t4 c5
+1- 1
+-1 1
+.names a5 b5 p5
+01 1
+10 1
+.names p5 c5 s5
+01 1
+10 1
+.names a5 b5 g5
+11 1
+.names p5 c5 t5
+11 1
+.names g5 t5 c6
+1- 1
+-1 1
+.names a6 b6 p6
+01 1
+10 1
+.names p6 c6 s6
+01 1
+10 1
+.names a6 b6 g6
+11 1
+.names p6 c6 t6
+11 1
+.names g6 t6 c7
+1- 1
+-1 1
+.names a7 b7 p7
+01 1
+10 1
+.names p7 c7 s7
+01 1
+10 1
+.names a7 b7 g7
+11 1
+.names p7 c7 t7
+11 1
+.names g7 t7 c8
+1- 1
+-1 1
+.end

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 231" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Two cascaded AND2 cells versus one AND3 in the teaching library</title>
+<rect width="640" height="231" rx="9" fill="#f4f8fd"/>
+<text x="28" y="29" text-anchor="start" font-weight="700" fill="#142f4b" font-size="17">Three-input AND · equal arrivals</text>
+<text x="444" y="29" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="17">Area</text>
+<text x="557" y="29" text-anchor="middle" font-weight="700" fill="#007261" font-size="17">Delay</text>
+<path d="M24 130H616 M374 16V213" fill="none" stroke="#dae5f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M49 61H99 M49 81H99 M190 71H243 M49 109H218V91H243 M334 81H358" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M49 154H243 M49 174H243 M49 194H243 M334 174H358" fill="none" stroke="#718ca7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="32" y="66" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">a</text>
+<text x="32" y="86" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">b</text>
+<text x="32" y="114" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">c</text>
+<text x="32" y="159" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">a</text>
+<text x="32" y="179" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">b</text>
+<text x="32" y="199" text-anchor="middle" font-weight="550" fill="#142f4b" font-size="16">c</text>
+<rect x="99.5" y="50.0" width="91" height="42" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="145" y="76.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">AND2</text>
+<rect x="243.5" y="60.0" width="91" height="42" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#e5efff"/>
+<text x="289" y="86.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">AND2</text>
+<rect x="243.5" y="143.0" width="91" height="62" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="289" y="179.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">AND3</text>
+<text x="444" y="70" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">1.5 + 1.5</text>
+<text x="444" y="99" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="21">3.00</text>
+<text x="444" y="181" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="21">2.00</text>
+<text x="557" y="70" text-anchor="middle" font-weight="550" fill="#506d85" font-size="15">1.0 + 1.0</text>
+<text x="557" y="99" text-anchor="middle" font-weight="700" fill="#007261" font-size="21">2.00</text>
+<text x="557" y="181" text-anchor="middle" font-weight="700" fill="#007261" font-size="21">1.30</text>
+</svg>

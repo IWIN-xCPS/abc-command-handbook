@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip -text
+*.patch -text
+*.svg text eol=lf
+*.blif text eol=lf
+*.genlib text eol=lf

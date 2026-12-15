@@ -1,0 +1,43 @@
+%ufar~--adder~把加法器也纳入抽象范围~Include adders among the operators to abstract
+%ufar~--allwb~初始时展开所有运算的具体逻辑，跳过初始抽象~Start with concrete logic for all operators and skip initial abstraction
+%ufar~--cbawb~根据反例选择要展开的运算~Use counterexamples to select operators to make concrete
+%ufar~--cexmin~缩减反例~Minimize counterexamples
+%ufar~--crossonly~仅在比较电路左右锥之间建立未解释函数对~Restrict uninterpreted function pairs to opposite sides of the miter
+%ufar~--crossstats~输出左右锥及共享部分的乘法器计数后退出。需要保留两个输出~Count multipliers in each cone and their intersection, then exit. Requires two outputs
+%ufar~--dump str~指定设计导出的文件名~Name the output design file
+%ufar~--dump-abs str~指定抽象设计的输出文件~Name the abstract design output
+%ufar~--dump-first-aig str~写出首个按位展开的 AIG 后退出~Write the first bit-blasted AIG and exit
+%ufar~--dump-log str~把状态日志写到指定文件~Write a status log to the specified file
+%ufar~--dump_states str~指定状态输出文件~Name the state output file
+%ufar~--exp int~设置实验模式编号~Select an experimental mode
+%ufar~--grey~加入部分具体化的约束~Enable grey-box constraints
+%ufar~--grey2 float~设置部分具体化的阈值~Set the grey-box threshold
+%ufar~--initallpairs num~运算数不超过给定值时预先加入所有兼容对，0 表示关闭~Seed all compatible pairs up to this operator count. Zero disables seeding
+%ufar~--initnear num~从离输出最近的若干乘法器中预选配对~Seed pairs among up to this many multipliers nearest the outputs
+%ufar~--lazysim~按仿真结果选择要加入的函数对~Select function pairs using simulation
+%ufar~--miter~翻转是否构造比较电路。指定此项会关闭默认的输出比较~Toggle construction of a comparison miter. Passing this flag disables the default comparison
+%ufar~--norm~规范化数据类型~Normalize data types
+%ufar~--onewb int~设置单个运算具体化的策略~Select a strategy for making one operator concrete at a time
+%ufar~--pba_uif~根据证明细化函数对~Refine function pairs using proof information
+%ufar~--pbacex~结合证明与反例进行细化~Combine proof information with counterexamples
+%ufar~--pbasim~结合证明与仿真进行细化~Combine proof information with simulation
+%ufar~--profile~打印各阶段耗时分布~Report time spent by stage
+%ufar~--read_states str~从文件读取状态~Read states from a file
+%ufar~--satmin~在基于证明的抽象中使用 SAT 最小化~Use SAT minimization during proof-based abstraction
+%ufar~--seq num~设置向前回看的时间帧数，0 表示关闭时序抽象~Set the number of look-back frames. Zero disables sequential UIF
+%ufar~--sim str~传入仿真配置~Supply the simulation configuration
+%ufar~--syn~使用简单逻辑综合~Enable simple logic synthesis
+%ufar~--timeout num~限制运行时间，单位为秒~Set the timeout in seconds
+%ufar~--under num~尝试指定规模的欠近似~Try an under-approximation of the specified size
+%ufar~-v num~设置日志详细级别~Set the verbosity level
+espresso~-d~开启调试输出~Enable debugging
+espresso~-e opt~选择化简选项，例如 `fast` 或 `strong`~Choose a minimization option such as `fast` or `strong`
+espresso~-o type~选择输出格式，例如 `f`、`fd` 或 `eqntott`~Select an output format such as `f`, `fd` or `eqntott`
+espresso~-r n-m~限制子命令处理的范围。`d1merge` 和 `minterms` 按变量编号，`opoall` 按输出编号，从 0 开始~Limit the zero-based variable range for `d1merge` and `minterms` or output range for `opoall`
+espresso~-s~显示简短的运行摘要~Print a short execution summary
+espresso~-t~打印较详细的运行过程~Trace the steps of the computation
+espresso~-x~跳过解的输出~Suppress printing the solution
+espresso~-v type~选择详细调试信息的类别~Select a category of verbose diagnostics
+espresso~-D cmd~选择子命令，例如 `exact` 做精确化简，`verify` 比较两个文件，`stats` 打印统计~Select a subcommand such as `exact` for exact minimization, `verify` to compare two files or `stats` for statistics
+espresso~-h~列出用法、子命令和可选策略~List usage, subcommands and strategy choices
+espresso~-S n~选择子命令的策略。对 `opoall`，0 为常规化简，1 为精确化简~Choose a strategy specific to the subcommand. For `opoall`, 0 selects ordinary minimization and 1 selects exact minimization

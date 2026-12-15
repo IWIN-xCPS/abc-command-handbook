@@ -1,0 +1,70 @@
+﻿stem,count,targets,paths,review
+addbuffs,2,addbuffs,commands/aig/addbuffs.md commands/misc/addbuffs.md,merge
+addflop,2,&addflop addflop,commands/aig/addflop.md commands/gia/addflop.md,separate
+aigaug,2,aigaug,commands/aig/aigaug.md commands/misc/aigaug.md,merge
+append,2,&append append,commands/gia/append.md commands/misc/append.md,separate
+atmap,2,atmap,commands/mapping/atmap.md commands/optimization/atmap.md,merge
+b,2,&b balance,commands/aig/b.md commands/gia/b.md,separate
+bidec,2,&bidec bidec,commands/gia/bidec.md commands/optimization/bidec.md,separate
+bseval,2,bseval,commands/aig/bseval.md commands/misc/bseval.md,merge
+cascade,2,cascade,commands/aig/cascade.md commands/optimization/cascade.md,merge
+clockgate,2,clockgate,commands/misc/clockgate.md commands/optimization/clockgate.md,merge
+cof,2,&cof cof,commands/aig/cof.md commands/gia/cof.md,separate
+collapse,2,collapse,commands/aig/collapse.md commands/optimization/collapse.md,merge
+cone,2,&cone cone,commands/gia/cone.md commands/misc/cone.md,separate
+dc2,3,&dc2 dc2,commands/aig/dc2.md commands/gia/dc2.md commands/optimization/dc2.md,split+merge
+dch,3,&dch dch,commands/aig/dch.md commands/gia/dch.md commands/optimization/dch.md,split+merge
+dchoice,2,dchoice,commands/aig/dchoice.md commands/optimization/dchoice.md,merge
+demiter,2,&demiter demiter,commands/aig/demiter.md commands/gia/demiter.md,separate
+dfraig,2,dfraig,commands/aig/dfraig.md commands/optimization/dfraig.md,merge
+dress,2,dress,commands/aig/dress.md commands/optimization/dress.md,merge
+dsd,2,&dsd dsd,commands/gia/dsd.md commands/misc/dsd.md,separate
+dump_equiv,2,dump_equiv,commands/aig/dump_equiv.md commands/optimization/dump_equiv.md,merge
+extract,2,&extract extract,commands/gia/extract.md commands/optimization/extract.md,separate
+fraig,3,&fraig fraig,commands/aig/fraig.md commands/gia/fraig.md commands/optimization/fraig.md,split+merge
+fraig_clean,2,fraig_clean,commands/aig/fraig_clean.md commands/optimization/fraig_clean.md,merge
+fraig_restore,2,fraig_restore,commands/aig/fraig_restore.md commands/optimization/fraig_restore.md,merge
+fraig_store,2,fraig_store,commands/aig/fraig_store.md commands/optimization/fraig_store.md,merge
+fraig_sweep,2,fraig_sweep,commands/aig/fraig_sweep.md commands/optimization/fraig_sweep.md,merge
+fraig_trust,2,fraig_trust,commands/aig/fraig_trust.md commands/optimization/fraig_trust.md,merge
+fx,2,&fx fx,commands/gia/fx.md commands/optimization/fx.md,separate
+if,2,&if if,commands/gia/if.md commands/mapping/if.md,separate
+ifraig,2,ifraig,commands/aig/ifraig.md commands/optimization/ifraig.md,merge
+load,2,&load load,commands/aig/load.md commands/gia/load.md,separate
+lutcas,2,lutcas,commands/aig/lutcas.md commands/optimization/lutcas.md,merge
+lutcasdec,2,lutcasdec,commands/aig/lutcasdec.md commands/optimization/lutcasdec.md,merge
+lutmin,2,lutmin,commands/aig/lutmin.md commands/optimization/lutmin.md,merge
+lutpack,2,lutpack,commands/aig/lutpack.md commands/optimization/lutpack.md,merge
+mfs,2,&mfs mfs,commands/gia/mfs.md commands/optimization/mfs.md,separate
+miter,2,&miter miter,commands/gia/miter.md commands/misc/miter.md,separate
+multi,2,multi,commands/aig/multi.md commands/misc/multi.md,merge
+mux_struct,2,mux_struct,commands/aig/mux_struct.md commands/misc/mux_struct.md,merge
+orchestrate,2,orchestrate,commands/misc/orchestrate.md commands/optimization/orchestrate.md,merge
+pfan,2,&pfan print_fanio,commands/gia/pfan.md commands/misc/pfan.md,separate
+ps,2,&ps print_stats,commands/gia/ps.md commands/misc/ps.md,separate
+qbf,2,&qbf qbf,commands/aig/qbf.md commands/gia/qbf.md,separate
+read,2,&read read,commands/gia/read.md commands/io/read.md,separate
+read_blif,2,&read_blif read_blif,commands/gia/read_blif.md commands/io/read_blif.md,separate
+read_mm,2,&read_mm read_mm,commands/gia/read_mm.md commands/io/read_mm.md,separate
+restructure,2,?restructure,commands/aig/restructure.md commands/optimization/restructure.md,hold
+resub,2,&resub resub,commands/aig/resub.md commands/gia/resub.md,separate
+resyn3,2,&resyn3 resyn3,commands/gia/resyn3.md commands/optimization/resyn3.md,separate
+retime,2,&retime retime,commands/gia/retime.md commands/optimization/retime.md,separate
+rewire,2,&rewire rewire,commands/aig/rewire.md commands/gia/rewire.md,separate
+satclp,2,&satclp satclp,commands/gia/satclp.md commands/misc/satclp.md,separate
+save,2,&save save,commands/gia/save.md commands/mapping/save.md,separate
+show,2,&show show,commands/gia/show.md commands/misc/show.md,separate
+speedup,2,&speedup speedup,commands/gia/speedup.md commands/optimization/speedup.md,separate
+st,2,&st strash,commands/aig/st.md commands/gia/st.md,separate
+sweep,2,&sweep sweep,commands/aig/sweep.md commands/gia/sweep.md,separate
+topand,2,&topand topand,commands/gia/topand.md commands/misc/topand.md,separate
+trace,2,&trace trace,commands/gia/trace.md commands/misc/trace.md,separate
+trim,2,&trim trim,commands/gia/trim.md commands/misc/trim.md,separate
+undo,2,&undo undo,commands/gia/undo.md commands/misc/undo.md,separate
+unmap,2,&unmap unmap,commands/gia/unmap.md commands/mapping/unmap.md,separate
+varmin,2,varmin,commands/aig/varmin.md commands/optimization/varmin.md,merge
+write,2,&write write,commands/gia/write.md commands/io/write.md,separate
+write_cnf,2,&write_cnf write_cnf,commands/gia/write_cnf.md commands/io/write_cnf.md,separate
+write_mm,2,&write_mm write_mm,commands/gia/write_mm.md commands/io/write_mm.md,separate
+write_truth,2,&write_truth write_truth,commands/gia/write_truth.md commands/io/write_truth.md,separate
+xec,2,xec,commands/aig/xec.md commands/optimization/xec.md,merge

@@ -1,0 +1,828 @@
+﻿name,id,group,tier,batch,kind,alternate_names,registration,implementation
+%abs,word-abs,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L86,src/base/wlc/wlcCom.c#L805
+%abs2,word-abs2,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L88,src/base/wlc/wlcCom.c#L935
+%blast,word-blast,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L91,src/base/wlc/wlcCom.c#L1170
+%blastmem,word-blastmem,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L92,src/base/wlc/wlcCom.c#L1404
+%collapse,word-collapse,Word level,B,6,builtin,,src/base/wln/wlnCom.c#L59,src/base/wln/wlnCom.c#L212
+%cone,word-cone,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L85,src/base/wlc/wlcCom.c#L538
+%gen,word-gen,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L83,src/base/wlc/wlcCom.c#L322
+%graft,word-graft,Word level,B,6,builtin,,src/base/wln/wlnCom.c#L57,src/base/wln/wlnCom.c#L102
+%hierarchy,word-hierarchy,Word level,B,6,builtin,,src/base/wln/wlnCom.c#L58,src/base/wln/wlnCom.c#L159
+%memabs,word-memabs,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L89,src/base/wlc/wlcCom.c#L1049
+%memabs2,word-memabs2,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L90,src/base/wlc/wlcCom.c#L1113
+%pdra,word-pdra,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L87,src/base/wlc/wlcCom.c#L626
+%print,word-print,Word level,B,6,builtin,,src/base/wln/wlnCom.c#L61,src/base/wln/wlnCom.c#L282
+%profile,word-profile,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L95,src/base/wlc/wlcCom.c#L1583
+%ps,word-ps,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L84,src/base/wlc/wlcCom.c#L449
+%read,word-read,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L81,src/base/wlc/wlcCom.c#L152
+%retime,word-retime,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L94,src/base/wlc/wlcCom.c#L1496
+%short_names,word-short_names,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L96,src/base/wlc/wlcCom.c#L1627
+%show,word-show,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L97,src/base/wlc/wlcCom.c#L1671
+%test,word-test,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L98,src/base/wlc/wlcCom.c#L2090
+%ufar,word-ufar,Word level,B,6,builtin,,src/opt/ufar/UfarCmd.cpp#L308,src/opt/ufar/UfarCmd.cpp#L519
+%write,word-write,Word level,B,6,builtin,,src/base/wlc/wlcCom.c#L82,src/base/wlc/wlcCom.c#L242
+&abs,gia-abs,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L98,src/opt/abs2/abs2Cmd.c#L44
+&abs_create,gia-abs_create,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L100,src/base/abcc/abcAbstract.c#L1377
+&abs_derive,gia-abs_derive,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L101,src/base/abcc/abcAbstract.c#L1449
+&abs_refine,gia-abs_refine,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L102,src/base/abcc/abcAbstract.c#L1505
+&acec,gia-acec,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L131,src/base/abcc/abcCec.c#L3970
+&acec2,gia-acec2,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L132,src/base/abcc/abcCec.c#L4631
+&add1hot,gia-add1hot,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L129,src/base/abcc/abcSeq.c#L3538
+&addflop,gia-addflop,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L142,src/base/abcc/abcSeq.c#L4824
+&adv_sim_gen,gia-adv_sim_gen,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L115,src/base/abcc/abcSim.c#L2586
+&andcare,gia-andcare,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L171,src/base/abcc/abcNet.c#L5051
+&anorm,gia-anorm,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L79,src/base/abcc/abcArith.c#L508
+&append,gia-append,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L162,src/base/abcc/abcNet.c#L4266
+&atree,gia-atree,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L76,src/base/abcc/abcArith.c#L342
+&atree2,gia-atree2,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L77,src/base/abcc/abcArith.c#L1340
+&b,gia-b,ABC9,B,0,builtin,,src/base/abcc/abcRewrite.c#L130,src/base/abcc/abcRewrite.c#L2520
+&back_reach,gia-back_reach,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L121,src/base/abcc/abcVerify.c#L3255
+&bcore,gia-bcore,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L146,src/base/abcc/abcVerify.c#L5190
+&bidec,gia-bidec,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L158,src/base/abcc/abcLogic.c#L4139
+&blut,gia-blut,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L131,src/base/abcc/abcRewrite.c#L2606
+&bmc,gia-bmc,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L140,src/base/abcc/abcVerify.c#L4694
+&bmc3,gia-bmc3,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L142,src/base/abcc/abcVerify.c#L4835
+&bmci,gia-bmci,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L148,src/base/abcc/abcVerify.c#L5417
+&bmcs,gia-bmcs,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L141,src/base/abcc/abcVerify.c#L4945
+&bmiter,gia-bmiter,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L133,src/base/abcc/abcCec.c#L4191
+&brecover,gia-brecover,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L134,src/base/abcc/abcCec.c#L4277
+&bsfind,gia-bsfind,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L90,src/base/abcc/abcArith.c#L1247
+&catbtor,gia-catbtor,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L103,src/base/abcc/abcIo.c#L2065
+&cec,gia-cec,ABC9,B,0,builtin,,src/base/abcc/abcCec.c#L120,src/base/abcc/abcCec.c#L2490
+&cexinfo,gia-cexinfo,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L119,src/base/abcc/abcSim.c#L2923
+&cfraig,gia-cfraig,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L131,src/base/abcc/abcSweep.c#L3174
+&cfs,gia-cfs,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L127,src/base/abcc/abcSim.c#L3725
+&chainbmc,gia-chainbmc,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L145,src/base/abcc/abcVerify.c#L5104
+&choice,gia-choice,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L129,src/base/abcc/abcSweep.c#L2796
+&cof,gia-cof,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L157,src/base/abcc/abcNet.c#L3808
+&cofs,gia-cofs,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L158,src/base/abcc/abcNet.c#L3931
+&compare,gia-compare,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L127,src/base/abcc/abcCec.c#L3619
+&compress2rs,gia-compress2rs,Scripts,B,2,script,,abc.rc#L139,abc.rc#L139
+&compress3rs,gia-compress3rs,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L126,src/base/abcc/abcRewrite.c#L2290
+&cone,gia-cone,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L165,src/base/abcc/abcNet.c#L4489
+&cuts,gia-cuts,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L174,src/base/abcc/abcLogic.c#L5682
+&cycle,gia-cycle,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L141,src/base/abcc/abcSeq.c#L4761
+&dc2,gia-dc2,ABC9,B,0,builtin,,src/base/abcc/abcRewrite.c#L127,src/base/abcc/abcRewrite.c#L2392
+&dc3,gia-dc3,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L128,src/base/abcc/abcRewrite.c#L2337
+&dc3old,gia-dc3old,Scripts,B,2,script,,abc.rc#L127,abc.rc#L127
+&dc4,gia-dc4,Scripts,B,2,script,,abc.rc#L128,abc.rc#L128
+&dch,gia-dch,ABC9,A,0,builtin,,src/base/abcc/abcSweep.c#L140,src/base/abcc/abcSweep.c#L3996
+&dch2,gia-dch2,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L141,src/base/abcc/abcSweep.c#L3919
+&decla,gia-decla,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L80,src/base/abcc/abcArith.c#L558
+&decpla,gia-decpla,ABC9,B,6,builtin,,src/bool/decpla/decplaCom.c#L157,src/bool/decpla/decplaCom.c#L27
+&deepsyn,gia-deepsyn,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L149,src/base/abcc/abcRewrite.c#L4947
+&demiter,gia-demiter,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L130,src/base/abcc/abcCec.c#L3871
+&dfs,gia-dfs,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L160,src/base/abcc/abcNet.c#L4128
+&dg,gia-dg,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L163,src/base/abcc/abcLogic.c#L4578
+&dg2,gia-dg2,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L164,src/base/abcc/abcLogic.c#L4652
+&divide,gia-divide,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L172,src/base/abcc/abcNet.c#L5111
+&drf,gia-drf,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L139,src/base/abcc/abcRewrite.c#L3124
+&drw,gia-drw,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L136,src/base/abcc/abcRewrite.c#L3071
+&drwsat,gia-drwsat,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L137,src/base/abcc/abcRewrite.c#L2968
+&dsd,gia-dsd,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L157,src/base/abcc/abcLogic.c#L4087
+&dsdb,gia-dsdb,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L162,src/base/abcc/abcLogic.c#L4454
+&dsdinfo,gia-dsdinfo,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L172,src/base/abcc/abcLogic.c#L5355
+&edge,gia-edge,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L127,src/base/abcc/abcMapLut.c#L5439
+&embed,gia-embed,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L89,src/base/abcc/abcMapCell.c#L1791
+&enable,gia-enable,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L132,src/base/abcc/abcSeq.c#L3758
+&equiv,gia-equiv,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L125,src/base/abcc/abcSweep.c#L2228
+&equiv2,gia-equiv2,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L126,src/base/abcc/abcSweep.c#L2346
+&equiv3,gia-equiv3,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L127,src/base/abcc/abcSweep.c#L2489
+&equiv_filter,gia-equiv_filter,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L137,src/base/abcc/abcSweep.c#L3681
+&equiv_mark,gia-equiv_mark,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L136,src/base/abcc/abcSweep.c#L3616
+&era,gia-era,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L118,src/base/abcc/abcSim.c#L2833
+&eslim,gia-eslim,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L82,src/base/abcc/abcResub.c#L1807
+&eslim2,gia-eslim2,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L83,src/base/abcc/abcResub.c#L2172
+&esop,gia-esop,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L168,src/base/abcc/abcLogic.c#L4981
+&exmap,gia-exmap,ABC9,B,6,builtin,,src/base/abcc/abcExact.c#L81,src/base/abcc/abcExact.c#L2551
+&exorcism,gia-exorcism,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L169,src/base/abcc/abcLogic.c#L5028
+&extract,gia-extract,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L160,src/base/abcc/abcLogic.c#L4287
+&fadds,gia-fadds,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L75,src/base/abcc/abcArith.c#L200
+&false,gia-false,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L109,src/base/abcc/abcMapLut.c#L2625
+&fftest,gia-fftest,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L120,src/base/abcc/abcSim.c#L2976
+&filter,gia-filter,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L134,src/base/abcc/abcSweep.c#L3471
+&fla,gia-fla,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L99,src/base/abcc/abcAbstract.c#L1827
+&fla_gla,gia-fla_gla,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L110,src/base/abcc/abcAbstract.c#L2553
+&flow,gia-flow,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L110,src/base/abcc/abcMapLut.c#L2703
+&flow2,gia-flow2,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L111,src/base/abcc/abcMapLut.c#L2784
+&flow3,gia-flow3,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L112,src/base/abcc/abcMapLut.c#L2870
+&force,gia-force,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L88,src/base/abcc/abcMapCell.c#L1727
+&fraig,gia-fraig,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L130,src/base/abcc/abcSweep.c#L2858
+&frames,gia-frames,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L130,src/base/abcc/abcSeq.c#L3584
+&funabs,gia-funabs,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L171,src/base/abcc/abcLogic.c#L5237
+&funtrace,gia-funtrace,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L173,src/base/abcc/abcLogic.c#L5468
+&fx,gia-fx,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L159,src/base/abcc/abcLogic.c#L4195
+&fx_,gia-fx_,Scripts,B,2,script,,abc.rc#L126,abc.rc#L126
+&gen,gia-gen,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L88,src/base/abcc/abcGen.c#L2013
+&gen_hie,gia-gen_hie,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L89,src/base/abcc/abcGen.c#L2151
+&genadder,gia-genadder,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L85,src/base/abcc/abcArith.c#L909
+&gencex,gia-gencex,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L128,src/base/abcc/abcSim.c#L3850
+&gencomp,gia-gencomp,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L82,src/base/abcc/abcArith.c#L696
+&genlutcas,gia-genlutcas,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L86,src/base/abcc/abcGen.c#L1869
+&genmux,gia-genmux,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L91,src/base/abcc/abcGen.c#L2308
+&genneuron,gia-genneuron,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L84,src/base/abcc/abcArith.c#L826
+&genprefix,gia-genprefix,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L86,src/base/abcc/abcArith.c#L985
+&genqbf,gia-genqbf,ABC9,B,6,builtin,,src/base/abcc/abcAbstract.c#L97,src/base/abcc/abcAbstract.c#L1257
+&genrel,gia-genrel,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L90,src/base/abcc/abcGen.c#L2211
+&gensorter,gia-gensorter,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L83,src/base/abcc/abcArith.c#L765
+&get,gia-get,ABC9,B,0,builtin,,src/base/abcc/abcIo.c#L82,src/base/abcc/abcIo.c#L901
+&gla,gia-gla,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L106,src/base/abcc/abcAbstract.c#L1927
+&gla_derive,gia-gla_derive,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L103,src/base/abcc/abcAbstract.c#L1586
+&gla_fla,gia-gla_fla,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L111,src/base/abcc/abcAbstract.c#L2604
+&gla_refine,gia-gla_refine,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L104,src/base/abcc/abcAbstract.c#L1650
+&gla_shrink,gia-gla_shrink,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L105,src/base/abcc/abcAbstract.c#L1737
+&gla_vta,gia-gla_vta,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L109,src/base/abcc/abcAbstract.c#L2484
+&glucose,gia-glucose,ABC9,B,6,builtin,,src/sat/glucose/AbcGlucoseCmd.cpp#L60,src/sat/glucose/AbcGlucoseCmd.cpp#L78
+&glucose2,gia-glucose2,ABC9,B,6,builtin,,src/sat/glucose2/AbcGlucoseCmd2.cpp#L60,src/sat/glucose2/AbcGlucoseCmd2.cpp#L78
+&gprove,gia-gprove,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L134,src/base/abcc/abcVerify.c#L3967
+&homoqbf,gia-homoqbf,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L92,src/base/abcc/abcSat.c#L2090
+&icec,gia-icec,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L121,src/base/abcc/abcCec.c#L3070
+&icheck,gia-icheck,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L147,src/base/abcc/abcVerify.c#L5319
+&if,gia-if,ABC9,A,0,builtin,,src/base/abcc/abcMapLut.c#L113,src/base/abcc/abcMapLut.c#L2966
+&if2,gia-if2,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L116,src/base/abcc/abcMapLut.c#L3838
+&if2old,gia-if2old,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L119,src/base/abcc/abcMapLut.c#L4088
+&if3,gia-if3,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L117,src/base/abcc/abcMapLut.c#L4062
+&if4,gia-if4,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L118,src/base/abcc/abcMapLut.c#L4072
+&iff,gia-iff,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L114,src/base/abcc/abcMapLut.c#L3690
+&iiff,gia-iiff,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L115,src/base/abcc/abcMapLut.c#L3745
+&init1,gia-init1,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L143,src/base/abcc/abcSeq.c#L4874
+&inse,gia-inse,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L121,src/base/abcc/abcSim.c#L3272
+&int,gia-int,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L144,src/base/abcc/abcVerify.c#L2010
+&int2,gia-int2,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L143,src/base/abcc/abcVerify.c#L1950
+&iso,gia-iso,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L123,src/base/abcc/abcCec.c#L3342
+&isonpn,gia-isonpn,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L124,src/base/abcc/abcCec.c#L3428
+&isost,gia-isost,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L125,src/base/abcc/abcCec.c#L3495
+&itpsimp,gia-itpsimp,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L138,src/base/abcc/abcRewrite.c#L3016
+&iwls21test,gia-iwls21test,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L109,src/base/abcc/abcSim.c#L1996
+&jf,gia-jf,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L121,src/base/abcc/abcMapLut.c#L4334
+&kf,gia-kf,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L122,src/base/abcc/abcMapLut.c#L4494
+&kind,gia-kind,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L136,src/base/abcc/abcVerify.c#L4174
+&kissat,gia-kissat,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L85,src/base/abcc/abcSat.c#L1177
+&lcorr,gia-lcorr,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L135,src/base/abcc/abcSeq.c#L4009
+&lf,gia-lf,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L123,src/base/abcc/abcMapLut.c#L4660
+&lms,gia-lms,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L115,src/base/abcc/abcSweep.c#L1658
+&lms2,gia-lms2,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L116,src/base/abcc/abcSweep.c#L1752
+&lneteval,gia-lneteval,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L117,src/base/abcc/abcSim.c#L2772
+&lnetmap,gia-lnetmap,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L130,src/base/abcc/abcMapLut.c#L5830
+&lnetopt,gia-lnetopt,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L140,src/base/abcc/abcRewrite.c#L3177
+&lnetread,gia-lnetread,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L101,src/base/abcc/abcIo.c#L1959
+&lnetsim,gia-lnetsim,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L116,src/base/abcc/abcSim.c#L2721
+&load,gia-load,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L88,src/base/abcc/abcIo.c#L1504
+&load2,gia-load2,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L89,src/base/abcc/abcIo.c#L1549
+&loadaig,gia-loadaig,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L90,src/base/abcc/abcIo.c#L1598
+&lutabsorb,gia-lutabsorb,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L129,src/base/abcc/abcMapLut.c#L5712
+&maxi,gia-maxi,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L122,src/base/abcc/abcSim.c#L3367
+&mesh,gia-mesh,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L85,src/base/abcc/abcGen.c#L1760
+&mf,gia-mf,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L124,src/base/abcc/abcMapLut.c#L4905
+&mfs,gia-mfs,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L79,src/base/abcc/abcResub.c#L1388
+&mfs2,gia-mfs2,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L81,src/base/abcc/abcResub.c#L1563
+&mfs3,gia-mfs3,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L80,src/base/abcc/abcResub.c#L1289
+&miter,gia-miter,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L118,src/base/abcc/abcCec.c#L2144
+&miter2,gia-miter2,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L119,src/base/abcc/abcCec.c#L2329
+&mlgen,gia-mlgen,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L107,src/base/abcc/abcSim.c#L1826
+&mltest,gia-mltest,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L108,src/base/abcc/abcSim.c#L1924
+&move_names,gia-move_names,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L84,src/base/abcc/abcIo.c#L1245
+&mprove,gia-mprove,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L135,src/base/abcc/abcVerify.c#L4042
+&mulbox,gia-mulbox,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L152,src/base/abcc/abcNet.c#L3321
+&mulfind,gia-mulfind,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L88,src/base/abcc/abcArith.c#L1117
+&mulfind3,gia-mulfind3,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L89,src/base/abcc/abcArith.c#L1174
+&mulmatch,gia-mulmatch,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L87,src/base/abcc/abcArith.c#L1424
+&muxdec,gia-muxdec,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L151,src/base/abcc/abcNet.c#L3432
+&muxpos,gia-muxpos,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L149,src/base/abcc/abcNet.c#L3233
+&muxprep,gia-muxprep,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L153,src/base/abcc/abcNet.c#L3354
+&muxstr,gia-muxstr,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L150,src/base/abcc/abcNet.c#L3280
+&nf,gia-nf,ABC9,B,0,builtin,,src/base/abcc/abcMapCell.c#L93,src/base/abcc/abcMapCell.c#L2146
+&nf2,gia-nf2,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L90,src/base/abcc/abcMapCell.c#L1891
+&nf3,gia-nf3,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L91,src/base/abcc/abcMapCell.c#L2120
+&nf4,gia-nf4,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L92,src/base/abcc/abcMapCell.c#L2130
+&odc,gia-odc,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L170,src/base/abcc/abcLogic.c#L5173
+&of,gia-of,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L125,src/base/abcc/abcMapLut.c#L5110
+&pack,gia-pack,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L126,src/base/abcc/abcMapLut.c#L5341
+&permute,gia-permute,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L164,src/base/abcc/abcNet.c#L4422
+&pfan,gia-pfan,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L126,src/base/abcc/abcPrint.c#L2537
+&pipe,gia-pipe,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L144,src/base/abcc/abcSeq.c#L4928
+&pms,gia-pms,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L127,src/base/abcc/abcPrint.c#L2590
+&polyn,gia-polyn,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L78,src/base/abcc/abcArith.c#L401
+&popart,gia-popart,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L167,src/base/abcc/abcNet.c#L4753
+&posplit,gia-posplit,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L163,src/base/abcc/abcNet.c#L4354
+&poxsim,gia-poxsim,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L123,src/base/abcc/abcSim.c#L3459
+&print_path,gia-print_path,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L135,src/base/abcc/abcPrint.c#L3075
+&print_truth,gia-print_truth,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L131,src/base/abcc/abcPrint.c#L2817
+&prodadd,gia-prodadd,ABC9,B,6,builtin,,src/base/abcc/abcArith.c#L81,src/base/abcc/abcArith.c#L608
+&profile,gia-profile,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L130,src/base/abcc/abcPrint.c#L2731
+&ps,gia-ps,ABC9,B,0,builtin,,src/base/abcc/abcPrint.c#L125,src/base/abcc/abcPrint.c#L2424
+&psig,gia-psig,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L128,src/base/abcc/abcPrint.c#L2641
+&put,gia-put,ABC9,B,0,builtin,,src/base/abcc/abcIo.c#L83,src/base/abcc/abcIo.c#L1052
+&putontop,gia-putontop,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L169,src/base/abcc/abcNet.c#L4926
+&qbf,gia-qbf,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L91,src/base/abcc/abcSat.c#L1902
+&qvar,gia-qvar,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L165,src/base/abcc/abcLogic.c#L4740
+&randsyn,gia-randsyn,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L150,src/base/abcc/abcRewrite.c#L5069
+&reachm,gia-reachm,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L123,src/base/abcc/abcVerify.c#L3348
+&reachn,gia-reachn,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L129,src/base/abcc/abcVerify.c#L3681
+&reachp,gia-reachp,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L126,src/base/abcc/abcVerify.c#L3529
+&reachy,gia-reachy,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L132,src/base/abcc/abcVerify.c#L3813
+&read,gia-read,ABC9,B,0,builtin,&r,src/base/abcc/abcIo.c#L92,src/base/abcc/abcIo.c#L474
+&read_blif,gia-read_blif,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L93,src/base/abcc/abcIo.c#L602
+&read_cblif,gia-read_cblif,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L94,src/base/abcc/abcIo.c#L672
+&read_gig,gia-read_gig,I/O,B,1,builtin,,src/base/io/io.c#L141,src/base/io/io.c#L1773
+&read_mm,gia-read_mm,I/O,B,1,builtin,,src/base/io/io.c#L147,src/base/io/io.c#L2130
+&read_stg,gia-read_stg,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L95,src/base/abcc/abcIo.c#L752
+&read_ver,gia-read_ver,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L96,src/base/abcc/abcIo.c#L825
+&reduce,gia-reduce,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L135,src/base/abcc/abcSweep.c#L3553
+&regio,gia-regio,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L146,src/base/abcc/abcSeq.c#L5067
+&reshape,gia-reshape,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L132,src/base/abcc/abcRewrite.c#L2707
+&resim,gia-resim,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L114,src/base/abcc/abcSim.c#L2520
+&resub,gia-resub,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L78,src/base/abcc/abcResub.c#L1147
+&resyn2rs,gia-resyn2rs,Scripts,B,2,script,,abc.rc#L138,abc.rc#L138
+&resyn3,gia-resyn3,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L124,src/base/abcc/abcRewrite.c#L2196
+&resyn3rs,gia-resyn3rs,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L125,src/base/abcc/abcRewrite.c#L2243
+&retime,gia-retime,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L131,src/base/abcc/abcSeq.c#L3693
+&reveng,gia-reveng,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L128,src/base/abcc/abcCec.c#L3685
+&rewire,gia-rewire,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L147,src/base/abcc/abcRewrite.c#L4512
+&rewire2,gia-rewire2,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L148,src/base/abcc/abcRewrite.c#L4754
+&rex2gia,gia-rex2gia,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L154,src/base/abcc/abcNet.c#L3484
+&rexwalk,gia-rexwalk,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L123,src/base/abcc/abcRewrite.c#L2127
+&rpm,gia-rpm,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L142,src/base/abcc/abcSweep.c#L4150
+&rrr,gia-rrr,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L145,src/base/abcc/abcRewrite.c#L3947
+&rrr2,gia-rrr2,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L146,src/base/abcc/abcRewrite.c#L4173
+&sat,gia-sat,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L87,src/base/abcc/abcSat.c#L1462
+&sat3,gia-sat3,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L84,src/base/abcc/abcSat.c#L1109
+&satclp,gia-satclp,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L167,src/base/abcc/abcLogic.c#L4900
+&satenum,gia-satenum,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L88,src/base/abcc/abcSat.c#L1629
+&satfx,gia-satfx,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L166,src/base/abcc/abcLogic.c#L4820
+&satlut,gia-satlut,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L128,src/base/abcc/abcMapLut.c#L5591
+&satoko,gia-satoko,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L83,src/base/abcc/abcSat.c#L1033
+&satsyn,gia-satsyn,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L151,src/base/abcc/abcRewrite.c#L5131
+&sattest,gia-sattest,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L90,src/base/abcc/abcSat.c#L1853
+&save,gia-save,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L85,src/base/abcc/abcIo.c#L1339
+&save2,gia-save2,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L86,src/base/abcc/abcIo.c#L1392
+&saveaig,gia-saveaig,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L87,src/base/abcc/abcIo.c#L1445
+&scl,gia-scl,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L134,src/base/abcc/abcSeq.c#L3933
+&scmap,gia-scmap,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L94,src/base/abcc/abcMapCell.c#L2487
+&scorr,gia-scorr,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L136,src/base/abcc/abcSeq.c#L4132
+&scorr2,gia-scorr2,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L137,src/base/abcc/abcSeq.c#L4350
+&scorr3,gia-scorr3,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L138,src/base/abcc/abcSeq.c#L4572
+&scorr4,gia-scorr4,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L139,src/base/abcc/abcSeq.c#L4632
+&sec,gia-sec,ABC9,B,6,builtin,,src/base/sn/snCom.c#L1119,src/base/sn/snSec.c#L1333
+&semi,gia-semi,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L128,src/base/abcc/abcSweep.c#L2658
+&setregnum,gia-setregnum,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L128,src/base/abcc/abcSeq.c#L3474
+&show,gia-show,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L133,src/base/abcc/abcPrint.c#L2953
+&shrink,gia-shrink,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L129,src/base/abcc/abcRewrite.c#L2443
+&sif,gia-sif,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L120,src/base/abcc/abcMapLut.c#L4268
+&sim,gia-sim,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L103,src/base/abcc/abcSim.c#L1256
+&sim2,gia-sim2,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L104,src/base/abcc/abcSim.c#L1393
+&sim3,gia-sim3,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L105,src/base/abcc/abcSim.c#L1571
+&sim4,gia-sim4,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L106,src/base/abcc/abcSim.c#L1724
+&sim_gen,gia-sim_gen,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L113,src/base/abcc/abcSim.c#L2401
+&sim_print,gia-sim_print,ABC9,C,6,builtin,,src/base/abcc/abcSim.c#L112,src/base/abcc/abcSim.c#L2346
+&sim_read,gia-sim_read,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L110,src/base/abcc/abcSim.c#L2096
+&sim_write,gia-sim_write,ABC9,B,6,builtin,,src/base/abcc/abcSim.c#L111,src/base/abcc/abcSim.c#L2219
+&simap,gia-simap,ABC9,B,6,builtin,,src/base/abcc/abcMapCell.c#L95,src/base/abcc/abcMapCell.c#L2384
+&simrsb,gia-simrsb,ABC9,B,6,builtin,,src/base/abcc/abcResub.c#L77,src/base/abcc/abcResub.c#L1080
+&slice,gia-slice,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L166,src/base/abcc/abcNet.c#L4695
+&solver,gia-solver,Various,B,6,builtin,,src/base/cmd/cmd.c#L127,src/base/cmd/cmd.c#L2876
+&solver2,gia-solver2,Various,B,6,builtin,,src/base/cmd/cmd.c#L128,src/base/cmd/cmd.c#L3000
+&sopb,gia-sopb,ABC9,B,6,builtin,,src/base/abcc/abcLogic.c#L161,src/base/abcc/abcLogic.c#L4353
+&speci,gia-speci,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L124,src/base/abcc/abcSweep.c#L2146
+&speedup,gia-speedup,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L139,src/base/abcc/abcSweep.c#L3823
+&splitprove,gia-splitprove,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L129,src/base/abcc/abcCec.c#L3761
+&splitsat,gia-splitsat,ABC9,B,6,builtin,,src/base/abcc/abcSat.c#L89,src/base/abcc/abcSat.c#L1696
+&sprove,gia-sprove,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L137,src/base/abcc/abcVerify.c#L4402
+&sprove2,gia-sprove2,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L139,src/base/abcc/abcVerify.c#L4591
+&sresub,gia-sresub,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L140,src/base/abcc/abcSeq.c#L4693
+&srm,gia-srm,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L132,src/base/abcc/abcSweep.c#L3254
+&srm2,gia-srm2,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L133,src/base/abcc/abcSweep.c#L3374
+&st,gia-st,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L155,src/base/abcc/abcNet.c#L3549
+&status,gia-status,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L129,src/base/abcc/abcPrint.c#L2691
+&stochsyn,gia-stochsyn,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L152,src/base/abcc/abcRewrite.c#L5221
+&store,gia-store,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L126,src/base/abcc/abcCec.c#L3562
+&str_eco,gia-str_eco,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L135,src/base/abcc/abcCec.c#L4515
+&struct,gia-struct,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L134,src/base/abcc/abcPrint.c#L3018
+&super_prove,gia-super_prove,ABC9,B,6,builtin,,src/base/abcc/abcVerify.c#L138,src/base/abcc/abcVerify.c#L4264
+&sw_,gia-sw_,Scripts,B,2,script,,abc.rc#L125,abc.rc#L125
+&sweep,gia-sweep,ABC9,B,6,builtin,,src/base/abcc/abcSweep.c#L138,src/base/abcc/abcSweep.c#L3727
+&symfun,gia-symfun,ABC9,B,6,builtin,,src/base/abcc/abcGen.c#L84,src/base/abcc/abcGen.c#L1639
+&syn2,gia-syn2,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L133,src/base/abcc/abcRewrite.c#L2773
+&syn3,gia-syn3,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L134,src/base/abcc/abcRewrite.c#L2866
+&syn4,gia-syn4,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L135,src/base/abcc/abcRewrite.c#L2917
+&synch2,gia-synch2,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L133,src/base/abcc/abcSeq.c#L3813
+&test,gia-test,ABC9,C,6,builtin,,src/base/abcc/abcGen.c#L92,src/base/abcc/abcGen.c#L2394
+&times,gia-times,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L161,src/base/abcc/abcNet.c#L4208
+&topand,gia-topand,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L156,src/base/abcc/abcNet.c#L3757
+&trace,gia-trace,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L132,src/base/abcc/abcMapLut.c#L5972
+&transduction,gia-transduction,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L142,src/base/abcc/abcRewrite.c#L3391
+&transtoch,gia-transtoch,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L144,src/base/abcc/abcRewrite.c#L3558
+&transtoch2,gia-transtoch2,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L143,src/base/abcc/abcRewrite.c#L3707
+&trim,gia-trim,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L159,src/base/abcc/abcNet.c#L4036
+&ttopt,gia-ttopt,ABC9,B,6,builtin,,src/base/abcc/abcRewrite.c#L141,src/base/abcc/abcRewrite.c#L3281
+&uif,gia-uif,ABC9,B,6,builtin,,src/base/abcc/abcAbstract.c#L96,src/base/abcc/abcAbstract.c#L1195
+&unate,gia-unate,ABC9,B,6,builtin,,src/base/abcc/abcPrint.c#L132,src/base/abcc/abcPrint.c#L2904
+&undo,gia-undo,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L102,src/base/abcc/abcIo.c#L2015
+&unmap,gia-unmap,ABC9,B,6,builtin,,src/base/abcc/abcMapLut.c#L131,src/base/abcc/abcMapLut.c#L5915
+&unpipe,gia-unpipe,ABC9,B,6,builtin,,src/base/abcc/abcSeq.c#L145,src/base/abcc/abcSeq.c#L5007
+&verify,gia-verify,ABC9,B,6,builtin,,src/base/abcc/abcCec.c#L122,src/base/abcc/abcCec.c#L3257
+&vta,gia-vta,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L107,src/base/abcc/abcAbstract.c#L2231
+&vta_gla,gia-vta_gla,Abstraction,B,4,builtin,,src/base/abcc/abcAbstract.c#L108,src/base/abcc/abcAbstract.c#L2433
+&window,gia-window,ABC9,B,6,builtin,,src/base/abcc/abcNet.c#L170,src/base/abcc/abcNet.c#L4985
+&wlut,gia-wlut,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L100,src/base/abcc/abcIo.c#L1897
+&write,gia-write,ABC9,B,0,builtin,&w,src/base/abcc/abcIo.c#L99,src/base/abcc/abcIo.c#L1761
+&write_cnf,gia-write_cnf,I/O,B,1,builtin,,src/base/io/io.c#L162,src/base/io/io.c#L2922
+&write_mm,gia-write_mm,I/O,B,1,builtin,,src/base/io/io.c#L183,src/base/io/io.c#L4644
+&write_resub,gia-write_resub,I/O,B,1,builtin,,src/base/io/io.c#L181,src/base/io/io.c#L4542
+&write_truth,gia-write_truth,I/O,B,1,builtin,&write_truths,src/base/io/io.c#L175,src/base/io/io.c#L4211
+&write_ver,gia-write_ver,ABC9,B,6,builtin,,src/base/abcc/abcIo.c#L97,src/base/abcc/abcIo.c#L1642
+@aig_cost,sn-aig_cost,New word level,B,6,builtin,,src/base/sn/snCom.c#L1123,src/base/sn/snCom.c#L294
+@blast,sn-blast,New word level,B,6,builtin,,src/base/sn/snCom.c#L1137,src/base/sn/snCom.c#L2370
+@check,sn-check,New word level,B,6,builtin,,src/base/sn/snCom.c#L1122,src/base/sn/snCom.c#L1589
+@collapse,sn-collapse,New word level,B,6,builtin,,src/base/sn/snCom.c#L1125,src/base/sn/snCom.c#L1500
+@lower_mem,sn-lower_mem,New word level,B,6,builtin,,src/base/sn/snCom.c#L1130,src/base/sn/snCom.c#L1618
+@map_add,sn-map_add,New word level,B,6,builtin,,src/base/sn/snCom.c#L1132,src/base/sn/snCom.c#L1783
+@map_cell,sn-map_cell,New word level,B,6,builtin,,src/base/sn/snCom.c#L1141,src/base/sn/snCom.c#L2975
+@map_dff,sn-map_dff,New word level,B,6,builtin,,src/base/sn/snCom.c#L1133,src/base/sn/snCom.c#L1918
+@map_dsp,sn-map_dsp,New word level,B,6,builtin,,src/base/sn/snCom.c#L1131,src/base/sn/snCom.c#L1758
+@map_ff,sn-map_ff,New word level,B,6,builtin,,src/base/sn/snCom.c#L1134,src/base/sn/snCom.c#L1821
+@map_lut,sn-map_lut,New word level,B,6,builtin,,src/base/sn/snCom.c#L1142,src/base/sn/snCom.c#L3450
+@map_mem,sn-map_mem,New word level,B,6,builtin,,src/base/sn/snCom.c#L1129,src/base/sn/snCom.c#L1733
+@map_srl,sn-map_srl,New word level,B,6,builtin,,src/base/sn/snCom.c#L1135,src/base/sn/snCom.c#L1982
+@opt_arith,sn-opt_arith,New word level,B,6,builtin,,src/base/sn/snCom.c#L1126,src/base/sn/snCom.c#L1393
+@opt_mux,sn-opt_mux,New word level,B,6,builtin,,src/base/sn/snCom.c#L1136,src/base/sn/snCom.c#L2007
+@opt_mux4,sn-opt_mux4,New word level,B,6,builtin,,src/base/sn/snCom.c#L1127,src/base/sn/snCom.c#L1446
+@partition,sn-partition,New word level,B,6,builtin,,src/base/sn/snCom.c#L1124,src/base/sn/snCom.c#L349
+@ps,sn-ps,New word level,B,6,builtin,,src/base/sn/snCom.c#L1144,src/base/sn/snCom.c#L3672
+@put,sn-put,New word level,B,6,builtin,,src/base/sn/snCom.c#L1139,src/base/sn/snCom.c#L3056
+@read,sn-read,New word level,B,6,builtin,,src/base/sn/snCom.c#L1121,src/base/sn/snCom.c#L1153
+@read_lib,sn-read_lib,New word level,B,6,builtin,,src/base/sn/snCom.c#L1140,src/base/sn/snCom.c#L2643
+@retime,sn-retime,New word level,B,6,builtin,,src/base/sn/snCom.c#L1128,src/base/sn/snCom.c#L1304
+@slang,sn-slang,New word level,B,6,builtin,,src/base/sn/snCom.c#L1120,src/base/sn/snCom.c#L1202
+@status,sn-status,New word level,B,6,builtin,,src/base/sn/snCom.c#L1145,src/base/sn/snCom.c#L3916
+@stitch,sn-stitch,New word level,B,6,builtin,,src/base/sn/snCom.c#L1138,src/base/sn/snCom.c#L3872
+@write,sn-write,New word level,B,6,builtin,,src/base/sn/snCom.c#L1143,src/base/sn/snCom.c#L3607
+abcrc,abcrc,Basic,C,1,builtin,,src/base/cmd/cmd.c#L99,src/base/cmd/cmd.c#L411
+absec,absec,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L111,src/base/abcc/abcVerify.c#L800
+addbuffs,addbuffs,Synthesis,B,2,builtin,,src/base/abcc/abcMapCell.c#L78,src/base/abcc/abcMapCell.c#L647
+addflop,addflop,Various,B,6,builtin,,src/base/abcc/abcSeq.c#L102,src/base/abcc/abcSeq.c#L164
+addinit,addinit,Scripts,B,2,script,,abc.rc#L121,abc.rc#L121
+addpi,addpi,Various,B,6,builtin,,src/base/abcc/abcNet.c#L120,src/base/abcc/abcNet.c#L899
+agr,agr,Physical synthesis,B,3,builtin,,src/opt/agr/agrCommand.cpp#L215,src/opt/agr/agrCommand.cpp#L123
+aig,aig,Various,B,6,builtin,,src/base/abcc/abcNet.c#L125,src/base/abcc/abcNet.c#L1321
+aigaug,aigaug,Synthesis,B,2,builtin,,src/base/abcc/abcRewrite.c#L114,src/base/abcc/abcRewrite.c#L729
+aigsim,aigsim,New AIG,B,2,builtin,,src/base/abcc/abcSim.c#L93,src/base/abcc/abcSim.c#L223
+alias,alias,Basic,C,1,builtin,,src/base/cmd/cmd.c#L102,src/base/cmd/cmd.c#L541
+allexact,allexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L76,src/base/abcc/abcExact.c#L1985
+amap,amap,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L80,src/base/abcc/abcMapCell.c#L981
+andexact,andexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L75,src/base/abcc/abcExact.c#L1805
+andpos,andpos,Various,B,6,builtin,,src/base/abcc/abcNet.c#L115,src/base/abcc/abcNet.c#L509
+append,append,Various,B,6,builtin,,src/base/abcc/abcNet.c#L121,src/base/abcc/abcNet.c#L951
+atmap,atmap,Sequential,B,5,builtin,,src/base/abcc/abcArith.c#L74,src/base/abcc/abcArith.c#L108
+attach,attach,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L84,src/base/abcc/abcMapCell.c#L1417
+autotuner,autotuner,Various,B,6,builtin,,src/base/cmd/cmd.c#L126,src/base/cmd/cmd.c#L2764
+backup,backup,Various,B,6,builtin,,src/base/abcc/abcIo.c#L78,src/base/abcc/abcIo.c#L246
+balance,balance,Synthesis,A,0,builtin,b,src/base/abcc/abcRewrite.c#L104,src/base/abcc/abcRewrite.c#L170
+bb2wb,bb2wb,Various,B,6,builtin,,src/base/abcc/abcNet.c#L142,src/base/abcc/abcNet.c#L2675
+bdd,bdd,Various,B,6,builtin,,src/base/abcc/abcNet.c#L124,src/base/abcc/abcNet.c#L1253
+bidec,bidec,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L135,src/base/abcc/abcLogic.c#L2300
+blif2aig,blif2aig,Scripts,B,2,script,fix_blif,abc.rc#L122,abc.rc#L122
+blockpo,blockpo,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L95,src/base/abcc/abcAbstract.c#L1111
+bm,bm,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L114,src/base/abcc/abcCec.c#L1618
+bm2,bm2,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L115,src/base/abcc/abcCec.c#L1698
+bmc,bmc,Verification,B,0,builtin,,src/base/abcc/abcVerify.c#L113,src/base/abcc/abcVerify.c#L1030
+bmc2,bmc2,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L114,src/base/abcc/abcVerify.c#L1211
+bmc3,bmc3,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L115,src/base/abcc/abcVerify.c#L1412
+bms_ps,bms_ps,Exact synthesis,C,4,builtin,,src/base/abcc/abcExact.c#L67,src/base/abcc/abcExact.c#L412
+bms_start,bms_start,Exact synthesis,C,4,builtin,,src/base/abcc/abcExact.c#L65,src/base/abcc/abcExact.c#L278
+bms_stop,bms_stop,Exact synthesis,C,4,builtin,,src/base/abcc/abcExact.c#L66,src/base/abcc/abcExact.c#L356
+bottommost,bottommost,Various,B,6,builtin,,src/base/abcc/abcNet.c#L132,src/base/abcc/abcNet.c#L1960
+bseval,bseval,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L101,src/base/abcc/abcMapLut.c#L1201
+buffer,buffer,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L117,src/map/scl/scl.c#L1160
+capo,capo,Various,B,6,builtin,,src/base/cmd/cmd.c#L124,src/base/cmd/cmd.c#L2495
+care_set,care_set,Various,B,6,builtin,cs,src/base/abcc/abcNet.c#L140,src/base/abcc/abcNet.c#L2513
+cascade,cascade,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L97,src/base/abcc/abcMapLut.c#L697
+casexact,casexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L74,src/sat/bmc/bmcCas.c#L2538
+cec,cec,Verification,A,0,builtin,,src/base/abcc/abcCec.c#L107,src/base/abcc/abcCec.c#L906
+cexcut,cexcut,Verification,B,4,builtin,,src/base/abcc/abcSim.c#L100,src/base/abcc/abcSim.c#L930
+cexload,cexload,Verification,B,4,builtin,,src/base/abcc/abcSim.c#L99,src/base/abcc/abcSim.c#L886
+cexmerge,cexmerge,Verification,B,4,builtin,,src/base/abcc/abcSim.c#L101,src/base/abcc/abcSim.c#L1052
+cexsave,cexsave,Verification,B,4,builtin,,src/base/abcc/abcSim.c#L98,src/base/abcc/abcSim.c#L845
+choice,choice,Scripts,B,2,script,,abc.rc#L116,abc.rc#L116
+choice2,choice2,Scripts,B,2,script,,abc.rc#L117,abc.rc#L117
+cleanup,cleanup,Synthesis,B,0,builtin,cl,src/base/abcc/abcRewrite.c#L106,src/base/abcc/abcRewrite.c#L343
+clockgate,clockgate,Sequential,B,5,builtin,cg,src/base/abcc/abcSeq.c#L125,src/base/abcc/abcSeq.c#L3101
+cof,cof,Various,B,6,builtin,,src/base/abcc/abcNet.c#L130,src/base/abcc/abcNet.c#L1805
+collapse,collapse,Synthesis,B,2,builtin,clp,src/base/abcc/abcLogic.c#L115,src/base/abcc/abcLogic.c#L192
+comb,comb,Various,B,6,builtin,,src/base/abcc/abcNet.c#L113,src/base/abcc/abcNet.c#L331
+compress,compress,Scripts,B,2,script,,abc.rc#L114,abc.rc#L114
+compress2,compress2,Scripts,B,0,script,,abc.rc#L115,abc.rc#L115
+compress2rs,compress2rs,Scripts,B,2,script,c2rs,abc.rc#L136,abc.rc#L136
+cone,cone,Various,B,6,builtin,,src/base/abcc/abcNet.c#L127,src/base/abcc/abcNet.c#L1482
+constr,constr,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L86,src/base/abcc/abcAbstract.c#L429
+cover,cover,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L142,src/base/abcc/abcLogic.c#L2869
+cretime,cretime,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L115,src/base/abcc/abcSeq.c#L1626
+csweep,csweep,New AIG,B,2,builtin,,src/base/abcc/abcSweep.c#L104,src/base/abcc/abcSweep.c#L720
+cubeenum,cubeenum,Sequential,B,5,builtin,,src/base/abcc/abcGen.c#L81,src/base/abcc/abcGen.c#L1398
+cubes,cubes,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L137,src/base/abcc/abcLogic.c#L2449
+cut,cut,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L140,src/base/abcc/abcLogic.c#L2674
+cycle,cycle,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L122,src/base/abcc/abcSeq.c#L2748
+daomap,daomap,FPGA mapping,B,3,builtin,,src/base/abcc/abcMapLut.c#L106,src/base/abci/abcDaomap.c#L756
+dc2,dc2,New AIG,B,0,builtin,,src/base/abcc/abcRewrite.c#L118,src/base/abcc/abcRewrite.c#L1695
+dcec,dcec,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L108,src/base/abcc/abcCec.c#L1079
+dch,dch,New AIG,A,0,builtin,,src/base/abcc/abcSweep.c#L101,src/base/abcc/abcSweep.c#L372
+dchoice,dchoice,New AIG,B,2,builtin,,src/base/abcc/abcSweep.c#L100,src/base/abcc/abcSweep.c#L267
+debug,debug,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L112,src/base/abcc/abcCec.c#L1523
+demiter,demiter,Various,B,6,builtin,,src/base/abcc/abcCec.c#L105,src/base/abcc/abcCec.c#L523
+dfraig,dfraig,New AIG,B,2,builtin,,src/base/abcc/abcSweep.c#L103,src/base/abcc/abcSweep.c#L623
+dframes,dframes,Various,B,6,builtin,,src/base/abcc/abcSeq.c#L104,src/base/abcc/abcSeq.c#L304
+dnsize,dnsize,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L122,src/map/scl/scl.c#L1775
+double,double,Various,B,6,builtin,,src/base/abcc/abcNet.c#L141,src/base/abcc/abcNet.c#L2597
+dprove,dprove,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L110,src/base/abcc/abcVerify.c#L537
+dress,dress,Fraiging,B,2,builtin,,src/base/abcc/abcCec.c#L106,src/base/abcc/abcCec.c#L820
+dretime,dretime,Sequential,B,5,builtin,dret,src/base/abcc/abcSeq.c#L113,src/base/abcc/abcSeq.c#L1337
+drf,drf,New AIG,B,0,builtin,,src/base/abcc/abcRewrite.c#L117,src/base/abcc/abcRewrite.c#L1574
+dropsat,dropsat,Various,B,6,builtin,,src/base/abcc/abcNet.c#L119,src/base/abcc/abcNet.c#L824
+drw,drw,New AIG,B,0,builtin,,src/base/abcc/abcRewrite.c#L116,src/base/abcc/abcRewrite.c#L1428
+drwsat,drwsat,New AIG,B,2,builtin,,src/base/abcc/abcRewrite.c#L119,src/base/abcc/abcRewrite.c#L1778
+drwsat2,drwsat2,Scripts,B,2,script,,abc.rc#L119,abc.rc#L119
+dsat,dsat,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L80,src/base/abcc/abcSat.c#L590
+dsd,dsd,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L123,src/base/abcc/abcLogic.c#L1306
+dsd_filter,dsd_filter,DSD manager,B,2,builtin,,src/base/abcc/abcLogic.c#L156,src/base/abcc/abcLogic.c#L3979
+dsd_free,dsd_free,DSD manager,C,2,builtin,,src/base/abcc/abcLogic.c#L152,src/base/abcc/abcLogic.c#L3639
+dsd_load,dsd_load,DSD manager,B,2,builtin,,src/base/abcc/abcLogic.c#L151,src/base/abcc/abcLogic.c#L3558
+dsd_match,dsd_match,DSD manager,B,2,builtin,,src/base/abcc/abcLogic.c#L154,src/base/abcc/abcLogic.c#L3787
+dsd_merge,dsd_merge,DSD manager,B,2,builtin,,src/base/abcc/abcLogic.c#L155,src/base/abcc/abcLogic.c#L3908
+dsd_ps,dsd_ps,DSD manager,C,2,builtin,,src/base/abcc/abcLogic.c#L153,src/base/abcc/abcLogic.c#L3695
+dsd_save,dsd_save,DSD manager,B,2,builtin,,src/base/abcc/abcLogic.c#L150,src/base/abcc/abcLogic.c#L3489
+dsec,dsec,Verification,B,0,builtin,,src/base/abcc/abcVerify.c#L109,src/base/abcc/abcVerify.c#L397
+dualrail,dualrail,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L94,src/base/abcc/abcAbstract.c#L994
+dump_equiv,dump_equiv,Fraiging,B,2,builtin,,src/base/abcc/abcSweep.c#L111,src/base/abcc/abcSweep.c#L1336
+dump_genlib,dump_genlib,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L111,src/map/scl/scl.c#L702
+echo,echo,Basic,C,1,builtin,,src/base/cmd/cmd.c#L97,src/base/cmd/cmd.c#L313
+eco,eco,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L113,src/base/abcc/abcCec.c#L1574
+eliminate,eliminate,Synthesis,B,2,builtin,el,src/base/abcc/abcLogic.c#L122,src/base/abcc/abcLogic.c#L1173
+elslim,elslim,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L84,src/base/abcc/abcResub.c#L2661
+elslim2,elslim2,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L85,src/base/abcc/abcResub.c#L2975
+emap,emap,SC mapping,B,3,builtin,,src/map/emap/emap.c#L40,src/map/emap/emap.c#L74
+empty,empty,Basic,C,1,builtin,,src/base/cmd/cmd.c#L110,src/base/cmd/cmd.c#L1197
+enlarge,enlarge,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L84,src/base/abcc/abcAbstract.c#L199
+espresso,espresso,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L141,src/base/abcc/abcLogic.c#L2853
+exact,exact,Synthesis,B,2,builtin,,src/base/abcc/abcExact.c#L64,src/base/abcc/abcExact.c#L99
+exdc_free,exdc_free,Various,C,6,builtin,,src/base/abcc/abcNet.c#L137,src/base/abcc/abcNet.c#L2320
+exdc_get,exdc_get,Various,B,6,builtin,,src/base/abcc/abcNet.c#L138,src/base/abcc/abcNet.c#L2376
+exdc_set,exdc_set,Various,B,6,builtin,,src/base/abcc/abcNet.c#L139,src/base/abcc/abcNet.c#L2429
+expand,expand,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L138,src/base/abcc/abcLogic.c#L2515
+ext_seq_dcs,ext_seq_dcs,Various,B,6,builtin,esd,src/base/abcc/abcAbstract.c#L83,src/base/abcc/abcAbstract.c#L133
+extract,extract,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L132,src/base/abcc/abcLogic.c#L2077
+extwin,extwin,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L126,src/base/abcc/abcSeq.c#L3262
+faultclasses,faultclasses,Synthesis,B,2,builtin,,src/base/abcc/abcSim.c#L92,src/base/abcc/abcSim.c#L146
+fix_aig,fix_aig,Scripts,B,2,script,,abc.rc#L142,abc.rc#L142
+fold,fold,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L88,src/base/abcc/abcAbstract.c#L794
+fold2,fold2,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L90,src/base/abci/abciUnfold2.c#L124
+fraig,fraig,Fraiging,B,0,builtin,f,src/base/abcc/abcSweep.c#L105,src/base/abcc/abcSweep.c#L822
+fraig_clean,fraig_clean,Fraiging,B,2,builtin,,src/base/abcc/abcSweep.c#L109,src/base/abcc/abcSweep.c#L1211
+fraig_restore,fraig_restore,Fraiging,B,2,builtin,fres,src/base/abcc/abcSweep.c#L108,src/base/abcc/abcSweep.c#L1118
+fraig_store,fraig_store,Fraiging,B,2,builtin,fsto,src/base/abcc/abcSweep.c#L107,src/base/abcc/abcSweep.c#L1062
+fraig_sweep,fraig_sweep,Fraiging,B,2,builtin,fs,src/base/abcc/abcSweep.c#L110,src/base/abcc/abcSweep.c#L1254
+fraig_trust,fraig_trust,Fraiging,B,2,builtin,ft,src/base/abcc/abcSweep.c#L106,src/base/abcc/abcSweep.c#L1002
+frames,frames,Various,B,6,builtin,,src/base/abcc/abcSeq.c#L103,src/base/abcc/abcSeq.c#L217
+fretime,fretime,Sequential,B,5,builtin,fr,src/base/abcc/abcSeq.c#L114,src/base/abcc/abcSeq.c#L1476
+funenum,funenum,Sequential,B,5,builtin,,src/base/abcc/abcGen.c#L83,src/base/abcc/abcGen.c#L1505
+fx,fx,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L119,src/base/abcc/abcLogic.c#L732
+fx2,fx2,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L120,src/base/abcc/abcLogic.c#L941
+fxch,fxch,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L121,src/base/abcc/abcLogic.c#L1079
+g2p,g2p,Scripts,B,2,script,,abc.rc#L124,abc.rc#L124
+gen,gen,Various,B,6,builtin,,src/base/abcc/abcGen.c#L72,src/base/abcc/abcGen.c#L410
+genat,genat,Various,B,6,builtin,,src/base/abcc/abcGen.c#L74,src/base/abcc/abcGen.c#L759
+genfsm,genfsm,Various,B,6,builtin,,src/base/abcc/abcGen.c#L76,src/base/abcc/abcGen.c#L893
+genpop,genpop,Various,B,6,builtin,,src/base/abcc/abcGen.c#L75,src/base/abcc/abcGen.c#L818
+gentf,gentf,Various,B,6,builtin,,src/base/abcc/abcGen.c#L73,src/base/abcc/abcGen.c#L628
+glitch,glitch,Synthesis,B,2,builtin,,src/base/abcc/abcMapCell.c#L76,src/base/abcc/abcMapCell.c#L457
+help,help,Basic,C,1,builtin,,src/base/cmd/cmd.c#L104,src/base/cmd/cmd.c#L650
+history,history,Basic,C,1,builtin,hi,src/base/cmd/cmd.c#L100,src/base/cmd/cmd.c#L447
+icut,icut,New AIG,B,2,builtin,,src/base/abcc/abcLogic.c#L149,src/base/abcc/abcLogic.c#L3346
+if,if,FPGA mapping,A,0,builtin,sif,src/base/abcc/abcMapLut.c#L105,src/base/abcc/abcMapLut.c#L1728
+ifif,ifif,FPGA mapping,B,3,builtin,,src/base/abcc/abcMapLut.c#L107,src/base/abcc/abcMapLut.c#L2379
+ifraig,ifraig,New AIG,B,0,builtin,,src/base/abcc/abcSweep.c#L102,src/base/abcc/abcSweep.c#L503
+ind,ind,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L118,src/base/abcc/abcVerify.c#L2335
+indcut,indcut,Verification,B,4,builtin,ic,src/base/abcc/abcVerify.c#L117,src/base/abcc/abcVerify.c#L2144
+init,init,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L107,src/base/abcc/abcSeq.c#L583
+inswin,inswin,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L127,src/base/abcc/abcSeq.c#L3361
+int,int,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L116,src/base/abcc/abcVerify.c#L1714
+inter,inter,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L143,src/base/abcc/abcLogic.c#L2981
+inv_check,inv_check,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L102,src/base/wlc/wlcCom.c#L1830
+inv_get,inv_get,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L103,src/base/wlc/wlcCom.c#L1891
+inv_min,inv_min,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L105,src/base/wlc/wlcCom.c#L2023
+inv_print,inv_print,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L101,src/base/wlc/wlcCom.c#L1785
+inv_ps,inv_ps,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L100,src/base/wlc/wlcCom.c#L1730
+inv_put,inv_put,Word level,C,6,builtin,,src/base/wlc/wlcCom.c#L104,src/base/wlc/wlcCom.c#L1968
+iprove,iprove,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L111,src/base/abcc/abcCec.c#L619
+iresyn,iresyn,New AIG,B,2,builtin,,src/base/abcc/abcRewrite.c#L120,src/base/abcc/abcRewrite.c#L1846
+irw,irw,New AIG,B,2,builtin,,src/base/abcc/abcRewrite.c#L115,src/base/abcc/abcRewrite.c#L1355
+irws,irws,New AIG,B,2,builtin,,src/base/abcc/abcSeq.c#L105,src/base/abcc/abcSeq.c#L510
+isat,isat,New AIG,B,2,builtin,,src/base/abcc/abcSat.c#L77,src/base/abcc/abcSat.c#L202
+iso,iso,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L117,src/base/abcc/abcCec.c#L1961
+istrash,istrash,New AIG,B,2,builtin,,src/base/abcc/abcNet.c#L146,src/base/abcc/abcNet.c#L2943
+kcs,kcs,Liveness,B,4,builtin,,src/base/abcc/abcAbstract.c#L115,src/proof/live/kliveness.c#L525
+l2s,l2s,Liveness,B,4,builtin,,src/base/abcc/abcAbstract.c#L112,src/proof/live/liveness.c#L1254
+l2ssim,l2ssim,Liveness,B,4,builtin,,src/base/abcc/abcAbstract.c#L113,src/proof/live/liveness_sim.c#L754
+l3s,l3s,Liveness,B,4,builtin,,src/base/abcc/abcAbstract.c#L114,src/proof/live/liveness.c#L2268
+lcorr,lcorr,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L120,src/base/abcc/abcSeq.c#L2487
+leak2area,leak2area,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L108,src/map/scl/scl.c#L503
+load,load,Various,B,6,builtin,,src/base/abcc/abcIo.c#L81,src/base/abcc/abcIo.c#L432
+load_plugin,load_plugin,Various,B,6,builtin,,src/base/cmd/cmd.c#L130,src/base/cmd/cmdPlugin.c#L634
+logic,logic,Various,B,6,builtin,,src/base/abcc/abcNet.c#L112,src/base/abcc/abcNet.c#L271
+logicpush,logicpush,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L125,src/base/abcc/abcLogic.c#L1506
+ls,ls,Basic,C,1,builtin,,src/base/cmd/cmd.c#L114,src/base/cmd/cmd.c#L1647
+lutabsorb,lutabsorb,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L92,src/base/abcc/abcMapLut.c#L150
+lutcas,lutcas,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L100,src/base/abcc/abcMapLut.c#L1052
+lutcasdec,lutcasdec,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L98,src/base/abcc/abcMapLut.c#L795
+lutcasdec2,lutcasdec2,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L99,src/sat/bmc/bmcCasDec2.c#L1117
+lutexact,lutexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L72,src/base/abcc/abcExact.c#L1509
+lutexact2,lutexact2,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L73,src/sat/bmc/bmcLut2.c#L2019
+lutmin,lutmin,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L95,src/base/abcc/abcMapLut.c#L560
+lutpack,lutpack,Synthesis,B,2,builtin,lp,src/base/abcc/abcMapLut.c#L94,src/base/abcc/abcMapLut.c#L412
+lutresyn,lutresyn,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L93,src/base/abcc/abcMapLut.c#L268
+majexact,majexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L68,src/base/abcc/abcExact.c#L461
+majexact2,majexact2,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L69,src/sat/bmc/bmcMajExact2.c#L828
+majgen,majgen,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L80,src/base/abcc/abcExact.c#L2495
+map,map,SC mapping,A,0,builtin,,src/base/abcc/abcMapCell.c#L79,src/base/abcc/abcMapCell.c#L737
+match,match,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L109,src/base/abcc/abcCec.c#L1236
+maxsize,maxsize,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L120,src/map/scl/scl.c#L1500
+merge,merge,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L126,src/base/abcc/abcLogic.c#L1574
+mfs,mfs,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L71,src/base/abcc/abcResub.c#L229
+mfs2,mfs2,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L72,src/base/abcc/abcResub.c#L401
+mfsmap,mfsmap,Synthesis,B,2,builtin,,src/base/abcc/abcMapCell.c#L75,src/base/abcc/abcMapCell.c#L113
+minisat,minisat,Various,B,6,builtin,,src/base/abcc/abcSat.c#L75,src/base/abcc/abcSat.c#L421
+minisimp,minisimp,Various,B,6,builtin,,src/base/abcc/abcSat.c#L76,src/base/abcc/abcSat.c#L443
+minsize,minsize,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L119,src/map/scl/scl.c#L1438
+miter,miter,Various,B,0,builtin,,src/base/abcc/abcCec.c#L103,src/base/abcc/abcCec.c#L307
+miter2,miter2,Various,B,6,builtin,,src/base/abcc/abcCec.c#L104,src/base/abcc/abcCec.c#L453
+move_names,move_names,Various,B,6,builtin,,src/base/abcc/abcNet.c#L136,src/base/abcc/abcNet.c#L2243
+multi,multi,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L117,src/base/abcc/abcLogic.c#L449
+mux_struct,mux_struct,Synthesis,B,2,builtin,,src/base/abcc/abcRewrite.c#L105,src/base/abcc/abcRewrite.c#L275
+muxes,muxes,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L136,src/base/abcc/abcLogic.c#L2358
+mvsis,mvsis,Various,B,6,builtin,,src/base/cmd/cmd.c#L123,src/base/cmd/cmd.c#L2282
+nck,nck,Liveness,B,4,builtin,,src/base/abcc/abcGen.c#L87,src/proof/live/kliveness.c#L718
+netexact,netexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L78,src/base/abcc/abcExact.c#L2294
+node,node,Various,B,6,builtin,,src/base/abcc/abcNet.c#L128,src/base/abcc/abcNet.c#L1677
+nodedup,nodedup,Various,B,6,builtin,,src/base/abcc/abcNet.c#L144,src/base/abcc/abcNet.c#L2806
+npnload,npnload,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L147,src/base/abcc/abcLogic.c#L3409
+npnsave,npnsave,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L148,src/base/abcc/abcLogic.c#L3449
+onehot,onehot,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L110,src/base/abcc/abcSeq.c#L903
+orchestrate,orchestrate,Synthesis,B,2,builtin,,src/base/abcc/abcRewrite.c#L113,src/base/abcc/abcRewrite.c#L545
+order,order,Various,B,6,builtin,,src/base/abcc/abcNet.c#L126,src/base/abcc/abcNet.c#L1378
+orpos,orpos,Various,B,6,builtin,,src/base/abcc/abcNet.c#L114,src/base/abcc/abcNet.c#L415
+outdec,outdec,Various,B,6,builtin,,src/base/abcc/abcNet.c#L143,src/base/abcc/abcNet.c#L2730
+pa_place,pa_place,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L384,src/opt/pa/paCommands.c#L97
+pa_rf,pa_rf,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L388,src/opt/pa/paCommands.c#L304
+pa_rs,pa_rs,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L386,src/opt/pa/paCommands.c#L272
+pa_rw,pa_rw,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L387,src/opt/pa/paCommands.c#L288
+pa_stats,pa_stats,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L385,src/opt/pa/paCommands.c#L153
+pa_strash,pa_strash,Physical synthesis,B,3,builtin,,src/opt/pa/paCommands.c#L389,src/opt/pa/paCommands.c#L322
+pathenum,pathenum,Sequential,B,5,builtin,,src/base/abcc/abcGen.c#L82,src/base/abcc/abcGen.c#L1448
+pdr,pdr,Verification,A,0,builtin,,src/base/abcc/abcVerify.c#L119,src/base/abcc/abcVerify.c#L2951
+pdr2,pdr2,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L120,src/base/abcc/abcVerify.c#L2880
+permute,permute,Sequential,B,5,builtin,,src/base/abcc/abcNet.c#L147,src/base/abcc/abcNet.c#L3002
+phase,phase,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L123,src/base/abcc/abcSeq.c#L2840
+phase_map,phase_map,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L81,src/base/abcc/abcMapCell.c#L1160
+pipe,pipe,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L111,src/base/abcc/abcSeq.c#L966
+power,power,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L114,src/map/scl/scl.c#L842
+powerdown,powerdown,Synthesis,B,2,builtin,,src/base/abcc/abcMapCell.c#L77,src/base/abcc/abcMapCell.c#L539
+print_auto,print_auto,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L111,src/base/abcc/abcPrint.c#L1147
+print_box,print_box,FPGA mapping,C,3,builtin,,src/map/if/ifCom.c#L68,src/map/if/ifCom.c#L488
+print_buf,print_buf,SCL mapping,C,3,builtin,,src/map/scl/scl.c#L123,src/map/scl/scl.c#L1949
+print_cell,print_cell,FPGA mapping,C,3,builtin,,src/map/if/ifCom.c#L65,src/map/if/ifCom.c#L349
+print_cone,print_cone,Printing,C,1,builtin,pcon,src/base/abcc/abcPrint.c#L118,src/base/abcc/abcPrint.c#L1611
+print_constr,print_constr,SCL mapping,C,3,builtin,,src/map/scl/scl.c#L126,src/map/scl/scl.c#L2152
+print_delay,print_delay,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L121,src/base/abcc/abcPrint.c#L1859
+print_dsd,print_dsd,Printing,C,1,builtin,pd,src/base/abcc/abcPrint.c#L117,src/base/abcc/abcPrint.c#L1489
+print_exdc,print_exdc,Printing,C,1,builtin,pex,src/base/abcc/abcPrint.c#L94,src/base/abcc/abcPrint.c#L276
+print_factor,print_factor,Printing,C,1,builtin,pf,src/base/abcc/abcPrint.c#L101,src/base/abcc/abcPrint.c#L613
+print_fanio,print_fanio,Printing,C,1,builtin,pfan,src/base/abcc/abcPrint.c#L98,src/base/abcc/abcPrint.c#L486
+print_gates,print_gates,Printing,C,1,builtin,pg,src/base/abcc/abcPrint.c#L114,src/base/abcc/abcPrint.c#L1312
+print_genlib,print_genlib,SC mapping,C,3,builtin,print_library,src/map/mio/mio.c#L204,src/map/mio/mio.c#L610
+print_gs,print_gs,SCL mapping,C,3,builtin,,src/map/scl/scl.c#L112,src/map/scl/scl.c#L789
+print_io,print_io,Printing,B,0,builtin,pio,src/base/abcc/abcPrint.c#L95,src/base/abcc/abcPrint.c#L363
+print_kmap,print_kmap,Printing,C,1,builtin,pk,src/base/abcc/abcPrint.c#L112,src/base/abcc/abcPrint.c#L1224
+print_latch,print_latch,Printing,C,1,builtin,plat,src/base/abcc/abcPrint.c#L96,src/base/abcc/abcPrint.c#L432
+print_level,print_level,Printing,B,0,builtin,pl,src/base/abcc/abcPrint.c#L102,src/base/abcc/abcPrint.c#L703
+print_lib,print_lib,SCL mapping,C,3,builtin,,src/map/scl/scl.c#L107,src/map/scl/scl.c#L425
+print_lut,print_lut,FPGA mapping,C,3,builtin,,src/map/if/ifCom.c#L62,src/map/if/ifCom.c#L209
+print_mffc,print_mffc,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L99,src/base/abcc/abcPrint.c#L566
+print_mint,print_mint,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L107,src/base/abcc/abcPrint.c#L936
+print_miter,print_miter,Printing,C,1,builtin,pm,src/base/abcc/abcPrint.c#L119,src/base/abcc/abcPrint.c#L1665
+print_npn,print_npn,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L105,src/base/abcc/abcPrint.c#L883
+print_profile,print_profile,SC mapping,C,3,builtin,,src/map/mio/mio.c#L208,src/map/mio/mio.c#L806
+print_sharing,print_sharing,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L115,src/base/abcc/abcPrint.c#L1385
+print_stats,print_stats,Printing,B,0,builtin,ps psb,src/base/abcc/abcPrint.c#L93,src/base/abcc/abcPrint.c#L153
+print_status,print_status,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L120,src/base/abcc/abcPrint.c#L1720
+print_supp,print_supp,Printing,C,1,builtin,psu,src/base/abcc/abcPrint.c#L104,src/base/abcc/abcPrint.c#L798
+print_symm,print_symm,Printing,C,1,builtin,psy,src/base/abcc/abcPrint.c#L109,src/base/abcc/abcPrint.c#L1000
+print_tim,print_tim,FPGA mapping,C,3,builtin,,src/map/if/ifCom.c#L70,src/map/if/ifCom.c#L598
+print_unate,print_unate,Printing,C,1,builtin,pun,src/base/abcc/abcPrint.c#L110,src/base/abcc/abcPrint.c#L1080
+print_xcut,print_xcut,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L116,src/base/abcc/abcPrint.c#L1437
+prove,prove,Verification,B,0,builtin,,src/base/abcc/abcCec.c#L110,src/base/abcc/abcCec.c#L1347
+psat,psat,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L86,src/base/abcc/abcSat.c#L1305
+putontop,putontop,Various,B,6,builtin,,src/base/abcc/abcNet.c#L122,src/base/abcc/abcNet.c#L1034
+qbf,qbf,New AIG,B,2,builtin,,src/base/abcc/abcSat.c#L78,src/base/abcc/abcSat.c#L285
+qreach,qreach,Various,B,6,builtin,,src/base/abcc/abcVerify.c#L108,src/base/abcc/abcVerify.c#L299
+qrel,qrel,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L145,src/base/abcc/abcLogic.c#L3165
+quit,quit,Basic,C,1,builtin,q,src/base/cmd/cmd.c#L98,src/base/cmd/cmd.c#L369
+qvar,qvar,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L144,src/base/abcc/abcLogic.c#L3078
+range,range,Various,B,6,builtin,,src/base/abcc/abcNet.c#L129,src/base/abcc/abcNet.c#L1752
+rd_inv,rd_inv,Synthesis,B,2,builtin,,src/base/abcc/abcRewrite.c#L111,src/base/abcc/abcRewrite.c#L494
+reach,reach,Various,B,6,builtin,,src/base/abcc/abcVerify.c#L107,src/base/abcc/abcVerify.c#L166
+read,read,I/O,B,0,builtin,r,src/base/io/io.c#L122,src/base/io/io.c#L212
+read_aiger,read_aiger,I/O,B,0,builtin,ra,src/base/io/io.c#L123,src/base/io/io.c#L352
+read_baf,read_baf,I/O,B,1,builtin,,src/base/io/io.c#L124,src/base/io/io.c#L407
+read_bblif,read_bblif,I/O,B,1,builtin,,src/base/io/io.c#L125,src/base/io/io.c#L462
+read_bench,read_bench,I/O,B,1,builtin,rb,src/base/io/io.c#L128,src/base/io/io.c#L665
+read_blif,read_blif,I/O,B,0,builtin,rl,src/base/io/io.c#L126,src/base/io/io.c#L517
+read_blif_mv,read_blif_mv,I/O,B,1,builtin,,src/base/io/io.c#L127,src/base/io/io.c#L609
+read_box,read_box,FPGA mapping,B,3,builtin,,src/map/if/ifCom.c#L67,src/map/if/ifCom.c#L404
+read_cell,read_cell,FPGA mapping,B,3,builtin,,src/map/if/ifCom.c#L64,src/map/if/ifCom.c#L267
+read_cex,read_cex,I/O,B,1,builtin,,src/base/io/io.c#L129,src/base/io/io.c#L948
+read_cnf,read_cnf,I/O,B,1,builtin,,src/base/io/io.c#L138,src/base/io/io.c#L1578
+read_constr,read_constr,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L124,src/map/scl/scl.c#L2011
+read_eqn,read_eqn,I/O,B,1,builtin,,src/base/io/io.c#L132,src/base/io/io.c#L1162
+read_fins,read_fins,I/O,B,1,builtin,,src/base/io/io.c#L133,src/base/io/io.c#L1217
+read_formula,read_formula,I/O,B,1,builtin,,src/base/io/io.c#L130,src/base/io/io.c#L1045
+read_genlib,read_genlib,SC mapping,B,0,builtin,read_library rlib rlibc,src/map/mio/mio.c#L202,src/map/mio/mio.c#L393
+read_init,read_init,I/O,B,1,builtin,ri,src/base/io/io.c#L134,src/base/io/io.c#L1273
+read_json,read_json,I/O,B,1,builtin,,src/base/io/io.c#L142,src/base/io/io.c#L1830
+read_jsonc,read_jsonc,I/O,B,1,builtin,,src/base/io/io.c#L143,src/base/io/io.c#L1891
+read_lib,read_lib,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L105,src/map/scl/scl.c#L177
+read_lut,read_lut,FPGA mapping,B,3,builtin,rlut,src/map/if/ifCom.c#L61,src/map/if/ifCom.c#L104
+read_mm,read_mm,I/O,B,1,builtin,,src/base/io/io.c#L146,src/base/io/io.c#L2085
+read_pla,read_pla,I/O,B,1,builtin,rp,src/base/io/io.c#L135,src/base/io/io.c#L1341
+read_plamo,read_plamo,I/O,B,1,builtin,,src/base/io/io.c#L136,src/base/io/io.c#L1431
+read_profile,read_profile,SC mapping,B,3,builtin,,src/map/mio/mio.c#L206,src/map/mio/mio.c#L673
+read_rom,read_rom,I/O,B,1,builtin,,src/base/io/io.c#L145,src/base/io/io.c#L2018
+read_scl,read_scl,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L109,src/map/scl/scl.c#L575
+read_sf,read_sf,I/O,B,1,builtin,,src/base/io/io.c#L144,src/base/io/io.c#L1950
+read_status,read_status,I/O,C,1,builtin,,src/base/io/io.c#L140,src/base/io/io.c#L1717
+read_super,read_super,SC mapping,B,3,builtin,rsup,src/map/mapper/mapper.c#L50,src/map/mapper/mapper.c#L82
+read_truth,read_truth,I/O,B,1,builtin,rt,src/base/io/io.c#L137,src/base/io/io.c#L1485
+read_verilog,read_verilog,I/O,B,0,builtin,rv,src/base/io/io.c#L139,src/base/io/io.c#L1652
+rec_add3,rec_add3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L121,src/base/abcc/abcSweep.c#L1931
+rec_collect3,rec_collect3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L113,src/base/abcc/abcSweep.c#L1626
+rec_dump3,rec_dump3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L122,src/base/abcc/abcSweep.c#L1982
+rec_embed3,rec_embed3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L117,src/base/abcc/abcSweep.c#L1859
+rec_filter3,rec_filter3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L118,src/base/abcc/abcSweep.c#L1591
+rec_gen3,rec_gen3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L114,src/base/abcc/abcSweep.c#L1829
+rec_merge3,rec_merge3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L123,src/base/abcc/abcSweep.c#L2066
+rec_ps3,rec_ps3,Choicing,C,2,builtin,,src/base/abcc/abcSweep.c#L120,src/base/abcc/abcSweep.c#L1888
+rec_start3,rec_start3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L112,src/base/abcc/abcSweep.c#L1423
+rec_stop3,rec_stop3,Choicing,B,2,builtin,,src/base/abcc/abcSweep.c#L119,src/base/abcc/abcSweep.c#L1551
+recadd3,recadd3,Scripts,B,2,script,,abc.rc#L148,abc.rc#L148
+recall,recall,Basic,C,1,builtin,,src/base/cmd/cmd.c#L109,src/base/cmd/cmd.c#L1081
+reconcile,reconcile,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L92,src/base/abcc/abcAbstract.c#L882
+refactor,refactor,Synthesis,B,0,builtin,rf rfz,src/base/abcc/abcRewrite.c#L109,src/base/abcc/abcRewrite.c#L1007
+removepo,removepo,Various,B,6,builtin,,src/base/abcc/abcNet.c#L118,src/base/abcc/abcNet.c#L743
+renamefiles,renamefiles,Basic,C,1,builtin,,src/base/cmd/cmd.c#L113,src/base/cmd/cmd.c#L1486
+renode,renode,Synthesis,B,2,builtin,ren,src/base/abcc/abcLogic.c#L118,src/base/abcc/abcLogic.c#L563
+reorder,reorder,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L134,src/base/abcc/abcLogic.c#L2242
+reset_constr,reset_constr,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L127,src/map/scl/scl.c#L2196
+restore,restore,Various,B,6,builtin,,src/base/abcc/abcIo.c#L79,src/base/abcc/abcIo.c#L291
+resub,resub,Synthesis,B,0,builtin,rs rsz,src/base/abcc/abcResub.c#L73,src/base/abcc/abcResub.c#L637
+resub_check,resub_check,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L76,src/base/abcc/abcResub.c#L1018
+resub_core,resub_core,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L75,src/base/abcc/abcResub.c#L930
+resub_unate,resub_unate,Synthesis,B,2,builtin,,src/base/abcc/abcResub.c#L74,src/base/abcc/abcResub.c#L842
+resyn,resyn,Scripts,B,0,script,,abc.rc#L110,abc.rc#L110
+resyn2,resyn2,Scripts,A,0,script,,abc.rc#L111,abc.rc#L111
+resyn2a,resyn2a,Scripts,B,2,script,,abc.rc#L112,abc.rc#L112
+resyn2rs,resyn2rs,Scripts,B,0,script,r2rs,abc.rc#L134,abc.rc#L134
+resyn3,resyn3,Scripts,B,2,script,,abc.rc#L113,abc.rc#L113
+retime,retime,Sequential,B,5,builtin,r3 r3b r3f ret,src/base/abcc/abcSeq.c#L112,src/base/abcc/abcSeq.c#L1174
+rewire,rewire,SC mapping,B,3,builtin,,src/base/abcc/abcRewrite.c#L122,src/base/abcc/abcRewrite.c#L1914
+rewrite,rewrite,Synthesis,A,0,builtin,rw rwz,src/base/abcc/abcRewrite.c#L108,src/base/abcc/abcRewrite.c#L893
+runeco,runeco,Synthesis,B,2,builtin,,src/base/abcc/abcCec.c#L100,src/base/abcc/abcCec.c#L153
+runeco2,runeco2,Synthesis,B,2,builtin,,src/base/abcc/abcCec.c#L101,src/base/acb/acbEco2.cpp#L2176
+rungen,rungen,Synthesis,B,2,builtin,,src/base/abcc/abcGen.c#L70,src/base/abcc/abcGen.c#L188
+runsat,runsat,Synthesis,B,2,builtin,,src/base/abcc/abcSat.c#L74,src/base/abcc/abcSat.c#L110
+runscript,runscript,Synthesis,B,2,builtin,,src/base/abcc/abcGen.c#L71,src/base/abcc/abcGen.c#L283
+rwsat,rwsat,Scripts,B,2,script,,abc.rc#L118,abc.rc#L118
+sat,sat,Verification,A,0,builtin,,src/base/abcc/abcSat.c#L79,src/base/abcc/abcSat.c#L465
+satclp,satclp,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L116,src/base/abcc/abcLogic.c#L324
+satoko,satoko,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L82,src/base/abcc/abcSat.c#L944
+saucy3,saucy3,Verification,B,4,builtin,,src/base/abcc/abcCec.c#L116,src/base/abcc/abcCec.c#L1808
+save,save,Various,B,6,builtin,,src/base/abcc/abcIo.c#L80,src/base/abcc/abcIo.c#L377
+scandir,scandir,Basic,C,1,builtin,,src/base/cmd/cmd.c#L112,src/base/cmd/cmd.c#L1291
+scleanup,scleanup,Sequential,B,5,builtin,scl,src/base/abcc/abcSeq.c#L121,src/base/abcc/abcSeq.c#L2629
+scorr,scorr,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L117,src/base/abcc/abcSeq.c#L1889
+scrgen,scrgen,Basic,C,1,builtin,,src/base/cmd/cmd.c#L115,src/base/cmd/cmd.c#L1750
+send_aig,send_aig,Various,B,6,builtin,,src/base/abcc/abcIo.c#L76,src/base/abcc/abcIo.c#L121
+send_status,send_status,Various,C,6,builtin,,src/base/abcc/abcIo.c#L77,src/base/abcc/abcIo.c#L200
+senseinput,senseinput,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L146,src/base/abcc/abcLogic.c#L3260
+set,set,Basic,C,1,builtin,sa,src/base/cmd/cmd.c#L106,src/base/cmd/cmd.c#L887
+sgen,sgen,Basic,C,1,builtin,,src/base/cmd/cmd.c#L120,src/base/cmd/cmd.c#L3109
+share,share,Scripts,B,2,script,,abc.rc#L120,abc.rc#L120
+short_names,short_names,Various,B,6,builtin,,src/base/abcc/abcNet.c#L135,src/base/abcc/abcNet.c#L2187
+show,show,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L122,src/base/abcc/abcPrint.c#L1943
+show_bdd,show_bdd,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L123,src/base/abcc/abcPrint.c#L2031
+show_cut,show_cut,Printing,C,1,builtin,,src/base/abcc/abcPrint.c#L124,src/base/abcc/abcPrint.c#L2141
+sim,sim,Sequential,B,5,builtin,,src/base/abcc/abcSim.c#L95,src/base/abcc/abcSim.c#L370
+sim3,sim3,Sequential,B,5,builtin,,src/base/abcc/abcSim.c#L96,src/base/abcc/abcSim.c#L513
+simsec,simsec,Verification,B,4,builtin,,src/base/abcc/abcVerify.c#L112,src/base/abcc/abcVerify.c#L907
+sis,sis,Various,B,6,builtin,,src/base/cmd/cmd.c#L122,src/base/cmd/cmd.c#L2140
+sleep,sleep,Basic,C,1,builtin,,src/base/cmd/cmd.c#L96,src/base/cmd/cmd.c#L254
+sop,sop,Various,B,6,builtin,,src/base/abcc/abcNet.c#L123,src/base/abcc/abcNet.c#L1164
+source,source,Basic,C,1,builtin,so,src/base/cmd/cmd.c#L105,src/base/cmd/cmd.c#L704
+sparsify,sparsify,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L124,src/base/abcc/abcLogic.c#L1426
+speedup,speedup,Synthesis,B,2,builtin,,src/base/abcc/abcSweep.c#L99,src/base/abcc/abcSweep.c#L160
+splitsop,splitsop,Various,B,6,builtin,,src/base/abcc/abcLogic.c#L139,src/base/abcc/abcLogic.c#L2598
+src_rs,src_rs,Scripts,B,2,script,,abc.rc#L132,abc.rc#L132
+src_rw,src_rw,Scripts,B,2,script,,abc.rc#L131,abc.rc#L131
+src_rws,src_rws,Scripts,B,2,script,,abc.rc#L133,abc.rc#L133
+ssweep,ssweep,Sequential,B,5,builtin,ssw,src/base/abcc/abcSeq.c#L116,src/base/abcc/abcSeq.c#L1695
+starter,starter,Various,B,6,builtin,,src/base/cmd/cmd.c#L125,src/base/cmd/cmd.c#L2679
+stime,stime,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L113,src/map/scl/scl.c#L944
+stochmap,stochmap,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L82,src/base/abcc/abcMapCell.c#L1213
+strash,strash,Synthesis,B,0,builtin,st,src/base/abcc/abcNet.c#L111,src/base/abcc/abcNet.c#L190
+super,super,SC mapping,B,3,builtin,,src/map/super/super.c#L50,src/map/super/super.c#L150
+super2,super2,SC mapping,B,3,builtin,,src/map/super/super.c#L51,src/map/super/super.c#L82
+superc,superc,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L85,src/base/abcc/abcMapCell.c#L1472
+supercl,supercl,SC mapping,B,3,builtin,,src/base/abcc/abcMapLut.c#L102,src/base/abcc/abcMapLut.c#L1337
+swappos,swappos,Various,B,6,builtin,,src/base/abcc/abcNet.c#L117,src/base/abcc/abcNet.c#L668
+sweep,sweep,Synthesis,B,0,builtin,sw,src/base/abcc/abcRewrite.c#L107,src/base/abcc/abcRewrite.c#L431
+symfun,symfun,Sequential,B,5,builtin,,src/base/abcc/abcGen.c#L80,src/base/abcc/abcGen.c#L1277
+synch,synch,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L124,src/base/abcc/abcSeq.c#L2989
+tempor,tempor,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L85,src/base/abcc/abcAbstract.c#L282
+test,test,Various,C,6,builtin,,src/base/abcc/abcGen.c#L78,src/base/abcc/abcGen.c#L1045
+testcex,testcex,Verification,C,4,builtin,,src/base/abcc/abcSim.c#L97,src/base/abcc/abcSim.c#L742
+testcolor,testcolor,Various,C,6,builtin,,src/base/abcc/abcGen.c#L77,src/base/abcc/abcGen.c#L1027
+testdec,testdec,Synthesis,C,2,builtin,,src/base/abcc/abcLogic.c#L127,src/base/abcc/abcLogic.c#L1707
+testexact,testexact,Exact synthesis,C,4,builtin,,src/base/abcc/abcExact.c#L79,src/base/abcc/abcExact.c#L2446
+testnpn,testnpn,Synthesis,C,2,builtin,,src/base/abcc/abcLogic.c#L128,src/base/abcc/abcLogic.c#L1800
+testrand,testrand,Synthesis,C,2,builtin,,src/base/abcc/abcGen.c#L69,src/base/abcc/abcGen.c#L110
+testrpo,testrpo,LogiCS,C,6,builtin,,src/base/abcc/abcLogic.c#L129,src/base/abcc/abcLogic.c#L1908
+testscorr,testscorr,Sequential,C,5,builtin,,src/base/abcc/abcSeq.c#L119,src/base/abcc/abcSeq.c#L2377
+testssw,testssw,Sequential,C,5,builtin,,src/base/abcc/abcSeq.c#L118,src/base/abcc/abcSeq.c#L2213
+testsupp,testsupp,Synthesis,C,2,builtin,,src/base/abcc/abcLogic.c#L131,src/base/abcc/abcLogic.c#L2031
+testtruth,testtruth,Synthesis,C,2,builtin,,src/base/abcc/abcLogic.c#L130,src/base/abcc/abcLogic.c#L1984
+time,time,Basic,C,1,builtin,,src/base/cmd/cmd.c#L95,src/base/cmd/cmd.c#L182
+timescale,timescale,SC mapping,B,3,builtin,,src/base/abcc/abcMapCell.c#L86,src/base/abcc/abcMapCell.c#L1535
+topand,topand,Various,B,6,builtin,,src/base/abcc/abcNet.c#L133,src/base/abcc/abcNet.c#L2040
+topmost,topmost,Various,B,6,builtin,,src/base/abcc/abcNet.c#L131,src/base/abcc/abcNet.c#L1880
+topo,topo,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L115,src/map/scl/scl.c#L1035
+topoexact,topoexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L77,src/base/abcc/abcExact.c#L2170
+trace,trace,Synthesis,B,2,builtin,,src/base/abcc/abcMapLut.c#L96,src/base/abcc/abcMapLut.c#L633
+trim,trim,Various,B,6,builtin,,src/base/abcc/abcNet.c#L134,src/base/abcc/abcNet.c#L2121
+twoexact,twoexact,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L70,src/base/abcc/abcExact.c#L1114
+twoexact2,twoexact2,Exact synthesis,B,4,builtin,,src/base/abcc/abcExact.c#L71,src/sat/bmc/bmcTwo.c#L2183
+unalias,unalias,Basic,C,1,builtin,,src/base/cmd/cmd.c#L103,src/base/cmd/cmd.c#L598
+unbuffer,unbuffer,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L116,src/map/scl/scl.c#L1096
+undc,undc,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L109,src/base/abcc/abcSeq.c#L813
+undo,undo,Basic,C,1,builtin,u,src/base/cmd/cmd.c#L108,src/base/cmd/cmd.c#L1047
+unfold,unfold,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L87,src/base/abcc/abcAbstract.c#L639
+unfold2,unfold2,Verification,B,4,builtin,,src/base/abcc/abcAbstract.c#L89,src/base/abci/abciUnfold2.c#L13
+unmap,unmap,SC mapping,B,0,builtin,,src/base/abcc/abcMapCell.c#L83,src/base/abcc/abcMapCell.c#L1363
+unpermute,unpermute,Sequential,B,5,builtin,,src/base/abcc/abcNet.c#L148,src/base/abcc/abcNet.c#L3184
+unset,unset,Basic,C,1,builtin,,src/base/cmd/cmd.c#L107,src/base/cmd/cmd.c#L992
+upsize,upsize,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L121,src/map/scl/scl.c#L1562
+v2p,v2p,Scripts,B,2,script,,abc.rc#L123,abc.rc#L123
+varmin,varmin,Synthesis,B,2,builtin,,src/base/abcc/abcLogic.c#L133,src/base/abcc/abcLogic.c#L2158
+version,version,Basic,C,1,builtin,,src/base/cmd/cmd.c#L119,src/base/cmd/cmd.c#L3072
+wrap,wrap,Various,B,6,builtin,,src/base/abcc/abcNet.c#L145,src/base/abcc/abcNet.c#L2882
+write,write,I/O,B,1,builtin,w,src/base/io/io.c#L149,src/base/io/io.c#L2178
+write_aiger,write_aiger,I/O,B,0,builtin,wa,src/base/io/io.c#L151,src/base/io/io.c#L2299
+write_aiger_cex,write_aiger_cex,I/O,B,1,builtin,,src/base/io/io.c#L152,src/base/io/io.c#L2395
+write_baf,write_baf,I/O,B,1,builtin,,src/base/io/io.c#L153,src/base/io/io.c#L2441
+write_bblif,write_bblif,I/O,B,1,builtin,,src/base/io/io.c#L154,src/base/io/io.c#L2489
+write_bench,write_bench,I/O,B,1,builtin,wb,src/base/io/io.c#L157,src/base/io/io.c#L2661
+write_blif,write_blif,I/O,B,0,builtin,wl,src/base/io/io.c#L155,src/base/io/io.c#L2537
+write_blif_mv,write_blif_mv,I/O,B,1,builtin,,src/base/io/io.c#L156,src/base/io/io.c#L2613
+write_book,write_book,I/O,B,1,builtin,,src/base/io/io.c#L158,src/base/io/io.c#L2726
+write_box,write_box,FPGA mapping,B,3,builtin,,src/map/if/ifCom.c#L69,src/map/if/ifCom.c#L543
+write_cellnet,write_cellnet,I/O,B,1,builtin,,src/base/io/io.c#L159,src/base/io/io.c#L2769
+write_cex,write_cex,I/O,B,1,builtin,,src/base/io/io.c#L160,src/base/io/io.c#L3295
+write_cnf,write_cnf,I/O,B,0,builtin,wc,src/base/io/io.c#L161,src/base/io/io.c#L2825
+write_constr,write_constr,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L125,src/map/scl/scl.c#L2089
+write_dot,write_dot,I/O,B,1,builtin,,src/base/io/io.c#L163,src/base/io/io.c#L3038
+write_edgelist,write_edgelist,I/O,B,1,builtin,,src/base/io/io.c#L165,src/base/io/io.c#L3532
+write_eqn,write_eqn,I/O,B,1,builtin,,src/base/io/io.c#L164,src/base/io/io.c#L3484
+write_genlib,write_genlib,SC mapping,B,3,builtin,write_library,src/map/mio/mio.c#L203,src/map/mio/mio.c#L529
+write_gml,write_gml,I/O,B,1,builtin,,src/base/io/io.c#L167,src/base/io/io.c#L3738
+write_hie,write_hie,I/O,B,1,builtin,wh,src/base/io/io.c#L150,src/base/io/io.c#L2242
+write_hmetis,write_hmetis,I/O,B,1,builtin,,src/base/io/io.c#L169,src/base/io/io.c#L3665
+write_json,write_json,I/O,B,1,builtin,,src/base/io/io.c#L179,src/base/io/io.c#L4439
+write_jsonc,write_jsonc,I/O,B,1,builtin,,src/base/io/io.c#L180,src/base/io/io.c#L4494
+write_lib,write_lib,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L106,src/map/scl/scl.c#L369
+write_mm,write_mm,I/O,B,1,builtin,,src/base/io/io.c#L182,src/base/io/io.c#L4593
+write_ntk,write_ntk,I/O,B,1,builtin,,src/base/io/io.c#L166,src/base/io/io.c#L3593
+write_pla,write_pla,I/O,B,1,builtin,wp,src/base/io/io.c#L170,src/base/io/io.c#L3850
+write_profile,write_profile,SC mapping,B,3,builtin,,src/map/mio/mio.c#L207,src/map/mio/mio.c#L743
+write_scl,write_scl,SCL mapping,B,3,builtin,,src/map/scl/scl.c#L110,src/map/scl/scl.c#L646
+write_smv,write_smv,I/O,B,1,builtin,,src/base/io/io.c#L178,src/base/io/io.c#L4391
+write_sorter_cnf,write_sorter_cnf,I/O,B,1,builtin,,src/base/io/io.c#L173,src/base/io/io.c#L4014
+write_status,write_status,I/O,C,1,builtin,,src/base/io/io.c#L177,src/base/io/io.c#L4348
+write_truth,write_truth,I/O,B,1,builtin,,src/base/io/io.c#L174,src/base/io/io.c#L4084
+write_verilog,write_verilog,I/O,B,0,builtin,wv,src/base/io/io.c#L171,src/base/io/io.c#L3925
+xec,xec,Synthesis,B,2,builtin,,src/base/abcc/abcCec.c#L102,src/base/abcc/abcCec.c#L251
+xsat,xsat,Verification,B,4,builtin,,src/base/abcc/abcSat.c#L81,src/base/abcc/abcSat.c#L806
+xsim,xsim,Sequential,B,5,builtin,,src/base/abcc/abcSim.c#L94,src/base/abcc/abcSim.c#L284
+zero,zero,Sequential,B,5,builtin,,src/base/abcc/abcSeq.c#L108,src/base/abcc/abcSeq.c#L748
+zeropo,zeropo,Various,B,6,builtin,,src/base/abcc/abcNet.c#L116,src/base/abcc/abcNet.c#L582
+|gen,pla-gen,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L62,src/base/pla/plaCom.c#L291
+|merge,pla-merge,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L63,src/base/pla/plaCom.c#L404
+|ps,pla-ps,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L61,src/base/pla/plaCom.c#L232
+|read,pla-read,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L59,src/base/pla/plaCom.c#L111
+|test,pla-test,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L64,src/base/pla/plaCom.c#L452
+|write,pla-write,Two-level,B,6,builtin,,src/base/pla/plaCom.c#L60,src/base/pla/plaCom.c#L177

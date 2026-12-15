@@ -1,0 +1,8 @@
+.model pipeline
+.inputs en
+.outputs bad
+.latch en q 0
+.latch q r 0
+.names q r bad
+11 1
+.end

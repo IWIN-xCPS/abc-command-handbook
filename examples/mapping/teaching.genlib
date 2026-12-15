@@ -1,0 +1,21 @@
+# Teaching cells for the handbook. All area and delay values are illustrative.
+GATE ZERO 0 Y=CONST0;
+GATE ONE 0 Y=CONST1;
+GATE BUF 0.5 Y=A;
+PIN * NONINV 1 9 0.4 0 0.4 0
+GATE INV 0.5 Y=!A;
+PIN * INV 1 9 0.4 0 0.4 0
+GATE NAND2 1 Y=!(A*B);
+PIN * INV 1 9 0.7 0 0.7 0
+GATE NOR2 1 Y=!(A+B);
+PIN * INV 1 9 0.8 0 0.8 0
+GATE AND2 1.5 Y=A*B;
+PIN * NONINV 1 9 1.0 0 1.0 0
+GATE OR2 1.5 Y=A+B;
+PIN * NONINV 1 9 1.1 0 1.1 0
+GATE AND3 2 Y=A*B*C;
+PIN * NONINV 1 9 1.3 0 1.3 0
+GATE XOR2 2.5 Y=(!A*B)+(A*!B);
+PIN * UNKNOWN 1 9 1.8 0 1.8 0
+GATE MUX2 2.5 Y=(S*A)+(!S*B);
+PIN * UNKNOWN 1 9 1.5 0 1.5 0

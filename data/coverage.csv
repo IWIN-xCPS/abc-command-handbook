@@ -1,0 +1,25 @@
+﻿group,canonical,legacy,bilingual,without_page
+ABC9,279,201,279,0
+Abstraction,14,0,14,0
+Basic,21,18,21,0
+Choicing,10,6,10,0
+DSD manager,7,7,7,0
+Exact synthesis,16,12,16,0
+FPGA mapping,11,2,11,0
+Fraiging,8,8,8,0
+I/O,57,57,57,0
+Liveness,5,0,5,0
+LogiCS,1,0,1,0
+New AIG,17,17,17,0
+New word level,26,0,26,0
+Physical synthesis,7,0,7,0
+Printing,26,26,26,0
+SC mapping,20,16,20,0
+SCL mapping,22,21,22,0
+Scripts,28,5,28,0
+Sequential,31,9,31,0
+Synthesis,60,51,60,0
+Two-level,6,6,6,0
+Various,81,74,81,0
+Verification,46,3,46,0
+Word level,28,0,28,0

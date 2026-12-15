@@ -1,0 +1,110 @@
+name	topic	recipe	zh	en
+%abs	word	!%read model.v;%abs -M 16	按位宽门槛抽象字级算术和状态对象。先从宽乘法器入手，检查简化模型是否仍会暴露目标错误。	Abstract word-level operators and state elements by width. Start with wide multipliers and check whether the smaller model still exposes the property failure.
+%abs2	word	!%read model.v;%abs2 -M 16	使用第二套字级抽象流程。与 %abs 比较时固定运算位宽门槛，再比较细化轮数和结论。	Use the second word-level abstraction engine. Keep width thresholds fixed when comparing its refinement rounds and verdict with %abs.
+%blast	word	%read examples/flows/and.v;%blast;&ps	把字级对象展开成逐位逻辑，在 GIA 工作区查看位级输入输出和与节点数量。	Expand word operators into bit-level logic. Inspect individual bits and AND nodes in the GIA workspace.
+%blastmem	word	!%read memory.v;%blastmem;%ps	展开存储器读写端口，便于检查地址选择和数据更新对字级网络规模的影响。	Expand memory access ports to study how address selection and data updates affect the word-level network.
+%collapse	hier	!%collapse -T top;&ps	把已保存的层次设计折叠为 AIG。用 -T 指定目标模块，保留展开前的层次统计以便核对。	Collapse a stored hierarchical design into an AIG. Select the module and keep the original hierarchy statistics for comparison.
+%cone	word	%read examples/flows/and.v;%cone -O 0;%ps	从指定输出向后收集依赖节点，生成较小的字级网络。输出序号从 0 开始。	Extract the logic feeding selected word-level outputs. Output numbering starts at zero.
+%gen	word	!%gen "mtest;i4a,b;o4z=a*b"	用紧凑的 mini-Verilog 字符串生成测试设计。复杂表达式可先用 -F 写到文件，再交给完整的 Verilog 前端。	Generate a test design from mini-Verilog. For compound expressions, export with -F and use a full Verilog front end.
+%graft	hier	!%graft old_module new_module	在层次设计中替换模块实例，适合对比接口相同的两种实现。先核实位宽及端口顺序。	Substitute module instances in a hierarchy to compare implementations with matching interfaces. Check widths and port order first.
+%hierarchy	hier	!%hierarchy multiplier	标记指定模块，供后续展开过程选择是否把这些实例视为黑盒。	Mark a module so a later hierarchy pass can treat its instances as black boxes.
+%memabs	word	!%read memory.v;%memabs -I 10	在内存抽象和反例检查间迭代，减少验证时必须显式表示的存储状态。	Alternate memory abstraction and counterexample checks to reduce the amount of stored state represented explicitly during verification.
+%memabs2	word	!%read memory.v;%memabs2;%ps	建立存储器的抽象表示并更新字级网络，适合在位展开前观察建模规模。	Build an abstract memory representation and update the word-level network before inspecting its size or blasting it into bits.
+%pdra	word	!%read property.v;%pdra -M 16	在字级模型上结合抽象与性质导向可达性分析。先确定要证明的输出，再选择允许抽象的运算。	Combine word-level abstraction with property-directed reachability. Identify the property output before selecting operators to abstract.
+%print	hier	!%print	检查已载入层次库的模块及实例统计。扁平的字级网络可另用 %ps 查看。	Inspect module and instance statistics for a loaded hierarchy. Use %ps to examine a flat word-level network.
+%profile	word	%read examples/flows/and.v;%profile	分析字级算术部件的构成，用于在位展开前定位需要重点检查的运算。	Profile arithmetic components in a word-level design to locate operators worth inspecting before bit blasting.
+%ps	word	%read examples/flows/and.v;%ps	统计字级端口、寄存器和运算对象。位展开后再用 &ps 查看二输入与节点。	Count word-level ports, registers and operators. Use &ps after bit blasting to inspect two-input ANDs.
+%read	word	%read examples/flows/and.v;%ps	把支持的 Verilog、SMT 或 NDR 设计载入字级工作区，保留运算符和位宽供分析。	Read a supported Verilog, SMT or NDR design into the word-level workspace and retain operations and widths for analysis.
+%retime	word	!%retime design.ndr	对 NDR 设计尝试移动寄存器边界。比较前后路径时明确是否计入输入输出延迟。	Try relocating register boundaries in an NDR design. Use the same treatment of I/O delays when comparing paths.
+%short_names	word	%read examples/flows/and.v;%short_names;%ps	给字级对象生成短名以简化导出文本。需要跟踪原始信号名时先保留原设计。	Assign short names to word-level objects for compact output. Keep the original design for signal-level debugging.
+%show	display	!%read examples/flows/and.v;%show	用外部图形工具查看字级网络的结构，可在位展开前检查数据流。	Visualize the word-level data flow with external graph tools before expanding individual bits.
+%test	debug	!%read memory.v;%test	调用实验性的字级存储器分析或模拟入口。先查看本版参数所选分支，再运行特定测试。	Run experimental word-level memory analysis or simulation. Inspect the selected branch before using a test result.
+%ufar	word	%read examples/lab/products.v;%ufar --timeout 3	在现有字级设计上运行 UFAR 验证流程，用未解释函数抽象运算。空工作区会在解析选项之前返回。	Run UFAR verification with uninterpreted functions on a loaded word-level design. An empty workspace returns before option parsing.
+%write	word	%read examples/flows/and.v;%write copy.v	导出当前字级设计。扩展名 .ndr 选择 NDR 写出器，其余路径进入 Verilog 写出流程。	Export the word-level design. A .ndr suffix selects the NDR writer. Other names take the Verilog path.
+&sat	sat	V;&sat -v	对 GIA 的组合输出逐项检查能否置 1，适合处理多输出差异电路。	Check whether each combinational GIA output can be asserted. Use this for a miter with multiple mismatch outputs.
+&satclp	gia	-	尝试用 SAT 求解器把多层逻辑整理成输出函数。	Use SAT to collapse multiple logic levels into output functions.
+&satenum	sat	V;&satenum	枚举组合差异电路的可满足赋值。为能产生大量反例的设计设定时间或冲突预算。	Enumerate solutions of a combinational miter. Budget time or conflicts for functions with many satisfying assignments.
+&satfx	gia	G;&satfx -I 1	利用 SAT 选择多个逻辑函数可复用的因子。每轮提取量和迭代次数是两个独立控制量。	Use SAT to extract factors that multiple functions can share. Separate the number of rounds from the divisors extracted per round.
+&satlut	lut	K;&satlut;&ps	在已有 LUT 覆盖的局部窗口内用 SAT 寻找替代映射，比较重新覆盖后的 LUT 数和层数。	Search for replacement mappings in windows of an existing LUT cover using SAT. Compare LUT count and levels after remapping.
+&satsyn	gia	-	尝试用 SAT 求解器为电路中的一小块逻辑寻找替代实现。	Use a SAT solver to look for an alternative implementation of a small region of logic.
+&sattest	debug	V;&sattest	测试按需加载 CNF 的过程。这个入口用于观察约束加载行为。	Exercise on-demand CNF loading to inspect how constraints enter the solver.
+&save	lut	K;&save;&load;&ps	比较当前 LUT 映射与会话最优记录，满足比较条件时更新第一份记录。用 &load 取回。	Compare the current LUT mapping with the session's best result and update the first slot if selected. Retrieve it with &load.
+&save2	lut	K;&save2;&load2;&ps	独立维护第二份最优映射。可与 &save 组合，分别保存按不同目标筛选的结果。	Maintain a second best-mapping slot. Pair with &save to keep results selected under different objectives.
+&saveaig	gia	G;&saveaig;&loadaig;&ps	把当前 AIG 复制到内存存储区。用 &loadaig 恢复，结束会话前另行写出需要长期保留的版本。	Copy the current AIG into in-memory storage for &loadaig. Export a file before the session ends for persistent storage.
+&scl	stateQ	Q;&scl;&ps	按结构清理时序图中无需保留的逻辑。用寄存器数量和输出锥检查清理效果。	Perform structural sequential cleanup. Inspect register counts and output cones to see which logic remains.
+&scmap	cell	!read_lib cells.lib;G;&scmap;&ps	选择共享覆盖的标准单元映射，同时考虑缓冲和尺寸调整对结果的影响。	Map to standard cells using a shared cover that accounts for buffering and gate sizing.
+&scorr	seqproof	H;&scorr;&ps	通过时序信号对应关系识别可合并节点。比较时使用相同的初态假设和归纳深度。	Find signals that agree over time and can be merged. Compare runs with matching initial conditions and induction depth.
+&scorr2	seqproof	H;&scorr2;&ps	从一个入口选择信号对应引擎。本版默认使用第三代实现，比较实验应记录引擎选择。	Select a signal-correspondence engine through one entry point. This version defaults to the third engine, so record the selection.
+&scorr3	seqproof	H;&scorr3;&ps	直接调用第三套时序对应实现。通过归纳帧数和节点冲突上限控制验证开销。	Call the third sequential correspondence engine directly. Control its effort with the induction depth and per-node conflict bound.
+&scorr4	seqproof	H;&scorr4;&ps	用第四套引擎计算时序对应关系。比较第三套实现时需对齐冲突预算，两者默认值不同。	Compute sequential correspondence using the fourth engine. Align conflict budgets when comparing with the third engine because the defaults differ.
+&sec	seqproof	!&sec left.v right.v	比较两个单时钟 HDL 设计的时序行为，或以 -m 检查一个已有的差异电路。先确认已知初始位。	Compare two single-clock HDL designs or check an existing miter with -m. Confirm the known initial bits first.
+&semi	seqproof	Q;&equiv -s;&semi -T 1	用半形式化搜索细分当前的候选等价类。先用 `&equiv -s` 建立时序候选，再用反例排除错误配对。	Refine candidate equivalence classes by semi-formal search. Build sequential candidates with `&equiv -s` first, then use counterexamples to eliminate incorrect pairs.
+&setregnum	stateQ	G;&setregnum -N 1;&ps	把末尾若干对输入输出解释为寄存器边界。只有端口已经按此约定排列时才应手动指定。	Interpret trailing input and output pairs as register boundaries. Use only when the interface already follows that convention.
+&show	display	!G;&show	把当前 GIA 交给外部查看器绘制。适合检查小图或已有映射的局部连接。	Draw the current GIA in an external viewer. Use a small graph or mapped region to inspect connectivity.
+&shrink	lut	K;&shrink;&ps	依据现有映射的边界快速缩减逻辑。在相同 LUT 宽度下重新测量才能评估收益。	Shrink logic using boundaries of the current mapping. Compare results at the same LUT width.
+&sif	lut	G;&sif;&ps	调用 GIA 的 SIF 映射路径，适合与常规 &if 结果按相同器件约束做对照。	Run the SIF mapping path on a GIA. Compare it with &if under matching device constraints.
+&sim	sim	Q;&sim -F 4	随机模拟时序差异电路的多个时间帧。若已有候选等价关系，也可利用模拟结果细分候选。	Simulate a sequential miter over several random frames. Existing equivalence candidates can be refined from the results.
+&sim2	sim	R;&sim2 -R 2 orig.aig orig.aig	对两份 AIGER 施加对应的随机向量，快速寻找行为差异。相同文件可作为端口配对的对照。	Apply matching random patterns to two AIGER files to look for differences. Compare identical files as an interface control.
+&sim3	sim	Q;&sim3 -F 4	采用稀有状态导向的时序模拟，优先探索普通随机向量不容易覆盖的寄存器组合。	Use rarity-guided sequential simulation to explore register combinations that ordinary random vectors seldom reach.
+&sim4	sim	Q;&sim4 -T 1	从已到达的状态继续做有界搜索和稀有状态模拟。要求零初态的普通 AIG，且不含约束和盒子。	Combine rarity simulation with bounded searches from reachable states. Supply a plain zero-initialized AIG without constraints or boxes.
+&sim_gen	sim	G;&sim_gen -W 1;&sim_print	为组合 GIA 生成成组的输入仿真位。每个 64 位字并行存放 64 组赋值的同一输入。	Generate packed input patterns for a combinational GIA. A word holds one input's values across 64 assignments.
+&sim_print	sim	G;&sim_gen -W 1;&sim_print	对已保存的仿真向量做统计。尽管帮助提到写文件，该处理函数调用的是 Gia_ManSimProfile。	Profile stored simulation patterns. The handler calls Gia_ManSimProfile despite a reference to file output in the help.
+&sim_read	sim	G;&sim_gen -W 1;&sim_write input.hex;&sim_read input.hex;&sim_print	为组合图读入仿真向量，输入数量和文件位序必须与生成向量时一致。	Load simulation vectors for a combinational graph. Match the input count and bit order used to create the file.
+&sim_write	sim	G;&sim_gen -W 1;&sim_write input.hex	把当前仿真数据写出到文件，按需要选择输入、输出和矩阵转置方式。	Export simulation data. Choose between inputs and outputs and select a matrix orientation for the consumer.
+&simap	cell	!G;&simap -B 20	安装简化单元库后，用外部求解器 `kadical` 搜索规模受限的 AIG 映射。运行前需准备相容的求解器程序。	Install the simple cell library and search for an AIG mapping of bounded size using an external `kadical` solver. Prepare a compatible solver executable first.
+&simrsb	sim	G;&sim_gen;&simrsb	根据组合图中的仿真数据尝试重代入。先生成向量，参数字母以处理函数识别的 -N 为准。	Try resubstitution using simulation data on a combinational graph. Generate patterns first and use the parsed candidate switch -N.
+&slice	gia	G;&slice -S 4;&ps	按支持集规模截取图靠近输入的一部分，隔离仅依赖少量原始输入的逻辑。	Slice off the input-side region of a graph by support size to isolate logic that depends on few inputs.
+&sopb	gia	G;&sopb;&ps	通过乘积项分解和平衡来调整逻辑路径，适合检查局部两级表达式的深度。	Balance logic paths using sums of products. Inspect depth around local two-level expressions.
+&speci	seqproof	Q;&equiv -s;&speci	通过推测归约检查候选等价类。先运行 `&equiv -s`，让当前时序图带有候选关系。	Use speculative reduction to check candidate equivalences. First run `&equiv -s` to attach candidate relations to the sequential graph.
+&speedup	choices	K;&speedup;&put;&get -s;&if -K 4;&ps	从 LUT 映射识别关键路径并产生可选 AIG 结构。本例需先 &put 再 &get -s，才能将选择信息交给 &if。	Use critical paths in a LUT mapping to generate alternative AIG structures. The example needs &put and &get -s so that &if accepts the choice representation.
+&splitprove	proof	!V;&splitprove -P 1	把组合等价问题按条件拆成子问题。一个反例即可否定等价，证明等价则要覆盖所有分支。	Split a combinational proof into cases. One counterexample refutes equivalence. A proof must cover all cases.
+&splitsat	sat	!&splitsat examples/lab/tiny.cnf	对 CNF 随机选择划分变量并分支求解，比较不同随机种子对搜索的影响。	Split a CNF problem by randomized variable selection and solve the cases. Compare seeds to study how the search changes.
+&sprove	seqproof	!Q;&sprove -P 1 -T 5	协调多种时序验证策略，适合单一验证引擎在预算内未能决定性质的情形。	Coordinate sequential checking strategies when one engine has exhausted its budget without a decision.
+&sprove2	seqproof	!Q;&sprove2 trace.txt	按保存的策略轨迹重放 &sprove。需要配套的设计、轨迹和兼容构建。	Replay a stored &sprove strategy with its matching design, trace file and build.
+&sresub	stateQ	Q;&sresub -f 1;&ps	以归纳和可观测无关条件检查时序重代入。输入应为不带盒子、缓冲或选择的普通 GIA。	Check sequential resubstitution using induction and observability don't-cares. Supply a plain GIA without boxes, buffers or choices.
+&srm	seqproof	Q;&equiv -s;&srm	将候选对应关系转成推测归约模型。先用 `&equiv -s` 建立候选。默认生成 `gsrm.aig`，请避免覆盖已有文件。	Turn candidate correspondences into a speculatively reduced model. Initialize candidates with `&equiv -s`. Protect any existing `gsrm.aig` before using the default filename.
+&srm2	seqproof	!&srm2 sideA.aig sideB.aig	在已有等价关系的图中只保留跨两个分区的关系，构造用于比较两部分的推测归约模型。	Retain cross-partition correspondences in a graph with established classes and derive a reduced model for the two sides.
+&st	gia	G;&st;&ps	重新对 GIA 做结构哈希，合并具有相同输入和极性的节点。可选择如何处理显式复用器。	Rehash the GIA to share nodes with identical inputs and polarities. Select how to handle explicit multiplexers.
+&status	miter	V;&status	报告当前 GIA 差异电路的输出状态。核对未决输出，再选择适合的证明引擎。	Report the status of the current GIA miter. Inspect unresolved outputs before selecting a proof engine.
+&stochsyn	gia	!G;&stochsyn &b	对图的局部划分重复运行指定综合脚本，比较不同划分带来的面积和层级变化。只使用可信脚本。	Run a supplied synthesis script on graph partitions and compare area and levels across partitions. Use a trusted script.
+&store	gia	G;&store;&store -p	在会话中保存不同的 AIG 结构并打印存储统计。清空存储会丢失已收集的结构。	Collect distinct AIG structures in the session and inspect store statistics. Clearing the store discards the collected structures.
+&str_eco	gia	!G;&str_eco patch.aig	基于 SAT 扫描给当前实现应用补丁，再构造差异电路核对结果。此入口检查一个位置参数。	Apply an ECO patch to the current implementation by SAT sweeping, then check the patched design with a miter. This entry checks for one positional argument.
+&struct	lut	K;&struct	检查当前 LUT 映射使用的分解结构。需要先建立映射信息。	Inspect decomposition structures in a current LUT cover. Build the mapping first.
+&super_prove	seqproof	!H;&super_prove	组合简化、证明和抽象引擎处理困难的验证目标。先明确性质输出与初态，再分配求解预算。	Combine simplification, proof and abstraction engines for difficult properties. Confirm the property outputs and initial states before budgeting effort.
+&sweep	gia	G;&sweep;&ps	通过 SAT 扫描合并已证明等价的节点。输入带盒子时会采用相应的专门路径。	Merge nodes proved equivalent by SAT sweeping. Graphs with boxes use a dedicated path.
+&symfun	generator	&symfun -M 3;&ps	根据输入中 1 的个数生成对称函数。三输入多数门在至少两个输入为 1 时置位。	Construct symmetric functions based on input population count. A three-input majority asserts when at least two bits are high.
+&syn2	gia	G;&syn2;&ps	运行可设置延迟放宽比例的 AIG 综合。改变面积目标前先记录基准图的层数。	Run AIG synthesis with a configurable delay relaxation ratio. Record baseline depth before changing the area objective.
+&syn3	gia	G;&syn3;&ps	用 Gia_ManAigSyn3 生成新的优化图。在相同初始结构上与 &syn2 比较与节点数量和层级。	Build a new graph with Gia_ManAigSyn3. Compare its AND count and depth with &syn2 from identical starting logic.
+&syn4	gia	G;&syn4;&ps	调用第四套 AIG 综合路径。与 &syn3 对照时还应在相同 K 下比较映射规模。	Invoke the fourth AIG synthesis path. Compare both graph size and a fixed-K mapping against &syn3.
+&synch2	choices	G;&synch2;&ps	通过多种综合结果构造结构选择，允许后续映射器利用不同的局部边界。	Derive choices from alternative synthesis results so a later mapper can use different local boundaries.
+&test	debug	!G;&test alternate.aig	调用 GIA 实验入口。提供一份 AIGER 文件时，代码读取那份图并更新当前图的组合输出相位。	Access the GIA test entry. Supplying an AIGER file reads a second graph and updates combinational output phases in the current graph.
+&times	generator	V;&times -N 2;&ps	复制设计形成多个并行实例。检查端口和节点数量随复制份数的变化。	Replicate a design into parallel instances. Compare port and node counts as the copy count grows.
+&topand	miter	A;strash -i;&get;&topand;&ps	按组合差异电路顶层的与结构做分解，观察性质目标能否拆成更小的部分。	Decompose the top AND structure of a combinational miter to inspect smaller property components.
+&trace	lut	K;&trace	原意是追踪映射后电路的关键路径。它目前不会打印路径或生成路径文件。	Intended to trace a mapped circuit’s critical path. It currently prints no path and writes no path file.
+&transduction	gia	-	尝试重新连接组合逻辑中可以改变的部分，同时保持电路输出不变。	Try alternative connections in combinational logic while preserving the outputs.
+&transtoch	gia	-	多次改变搜索起点，尝试找到更小的组合电路。	Try different starting points in the search for a smaller combinational circuit.
+&transtoch2	gia	G;&transtoch2 -t -o -M 0 -N 1 -T 1;&ps	在单线程中反复尝试随机化的 transduction 优化，可为组合图附加外部无关条件。	Try randomized transduction repeatedly in one thread, optionally supplying external don't-cares for a combinational graph.
+&trim	gia	G;&trim;&ps	移除没有扇出的输入及指定类型的常量输出。操作可能改变接口，比较前先核对端口对应关系。	Remove unused inputs and selected constant outputs. Check port correspondence after this interface change.
+&ttopt	truth	!G;&ttopt care.aig	用小支持集和分组输出做专用真值表优化，关注有效输入条件对优化空间的影响。	Optimize truth tables with bounded supports and grouped outputs. Inspect how care conditions affect the available changes.
+&uif	hier	!&uif	在带层次信息的图上加入未解释函数约束，让同一黑盒在相同输入下给出一致的输出。	Add uninterpreted-function constraints to a hierarchical graph so identical inputs to the same black box produce consistent outputs.
+&unate	support	V;&unate	分析组合输出相对于各输入的单调性。正单调表示将该输入从 0 变为 1 不会使输出下降。	Inspect unateness of combinational outputs. Positive unateness means raising an input cannot lower the output.
+&undo	gia	G;&b;&undo;&ps	撤回上一次 GIA 图变换。普通网络的版本回退由 undo 处理。	Reverse the previous GIA transformation. Use undo for the ordinary network's history.
+&unmap	lut	K;&unmap;&ps	撤去映射及打包等信息，保留底层图以便重新映射。-c 选择另一条单元映射转 LUT 的路径。	Clear mapping and packing information to remap the underlying graph. The -c switch takes a separate cell-to-LUT conversion path.
+&unpipe	stateQ	Q;&unpipe;&ps	尝试移除流水寄存器得到组合图。只有符合流水结构假设时才适合用该结果比较组合逻辑。	Try removing pipeline flops to obtain a combinational graph. Verify the pipeline assumptions before using it in a comparison.
+&verify	proof	!G;&verify reference.aig	对照文件检查当前组合设计，处理含盒子结构的图时先核对接口与时序信息。	Check a combinational design against a reference file. Verify interface and timing information when boxes are present.
+&window	gia	!G;&window 1 2 3	从指定的节点编号构造局部窗口。先核对本次 GIA 中的对象编号，重建图后编号可能改变。	Build a local window supported by the listed node IDs. Recheck object numbers after rebuilding the graph.
+&wlut	lut	K;&wlut cover.bin	把当前 LUT 覆盖信息导出为二进制文件。保留对应底层图，便于正确解释节点编号。	Export the current LUT cover as binary data. Keep its matching graph to interpret the node IDs.
+&write_ver	giaio	K;&write_ver -l result.v	将当前 GIA 导出为 Verilog，或用 `-l` 导出已有 LUT 映射。若要按原始层次恢复模块，`-S` 需要普通工作区的对应网络。	Export the current GIA as Verilog, or use `-l` to export its LUT mapping. Restoring hierarchy with `-S` requires the corresponding network in the ordinary workspace.
+inv_check	seqproof	!inv_check	在 GIA 工作区的设计上核验会话中的不变式是否具有归纳性。	Check the stored invariant for inductiveness against the design in the GIA workspace.
+inv_get	seqproof	!inv_get	把 PDR 产生的不变式转换成普通工作区的网络。未决状态下提取的子句需要另行验证。	Convert a PDR invariant into an ordinary network. Clauses extracted from an undecided run need separate checking.
+inv_min	seqproof	!inv_min	尝试删除不变式中的冗余子句或文字。每次缩小后用 inv_check 重新验证。	Try removing redundant clauses or literals from an invariant. Recheck the reduced result with inv_check.
+inv_print	seqproof	!inv_print	打印会话当前保存的归纳不变式，便于把子句对应到寄存器条件。	Print the stored inductive invariant to relate its clauses to register conditions.
+inv_ps	seqproof	!inv_ps	汇总归纳不变式的规模，适合在 inv_min 前后比较子句与文字数量。	Summarize the invariant size and compare clause and literal counts before and after inv_min.
+inv_put	seqproof	!inv_put	把普通工作区中的网络解释为候选不变式。与目标设计的状态位对应后还需进行归纳检查。	Interpret the ordinary network as a candidate invariant. Match its variables to state bits and check inductiveness.
+testrpo	debug	!testrpo functions.txt	对文件中的函数运行 RPO 测试算法。变量数与搜索阈值决定本次实验的输入解释和规模。	Run the RPO test algorithm on a function file. Set variable count and search threshold to match the experiment.
+|gen	pla	|gen -I 3 -O 1 -P 3;|ps	生成随机或专用的乘积项覆盖表，在 PLA 工作区观察乘积项数和文字数。	Generate random or specialized products in the PLA workspace and inspect cube and literal counts.
+|merge	pla	|read examples/lab/logic.pla;|merge;|ps	原本用于合并只相差一位的 PLA 乘积项。这里的合并步骤没有实现，覆盖表会保持原样。	Intended to merge PLA product terms that differ in one position. The merge step is inactive, so the cover stays unchanged.
+|ps	pla	|read examples/lab/logic.pla;|ps	查看 PLA 工作区的输入输出规模、立方体数及文字数，量化两级覆盖的压缩效果。	Report input and output counts, cubes and literals in the PLA workspace to measure cover compression.
+|read	pla	|read examples/lab/logic.pla;|ps	将 PLA 文件读入专门的两级覆盖管理器。需要普通逻辑网络时可改用 read_pla。	Read a PLA file into the dedicated two-level cover manager. Use read_pla when an ordinary logic network is needed.
+|test	debug	|test -N 4	用于试验 PLA 乘积项变换，目前不会改变覆盖表。	An experimental PLA command that currently leaves the cover unchanged.
+|write	pla	|read examples/lab/logic.pla;|write copy.pla	把 PLA 工作区的乘积项写出到指定文件。显式给出 .pla 文件名便于识别格式。	Write the PLA workspace's products to a file. Give it an explicit .pla name to identify the format.

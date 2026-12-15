@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" role="img" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<title>Choices save one level on mux16 with four-input LUTs</title>
+<rect width="640" height="215" rx="9" fill="#f4f8fd"/>
+<text x="25" y="35" text-anchor="start" font-weight="700" fill="#142f4b" font-size="18">mux16</text>
+<text x="600" y="30" text-anchor="end" font-weight="600" fill="#506d85" font-size="15">Mapped cover</text>
+<rect x="22.0" y="92.0" width="114" height="48" rx="7" stroke="#142f4b" stroke-width="1.7" fill="#fff"/>
+<text x="79" y="121.61" text-anchor="middle" font-weight="650" fill="#142f4b" font-size="17">45 AND</text>
+<path d="M136 116H160V66H347 M338 61L347 66L338 71" fill="none" stroke="#1455bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M160 116V167H347 M338 162L347 167L338 172" fill="none" stroke="#007261" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="170.0" y="147.0" width="156" height="40" rx="7" stroke="#007261" stroke-width="1.7" fill="#d8f4ed"/>
+<text x="248" y="172.28" text-anchor="middle" font-weight="650" fill="#007261" font-size="16">15 choices</text>
+<text x="247" y="136" text-anchor="middle" font-weight="700" fill="#007261" font-size="17">dch</text>
+<rect x="350.0" y="46.0" width="96" height="40" rx="7" stroke="#1455bb" stroke-width="1.7" fill="#fff"/>
+<text x="398" y="71.61" text-anchor="middle" font-weight="650" fill="#1455bb" font-size="17">if -K 4</text>
+<path d="M446 66H471 m-8 -5l8 5l-8 5" fill="none" stroke="#1455bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="547" y="62" text-anchor="middle" font-weight="700" fill="#1455bb" font-size="18">13 LUTs</text>
+<text x="547" y="84" text-anchor="middle" font-weight="600" fill="#142f4b" font-size="16">4 levels</text>
+<rect x="350.0" y="147.0" width="96" height="40" rx="7" stroke="#007261" stroke-width="1.7" fill="#fff"/>
+<text x="398" y="172.61" text-anchor="middle" font-weight="650" fill="#007261" font-size="17">if -K 4</text>
+<path d="M446 167H471 m-8 -5l8 5l-8 5" fill="none" stroke="#007261" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="547" y="163" text-anchor="middle" font-weight="700" fill="#007261" font-size="18">13 LUTs</text>
+<text x="547" y="185" text-anchor="middle" font-weight="600" fill="#142f4b" font-size="16">3 levels</text>
+</svg>

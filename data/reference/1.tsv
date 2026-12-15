@@ -1,0 +1,94 @@
+name	topic	recipe	zh	en
+abcrc	shell	abcrc	重新查找并执行 abc.rc。若标准别名丢失，先检查当前目录及上级目录中的同名配置。	Search for and execute abc.rc again. Check the working directory and its parents when standard aliases are missing.
+alias	shell	alias_resyn2	列出、查询或定义命令别名。先查看 resyn2 的展开式，再判断脚本里实际运行了哪些优化。	List, inspect or define aliases. Query resyn2 to see which optimization passes a script actually requests.
+echo	shell	echo_begin	写出脚本进度标记。把电路名放在统计输出前，批量日志就能按设计分段。	Print a progress marker. Echo the design name before each statistics block to separate runs in a batch log.
+empty	state	L;empty	清空当前会话保存的网络。开始一组独立实验前先把要保留的设计写到文件。	Remove stored networks from this session. Save designs you need before starting an independent experiment.
+help	shell	help	按用途列出 ABC 命令，帮你找到需要的操作。	Browse ABC commands by task to find the operation you need.
+history	shell	history_5	查看最近输入的命令，按行数或子串缩小范围。适合确认交互实验的执行次序。	Inspect recent commands by count or substring to reconstruct the order of an interactive experiment.
+ls	shell	ls	列出 ABC 当前目录里的文件。	List the files in ABC’s working directory.
+quit	shell	quit	退出命令解释器。交互会话结束前先导出需要保留的网络。	Exit the command interpreter. Export any network that must survive the session first.
+recall	state	set backup;set savesteps 4;A;balance;recall 3;print_stats	根据已保存的步骤编号取回旧网络。若目标版本已超出备份范围，需要从输入重新执行。	Recall a network by its saved step number. Replay the input flow if that step has fallen out of the backup history.
+renamefiles	files	!renamefiles_-D_copies_-E_blif_-N_case	批量改写目录中的文件名，按扩展名选择对象。操作会影响磁盘上的原文件，先准备独立副本。	Rename files on disk in a selected directory. Work in a disposable copy and check the extension filter first.
+scandir	files	!scandir_-D_copies	运行此构建专用的目录扫描逻辑。它会读取文件内容，单纯查看文件名可用 ls。	Run this build's specialized directory scan. It reads file contents. Use ls for a simple listing.
+scrgen	files	!scrgen_-F_batch.s_-R_copies_-C_ps	为一批输入生成 ABC 脚本。生成后先检查读写路径和命令顺序，再用 source 执行。	Generate an ABC batch script for a directory of inputs. Inspect its commands and output paths before sourcing it.
+set	shell	set handbook_demo on;set	给会话参数赋值。参数是否改变算法取决于该算法是否读取这个名称。	Assign a session parameter. A setting affects an algorithm only if that code reads the named parameter.
+sgen	files	!sgen_-N_3_-I_2	运行实验性脚本生成器，用较小的命令数和迭代数观察生成内容。	Exercise the experimental script generator. Start with a small command count and a few iterations to inspect the result.
+sleep	shell	sleep_-N_0	暂停执行指定秒数。传入文件名时还会等待文件出现，文件始终缺失会阻塞流程。	Pause for a number of seconds. An optional file must appear before the pause begins, so a missing file can stall a script.
+source	shell	source_abc.rc;alias_rw	从文本文件逐行执行 ABC 命令。调试长流程时用 -x 查看实际执行到哪一行。	Execute ABC commands from a text file. Echo lines with -x to locate the last command reached in a long flow.
+time	shell	time_-c;A;time_-p	查看上次计时以来的用时。先清零，再只运行需要测量的流程。	Report elapsed time since the last timing call. Clear the timer immediately before the flow of interest.
+unalias	shell	unalias_rw;alias_rw	删除会话中指定的短名。加载 abc.rc 可以重新定义其中的标准别名。	Remove named aliases from the session. Sourcing abc.rc restores the aliases defined there.
+undo	state	set backup;A;balance;undo;print_stats	恢复上一个已保存网络。用统计信息核对回退的版本，原来写出的文件仍然存在。	Restore the previously saved network. Check its statistics after the rollback. Files already written remain on disk.
+unset	shell	set handbook_demo on;unset handbook_demo	移除会话参数的绑定。若脚本依赖该设置，应在下次运行前重新赋值。	Remove a session parameter binding. Set it again before replaying scripts that depend on it.
+version	shell	version	打印当前 ABC 的版本字符串。记录实验时还应保存源码提交和构建配置。	Print the ABC version string. Record the source revision and build configuration alongside it.
+print_auto	support	read_truth 6;strash;print_auto	查找使输出函数保持不变的输入异或平移。可用两输入异或函数观察同时翻转两个输入的效果。	Look for XOR shifts that preserve an output function. Try complementing both inputs of a two-input XOR.
+print_cone	inspect	S;print_cone	在含寄存器的网络中逐帧查看各输出的影响锥，定位跨周期依赖的状态位。	Inspect output cones across time frames on a sequential design to trace state dependencies.
+print_delay	cell	M;print_delay	沿标准单元映射网络追踪一条关键路径。可按输出名和输入名缩小范围，需先加载库并完成映射。示例库没有完整时序约束，负十亿的裕量是占位值。	Trace a critical path in a standard-cell network. Map with a library first, then optionally constrain the output and input names. The example has no complete timing constraints. Its large negative slack is a sentinel.
+print_dsd	truth	T;print_dsd	查看单输出函数的不交支撑分解。先用小函数判断哪些变量能分组，再尝试按层取余因子。	Inspect disjoint-support decomposition of a single-output function. Start with a small function before trying recursive cofactoring.
+print_exdc	logic	D;exdc_set examples/flows/or.blif;print_exdc	查看附着在当前网络上的外部无关条件及其规模，帮助界定等价检查中忽略的输入情形。	Inspect statistics of the attached external don't-care network to understand which inputs a comparison may exclude.
+print_factor	logic	L;print_factor	打印逻辑节点的因式分解式。对比展开的乘积项与提取公因子后的表达式。	Print factored expressions for logic nodes. Compare a sum of products with the expression after common factors are pulled out.
+print_fanio	inspect	L;print_fanio	统计节点的扇入和扇出分布，找出输入过宽或被大量复用的信号。	Report fanin and fanout distributions to identify wide nodes or widely shared signals.
+print_gates	inspect	L;print_gates	统计网络中的门类型及使用数量。映射后可据此检查哪些库单元占比高。	Count gate types and instances. On a mapped design inspect which cells are used most often.
+print_kmap	truth	T;print_kmap	把节点真值表按卡诺图排列，观察哪些相邻输入组合可合并。	Display a node's truth table as a Karnaugh map to spot adjacent assignments that can be grouped.
+print_latch	stateQ	S;print_latch	查看锁存器和寄存器的分布与初始状态。时序变换前后可据此核对状态边界。	Inspect latches and their initial states. Compare the state boundary before and after sequential transformations.
+print_mffc	inspect	A;print_mffc	逐节点查看最大无扇出锥的统计，估算替换某个根后可能释放多少逻辑。	Inspect maximum fanout-free cones to estimate how much logic removing a root could release.
+print_mint	truth	L;bdd;print_mint	统计各个局部 BDD 节点函数中输出为 1 的赋值数。要看整个输出函数，先折叠网络。	Count satisfying assignments of each local BDD node function. Collapse first to examine complete output functions.
+print_miter	proof	T;strash;print_miter	检视差异电路各输出当前可判定的状态。仍未化简的输出需要另行求解。	Inspect the current status of miter outputs. Solve any differences that structural simplification leaves unresolved.
+print_npn	truth	print_npn_8	枚举给定十六进制真值表的 NPN 等价成员，观察变量置换和极性变化。	Enumerate the NPN class of a hexadecimal truth table under permutations and input or output complementation.
+print_sharing	inspect	A;print_sharing	统计不同组合输出的传递扇入锥中共用的节点。共享越多，独立优化每个输出越容易重复计算。	Count shared nodes in transitive fanin cones of combinational outputs. Optimizing cones independently may duplicate that logic.
+print_status	verifylog	S;bmc -F 4;print_status	查看最近一次验证的结果，以及是否找到了反例。	Check the last verification result and see whether a counterexample was found.
+print_supp	support	A;print_supp	查看每个组合输出依赖的输入集合。区分图上可达的输入与真正能改变函数值的输入。	Inspect the inputs supporting each combinational output. Distinguish reachability in the graph from functional dependence.
+print_symm	support	T;strash;print_symm	寻找交换后不改变输出函数的输入变量，适合核对对称运算和可互换引脚。	Find input variables whose exchange preserves an output function, useful for checking symmetric operators and interchangeable pins.
+print_unate	support	T;strash;print_unate	检查输出对各输入的单调性。若同一输入在不同条件下能让输出上升或下降，它就不是单调变量。	Check whether outputs are unate in each input. A variable that can both raise and lower an output under different conditions is binate.
+print_xcut	inspect	A;print_xcut	计算遍历网络时跨越已处理与未处理部分的截面规模，用于估计中间需要保留的信号量。	Measure the crosscut between visited and pending logic to estimate how many signals a traversal must keep live.
+show	display	!A;show	将网络结构交给 DOT 和外部查看器显示。只想保存图形数据时可用 write_dot。	Send the network to DOT and a viewer. Use write_dot to export graph data without opening a viewer.
+show_bdd	display	!T;show_bdd	将输出函数的全局二元决策图交给外部程序显示。先在小输入集上验证变量顺序。	Visualize global binary decision diagrams of output functions with an external viewer. Start small and check variable order.
+show_cut	display	!A;show_cut_match	绘制指定节点周围的割，观察哪些边界信号足以决定根节点。	Draw the cut around a named node to inspect which boundary signals determine its value.
+&read_gig	giaio	!&read_gig_input.gig;&ps	将 GIG 文件中的设计读入 GIA 工作区。读取后用 &ps 核对接口和规模。	Read a GIG design into the GIA workspace. Inspect the interface and size with &ps.
+&read_mm	giaio	M;write_mm cells.mm;&read_mm cells.mm;&ps	先读取已映射网络，再转成 GIA。需要保留普通工作区网络时注意区分 read_mm。	Read a mapped network and convert it to GIA. The unprefixed read_mm targets the ordinary network.
+&write_cnf	giaio	G;&write_cnf_out.cnf	导出 GIA 的合取范式约束。检查输出约束方式后再交给 SAT 求解器。	Export CNF constraints for the GIA. Check how outputs are constrained before passing the file to a SAT solver.
+&write_mm	giaio	N;&write_mm cells.mm	将已有标准单元映射信息的 GIA 转为网络并写入映射文件。仅做 LUT 映射不能满足这一前提。	Convert a cell-mapped GIA into a network and write a mapped file. A LUT cover alone does not supply the required cells.
+&write_resub	giaio	G;&write_resub_case.resub	将图写成重代入工具使用的描述，便于独立研究可替换节点与候选信号。这个例子还会写出同名 .sol 文件。	Write the graph in resubstitution format for separate analysis of replacement nodes and candidate signals. This example also writes a companion .sol file.
+&write_truth	giaio	U;&get;&write_truth truth.txt	逐输出导出 GIA 真值表。比较两个文件时先对齐输入次序、位序及进制。	Export truth tables of GIA outputs. Align input order, bit order and radix when comparing files.
+read_baf	io	A;write_baf_case.baf;read_baf_case.baf;print_stats	从 ABC 的 BAF 二进制表示恢复网络。与 AIGER 交换时应改用对应的读写器。	Restore a network from ABC's binary AIG format. Use the AIGER reader for AIGER files.
+read_bblif	io	L;write_bblif_case.bblif;read_bblif_case.bblif;print_stats	读入二进制 BLIF，适合与 write_bblif 配对检查网表往返转换。	Import binary BLIF and pair it with write_bblif to test a network round trip.
+read_bench	io	A;write_bench_case.bench;read_bench_case.bench;print_stats	解析 BENCH 门级连接关系，载入后核对输入、输出和锁存器数量。	Parse BENCH gate connectivity and check input, output and latch counts after loading.
+read_blif_mv	io	L;write_blif_mv case.mv;read_blif_mv case.mv;print_stats	读入多值 BLIF。先核对变量取值域与编码，再比较转换后的二值网络。	Import multivalued BLIF. Check variable domains and encodings before comparing the resulting binary network.
+read_cex	witness	S;bmc -F 4;write_cex -a witness.cex;read_cex witness.cex;print_status	读取与当前网络配套的反例，本例用 write_cex -a 生成匹配的见证格式，省略 -a 时回读失败。	Load a witness against the current design, using write_cex -a to produce the expected format. Omitting -a fails on this example.
+read_cnf	io	read_cnf_examples/lab/tiny.cnf;print_stats	从 CNF 文件构造逻辑网络。需要求解可满足性时再调用求解器。	Build a logic network from a CNF file. Invoke a solver separately for satisfiability.
+read_eqn	io	L;write_eqn_case.eqn;read_eqn_case.eqn;print_stats	从方程文件恢复组合逻辑，便于核对表达式和端口名。	Rebuild combinational logic from equations and inspect expressions and port names.
+read_fins	io	!L;read_fins_inputs.fins	为现有网络读入扇入信息，更新网络的 vFins 数据。先载入对应网表。	Read fanin data into the existing network's vFins field. Load the matching network first.
+read_formula	truth	read_formula_a*b;print_stats	按 DSD 表达式语法创建逻辑网络。星号表示与，加号在这里表示异或。	Create a logic network from a DSD expression. The asterisk denotes AND and the plus sign denotes XOR here.
+read_init	stateQ	!S;read_init_state.init	依据 BENCH 初态文件设置已载入网络的寄存器初值。核实文件中的状态名与设计对应。	Set register initial values from a BENCH initialization file. Match its state names to the loaded design.
+read_json	json	read_json_examples/lab/tree.json;write_json_tree.json	解析 JSON 对象和字符串表并存入会话，后续由 write_json 使用。它不会把对象自动转成当前逻辑网络。	Parse JSON objects and strings into session storage for write_json. The objects do not automatically become the current logic network.
+read_jsonc	cell	M;write_jsonc cells.json;read_jsonc cells.json;print_stats	从 JSONC 网表构造网络，先检查库和单元名称是否匹配。	Build a network from a JSONC netlist. Check the library and cell names first.
+read_mm	cell	M;write_mm cells.mm;read_mm cells.mm;print_stats	从映射文件恢复普通网络，同时清除之前的验证状态。	Restore the ordinary network from a mapped file, clearing the previous verification status.
+read_pla	pla	read_pla_examples/lab/logic.pla;print_stats	将 PLA 覆盖表转成逻辑网络。先辨别文件中的乘积项表示开集、关集还是无关集。	Turn a PLA cover into logic. Check whether the listed products describe the on-set, off-set or don't-care set.
+read_plamo	pla	read_plamo_examples/lab/logic.pla;print_stats	读取多输出 PLA，利用共同的输入乘积项处理多个输出。	Read a multi-output PLA with input products shared across output columns.
+read_rom	io	!read_rom_table.rom	把 ROM 数据转换成 PLA 后载入网络。运行前检查同名中间文件是否会被覆盖。	Convert a ROM table to PLA and load it as logic. Check for a colliding intermediate filename first.
+read_sf	io	!read_sf_design.sf	先把 SF 文件转换为 PLA，再调用网络读取流程。保留原始输入以便核对生成表。	Translate an SF file into PLA and load it. Keep the original input to check the generated cover.
+read_status	verifylog	T;strash;sat;write_status_state.log;read_status_state.log;print_status	从验证日志恢复求解状态，配合 write_status 在会话间传递结果。	Read solver status from a verification log produced by write_status to transfer a result between sessions.
+read_truth	truth	T;print_stats	用真值表构造节点。十六进制 8 的四个位为 1000，表示两输入与。	Construct nodes from truth tables. Hexadecimal 8 has bits 1000 and encodes a two-input AND.
+write	io	A;write_case.aig	根据文件扩展名选择写出器。要固定特定格式或参数时，选用专用写出命令。	Choose a writer by filename extension. Use a dedicated command when format-specific options matter.
+write_aiger_cex	witness	S;bmc -F 4;write_aiger_cex bad.cex	将当前保存的反例写为 AIGER 见证，供其他验证工具重放。	Export a stored counterexample as an AIGER witness for replay in other verification tools.
+write_baf	io	A;write_baf_case.baf	将网络按 BAF 写出。此版本帮助首句误写为 BLIF，处理函数实际选择 IO_FILE_BAF。	Write a BAF network. The help mentions BLIF, but the handler selects IO_FILE_BAF.
+write_bblif	io	L;write_bblif_case.bblif	将网络编码为二进制 BLIF。需要人工查看时可另存一份文本 BLIF。	Encode the network as binary BLIF. Save a text BLIF alongside it for human inspection.
+write_bench	io	A;write_bench_case.bench	将网络导出为 BENCH 门级描述。回读时核对反相与常量节点的表示。	Export a BENCH gate description. Check inversions and constants when reading it back.
+write_blif_mv	io	L;write_blif_mv_case.mv	将网络导出为 BLIF-MV，便于与多值网表处理工具交换数据。	Export BLIF-MV for interchange with tools that handle multivalued netlists.
+write_book	files	-	将网络导出为一组 Bookshelf 布局文件。即使只有一个与门，导出也可能中途退出。	Export a network as a set of Bookshelf placement files. Even a single AND gate can cause the exporter to abort.
+write_cellnet	cell	M;write_cellnet cell.net	提取单元和网络连接信息，供后续布局或连接分析使用。	Export cells and nets for placement or connectivity analysis.
+write_cex	witness	T;strash;sat;write_cex_case.cex	把求解器留下的反例写入文件，便于定位首个输出差异。	Write the solver's counterexample to a file to reproduce the first output mismatch.
+write_dot	io	A;write_dot_case.dot	导出 Graphviz DOT 图，便于在 ABC 外部绘制小电路的连接关系。	Export Graphviz DOT to draw small circuits outside ABC.
+write_edgelist	io	A;write_edgelist_edges.txt	将连接逐边写入文本文件，供图算法统计入度、出度或可达关系。	Export connections as an edge list for degree or reachability analyses.
+write_eqn	io	L;write_eqn_case.eqn	将逻辑函数写成方程文本，便于手工核对中间信号。	Write logic functions as equations for manual inspection of intermediate signals.
+write_gml	io	A;write_gml_graph.gml	将网络导出为 GML 图，以便图分析程序读取节点和连线。	Serialize the network as GML for node and edge analysis in graph tools.
+write_hie	io	!write_hie_orig.v_result.v	按原始层次设计和当前网络重写输出文件。原始文件提供模块边界与接口信息。	Write the current network using an original hierarchical design to supply module boundaries and interfaces.
+write_hmetis	io	A;write_hmetis_case.hgr	将网络导出为 hMetis 超图，便于以跨分区连线为目标做划分。	Export a hypergraph for hMetis partitioning to study connections crossing partition boundaries.
+write_json	json	read_json_examples/lab/tree.json;write_json_copy.json	写出会话保存的 JSON 对象。先用 read_json 装入数据，普通网表需要对应的网表写出器。	Serialize the JSON objects stored by read_json. Use a netlist writer for the ordinary logic network.
+write_jsonc	cell	M;write_jsonc cells.json	将已有单元映射的网络写成 JSONC 描述，适合检查单元实例与连线。	Export a cell-mapped network in JSONC form to inspect instances and wiring.
+write_mm	cell	M;write_mm cells.mm	将映射后的普通网络写到文件，与 read_mm 配合保存映射结构。	Save the mapped ordinary network for reloading with read_mm.
+write_ntk	io	A;write_ntk_nodes.txt	以 ABC 的文本格式导出节点及扇入关系，便于追踪内部编号。	Dump nodes and fanins in ABC's text representation to trace internal identifiers.
+write_pla	pla	T;collapse;write_pla_case.pla	导出两级乘积项覆盖表。先折叠多级网络再观察表示规模的变化。	Export a two-level product cover. Collapse a multilevel network first and inspect the resulting size.
+write_smv	io	A;write_smv_case.smv	为模型检查工具写出 SMV 表示，核对状态边界与输出定义后再使用。	Write the network in SMV form for model checking. Check the state boundary and output definitions before use.
+write_sorter_cnf	truth	write_sorter_cnf_-N_4_-Q_2_sort.cnf	为排序网络生成 CNF 测试实例。用位数和断言为 1 的位数控制问题规模。该例还生成 sorter4.blif。	Generate a CNF test instance for a sorting network. Set the bit count and the number of bits asserted high. This example also creates sorter4.blif.
+write_status	verifylog	T;strash;sat;write_status_state.log	保存最近一次求解的状态日志。需要完整的网络和见证时还要分别导出相应文件。	Save the latest solver status as a log. Export the design and witness separately when both are needed.
+write_truth	truth	T;write_truth table.txt	把输出函数的真值表写到文件。输入数每增加一位，完整表的行数翻倍。	Write output truth tables to a file. Each extra input doubles the number of rows in a complete table.

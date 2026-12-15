@@ -1,0 +1,815 @@
+﻿name,function,definition,line,getopt_literal,usage_fragment
+%abs,Abc_CommandAbs,src/base/wlc/wlcCom.c,805,AMXFILdxvwh,%%abs [-AMXFIL num] [-dxvwh]
+%abs2,Abc_CommandAbs2,src/base/wlc/wlcCom.c,935,AMXFIxvwh,%%abs2 [-AMXFI num] [-xvwh]
+%blast,Abc_CommandBlast,src/base/wlc/wlcCom.c,1170,ORAMcombpwqaydestrfnizvh,%%blast [-ORAM num] [-combpwqaydestrfnizvh]
+%blastmem,Abc_CommandBlastMem,src/base/wlc/wlcCom.c,1404,vh,%%blastmem [-vh]
+%collapse,Abc_CommandCollapse,src/base/wln/wlnCom.c,212,Tcrvh,%%collapse [-T <module>] [-crvh] <file_name>
+%cone,Abc_CommandCone,src/base/wlc/wlcCom.c,538,ORisvh,%%cone [-OR num] [-isvh]
+%gen,Abc_CommandGenWlc,src/base/wlc/wlcCom.c,322,Fsvh,
+%graft,Abc_CommandGraft,src/base/wln/wlnCom.c,102,ivh,%%graft [-ivh] <module1_name> <module2_name>
+%hierarchy,Abc_CommandHierarchy,src/base/wln/wlnCom.c,159,vh,%%hierarchy [-vh] <module_name>
+%memabs,Abc_CommandMemAbs,src/base/wlc/wlcCom.c,1049,Idwvh,%%memabs [-I num] [-dwvh]
+%memabs2,Abc_CommandMemAbs2,src/base/wlc/wlcCom.c,1113,Fvh,%%memabs2 [-F num] [-vh]
+%pdra,Abc_CommandPdrAbs,src/base/wlc/wlcCom.c,626,AMXFILabrcdilpqmstuxvwh,%%pdra [-AMXFIL num] [-abrcdilpqmxstuvwh]
+%print,Abc_CommandPrint,src/base/wln/wlnCom.c,282,pdvh,%%print [-pdvh]
+%profile,Abc_CommandProfile,src/base/wlc/wlcCom.c,1583,vh,%%profile [-vh]
+%ps,Abc_CommandPs,src/base/wlc/wlcCom.c,449,cbamdtovh,%%ps [-cbamdtovh]
+%read,Abc_CommandReadWlc,src/base/wlc/wlcCom.c,152,opivh,%%read [-opivh] <file_name>
+%retime,Abc_CommandRetime,src/base/wlc/wlcCom.c,1496,isdvh,%%retime [-isdvh] [file.ndr]
+%short_names,Abc_CommandShortNames,src/base/wlc/wlcCom.c,1627,vh,%%short_names [-vh]
+%show,Abc_CommandShow,src/base/wlc/wlcCom.c,1671,mvh,%%show [-mh]
+%test,Abc_CommandTest,src/base/wlc/wlcCom.c,2090,vh,%%test [-vh]
+%ufar,Abc_CommandProveUsingUif,src/opt/ufar/UfarCmd.cpp,519,,
+%write,Abc_CommandWriteWlc,src/base/wlc/wlcCom.c,242,anfvh,%%write [-anfvh]
+&abs,Abs2_Command,src/opt/abs2/abs2Cmd.c,44,FTCSMLKAJRNDQHOprdkmjquvh,&abs [-FTCSMLKAJRNDQH <num>] [-O <file>] [-prdkmjquvh]
+&abs_create,Abc_CommandAbc9AbsCreate,src/base/abcc/abcAbstract.c,1377,vh,&abs_create [-vh] <comma-separated_list_of_zero-based_flop_ids>
+&abs_derive,Abc_CommandAbc9AbsDerive,src/base/abcc/abcAbstract.c,1449,vh,&abs_derive [-vh]
+&abs_refine,Abc_CommandAbc9AbsRefine,src/base/abcc/abcAbstract.c,1505,Mtsvh,&abs_refine [-M <num>] [-tsvh]
+&acec,Abc_CommandAbc9Acec,src/base/abcc/abcCec.c,3970,CTmdtbvh,&acec [-CT num] [-mdtbvh] <file1> <file2>
+&acec2,Abc_CommandAbc9Acec2,src/base/abcc/abcCec.c,4631,CTKWanspmvh,&acec2 [-CTKW <num>] [-anspmvh] [file1] <file2>
+&add1hot,Abc_CommandAbc9Add1Hot,src/base/abcc/abcSeq.c,3538,vh,&add1hot [-vh]
+&addflop,Abc_CommandAbc9AddFlop,src/base/abcc/abcSeq.c,4824,vh,&addflop [-vh]
+&adv_sim_gen,Abc_CommandAbc9AdvGenSim,src/base/abcc/abcSim.c,2586,EOStiFwvV,&adv_sim_gen [-EOSsivV <num>] [-v]
+&andcare,Abc_CommandAbc9AndCare,src/base/abcc/abcNet.c,5051,vh,&andcare [-vh] <file>
+&anorm,Abc_CommandAbc9Anorm,src/base/abcc/abcArith.c,508,bvh,&anorm [-bvh]
+&append,Abc_CommandAbc9Append,src/base/abcc/abcNet.c,4266,ivh,&append [-ivh] <file>
+&atree,Abc_CommandAbc9ATree,src/base/abcc/abcArith.c,342,ecvwh,&atree [-ecvwh]
+&atree2,Abc_CommandAbc9ATree2,src/base/abcc/abcArith.c,1340,KTWLJavh,&atree2 [-KTWL <num>] [-J <file>] [-avh]
+&b,Abc_CommandAbc9Balance,src/base/abcc/abcRewrite.c,2520,Ndaslvwh,&b [-N num] [-dasvwh]
+&back_reach,Abc_CommandAbc9BackReach,src/base/abcc/abcVerify.c,3255,FCTvh,&back_reach [-FCT <num>] [-vh]
+&bcore,Abc_CommandAbc9BCore,src/base/abcc/abcVerify.c,5190,FOTVvh,&bcore [-FOTV num] [-vh] <file>
+&bidec,Abc_CommandAbc9Bidec,src/base/abcc/abcLogic.c,4139,lvh,&bidec [-vh]
+&blut,Abc_CommandAbc9BalanceLut,src/base/abcc/abcRewrite.c,2606,KCnmravwh,&blut [-KC num] [-mravh]
+&bmc,Abc_CommandAbc9Bmc,src/base/abcc/abcVerify.c,4694,SFATKdscvwh,&bmc [-SFATK num] [-dscvwh]
+&bmc3,Abc_CommandAbc9Bmc3,src/base/abcc/abcVerify.c,4835,FTCKMJaeipwvsh,&bmc3 [-FTCKMJ <num>] [-aeipwvsh]
+&bmci,Abc_CommandAbc9Bmci,src/base/abcc/abcVerify.c,5417,FWTsvh,&bmci [-FWT num] [-svh]
+&bmcs,Abc_CommandAbc9SBmc,src/base/abcc/abcVerify.c,4945,PCFATgcevwh,&bmcs [-PCFAT num] [-gcevwh]
+&bmiter,Abc_CommandAbc9BMiter,src/base/abcc/abcCec.c,4191,Ivh,&bmiter -I <biNum> [-vh] <file>
+&brecover,Abc_CommandAbc9BRecover,src/base/abcc/abcCec.c,4277,vhCkeo,&brecover -I <biNum> [-vh] <impl> <patch>
+&bsfind,Abc_CommandAbc9BsFind,src/base/abcc/abcArith.c,1247,WKBIvh,&bsfind [-WKBI num] [-vh]
+&catbtor,Abc_CommandAbc9CatBtor,src/base/abcc/abcIo.c,2065,v,&catbtor [-v] <file>
+&cec,Abc_CommandAbc9Cec,src/base/abcc/abcCec.c,2490,ACTMDIBFnmdbasxytvwh,&cec [-CT num] [-M str] [-D str] [-B str] [-I str] [-A kind] [-F str] [-nmdbasxytvwh]
+&cexinfo,Abc_CommandAbc9CexInfo,src/base/abcc/abcSim.c,2923,dvh,&cexinfo [-vh]
+&cfraig,Abc_CommandAbc9CFraig,src/base/abcc/abcSweep.c,3174,WCacvh,&cfraig [-WC <num>] [-acvh]
+&cfs,Abc_CommandAbc9Cfs,src/base/abcc/abcSim.c,3725,LNURPrcdvh,&cfs [-LNURPrcdvh]
+&chainbmc,Abc_CommandAbc9ChainBmc,src/base/abcc/abcVerify.c,5104,FCvwh,&chainbmc [-FC <num>] [-vwh]
+&choice,Abc_CommandAbc9Choice,src/base/abcc/abcSweep.c,2796,Ccvh,&choice [-C num] [-cvh]
+&cof,Abc_CommandAbc9Cof,src/base/abcc/abcNet.c,3808,VCLNvh,&cof [-VCLN num] [-vh]
+&cofs,Abc_CommandAbc9Cofs,src/base/abcc/abcNet.c,3931,VNluvh,&cofs [-VN num] [-luvh]
+&compare,Abc_CommandAbc9Compare,src/base/abcc/abcCec.c,3619,fvh,&compare <file1> <file2> [-fvh]
+&compress3rs,Abc_CommandAbc9Compress3rs,src/base/abcc/abcRewrite.c,2290,vh,&compress3rs [-vh]
+&cone,Abc_CommandAbc9Cone,src/base/abcc/abcNet.c,4489,ORPLWCaecvh,&cone [-ORPLWC num] [-aecvh]
+&cuts,Abc_CommandAbc9Cuts,src/base/abcc/abcLogic.c,5682,KCtdbvh,&cuts [-KC num] [-tdbvh]
+&cycle,Abc_CommandAbc9Cycle,src/base/abcc/abcSeq.c,4761,Fcvh,&cycle [-F num] [-cvh]
+&dc2,Abc_CommandAbc9Dc2,src/base/abcc/abcRewrite.c,2392,lvh,&dc2 [-lvh]
+&dc3,Abc_CommandAbc9Dc3,src/base/abcc/abcRewrite.c,2337,lvh,&dc3 [-lvh]
+&dch,Abc_CommandAbc9Dch,src/base/abcc/abcSweep.c,3996,WCSsptfremngcxyvh,&dch [-WCS num] [-sptfremngcxyvh]
+&dch2,Abc_CommandAbc9Dch2,src/base/abcc/abcSweep.c,3919,NCSlvh,&dch2 [-NCS num] [-lvh]
+&decla,Abc_CommandAbc9Decla,src/base/abcc/abcArith.c,558,bvh,&decla [-bvh]
+&decpla,Decpla_Command,src/bool/decpla/decplaCom.c,27,pmbS:Q:o:C:N:K:O:rcwxh,&decpla [-KOSQCN num] [-o file] [-pcmbrwxh] <file> [file2]
+&deepsyn,Abc_CommandAbc9DeepSyn,src/base/abcc/abcRewrite.c,4947,IJTAStcovh,&deepsyn [-IJTAS <num>] [-tcovh]
+&demiter,Abc_CommandAbc9Demiter,src/base/abcc/abcCec.c,3871,ftdvh,&demiter [-ftdvh]
+&dfs,Abc_CommandAbc9Dfs,src/base/abcc/abcNet.c,4128,ncfolvh,&dfs [-ncfolvh]
+&dg,Abc_CommandAbc9DecGraph,src/base/abcc/abcLogic.c,4578,fh,&dg [-vhf] <file>
+&dg2,Abc_CommandAbc9DecGraph2,src/base/abcc/abcLogic.c,4652,fqvh,&dg2 [-fqvh] [file]
+&divide,Abc_CommandAbc9Divide,src/base/abcc/abcNet.c,5111,PLvh,&divide [-P num] [-L num] [-vh]
+&drf,Abc_CommandAbc9Drf,src/base/abcc/abcRewrite.c,3124,lvh,&drf [-lvh]
+&drw,Abc_CommandAbc9Drw,src/base/abcc/abcRewrite.c,3071,lvh,&drw [-lvh]
+&drwsat,Abc_CommandAbc9Drwsat,src/base/abcc/abcRewrite.c,2968,bvh,&drwsat [-bvh]
+&dsd,Abc_CommandAbc9Dsd,src/base/abcc/abcLogic.c,4087,lvh,&dsd [-vh]
+&dsdb,Abc_CommandAbc9Dsdb,src/base/abcc/abcLogic.c,4454,LWKCRvh,&dsdb [-LWKCR num] [-vh]
+&dsdinfo,Abc_CommandAbc9DsdInfo,src/base/abcc/abcLogic.c,5355,Vdarvh,&dsdinfo [-V num] [-drvh]
+&edge,Abc_CommandAbc9Edge,src/base/abcc/abcMapLut.c,5439,CDFErpomdvh,&edge [-CDFE num] [-rpomdvh]
+&embed,Abc_CommandAbc9Embed,src/base/abcc/abcMapCell.c,1791,DIrcdlsvh,&embed [-DI <num>] [-rdlscvh]
+&enable,Abc_CommandAbc9Enable,src/base/abcc/abcSeq.c,3758,rvh,&enable [-rvh]
+&equiv,Abc_CommandAbc9Equiv,src/base/abcc/abcSweep.c,2228,WFRSTsmdvh,&equiv [-WFRST num] [-smdvh]
+&equiv2,Abc_CommandAbc9Equiv2,src/base/abcc/abcSweep.c,2346,FCRTSxlvh,&equiv2 [-FCRTS num] [-xlvh]
+&equiv3,Abc_CommandAbc9Equiv3,src/base/abcc/abcSweep.c,2489,FWBRSNTmxlvh,&equiv3 [-FWRSNT num] [-mxlvh]
+&equiv_filter,Abc_CommandAbc9EquivFilter,src/base/abcc/abcSweep.c,3681,vh,&equiv_filter [-vh]
+&equiv_mark,Abc_CommandAbc9EquivMark,src/base/abcc/abcSweep.c,3616,fvh,&equiv_mark [-fvh] <miter.aig>
+&era,Abc_CommandAbc9Era,src/base/abcc/abcSim.c,2833,Smcdvh,&era [-S num] [-mcdvh]
+&eslim,Abc_CommandAbc9eSLIM,src/base/abcc/abcResub.c,1807,CDIPRSTVWXZcfhistx,&eslim [-CDIPRSTVWXZ <num>] [-cfhistx]
+&eslim2,Abc_CommandAbc9eSLIM2,src/base/abcc/abcResub.c,2172,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz/01,"&eslim2 [-0] [-1 <num>] [-ABCDEFGHIJLMNPQRSTUVWXYZyz <num>] [-K <seconds,...>] [-O <prefix>] [-abcdefghijklmnopqrstuvwx]"
+&esop,Abc_CommandAbc9Esop,src/base/abcc/abcLogic.c,4981,vh,&esop [-vh]
+&exmap,Abc_CommandAbc9Exmap,src/base/abcc/abcExact.c,2551,NBRCTSmfvh,&exmap [-NBRCT num] [-S str] [-mfvh] <truth>
+&exorcism,Abc_CommandAbc9Exorcism,src/base/abcc/abcLogic.c,5028,QVCqvh,&exorcism [-Q N] [-V N] [-C N] -q [file_in] <file_out>
+&extract,Abc_CommandAbc9Extract,src/base/abcc/abcLogic.c,4287,Kavh,&extract [-K <num>] [-vh]
+&fadds,Abc_CommandAbc9Fadds,src/base/abcc/abcArith.c,200,NBSLPnafxbvh,&fadds [-NBSLP num] [-nafxvh]
+&false,Abc_CommandAbc9False,src/base/abcc/abcMapLut.c,2625,STvwh,&false [-ST num] [-vwh]
+&fftest,Abc_CommandAbc9FFTest,src/base/abcc/abcSim.c,2976,ATNKSGFkbsfcdeunvh,&fftest [-ATNK num] [-kbsfcdeunvh] <file> [-GF file] [-S str]
+&filter,Abc_CommandAbc9Filter,src/base/abcc/abcSweep.c,3471,fgivh,&filter [-fgivh] <PartA_FileName> <PartB_FileName>
+&fla,Abc_CommandAbc9Fla,src/base/abcc/abcAbstract.c,1827,FTCBMKNPprcqiwvh,&fla [-FTCBMKNP <num>] [-prcqiwvh]
+&fla_gla,Abc_CommandAbc9Fla2Gla,src/base/abcc/abcAbstract.c,2553,vh,&fla_gla [-vh]
+&flow,Abc_CommandAbc9Flow,src/base/abcc/abcMapLut.c,2703,KCtmvh,&flow [-KC num] [-tmvh]
+&flow2,Abc_CommandAbc9Flow2,src/base/abcc/abcMapLut.c,2784,KCbtmvh,&flow2 [-KC num] [-btmvh]
+&flow3,Abc_CommandAbc9Flow3,src/base/abcc/abcMapLut.c,2870,KCbtmlvh,&flow3 [-KC num] [-btmlvh]
+&force,Abc_CommandAbc9Force,src/base/abcc/abcMapCell.c,1727,Icvh,&force [-I <num>] [-cvh]
+&fraig,Abc_CommandAbc9Fraig,src/base/abcc/abcSweep.c,2858,JWRILDCNPMEOFrmdckngxyzusopwqvh,&fraig [-JWRILDCNPMEO <num>] [-F filename] [-rmdckngxyzusopwqvh]
+&frames,Abc_CommandAbc9Frames,src/base/abcc/abcSeq.c,3584,FLsoibavh,&frames [-FL <num>] [-soibavh]
+&funabs,Abc_CommandAbc9FunAbs,src/base/abcc/abcLogic.c,5237,KRepvh,&funabs [-KR num] [-epvh] <node1> <node2> ... <nodeN>
+&funtrace,Abc_CommandAbc9FunTrace,src/base/abcc/abcLogic.c,5468,CKBNMFovh,&funtrace [-CKBNM num] [-F file] [-ovh] {<truth> or <file.aig>}
+&fx,Abc_CommandAbc9Fx,src/base/abcc/abcLogic.c,4195,NMrvwh,&fx [-NM <num>] [-vh]
+&gen,Abc_CommandAbc9Gen,src/base/abcc/abcGen.c,2013,AKNDLBMxvh,&gen [-AKNDLBMxvh]
+&gen_hie,Abc_CommandAbc9GenHie,src/base/abcc/abcGen.c,2151,Fvh,&gen_hie [-F <file>] [-vh] <file[1]> <file[2]> ...  <file[N]>
+&genadder,Abc_CommandAbc9GenAdder,src/base/abcc/abcArith.c,909,Nsbhmcv,&genadder [-N <num>] [-sbhmcv]
+&gencex,Abc_CommandAbc9GenCex,src/base/abcc/abcSim.c,3850,CMFstcbvh,&gencex [-CM num] [-F file] [-stcbvh]
+&gencomp,Abc_CommandAbc9GenComp,src/base/abcc/abcArith.c,696,Kisvh,&gencomp [-K <num>] [-isvh]
+&genlutcas,Abc_CommandAbc9GenLutCas,src/base/abcc/abcGen.c,1869,NMKSPvh,&genlutcas[-NMKS num] [-P str] [-vh]
+&genmux,Abc_CommandAbc9GenMux,src/base/abcc/abcGen.c,2308,Kvh,&genmux [-K <num>] [-vh] <string>
+&genneuron,Abc_CommandAbc9GenNeuron,src/base/abcc/abcArith.c,826,IKdvh,&genneuron [-IK <num>] [-dvh] <file>
+&genprefix,Abc_CommandAbc9GenPrefix,src/base/abcc/abcArith.c,985,NFSIRdmov,&genprefix [-NFSIR <num>] [-dmov]
+&genqbf,Abc_CommandAbc9GenQbf,src/base/abcc/abcAbstract.c,1257,FKNSovh,&genqbf [-FKN num] [-ovh]
+&genrel,Abc_CommandAbc9GenRel,src/base/abcc/abcGen.c,2211,IOvh,"&genrel [-I n1,n2,...nN] [-O m1,m2,...,mM] [-vh] <filename>"
+&gensorter,Abc_CommandAbc9GenSorter,src/base/abcc/abcArith.c,765,Kvh,&gensorter [-K <num>] [-vh]
+&get,Abc_CommandAbc9Get,src/base/abcc/abcIo.c,901,cmnrvsh,&get [-cmnrvsh] <file>
+&gla,Abc_CommandAbc9Gla,src/base/abcc/abcAbstract.c,1927,FSCMDETRQPBALtfardmnscbpquwvh,&gla [-FSCMDETRQPB num] [-AL file] [-fardmnscbpquwvh]
+&gla_derive,Abc_CommandAbc9GlaDerive,src/base/abcc/abcAbstract.c,1586,vh,&gla_derive [-vh]
+&gla_fla,Abc_CommandAbc9Gla2Fla,src/base/abcc/abcAbstract.c,2604,vh,&gla_fla [-vh]
+&gla_refine,Abc_CommandAbc9GlaRefine,src/base/abcc/abcAbstract.c,1650,FGmvh,&gla_refine [-FG num] [-vh]
+&gla_shrink,Abc_CommandAbc9GlaShrink,src/base/abcc/abcAbstract.c,1737,FTpsbvh,&gla_shrink [-FT num] [-psbvh]
+&gla_vta,Abc_CommandAbc9Gla2Vta,src/base/abcc/abcAbstract.c,2484,Fvh,&gla_vta [-F num] [-vh]
+&glucose,Abc_CommandGlucose,src/sat/glucose/AbcGlucoseCmd.cpp,78,Cpdvh,&glucose [-C num] [-pdvh] <file.cnf>
+&glucose2,Abc_CommandGlucose,src/sat/glucose2/AbcGlucoseCmd2.cpp,78,Cpvh,&glucose2 [-C num] [-pvh] <file.cnf>
+&gprove,Abc_CommandAbc9GroupProve,src/base/abcc/abcVerify.c,3967,GSvh,&gprove [-GS num] [-vh]
+&homoqbf,Abc_CommandAbc9HomoQbf,src/base/abcc/abcSat.c,2090,KNvh,&homoqbf [-KN num] [-vh]
+&icec,Abc_CommandAbc9ICec,src/base/abcc/abcCec.c,3070,CTaxvwh,&icec [-CT num] [-axvwh]
+&icheck,Abc_CommandAbc9ICheck,src/base/abcc/abcVerify.c,5319,MTesrbdvh,&icheck [-MT num] [-esrbdvh]
+&if,Abc_CommandAbc9If,src/base/abcc/abcMapLut.c,2966,KCFAGRDEWSJTXYZMqalepmrsdbgxyofuijkztncvwh,&if [-KCFAGRTXYZM num] [-DEW float] [-SJ str] [-qarlepmsdbgxyofuijkztnchvw]
+&if2,Abc_CommandAbc9If2,src/base/abcc/abcMapLut.c,3838,KCFADmadvh,&if2 [-KCFA num] [-D float] [-madvh]
+&if2old,Abc_CommandAbc9If2Old,src/base/abcc/abcMapLut.c,4088,KCDtmzrcuxvwh,&if2old [-KCD num] [-tmzrcuxvwh]
+&if3,Abc_CommandAbc9If3,src/base/abcc/abcMapLut.c,4062,,
+&if4,Abc_CommandAbc9If4,src/base/abcc/abcMapLut.c,4072,,
+&iff,Abc_CommandAbc9Iff,src/base/abcc/abcMapLut.c,3690,vh,&iff [-vh]
+&iiff,Abc_CommandAbc9Iiff,src/base/abcc/abcMapLut.c,3745,KCgclvh,&iiff [-KC num] [-gclvh] <file>
+&init1,Abc_CommandAbc9Init1,src/base/abcc/abcSeq.c,4874,vh,&init1 [-vh]
+&inse,Abc_CommandAbc9Inse,src/base/abcc/abcSim.c,3272,FWTsvh,&inse [-FWT num] [-svh]
+&int,Abc_CommandAbc9Int,src/base/abcc/abcVerify.c,2010,TFCBPmbcdiprgsaeulnqzjwoxtykKvh,&int [-TFCB <num>] [-PmbcdiprgsaeulnqzjwoxtykKvh]
+&int2,Abc_CommandAbc9Int2,src/base/abcc/abcVerify.c,1950,TFcvh,&int2 [-TF <num>] [-cvh]
+&iso,Abc_CommandAbc9Iso,src/base/abcc/abcCec.c,3342,neqdvwh,&iso [-neqdvwh]
+&isonpn,Abc_CommandAbc9IsoNpn,src/base/abcc/abcCec.c,3428,vh,&isonpn [-vh]
+&isost,Abc_CommandAbc9IsoSt,src/base/abcc/abcCec.c,3495,vh,&isost [-vh]
+&itpsimp,Abc_CommandAbc9ItpSimp,src/base/abcc/abcRewrite.c,3016,vh,&itpsimp [-vh]
+&iwls21test,Abc_CommandAbc9Iwls21Test,src/base/abcc/abcSim.c,1996,Dvh,&iwls21test [-vh] [-D file] <file1> <file2>
+&jf,Abc_CommandAbc9Jf,src/base/abcc/abcMapLut.c,4334,KCDWaekmdcgvwh,&jf [-KCDW num] [-akmdcgvwh]
+&kf,Abc_CommandAbc9Kf,src/base/abcc/abcMapLut.c,4494,KCPDWaekmdcgtsvwh,&kf [-KCPDW num] [-akmdcgtsvwh]
+&kind,Abc_CommandAbc9Kind,src/base/abcc/abcVerify.c,4174,FCNTsvh,&kind [-FCN <num>] [-T <sec>] [-svh]
+&kissat,Abc_CommandAbc9Kissat,src/base/abcc/abcSat.c,1177,CTAsuckvh,&kissat [-CT num] [-suckvh] [-A string] <file.cnf>
+&lcorr,Abc_CommandAbc9Lcorr,src/base/abcc/abcSeq.c,4009,FCPXrcvwh,&lcorr [-FCPX num] [-rcvwh]
+&lf,Abc_CommandAbc9Lf,src/base/abcc/abcMapLut.c,4660,KCFARLEDWMekmupstgvwh,&lf [-KCFARLEDM num] [-kmupstgvwh]
+&lms,Abc_CommandLmsTarget,src/base/abcc/abcSweep.c,1658,DCBIEPLMxvh,&lms [-D num] [-CBIEPLM num] [-xvh]
+&lms2,Abc_CommandLmsTwo,src/base/abcc/abcSweep.c,1752,ADKCNExavh,&lms2 [-ADKCNE <num>] [-xavh]
+&lneteval,Abc_CommandAbc9LNetEval,src/base/abcc/abcSim.c,2772,Ovh,&lneteval [-O num] [-vh] <file> <file2>
+&lnetmap,Abc_CommandAbc9LNetMap,src/base/abcc/abcMapLut.c,5830,IOfxvh,&lnetmap [-IO num] [-fxvh] <file>
+&lnetopt,Abc_CommandAbc9LNetOpt,src/base/abcc/abcRewrite.c,3177,IORXvh,&lnetopt [-IORX num] [-vh] <file>
+&lnetread,Abc_CommandAbc9LNetRead,src/base/abcc/abcIo.c,1959,vh,&lnetread [-vh] <file> <file2>
+&lnetsim,Abc_CommandAbc9LNetSim,src/base/abcc/abcSim.c,2721,vh,&lnetsim [-vh] <file> <file2>
+&load,Abc_CommandAbc9Load,src/base/abcc/abcIo.c,1504,h,&load [-h]
+&load2,Abc_CommandAbc9Load2,src/base/abcc/abcIo.c,1549,h,&load2 [-h]
+&loadaig,Abc_CommandAbc9LoadAig,src/base/abcc/abcIo.c,1598,h,&loadaig [-h]
+&lutabsorb,Abc_CommandAbc9LutAbsorb,src/base/abcc/abcMapLut.c,5712,KMRvh,&lutabsorb [-KMR <num>] [-vh]
+&maxi,Abc_CommandAbc9Maxi,src/base/abcc/abcSim.c,3367,FWTsvh,&maxi [-FWT num] [-svh]
+&mesh,Abc_CommandAbc9Mesh,src/base/abcc/abcGen.c,1760,XYTsh,&mesh [-XYT num] [-sh]
+&mf,Abc_CommandAbc9Mf,src/base/abcc/abcMapLut.c,4905,KCFARLEDWaekmclgvwh,&mf [-KCFARLED num] [-akmcgvwh]
+&mfs,Abc_CommandAbc9Mfs,src/base/abcc/abcResub.c,1388,WFDMLCNdaeblvwh,&mfs [-WFDMLCN <num>] [-daeblvwh]
+&mfs2,Abc_CommandAbc9Mfsd,src/base/abcc/abcResub.c,1563,KSNPRWFMCBamcdepAqvwh,&mfs2 [-KSNPRWFMCB <num>] [-amcdepAqvwh]
+&mfs3,Abc_CommandAbc9Mfs3,src/base/abcc/abcResub.c,1289,WFDMLCNSRdaesvh,&mfs3 [-WFDMLCNSR num] [-daesvh]
+&miter,Abc_CommandAbc9Miter,src/base/abcc/abcCec.c,2144,Idsptxyzcvh,&miter [-I num] [-dsptxyzcvh] <file>
+&miter2,Abc_CommandAbc9Miter2,src/base/abcc/abcCec.c,2329,vh,&miter2 [-vh] <file>
+&mlgen,Abc_CommandAbc9MLGen,src/base/abcc/abcSim.c,1826,WSbvh,&mlgen [-WS num] [-bvh] <file>
+&mltest,Abc_CommandAbc9MLTest,src/base/abcc/abcSim.c,1924,Dvh,&mltest [-vh] [-D file] <file>
+&move_names,Abc_CommandAbc9MoveNames,src/base/abcc/abcIo.c,1245,nvh,&move_names [-vh]
+&mprove,Abc_CommandAbc9MultiProve,src/base/abcc/abcVerify.c,4042,TLMGHsdvwh,&mprove [-TLMGH num] [-sdvwh]
+&mulbox,Abc_CommandAbc9MulBox,src/base/abcc/abcNet.c,3321,vh,&mulbox [-vh] <boxlib>
+&mulfind,Abc_CommandAbc9MulFind,src/base/abcc/abcArith.c,1117,Cvh,&mulfind [-C num] [-vh]
+&mulfind3,Abc_CommandAbc9MulFind3,src/base/abcc/abcArith.c,1174,IFlvh,&mulfind3 [-IF num] [-lvh]
+&mulmatch,Abc_CommandAbc9MulMatch,src/base/abcc/abcArith.c,1424,svh,&mulmatch [-svh]
+&muxdec,Abc_CommandAbc9MuxDec,src/base/abcc/abcNet.c,3432,vh,&muxdec [-vh]
+&muxpos,Abc_CommandAbc9MuxPos,src/base/abcc/abcNet.c,3233,vh,&muxpos [-vh]
+&muxprep,Abc_CommandAbc9MuxPrep,src/base/abcc/abcNet.c,3354,KWGdpwtcrlvh,&muxprep [-KWG <num>] [-d | -p | -wtc] [-r | -l] [-vh]
+&muxstr,Abc_CommandAbc9MuxStr,src/base/abcc/abcNet.c,3280,vh,&muxstr [-vh]
+&nf,Abc_CommandAbc9Nf,src/base/abcc/abcMapCell.c,2146,KCFARLEDQMWZakpqfvwh,&nf [-KCFARLEDQM num] [-Z file] [-akpqfvwh]
+&nf2,Abc_CommandAbc9Nf2,src/base/abcc/abcMapCell.c,1891,KCFARDapqtvh,&nf2 [-KCFAR num] [-D float] [-apqtvh]
+&nf3,Abc_CommandAbc9Nf3,src/base/abcc/abcMapCell.c,2120,,
+&nf4,Abc_CommandAbc9Nf4,src/base/abcc/abcMapCell.c,2130,,
+&odc,Abc_CommandAbc9Odc,src/base/abcc/abcLogic.c,5173,Nvh,&odc [-N num] [-vh]
+&of,Abc_CommandAbc9Of,src/base/abcc/abcMapLut.c,5110,KCFARLEDNMQekmpgtvwh,&of [-KCFARLEDNMQ num] [-kmpgtvwh]
+&pack,Abc_CommandAbc9Pack,src/base/abcc/abcMapLut.c,5341,NRDvh,&pack [-NRD num] [-vh]
+&permute,Abc_CommandAbc9Permute,src/base/abcc/abcNet.c,4422,Svh,&permute [-S num] [-vh]
+&pfan,Abc_CommandAbc9PFan,src/base/abcc/abcPrint.c,2537,Nh,&pfan [-N num] [-h]
+&pipe,Abc_CommandAbc9Pipeline,src/base/abcc/abcSeq.c,4928,Dvh,&pipe [-D num] [-vh]
+&pms,Abc_CommandAbc9Pms,src/base/abcc/abcPrint.c,2590,h,&pms [-h]
+&polyn,Abc_CommandAbc9Polyn,src/base/abcc/abcArith.c,401,NSoasvwh,&polyn [-N num] [-oasvwh] [-S str]
+&popart,Abc_CommandAbc9PoPart,src/base/abcc/abcNet.c,4753,Simvh,&popart [-S num] [-imvh]
+&posplit,Abc_CommandAbc9Posplit,src/base/abcc/abcNet.c,4354,Nvh,&posplit [-N num] [-vh]
+&poxsim,Abc_CommandAbc9PoXsim,src/base/abcc/abcSim.c,3459,Fvh,&poxsim [-F num] [-vh]
+&print_path,Abc_CommandAbc9PrintPath,src/base/abcc/abcPrint.c,3075,Nvsh,&print_path [-N num] [-vsh]
+&print_truth,Abc_CommandAbc9PrintTruth,src/base/abcc/abcPrint.c,2817,ORvh,&print_truth [-OR num] [-vh]
+&prodadd,Abc_CommandAbc9ProdAdd,src/base/abcc/abcArith.c,608,ABSscvh,&prodadd [-ABSscvh]
+&profile,Abc_CommandAbc9MuxProfile,src/base/abcc/abcPrint.c,2731,Nnmavh,&profile [-N num] [-nmavh]
+&ps,Abc_CommandAbc9Ps,src/base/abcc/abcPrint.c,2424,Dtpcnlmasozxbh,&ps [-tpcnlmasozxbh] [-D file]
+&psig,Abc_CommandAbc9PSig,src/base/abcc/abcPrint.c,2641,rh,&psig [-rh]
+&put,Abc_CommandAbc9Put,src/base/abcc/abcIo.c,1052,seiovh,&put [-seiovh]
+&putontop,Abc_CommandAbc9PutOnTop,src/base/abcc/abcNet.c,4926,vh,&putontop [-vh] <file[1]> <file[2]> ...  <file[N]>
+&qbf,Abc_CommandAbc9Qbf,src/base/abcc/abcSat.c,1902,PICTKdegcsvh,&qbf [-PICTK num] [-degcsvh]
+&qvar,Abc_CommandAbc9QVar,src/base/abcc/abcLogic.c,4740,Puevh,&qvar [-P num] [-uevh]
+&r,Abc_CommandAbc9Read,src/base/abcc/abcIo.c,474,csxmnlpvh,&r [-csxmnlvh] <file>
+&randsyn,Abc_CommandAbc9RandSyn,src/base/abcc/abcRewrite.c,5069,Svh,&randsyn [-S <num>] [-vh]
+&reachm,Abc_CommandAbc9ReachM,src/base/abcc/abcVerify.c,3348,TBFCHSLripcsyzvwh,&reachm [-TBFCHS num] [-L file] [-ripcsyzvwh]
+&reachn,Abc_CommandAbc9ReachN,src/base/abcc/abcVerify.c,3681,BFTLryzvwh,&reachn [-BFT num] [-L file] [-ryzvh]
+&reachp,Abc_CommandAbc9ReachP,src/base/abcc/abcVerify.c,3529,NBFTLrbyzdvwh,&reachp [-NFT num] [-L file] [-rbyzdvwh]
+&reachy,Abc_CommandAbc9ReachY,src/base/abcc/abcVerify.c,3813,BCFTLbcryzvwh,&reachy [-BCFT num] [-L file] [-bcryzvh]
+&read,Abc_CommandAbc9Read,src/base/abcc/abcIo.c,474,csxmnlpvh,&r [-csxmnlvh] <file>
+&read_blif,Abc_CommandAbc9ReadBlif,src/base/abcc/abcIo.c,602,vh,&read_blif [-vh] <file>
+&read_cblif,Abc_CommandAbc9ReadCBlif,src/base/abcc/abcIo.c,672,Mvh,&read_cblif [-M name] [-vh] <file>
+&read_gig,IoCommandReadGig,src/base/io/io.c,1773,h,&read_gig [-h] <file>
+&read_mm,IoCommandReadMMGia,src/base/io/io.c,2130,h,&read_mm [-h] <file>
+&read_stg,Abc_CommandAbc9ReadStg,src/base/abcc/abcIo.c,752,Kvh,&read_stg [-K <num>] [-vh] <file>
+&read_ver,Abc_CommandAbc9ReadVer,src/base/abcc/abcIo.c,825,vh,&read_ver [-vh] <file>
+&reduce,Abc_CommandAbc9Reduce,src/base/abcc/abcSweep.c,3553,advh,&reduce [-advh]
+&regio,Abc_CommandAbc9Regio,src/base/abcc/abcSeq.c,5067,iovh,&regio [-iovh]
+&reshape,Abc_CommandAbc9Reshape,src/base/abcc/abcRewrite.c,2707,asvwh,&reshape [-asvwh]
+&resim,Abc_CommandAbc9Resim,src/base/abcc/abcSim.c,2520,Fmvh,&resim [-F num] [-mvh]
+&resub,Abc_CommandAbc9Resub,src/base/abcc/abcResub.c,1147,KNMflvh,&resub [-KNM num] [-flvh]
+&resyn3,Abc_CommandAbc9Resyn3,src/base/abcc/abcRewrite.c,2196,vh,&resyn3 [-vh]
+&resyn3rs,Abc_CommandAbc9Resyn3rs,src/base/abcc/abcRewrite.c,2243,vh,&resyn3rs [-vh]
+&retime,Abc_CommandAbc9Retime,src/base/abcc/abcSeq.c,3693,Nvh,&retime [-N <num>] [-vh]
+&reveng,Abc_CommandAbc9RevEng,src/base/abcc/abcCec.c,3685,Wvh,&reveng [-W num] [-vh] <file>
+&rewire,Abc_CommandAbc9Rewire,src/base/abcc/abcRewrite.c,4512,IEGDFSTMALRCVcsdth,&rewire [-IEGDFLRMASTV <num>] [-csh]
+&rewire2,Abc_CommandAbc9Rewire2,src/base/abcc/abcRewrite.c,4754,IJEGDFSTMALRCVcsdth,&rewire2 [-IJEGDFLRMASTV <num>] [-C <file>] [-csdth]
+&rex2gia,Abc_CommandAbc9Rex2Gia,src/base/abcc/abcNet.c,3484,avh,&rex2gia [-avh] [string]
+&rexwalk,Abc_CommandAbc9RexWalk,src/base/abcc/abcRewrite.c,2127,SRvh,&rexwalk [-SR] [-vh]
+&rpm,Abc_CommandAbc9Rpm,src/base/abcc/abcSweep.c,4150,Cnavwh,&rpm [-C num] [-navwh]
+&rrr,Abc_CommandAbc9Rrr,src/base/abcc/abcRewrite.c,3947,XYZNJKLBDRWTCGVPOAQSabdegh,rrr [-XYZNJKLBDRWTCGVPOAQS num] [-abdegh]
+&rrr2,Abc_CommandAbc9Rrr2,src/base/abcc/abcRewrite.c,4173,XYZNJKLBDRWTCGVPOAQSFHEMIUabcdefghpru,&rrr2 [-XYZNJKLBDRWTCGVPOAQSFHEMIU num] [-abcdefghpru]
+&sat,Abc_CommandAbc9Sat,src/base/abcc/abcSat.c,1462,JCRSNanmtcxyzvh,&sat [-JCRSN <num>] [-anmctxzvh]
+&sat3,Abc_CommandAbc9Sat3,src/base/abcc/abcSat.c,1109,Csivh,&sat3 [-C num] [-sivh]
+&satclp,Abc_CommandAbc9SatClp,src/base/abcc/abcLogic.c,4900,CLcvh,&satclp [-CL num] [-cvh]
+&satenum,Abc_CommandAbc9SatEnum,src/base/abcc/abcSat.c,1629,CTvh,&satenum [-CT <num>] [-vh]
+&satfx,Abc_CommandAbc9SatFx,src/base/abcc/abcLogic.c,4820,IDdvh,&satfx [-ID num] [-dvh]
+&satlut,Abc_CommandAbc9SatLut,src/base/abcc/abcMapLut.c,5591,NICDQdrwvh,&satlut [-NICDQ num] [-drwvh]
+&satoko,Abc_CommandAbc9Satoko,src/base/abcc/abcSat.c,1033,Csivh,&satoko [-C num] [-sivh] <file.cnf>
+&satsyn,Abc_CommandAbc9SatSyn,src/base/abcc/abcRewrite.c,5131,NTafvh,&satsyn [-NOT <num>] [-afvh]
+&sattest,Abc_CommandAbc9SatTest,src/base/abcc/abcSat.c,1853,cvh,&sattest [-cvh]
+&save,Abc_CommandAbc9Save,src/base/abcc/abcIo.c,1339,ah,&save [-ah]
+&save2,Abc_CommandAbc9Save2,src/base/abcc/abcIo.c,1392,ah,&save2 [-ah]
+&saveaig,Abc_CommandAbc9SaveAig,src/base/abcc/abcIo.c,1445,cah,&saveaig [-cah]
+&scl,Abc_CommandAbc9Scl,src/base/abcc/abcSeq.c,3933,cevwh,&scl [-cevwh]
+&scmap,Abc_CommandAbc9Scmap,src/base/abcc/abcMapCell.c,2487,Tqrtsvh,&scmap [-T <num>] [-qrtsvh]
+&scorr,Abc_CommandAbc9Scorr,src/base/abcc/abcSeq.c,4132,FCGXPSZpkrecqowvh,&scorr [-FCGXPSZ num] [-pkrecqowvh]
+&scorr2,Abc_CommandAbc9Scorr2,src/base/abcc/abcSeq.c,4350,FCGXPSKYDpkrecqiIosvh/,&scorr2 [-FCSGXP num] [-ovhK/] [-krepcqiDIsY]
+&scorr3,Abc_CommandAbc9Scorr3,src/base/abcc/abcSeq.c,4572,FCkvh,&scorr3 [-FC num] [-kvh]
+&scorr4,Abc_CommandAbc9Scorr4,src/base/abcc/abcSeq.c,4632,FCSrkvh,&scorr4 [-FCS num] [-rkvh]
+&sec,Sn_CommandSec,src/base/sn/snSec.c,1333,M:D:F:T:O:W:zvwhR:N:pumx,&sec [-M top] [-D define]... [-F extra.v] [-T seconds] [-O trace.txt] [-W trace.vcd] [-R pin=0|1]... [-N edges] [-zpumxvwh] a.v [b.v]
+&semi,Abc_CommandAbc9Semi,src/base/abcc/abcSweep.c,2658,WRFSMCTmdvh,&semi [-WRFSMCT num] [-mdvh]
+&setregnum,Abc_CommandAbc9SetRegNum,src/base/abcc/abcSeq.c,3474,Nh,&setregnum [-N num] [-h]
+&show,Abc_CommandAbc9Show,src/base/abcc/abcPrint.c,2953,afph,&show [-afph]
+&shrink,Abc_CommandAbc9Shrink,src/base/abcc/abcRewrite.c,2443,Nlvh,&shrink [-N num] [-lvh]
+&sif,Abc_CommandAbc9Sif,src/base/abcc/abcMapLut.c,4268,Kevh,&sif [-K num] [-evh]
+&sim,Abc_CommandAbc9Sim,src/base/abcc/abcSim.c,1256,FWNTImvh,&sim [-FWNT num] [-mvh] -I <file>
+&sim2,Abc_CommandAbc9Sim2,src/base/abcc/abcSim.c,1393,WRNTvh,&sim2 [-WRNT num] [-vh] <file1.aig> <file2.aig>
+&sim3,Abc_CommandAbc9Sim3,src/base/abcc/abcSim.c,1571,FWBRSNTGgvh,&sim3 [-FWBRNT num] [-gvh]
+&sim4,Abc_CommandAbc9Sim4,src/base/abcc/abcSim.c,1724,TFWBCMNRglpvsh,&sim4 [-TFWBCMNR <num>] [-glpvsh]
+&sim_gen,Abc_CommandAbc9GenSim,src/base/abcc/abcSim.c,2401,WRsdvh,&sim_gen [-WR num] [-sdvh]
+&sim_print,Abc_CommandAbc9PrintSim,src/base/abcc/abcSim.c,2346,vh,&sim_print [-vh]
+&sim_read,Abc_CommandAbc9ReadSim,src/base/abcc/abcSim.c,2096,Wtrovh,&sim_read [-W num] [-trovh] <file>
+&sim_write,Abc_CommandAbc9WriteSim,src/base/abcc/abcSim.c,2219,otbvh,&sim_write [-otbvh] <file>
+&simap,Abc_CommandAbc9Simap,src/base/abcc/abcMapCell.c,2384,BRCTfvh,&simap [-BRCT num] [-fvh]
+&simrsb,Abc_CommandAbc9SimRsb,src/base/abcc/abcResub.c,1080,Nvh,&simrsb [-N num] [-vh]
+&slice,Abc_CommandAbc9Slice,src/base/abcc/abcNet.c,4695,Svh,&slice [-S num] [-vh]
+&solver,CmdCommandSolver,src/base/cmd/cmd.c,2876,,
+&solver2,CmdCommandSolver2,src/base/cmd/cmd.c,3000,,
+&sopb,Abc_CommandAbc9Sopb,src/base/abcc/abcLogic.c,4353,LWCRvh,&sopb [-LWCR num] [-vh]
+&speci,Abc_CommandAbc9SpecI,src/base/abcc/abcSweep.c,2146,FCfmvh,&speci [-FC num] [-fmvh]
+&speedup,Abc_CommandAbc9Speedup,src/base/abcc/abcSweep.c,3823,PNlvwh,&speedup [-P num] [-N num] [-lvwh]
+&splitprove,Abc_CommandAbc9SplitProve,src/base/abcc/abcCec.c,3761,PTILsvwh,&splitprove [-PTIL num] [-svwh]
+&splitsat,Abc_CommandAbc9SplitSat,src/base/abcc/abcSat.c,1696,BENVTPISpvh,&splitsat [-BENVTPIS num] [-pvh]
+&sprove,Abc_CommandAbc9SProve,src/base/abcc/abcVerify.c,4402,PTUCWRusvwh,&sprove [-PTUW num] [-C str] [-R file] [-usvwh]
+&sprove2,Abc_CommandAbc9SProve2,src/base/abcc/abcVerify.c,4591,svwh,&sprove2 <trace_file> [-svwh]
+&sresub,Abc_CommandAbc9Sresub,src/base/abcc/abcSeq.c,4693,fcspvh,&sresub [-f num] [-c num] [-spvh]
+&srm,Abc_CommandAbc9Srm,src/base/abcc/abcSweep.c,3254,Adrsfcvh,&srm [-A file] [-drsfcvh]
+&srm2,Abc_CommandAbc9Srm2,src/base/abcc/abcSweep.c,3374,abvh,&srm2 [-abvh] <PartA_FileName> <PartB_FileName>
+&st,Abc_CommandAbc9Strash,src/base/abcc/abcNet.c,3549,LMbacmrusih,&st [-LM num] [-bacmrusih]
+&status,Abc_CommandAbc9Status,src/base/abcc/abcPrint.c,2691,h,&status [-h]
+&stochsyn,Abc_CommandAbc9StochSyn,src/base/abcc/abcRewrite.c,5221,NMITSPdcvh,&stochsyn [-NMITSP <num>] [-dcvh] <script>
+&store,Abc_CommandAbc9Store,src/base/abcc/abcCec.c,3562,cpvh,&store [-cpvh]
+&str_eco,Abc_CommandAbc9StrEco,src/base/abcc/abcCec.c,4515,vsh,&str_eco -I <biNum> [-vh] <impl> <patch>
+&struct,Abc_CommandAbc9Struct,src/base/abcc/abcPrint.c,3018,vh,&struct [-vh]
+&super_prove,Abc_CommandAbc9SuperProve,src/base/abcc/abcVerify.c,4264,PTMEuirvsh,&super_prove [-PTM <num>] [-E str] [-uirvsh]
+&sweep,Abc_CommandAbc9Sweep,src/base/abcc/abcSweep.c,3727,WCStvh,&sweep [-WCS num] [-tvh]
+&symfun,Abc_CommandAbc9SymFun,src/base/abcc/abcGen.c,1639,MHXWvh,&symfun [-MHXW num] [-vh] <str0> <str1> ... <str(N-1)>
+&syn2,Abc_CommandAbc9Syn2,src/base/abcc/abcRewrite.c,2773,Rakmdvwh,&syn2 [-R num] [-akmdvh]
+&syn3,Abc_CommandAbc9Syn3,src/base/abcc/abcRewrite.c,2866,vwh,&syn3 [-lvh]
+&syn4,Abc_CommandAbc9Syn4,src/base/abcc/abcRewrite.c,2917,vwh,&syn4 [-lvh]
+&synch2,Abc_CommandAbc9Synch2,src/base/abcc/abcSeq.c,3813,WCSKRfrvh,&synch2 [-WCSKR num] [-frvh]
+&test,Abc_CommandAbc9Test,src/base/abcc/abcGen.c,2394,WPFsvh,&test [-FW num] [-svh]
+&times,Abc_CommandAbc9Times,src/base/abcc/abcNet.c,4208,Nvh,&times [-N <num>] [-vh]
+&topand,Abc_CommandAbc9Topand,src/base/abcc/abcNet.c,3757,vh,&topand [-vh]
+&trace,Abc_CommandAbc9Trace,src/base/abcc/abcMapLut.c,5972,F:lcvh,&trace [-F file] [-lcvh]
+&transduction,Abc_CommandAbc9Transduction,src/base/abcc/abcRewrite.c,3391,TSIPRVtmnlh,&transduction [-TSIPRV num] [-bmlh] <file>
+&transtoch,Abc_CommandAbc9TranStoch,src/base/abcc/abcRewrite.c,3558,NMRPVmgrzftsonh,&transtoch [-NMRPV num] [-mgrzftsonh] <file>
+&transtoch2,Abc_CommandAbc9TranStoch2,src/base/abcc/abcRewrite.c,3707,NMRVCBTmgrzftbsonqlh,&transtoch2 [-NMRVCBT num] [-mgrzftbsonqlh] <file>
+&trim,Abc_CommandAbc9Trim,src/base/abcc/abcNet.c,4036,Viocpdh,&trim [-V num] [-iocpdh]
+&ttopt,Abc_CommandAbc9Ttopt,src/base/abcc/abcRewrite.c,3281,IORXvh,&ttopt [-IORX num] [-vh] <file>
+&uif,Abc_CommandAbc9Uif,src/base/abcc/abcAbstract.c,1195,bvh,&uif [-bvh]
+&unate,Abc_CommandAbc9Unate,src/base/abcc/abcPrint.c,2904,avh,&unate [-avh]
+&undo,Abc_CommandAbc9Undo,src/base/abcc/abcIo.c,2015,h,&undo [-h]
+&unmap,Abc_CommandAbc9Unmap,src/base/abcc/abcMapLut.c,5915,cvh,&unmap [-cvh]
+&unpipe,Abc_CommandAbc9Unpipeline,src/base/abcc/abcSeq.c,5007,vh,&unpipe [-vh]
+&verify,Abc_CommandAbc9Verify,src/base/abcc/abcCec.c,3257,CTsydvh,&verify [-CT num] [-sydvh] <file>
+&vta,Abc_CommandAbc9Vta,src/base/abcc/abcAbstract.c,2231,FSPCLDETRAtradvh,&vta [-FSPCLDETR num] [-A file] [-tradvh]
+&vta_gla,Abc_CommandAbc9Vta2Gla,src/base/abcc/abcAbstract.c,2433,vh,&vta_gla [-vh]
+&w,Abc_CommandAbc9Write,src/base/abcc/abcIo.c,1761,upqicabmlnrsvh,&w [-upqicabmlnsvh] <file>
+&window,Abc_CommandAbc9Window,src/base/abcc/abcNet.c,4985,vh,&window [-vh] <node1> <node2> ... <nodeN>
+&wlut,Abc_CommandAbc9WriteLut,src/base/abcc/abcIo.c,1897,vh,&wlut [-umvh] <file>
+&write,Abc_CommandAbc9Write,src/base/abcc/abcIo.c,1761,upqicabmlnrsvh,&w [-upqicabmlnsvh] <file>
+&write_cnf,IoCommandWriteCnf2,src/base/io/io.c,2922,Kaiovh,&write_cnf [-Kaiovh] <file>
+&write_mm,IoCommandWriteMMGia,src/base/io/io.c,4644,h,&write_mm [-h] <file>
+&write_resub,IoCommandWriteResub,src/base/io/io.c,4542,ch,&write_resub [-ch] <file>
+&write_truth,IoCommandWriteTruths,src/base/io/io.c,4211,rxbph,&write_truth [-rxbph] <file>
+&write_truths,IoCommandWriteTruths,src/base/io/io.c,4211,rxbph,&write_truth [-rxbph] <file>
+&write_ver,Abc_CommandAbc9WriteVer,src/base/abcc/abcIo.c,1642,Scglvh,&write_ver [-S <file>] [-cglvh] <file>
+@aig_cost,Sn_CommandAigCost,src/base/sn/snCom.c,294,,@aig_cost [-M module | -a] [-D flop_area] [-R sram_area] [-vh]
+@blast,Sn_CommandBlast,src/base/sn/snCom.c,2370,MABIVRENaqzuctdbrpfvh,"@blast [-M module] [-ctdbrpfaqNuzvh] [-R pin=0,pin=1] [-E reset|asserted]"
+@check,Sn_CommandCheck,src/base/sn/snCom.c,1589,vh,@check [-vh]
+@collapse,Sn_CommandCollapse,src/base/sn/snCom.c,1500,vh,@collapse [-vh]
+@lower_mem,Sn_CommandLowerMem,src/base/sn/snCom.c,1618,MSIacnh,@lower_mem [-M module] [-I path]... [-S max_bits] [-acnh]
+@map_add,Sn_CommandMapAdd,src/base/sn/snCom.c,1783,Wvh,@map_add [-W num] [-vh]
+@map_cell,Sn_CommandMapCell,src/base/sn/snCom.c,2975,vh,@map_cell [-vh]
+@map_dff,Sn_CommandMapDff,src/base/sn/snCom.c,1918,cmlvh,@map_dff [-cmlvh]
+@map_dsp,Sn_CommandMapDsp,src/base/sn/snCom.c,1758,vh,@map_dsp [-vh]
+@map_ff,Sn_CommandMapFf,src/base/sn/snCom.c,1821,dih,@map_ff [-d | -i]
+@map_lut,Sn_CommandMapLut,src/base/sn/snCom.c,3450,MSFPEvh,@map_lut [-M module] [-S
+@map_mem,Sn_CommandMapMem,src/base/sn/snCom.c,1733,vh,@map_mem [-vh]
+@map_srl,Sn_CommandMapSrl,src/base/sn/snCom.c,1982,vh,@map_srl [-vh]
+@opt_arith,Sn_CommandOptArith,src/base/sn/snCom.c,1393,M:nvh,@opt_arith [-M module] [-nvh]
+@opt_mux,Sn_CommandOptMux,src/base/sn/snCom.c,2007,vh,@opt_mux [-vh]
+@opt_mux4,Sn_CommandOptMux4,src/base/sn/snCom.c,1446,M:L:anvh,@opt_mux4 [-M module] [-L num] [-anvh]
+@partition,Sn_CommandPartition,src/base/sn/snCom.c,349,,@partition [-M module | -a] [-A area] [-B percent] [-P passes] [-S seed] [-J splits] [-C levels] [-D flop_area] [-R sram_area] [-pvh]
+@ps,Sn_CommandPs,src/base/sn/snCom.c,3672,Madvh,@ps [-M module] [-advh]
+@put,Sn_CommandPut,src/base/sn/snCom.c,3056,nvh,@put [-nvh]
+@read,Sn_CommandRead,src/base/sn/snCom.c,1153,Mvh,@read [-Mvh] <file.sn>
+@read_lib,Sn_CommandReadLib,src/base/sn/snCom.c,2643,mh,@read_lib [-m] <file.lib|file.snlib> [file.lib|file.snlib ...]
+@retime,Sn_CommandRetime,src/base/sn/snCom.c,1304,M:L:G:C:abinvh,@retime [-M module] [-L steps] [-G percent] [-C conflicts] [-abinvh]
+@slang,Sn_CommandSlang,src/base/sn/snCom.c,1202,MFDBIpvh,@slang [-M <module>] [-D <definition>] [-B <module>] [-F <file>] [-pvh] <file_name>...
+@status,Sn_CommandStatus,src/base/sn/snCom.c,3916,h,@status [-h]
+@stitch,Sn_CommandStitch,src/base/sn/snCom.c,3872,,@stitch
+@write,Sn_CommandWrite,src/base/sn/snCom.c,3607,nh,@write [-nh] <file.sn|file.v|file.sv>
+abcrc,CmdCommandAbcrc,src/base/cmd/cmd.c,411,h,abcrc [-h]
+absec,Abc_CommandAbSec,src/base/abcc/abcVerify.c,800,Fmvh,absec [-F num] [-mv] <file1> <file2>
+addbuffs,Abc_CommandAddBuffs,src/base/abcc/abcMapCell.c,647,Idrvh,addbuffs [-I num] [-drvh]
+addflop,Abc_CommandAddFlop,src/base/abcc/abcSeq.c,164,h,addflop [-h]
+addpi,Abc_CommandAddPi,src/base/abcc/abcNet.c,899,h,addpi [-h]
+agr,Agr_Command,src/opt/agr/agrCommand.cpp,123,Svh,
+aig,Abc_CommandAig,src/base/abcc/abcNet.c,1321,h,aig [-h]
+aigaug,Abc_CommandAIGAugmentation,src/base/abcc/abcRewrite.c,729,zZdsh,aigaug [-s <num>] [-d <file>][-zZdsh]
+aigsim,Abc_CommandAigSim,src/base/abcc/abcSim.c,223,Mvh,aigsim -M <str> [-vh] <file1> <file2>
+alias,CmdCommandAlias,src/base/cmd/cmd.c,541,h,alias [-h] [command [string]]
+allexact,Abc_CommandAllExact,src/base/abcc/abcExact.c,1985,MINKianegvh,allexact [-MIKN <num>] [-ianevh] <hex>
+amap,Abc_CommandAmap,src/base/abcc/abcMapCell.c,981,FACEQmxisvh,amap [-FAC <num>] [-EQ <float>] [-mxisvh]
+andexact,Abc_CommandAndExact,src/base/abcc/abcExact.c,1805,NMTSHYiadsmvh,andexact [-NMTSH <num>] [-Y str] [-iadmsvh] <hex>
+andpos,Abc_CommandAndPos,src/base/abcc/abcNet.c,509,ch,andpos [-h]
+append,Abc_CommandAppend,src/base/abcc/abcNet.c,951,ch,append [-h] <file>
+atmap,Abc_CommandATMap,src/base/abcc/abcArith.c,108,XYArvh,atmap [-XYA num] [-G str] [-rv] <GPC(0)> <GPC(1)> ... <GPC(N-1)>
+attach,Abc_CommandAttach,src/base/abcc/abcMapCell.c,1417,h,attach [-h]
+autotuner,CmdCommandAutoTuner,src/base/cmd/cmd.c,2764,NCFvh,autotuner [-N num] [-C file] [-F file] [-vh]
+b,Abc_CommandBalance,src/base/abcc/abcRewrite.c,170,ldsxvh,balance [-ldsxvh]
+backup,Abc_CommandBackup,src/base/abcc/abcIo.c,246,h,backup [-h]
+balance,Abc_CommandBalance,src/base/abcc/abcRewrite.c,170,ldsxvh,balance [-ldsxvh]
+bb2wb,Abc_CommandBb2Wb,src/base/abcc/abcNet.c,2675,svh,bb2wb [-svh] <file_in> <file_out>
+bdd,Abc_CommandBdd,src/base/abcc/abcNet.c,1253,rsh,bdd [-rsh]
+bidec,Abc_CommandBidec,src/base/abcc/abcLogic.c,2300,vh,bidec [-vh]
+blockpo,Abc_CommandBlockPo,src/base/abcc/abcAbstract.c,1111,Fvh,blockpo [-F num] [-fvh]
+bm,Abc_CommandBm,src/base/abcc/abcCec.c,1618,Ph,bm [-P] <file1> <file2>
+bm2,Abc_CommandBm2,src/base/abcc/abcCec.c,1698,h,bm2  <file1> <file2>
+bmc,Abc_CommandBmc,src/base/abcc/abcVerify.c,1030,FNCGDLrsvh,bmc [-FNC num] [-L file] [-rcsvh]
+bmc2,Abc_CommandBmc2,src/base/abcc/abcVerify.c,1211,SFNTCGDLrusvh,bmc2 [-SFTCGD num] [-L file] [-usvh]
+bmc3,Abc_CommandBmc3,src/base/abcc/abcVerify.c,1412,SFTHGCDJIPQRLWaxdursgvzhc,bmc3 [-SFTHGCDJIPQR num] [-LW file] [-axdursgvzh]
+bms_ps,Abc_CommandBmsPs,src/base/abcc/abcExact.c,412,h,bms_ps [-h]
+bms_start,Abc_CommandBmsStart,src/base/abcc/abcExact.c,278,Cavwh,bms_start [-C <num>] [-avwh] [<file>]
+bms_stop,Abc_CommandBmsStop,src/base/abcc/abcExact.c,356,h,bms_stop [-C <num>] [-vh] [<file>]
+bottommost,Abc_CommandBottommost,src/base/abcc/abcNet.c,1960,Nh,bottommost [-N num] [-h]
+bseval,Abc_CommandBsEval,src/base/abcc/abcMapLut.c,1201,IBSRMavh,bseval [-IBSRM <num>] [-avh] <hex>
+buffer,Scl_CommandBuffer,src/map/scl/scl.c,1160,GSNsbpcvwh,buffer [-GSN num] [-sbpcvwh]
+capo,CmdCommandCapo,src/base/cmd/cmd.c,2495,,capo [-h] <com>
+care_set,Abc_CommandCareSet,src/base/abcc/abcNet.c,2513,h,care_set [-h] <file>
+cascade,Abc_CommandCascade,src/base/abcc/abcMapLut.c,697,Kcvh,cascade [-K <num>] [-cvh]
+casexact,Abc_CommandCasExact,src/sat/bmc/bmcCas.c,2538,NMKTFUSBYPfmdpjckebqsvh,
+cec,Abc_CommandCec,src/base/abcc/abcCec.c,906,TCIPpsnvh,cec [-T num] [-C num] [-I num] [-P num] [-psnvh] <file1> <file2>
+cexcut,Abc_CommandCexCut,src/base/abcc/abcSim.c,930,FGcnmvh,cexcut [-FG num] [-cnmvh]
+cexload,Abc_CommandCexLoad,src/base/abcc/abcSim.c,886,h,cexload [-h]
+cexmerge,Abc_CommandCexMerge,src/base/abcc/abcSim.c,1052,FGvh,cexmerge [-FG num] [-vh]
+cexsave,Abc_CommandCexSave,src/base/abcc/abcSim.c,845,h,cexsave [-h]
+cleanup,Abc_CommandCleanup,src/base/abcc/abcRewrite.c,343,iovh,cleanup [-iovh]
+clockgate,Abc_CommandClockGate,src/base/abcc/abcSeq.c,3101,LNDCVKavwh,clockgate [-LNDCVK <num>] [-avwh] <file>
+clp,Abc_CommandCollapse,src/base/abcc/abcLogic.c,192,BLrodxvh,collapse [-B <num>] [-L file] [-rodxvh]
+cof,Abc_CommandCof,src/base/abcc/abcNet.c,1805,h,cof [-h] <node> <const>
+collapse,Abc_CommandCollapse,src/base/abcc/abcLogic.c,192,BLrodxvh,collapse [-B <num>] [-L file] [-rodxvh]
+comb,Abc_CommandComb,src/base/abcc/abcNet.c,331,Llh,comb [-L <num>] [-lh]
+cone,Abc_CommandCone,src/base/abcc/abcNet.c,1482,ORNmah,cone [-ORN num] [-amh] <name>
+constr,Abc_CommandConstr,src/base/abcc/abcAbstract.c,429,FCPNrpsiavh,constr [-FCPN num] [-rpisavh]
+cover,Abc_CommandCover,src/base/abcc/abcLogic.c,2869,IPsxivh,cover [-IP num] [-sxvh]
+cretime,Abc_CommandCRetime,src/base/abcc/abcSeq.c,1626,vh,cretime [-vh]
+csweep,Abc_CommandCSweep,src/base/abcc/abcSweep.c,720,CKvh,csweep [-C num] [-K num] [-vh]
+cubeenum,Abc_CommandCubeEnum,src/base/abcc/abcGen.c,1398,zvh,cubeenum [-vh]
+cubes,Abc_CommandCubes,src/base/abcc/abcLogic.c,2449,xh,cubes [-xh]
+cut,Abc_CommandCut,src/base/abcc/abcLogic.c,2674,KMtfdxyglzamjvosh,cut [-K num] [-M num] [-tfdcovamjsvh]
+cycle,Abc_CommandCycle,src/base/abcc/abcSeq.c,2748,Fxvh,cycle [-F num] [-xvh]
+daomap,Abc_CommandDaomap,src/base/abci/abcDaomap.c,756,K:vh,daomap [-K <num>] [-vh] [file.blif]
+dc2,Abc_CommandDc2,src/base/abcc/abcRewrite.c,1695,blfpvh,dc2 [-blfpvh]
+dcec,Abc_CommandDCec,src/base/abcc/abcCec.c,1079,TCIpmsvh,dcec [-T num] [-C num] [-I num] [-mpsvh] <file1> <file2>
+dch,Abc_CommandDch,src/base/abcc/abcSweep.c,372,WCSsptgcfrxvh,dch [-WCS num] [-sptgcfrxvh]
+dchoice,Abc_CommandDChoice,src/base/abcc/abcSweep.c,267,CLblcvh,dchoice [-C num] [-L num] [-blcvh]
+debug,Abc_CommandDebug,src/base/abcc/abcCec.c,1523,h,debug [-h]
+demiter,Abc_CommandDemiter,src/base/abcc/abcCec.c,523,dvh,demiter [-dvh]
+dfraig,Abc_CommandDFraig,src/base/abcc/abcSweep.c,623,Csprcvh,dfraig [-C num] [-sprcvh]
+dframes,Abc_CommandDFrames,src/base/abcc/abcSeq.c,304,NFivh,dframes [-NF <num>] [-ivh]
+dnsize,Scl_CommandDnsize,src/map/scl/scl.c,1775,IJNDGTXcsdvwh,dnsize [-IJNDGTX num] [-csdvwh]
+double,Abc_CommandDouble,src/base/abcc/abcNet.c,2597,vh,double [-vh]
+dprove,Abc_CommandDProve,src/base/abcc/abcVerify.c,537,cbAEFCGDVBRTLarmfijkoupwvh,dprove [-AEFCGDVBRT num] [-L file] [-cbarmfijoupvwh]
+dress,Abc_CommandFraigDress,src/base/abcc/abcCec.c,820,Cvh,dress [-C num] [-vh] <file>
+dretime,Abc_CommandDRetime,src/base/abcc/abcSeq.c,1337,NSmfbiavh,dretime [-NS num] [-mfbiavh]
+drf,Abc_CommandDRefactor,src/base/abcc/abcRewrite.c,1574,MKCelzvwh,drf [-M num] [-K num] [-C num] [-elzvwh]
+dropsat,Abc_CommandDropSat,src/base/abcc/abcNet.c,824,svh,dropsat [-sh]
+drw,Abc_CommandDRewrite,src/base/abcc/abcRewrite.c,1428,CNMKflzrvwh,drw [-C num] [-NM num] [-flzrvwh] | drw -K 4..10 [-lv]
+drwsat,Abc_CommandDrwsat,src/base/abcc/abcRewrite.c,1778,bvh,drwsat [-bvh]
+dsat,Abc_CommandDSat,src/base/abcc/abcSat.c,590,CILDEpansvwh,dsat [-CILDE num] [-pansvh]
+dsd,Abc_CommandDisjoint,src/base/abcc/abcLogic.c,1306,grvpsh,dsd [-grvpsh]
+dsd_filter,Abc_CommandDsdFilter,src/base/abcc/abcLogic.c,3979,LKomiutsvh,dsd_filter [-LK num] [-omiutsvh]
+dsd_free,Abc_CommandDsdFree,src/base/abcc/abcLogic.c,3639,bh,dsd_free [-bh]
+dsd_load,Abc_CommandDsdLoad,src/base/abcc/abcLogic.c,3558,bh,dsd_load [-bh] <file>
+dsd_match,Abc_CommandDsdMatch,src/base/abcc/abcLogic.c,3787,KCPISfasvh,dsd_match [-KCPI num] [-fasvh] [-S str]
+dsd_merge,Abc_CommandDsdMerge,src/base/abcc/abcLogic.c,3908,h,dsd_merge [-h] <file>
+dsd_ps,Abc_CommandDsdPs,src/base/abcc/abcLogic.c,3695,NSotbvh,dsd_ps [-NS num] [-obvh]
+dsd_save,Abc_CommandDsdSave,src/base/abcc/abcLogic.c,3489,bh,dsd_save [-bh] <file>
+dsec,Abc_CommandDSec,src/base/abcc/abcVerify.c,397,FTarmfncvwh,dsec [-F num] [-T num] [-armfncvwh] <file1> <file2>
+dualrail,Abc_CommandDualRail,src/base/abcc/abcAbstract.c,994,Itxfczovh,dualrail [-I num] [-txfczovh]
+dump_equiv,Abc_CommandDumpEquiv,src/base/abcc/abcSweep.c,1336,Cnvh,dump_equiv [-C num] [-nvh] <file1.blif> <file2.blif> <file_dump_equiv.txt>
+dump_genlib,Scl_CommandDumpGen,src/map/scl/scl.c,702,SGMvh,dump_genlib [-SG float] [-M num] [-vh] <file>
+echo,CmdCommandEcho,src/base/cmd/cmd.c,313,hn,echo [-h] string
+eco,Abc_CommandEco,src/base/abcc/abcCec.c,1574,h,eco [-h]
+eliminate,Abc_CommandEliminate,src/base/abcc/abcLogic.c,1173,VNIgrsvh,eliminate [-VNI <num>] [-grsvh]
+elslim,Abc_CommandAbc9elSLIM,src/base/abcc/abcResub.c,2661,CDGIPRSTVWXZcfhist,elslim [-CDGIPRSTVWXZ <num>] [-cfhist]
+elslim2,Abc_CommandAbc9elSLIM2,src/base/abcc/abcResub.c,2975,BCDEGIJLNPQRSTUVWXZcfhijrstvz/01,elslim2 [-BCDEGIJLNPQRSTUVWXZz <num>] [-cfhijrstv]
+emap,Emap_Command,src/map/emap/emap.c,74,amvh,emap [-amvh]
+empty,CmdCommandEmpty,src/base/cmd/cmd.c,1197,h,empty [-h]
+enlarge,Abc_CommandEnlarge,src/base/abcc/abcAbstract.c,199,Fvh,enlarge [-F <num>] [-vh]
+espresso,Abc_CommandEspresso,src/base/abcc/abcLogic.c,2853,,
+exact,Abc_CommandExact,src/base/abcc/abcExact.c,99,DASCatvh,exact [-DSC <num>] [-A <list>] [-atvh] <truth1> <truth2> ...
+exdc_free,Abc_CommandExdcFree,src/base/abcc/abcNet.c,2320,h,exdc_free [-h]
+exdc_get,Abc_CommandExdcGet,src/base/abcc/abcNet.c,2376,h,exdc_get [-h]
+exdc_set,Abc_CommandExdcSet,src/base/abcc/abcNet.c,2429,h,exdc_set [-h] <file>
+expand,Abc_CommandExpand,src/base/abcc/abcLogic.c,2515,vh,expand [-vh] <file>
+ext_seq_dcs,Abc_CommandExtSeqDcs,src/base/abcc/abcAbstract.c,133,vh,ext_seq_dcs [-vh]
+extract,Abc_CommandExtract,src/base/abcc/abcLogic.c,2077,Kavh,extract [-K <num>] [-avh]
+extwin,Abc_CommandExtWin,src/base/abcc/abcSeq.c,3262,NDvh,extwin [-ND <num>] [-vh]
+faultclasses,Abc_CommandFaultClasses,src/base/abcc/abcSim.c,146,gcsvwh,faultclasses [-gcsvwh]
+fold,Abc_CommandFold,src/base/abcc/abcAbstract.c,794,cvsh,fold [-cvh]
+fold2,Abc_CommandFold2,src/base/abci/abciUnfold2.c,124,cvh,fold [-cvh]
+fraig,Abc_CommandFraig,src/base/abcc/abcSweep.c,822,RDCrscptvaeh,fraig [-R num] [-D num] [-C num] [-rscpvtah]
+fraig_clean,Abc_CommandFraigClean,src/base/abcc/abcSweep.c,1211,dh,fraig_clean [-h]
+fraig_restore,Abc_CommandFraigRestore,src/base/abcc/abcSweep.c,1118,RDCh,fraig_restore [-RDC num] [-h]
+fraig_store,Abc_CommandFraigStore,src/base/abcc/abcSweep.c,1062,dh,fraig_store [-h]
+fraig_sweep,Abc_CommandFraigSweep,src/base/abcc/abcSweep.c,1254,ievwh,fraig_sweep [-evwh]
+fraig_trust,Abc_CommandFraigTrust,src/base/abcc/abcSweep.c,1002,dh,fraig_trust [-h]
+frames,Abc_CommandFrames,src/base/abcc/abcSeq.c,217,Fivh,frames [-F <num>] [-ivh]
+fretime,Abc_CommandFlowRetime,src/base/abcc/abcSeq.c,1476,MDfcgbkivh,fretime [-M num] [-D num] [-fbvih]
+funenum,Abc_CommandFunEnum,src/base/abcc/abcGen.c,1505,SIMtrldmpvh,funenum [-SIM num] [-trldmvph]
+fx,Abc_CommandFastExtract,src/base/abcc/abcLogic.c,732,SDNWMPsdzcnxvwh,fx [-SDNWMP <num>] [-sdzcnxvwh]
+fx2,Abc_CommandFastExtract2,src/base/abcc/abcLogic.c,941,SDNWMPsdzcnxvwh,fx2 [-SDNWMP <num>] [-sdzcnxvwh]
+fxch,Abc_CommandFxch,src/base/abcc/abcLogic.c,1079,Nvwh,fxch [-N <num>] [-svwh]
+gen,Abc_CommandGen,src/base/abcc/abcGen.c,410,NAKLatsembfnrgvh,gen [-NAKL num] [-atsembfnrgvh] <file>
+genat,Abc_CommandGenAT,src/base/abcc/abcGen.c,759,dvh,genat [-dvh] <n1> <n2> ... <nn>
+genfsm,Abc_CommandGenFsm,src/base/abcc/abcGen.c,893,IOSLPQvh,genfsm [-IOSLPQ num] [-vh] <file>
+genpop,Abc_CommandGenPop,src/base/abcc/abcGen.c,818,NKvh,genpop [-NK num] [-vh] <file.v>
+gentf,Abc_CommandGenTF,src/base/abcc/abcGen.c,628,WKAvh,gentf [-WK num] [-A str] [-vh] <w1> <w2> ... <wn> <thresh>
+glitch,Abc_CommandGlitch,src/base/abcc/abcMapCell.c,457,NPvh,glitch [-NP <num>] [-vh]
+help,CmdCommandHelp,src/base/cmd/cmd.c,650,adh,help [-a] [-d] [-h]
+hi,CmdCommandHistory,src/base/cmd/cmd.c,447,,history [-h] [substring] [num]
+history,CmdCommandHistory,src/base/cmd/cmd.c,447,,history [-h] [substring] [num]
+icut,Abc_CommandICut,src/base/abcc/abcLogic.c,3346,Kh,icut [-K num] [-h]
+if,Abc_CommandIf,src/base/abcc/abcMapLut.c,1728,KCFAGRNTXYZUDEWSJqalepmrsdbgxyzuoiktncfvh,if [-KCFAGRNTXYZMU num] [-DEW float] [-SJ str] [-qarlepmsdbgxyuoiktnczfvh]
+ifif,Abc_CommandIfif,src/base/abcc/abcMapLut.c,2379,DNcvwh,ifif [-DNcvwh]
+ifraig,Abc_CommandIFraig,src/base/abcc/abcSweep.c,503,PCLspvh,ifraig [-P num] [-C num] [-L num] [-spvh]
+ind,Abc_CommandInduction,src/base/abcc/abcVerify.c,2335,FCTuaxvwh,ind [-FCT num] [-uaxvwh]
+indcut,Abc_CommandIndcut,src/base/abcc/abcVerify.c,2144,FPCMLNBsbrtvwh,indcut [-FPCMLNB num] [-sbrtvh]
+init,Abc_CommandInit,src/base/abcc/abcSeq.c,583,Szordcnh,init [-zordcnh] [-S <init_string>]
+inswin,Abc_CommandInsWin,src/base/abcc/abcSeq.c,3361,NDvh,inswin [-ND <num>] [-vh] <file>
+int,Abc_CommandBmcInter,src/base/abcc/abcVerify.c,1714,CFTKLIrtpomcgbqkdivh,int [-CFTK num] [-LI file] [-irtpomcgbqkdvh]
+inter,Abc_CommandInter,src/base/abcc/abcLogic.c,2981,rvh,inter [-rvh] <onset.blif> <offset.blif>
+inv_check,Abc_CommandInvCheck,src/base/wlc/wlcCom.c,1830,vh,inv_check [-vh]
+inv_get,Abc_CommandInvGet,src/base/wlc/wlcCom.c,1891,fvh,inv_get [-fvh]
+inv_min,Abc_CommandInvMin,src/base/wlc/wlcCom.c,2023,lvh,inv_min [-lvh]
+inv_print,Abc_CommandInvPrint,src/base/wlc/wlcCom.c,1785,vh,inv_print [-vh]
+inv_ps,Abc_CommandInvPs,src/base/wlc/wlcCom.c,1730,vh,inv_ps [-vh]
+inv_put,Abc_CommandInvPut,src/base/wlc/wlcCom.c,1968,vh,inv_put [-vh]
+iprove,Abc_CommandIProve,src/base/abcc/abcCec.c,619,NCFGMILrfbvh,iprove [-NCFGMI num] [-L file] [-rfbvh]
+iresyn,Abc_CommandIResyn,src/base/abcc/abcRewrite.c,1846,lzvh,iresyn [-lvh]
+irw,Abc_CommandIRewrite,src/base/abcc/abcRewrite.c,1355,lzvh,irw [-lzvh]
+irws,Abc_CommandIRewriteSeq,src/base/abcc/abcSeq.c,510,lzvh,irws [-zvh]
+isat,Abc_CommandISat,src/base/abcc/abcSat.c,202,Clzvh,isat [-C num] [-vh]
+iso,Abc_CommandIso,src/base/abcc/abcCec.c,1961,vh,iso [-vh]
+istrash,Abc_CommandIStrash,src/base/abcc/abcNet.c,2943,h,istrash [-h]
+kcs,Abc_CommandCS_kLiveness,src/proof/live/kliveness.c,525,cmCgh,kcs [-cmgCh]
+l2s,Abc_CommandAbcLivenessToSafety,src/proof/live/liveness.c,1254,1slh 1lsh,l2s [-1lsh]
+l2ssim,Abc_CommandAbcLivenessToSafetySim,src/proof/live/liveness_sim.c,754,1,
+l3s,Abc_CommandAbcLivenessToSafetyWithLTL,src/proof/live/liveness.c,2268,1slhf 1lsh,l3s [-1lsh]
+lcorr,Abc_CommandLcorr,src/base/abcc/abcSeq.c,2487,PCSXnvh,lcorr [-PCSX num] [-nvh]
+leak2area,Scl_CommandLeak2Area,src/map/scl/scl.c,503,ABvh,leak2area [-AB float] [-v]
+load,Abc_CommandAbcLoad,src/base/abcc/abcIo.c,432,h,load [-h]
+load_plugin,Cmd_CommandAbcLoadPlugIn,src/base/cmd/cmdPlugin.c,634,vph,load_plugin [-pvh] <plugin_dir
+logic,Abc_CommandLogic,src/base/abcc/abcNet.c,271,h,logic [-h]
+logicpush,Abc_CommandLogicPush,src/base/abcc/abcLogic.c,1506,Kvh,logicpush [-K num] [-vh]
+ls,CmdCommandLs,src/base/cmd/cmd.c,1647,lb,ls [-l] [-b]
+lutabsorb,Abc_CommandLutAbsorb,src/base/abcc/abcMapLut.c,150,KMRvh,lutabsorb [-KMR num] [-vh]
+lutcas,Abc_CommandLutCas,src/base/abcc/abcMapLut.c,1052,KMISLWDfvh,lutcas [-KMISLWD <num>] [-vh]
+lutcasdec,Abc_CommandLutCasDec,src/base/abcc/abcMapLut.c,795,KMRSCIZNGBFgmlxdvwh,lutcasdec [-KMRCSIZNGB <num>] [-F <file>] [-gmlxdvwh]
+lutcasdec2,Abc_CommandLutCasDec2,src/sat/bmc/bmcCasDec2.c,1117,KMBGTSLFYdvh,
+lutexact,Abc_CommandLutExact,src/base/abcc/abcExact.c,1509,NMKTFUSYPiaorfgckdsmpvh,lutexact [-NMKTFUS <num>] [-Y string] [-P string] [-iaorfgckdsmpvh] <hex>
+lutexact2,Abc_CommandLutExact2,src/sat/bmc/bmcLut2.c,2019,NMKTCSEBYrpamckougjbedsvh,
+lutmin,Abc_CommandLutmin,src/base/abcc/abcMapLut.c,560,Krvh,lutmin [-K <num>] [-rvh]
+lutpack,Abc_CommandLutpack,src/base/abcc/abcMapLut.c,412,NQSLszfovwh,lutpack [-NQSL <num>] [-szfovwh]
+lutresyn,Abc_CommandLutResyn,src/base/abcc/abcMapLut.c,268,KRLMQvh,lutresyn [-KRLMQ num] [-vh]
+majexact,Abc_CommandMajExact,src/base/abcc/abcExact.c,461,INRfcrgvh,majexact [-INR <num>] [-fcrgvh]
+majexact2,Abc_CommandMajExact2,src/sat/bmc/bmcMajExact2.c,828,INTSCEPBfmrckqevuh,majexact2 [-INTSCEBP <num>] [-fmrckqevuh] [hex]
+majgen,Abc_CommandMajGen,src/base/abcc/abcExact.c,2495,Ndvh,majgen [-N <num>] [-dvh]>
+map,Abc_CommandMap,src/base/abcc/abcMapCell.c,737,DABFSGMarspfuovh,map [-DABFSG float] [-M num] [-arspfuovh]
+match,Abc_CommandMatch,src/base/abcc/abcCec.c,1236,Dmvh,match [-D num] [-mv] <file1> <file2>
+maxsize,Scl_CommandMaxsize,src/map/scl/scl.c,1500,vh,maxsize [-vh]
+merge,Abc_CommandMerge,src/base/abcc/abcLogic.c,1574,NSDLFscvwh,merge [-NSDLF <num>] [-scwvh]
+mfs,Abc_CommandMfs,src/base/abcc/abcResub.c,229,WFDMLCdraestpgcvwh,mfs [-WFDMLC <num>] [-draestpgcvh]
+mfs2,Abc_CommandMfs2,src/base/abcc/abcResub.c,401,WFDMLCZNIdaeijlvwh,mfs2 [-WFDMLCZNI <num>] [-daeijlvwh]
+mfsmap,Abc_CommandMfs3,src/base/abcc/abcMapCell.c,113,RIOVFKLHSMCNPWDETarmzespdtlvwh,mfsmap [-a|-d] [-RIOVFKLHSMCNPWDE <num>] [-trmzespTlvwh]
+minisat,Abc_CommandMinisat,src/base/abcc/abcSat.c,421,,
+minisimp,Abc_CommandMinisimp,src/base/abcc/abcSat.c,443,,
+minsize,Scl_CommandMinsize,src/map/scl/scl.c,1438,vh,minsize [-vh]
+miter,Abc_CommandMiter,src/base/abcc/abcCec.c,307,Pcmitnh,miter [-P <num>] [-cimtnh] <file1> <file2>
+miter2,Abc_CommandMiter2,src/base/abcc/abcCec.c,453,vh,miter2 [-h] <file>
+move_names,Abc_CommandMoveNames,src/base/abcc/abcNet.c,2243,h,move_names [-h] <file>
+multi,Abc_CommandMulti,src/base/abcc/abcLogic.c,449,TFmcsfh,multi [-TF <num>] [-msfch]
+mux_struct,Abc_CommandMuxStruct,src/base/abcc/abcRewrite.c,275,vh,mux_struct [-vh]
+muxes,Abc_CommandMuxes,src/base/abcc/abcLogic.c,2358,Bgah,muxes [-B num] [-gah]
+mvsis,CmdCommandMvsis,src/base/cmd/cmd.c,2282,,mvsis [-h] <com>
+nck,Abc_CommandNChooseK,src/proof/live/kliveness.c,718,cmCgh,nck [-cmgCh]
+netexact,Abc_CommandNetExact,src/base/abcc/abcExact.c,2294,CELNSTVvh,netexact -C <str> [-ELNSTV <num>] <truth[0]> ... <truth[m-1]>
+node,Abc_CommandNode,src/base/abcc/abcNet.c,1677,h,node [-h] <name>
+nodedup,Abc_CommandNodeDup,src/base/abcc/abcNet.c,2806,Nvh,nodedup [-Nvh]
+npnload,Abc_CommandNpnLoad,src/base/abcc/abcLogic.c,3409,h,npnload <filename>
+npnsave,Abc_CommandNpnSave,src/base/abcc/abcLogic.c,3449,h,npnsave <filename>
+onehot,Abc_CommandOneHot,src/base/abcc/abcSeq.c,903,h,onehot [-h]
+orchestrate,Abc_CommandOrchestrate,src/base/abcc/abcRewrite.c,545,KNFZzlvwh,orchestrate [-KNFZzlvwh]
+order,Abc_CommandOrder,src/base/abcc/abcNet.c,1378,rvh,order [-rvh] <file>
+orpos,Abc_CommandOrPos,src/base/abcc/abcNet.c,415,rxh,orpos [-rxh]
+outdec,Abc_CommandOutdec,src/base/abcc/abcNet.c,2730,Lvh,outdec [-Lvh]
+pa_place,Pa_CommandPlace,src/opt/pa/paCommands.c,97,vh,pa_place [-vh]
+pa_rf,Pa_CommandRefactor,src/opt/pa/paCommands.c,304,,
+pa_rs,Pa_CommandResubstitute,src/opt/pa/paCommands.c,272,,
+pa_rw,Pa_CommandRewrite,src/opt/pa/paCommands.c,288,,
+pa_stats,Pa_CommandStats,src/opt/pa/paCommands.c,153,h,pa_stats [-h]
+pa_strash,Pa_CommandStrash,src/opt/pa/paCommands.c,322,h,pa_strash [-h]
+pathenum,Abc_CommandPathEnum,src/base/abcc/abcGen.c,1448,Nzvh,pathenum [-N num] [-vh]
+pdr,Abc_CommandPdr,src/base/abcc/abcVerify.c,2951,MFCDQTHGSLIaxrmuyfqipdegjonctksvwzhb,pdr [-MFCDQTHGS <num>] [-LI <file>] [-axrmuyfqipdegjonctksvwzh]
+pdr2,Abc_CommandPdr2,src/base/abcc/abcVerify.c,2880,,
+permute,Abc_CommandPermute,src/base/abcc/abcNet.c,3002,SIOFMiofnxh,permute [-S num] [-iofnxh] [-I filename] [-O filename] [-F filename] [-M filename]
+pf,Abc_CommandPrintFactor,src/base/abcc/abcPrint.c,613,snh,print_factor [-snh] <node>
+pfan,Abc_CommandPrintFanio,src/base/abcc/abcPrint.c,486,fiscmvh,print_fanio [-fiscmvh]
+pg,Abc_CommandPrintGates,src/base/abcc/abcPrint.c,1312,luvh,print_gates [-luvh]
+phase,Abc_CommandDarPhase,src/base/abcc/abcSeq.c,2840,FPipcvh,phase [-FP <num>] [-ipcvh]
+phase_map,Abc_CommandPhaseMap,src/base/abcc/abcMapCell.c,1160,vh,phase_map [-vh]
+pipe,Abc_CommandPipe,src/base/abcc/abcSeq.c,966,Lh,pipe [-L num] [-h]
+power,Scl_CommandPower,src/map/scl/scl.c,842,XFPch,power [-X num] [-F num] [-P num] [-ch]
+powerdown,Abc_CommandPowerdown,src/base/abcc/abcMapCell.c,539,PNlvwh,powerdown [-PN <num>] [-vwh]
+print_auto,Abc_CommandPrintAuto,src/base/abcc/abcPrint.c,1147,Onvh,print_auto [-O <num>] [-nvh]
+print_box,If_CommandPrintBox,src/map/if/ifCom.c,488,vh,
+print_buf,Scl_CommandPrintBuf,src/map/scl/scl.c,1949,vh,print_buf [-vh]
+print_cell,If_CommandPrintCell,src/map/if/ifCom.c,349,vh,
+print_cone,Abc_CommandPrintCone,src/base/abcc/abcPrint.c,1611,lh,print_cone [-h]
+print_constr,Scl_CommandPrintConstr,src/map/scl/scl.c,2152,vh,print_constr [-vh] <file>
+print_delay,Abc_CommandPrintDelay,src/base/abcc/abcPrint.c,1859,h,print_delay [-h] <CO_name> <CI_name>
+print_dsd,Abc_CommandPrintDsd,src/base/abcc/abcPrint.c,1489,Npcdh,print_dsd [-pcdh] [-N <num>]
+print_exdc,Abc_CommandPrintExdc,src/base/abcc/abcPrint.c,276,sdh,print_exdc [-dh]
+print_factor,Abc_CommandPrintFactor,src/base/abcc/abcPrint.c,613,snh,print_factor [-snh] <node>
+print_fanio,Abc_CommandPrintFanio,src/base/abcc/abcPrint.c,486,fiscmvh,print_fanio [-fiscmvh]
+print_gates,Abc_CommandPrintGates,src/base/abcc/abcPrint.c,1312,luvh,print_gates [-luvh]
+print_genlib,Mio_CommandPrintGenlib,src/map/mio/mio.c,610,savh,
+print_gs,Scl_CommandPrintGS,src/map/scl/scl.c,789,h,print_gs [-h]
+print_io,Abc_CommandPrintIo,src/base/abcc/abcPrint.c,363,fh,print_io [-fh] <node>
+print_kmap,Abc_CommandPrintKMap,src/base/abcc/abcPrint.c,1224,nh,print_kmap [-nh] <node>
+print_latch,Abc_CommandPrintLatch,src/base/abcc/abcPrint.c,432,sh,print_latch [-sh]
+print_level,Abc_CommandPrintLevel,src/base/abcc/abcPrint.c,703,npovh,print_level [-npovh] <node>
+print_lib,Scl_CommandPrintLib,src/map/scl/scl.c,425,SGish,print_lib [-SG float] [-ish]
+print_library,Mio_CommandPrintGenlib,src/map/mio/mio.c,610,savh,
+print_lut,If_CommandPrintLut,src/map/if/ifCom.c,209,vh,
+print_mffc,Abc_CommandPrintMffc,src/base/abcc/abcPrint.c,566,h,print_mffc [-h]
+print_mint,Abc_CommandPrintMint,src/base/abcc/abcPrint.c,936,svwh,print_mint [-svwh]
+print_miter,Abc_CommandPrintMiter,src/base/abcc/abcPrint.c,1665,lh,print_miter [-h]
+print_npn,Abc_CommandPrintNpn,src/base/abcc/abcPrint.c,883,vh,print_npn [-vh] <truth>
+print_profile,Mio_CommandPrintProfile,src/map/mio/mio.c,806,savh,
+print_sharing,Abc_CommandPrintSharing,src/base/abcc/abcPrint.c,1385,lh,print_sharing [-h]
+print_stats,Abc_CommandPrintStats,src/base/abcc/abcPrint.c,153,fbdltmpgscuh,print_stats [-fbdltmpgscuh]
+print_status,Abc_CommandPrintStatus,src/base/abcc/abcPrint.c,1720,Losh,print_status [-L file] [-osh]
+print_supp,Abc_CommandPrintSupport,src/base/abcc/abcPrint.c,798,svwh,print_supp [-svwh]
+print_symm,Abc_CommandPrintSymms,src/base/abcc/abcPrint.c,1000,bnrvh,print_symm [-bnrvh]
+print_tim,If_CommandPrintTim,src/map/if/ifCom.c,598,vh,
+print_unate,Abc_CommandPrintUnate,src/base/abcc/abcPrint.c,1080,bnvh,print_unate [-bnvh]
+print_xcut,Abc_CommandPrintXCut,src/base/abcc/abcPrint.c,1437,lh,print_xcut [-h]
+prove,Abc_CommandProve,src/base/abcc/abcCec.c,1347,NCFGLIrfbvh,prove [-NCFGLI num] [-rfbvh]
+ps,Abc_CommandPrintStats,src/base/abcc/abcPrint.c,153,fbdltmpgscuh,print_stats [-fbdltmpgscuh]
+psat,Abc_CommandPSat,src/base/abcc/abcSat.c,1305,APCpsvh,psat [-APC num] [-psvh]
+psu,Abc_CommandPrintSupport,src/base/abcc/abcPrint.c,798,svwh,print_supp [-svwh]
+putontop,Abc_CommandPutOnTop,src/base/abcc/abcNet.c,1034,ch,putontop [-h] <file>
+qbf,Abc_CommandQbf,src/base/abcc/abcSat.c,285,PIdvh,qbf [-PI num] [-dvh]
+qreach,Abc_CommandQuaReach,src/base/abcc/abcVerify.c,299,Ivh,qreach [-I num] [-vh]
+qrel,Abc_CommandQuaRel,src/base/abcc/abcLogic.c,3165,Iqvh,qrel [-qvh]
+quit,CmdCommandQuit,src/base/cmd/cmd.c,369,hs,quit [-sh]
+qvar,Abc_CommandQuaVar,src/base/abcc/abcLogic.c,3078,Iuvh,qvar [-I num] [-uvh]
+range,Abc_CommandRange,src/base/abcc/abcNet.c,1752,h,range [-h]
+rd_inv,Abc_CommandRmInverter,src/base/abcc/abcRewrite.c,494,vh,rd_inv
+reach,Abc_CommandReach,src/base/abcc/abcVerify.c,166,TBFLproyvh,reach [-TBF num] [-L file] [-proyvh]
+read,IoCommandRead,src/base/io/io.c,212,mcbgh,read [-mcbgh] <file>
+read_aiger,IoCommandReadAiger,src/base/io/io.c,352,ch,read_aiger [-ch] <file>
+read_baf,IoCommandReadBaf,src/base/io/io.c,407,ch,read_baf [-ch] <file>
+read_bblif,IoCommandReadBblif,src/base/io/io.c,462,ch,read_bblif [-ch] <file>
+read_bench,IoCommandReadBench,src/base/io/io.c,665,ch,read_bench [-ch] <file>
+read_blif,IoCommandReadBlif,src/base/io/io.c,517,nmach,read_blif [-nmach] <file>
+read_blif_mv,IoCommandReadBlifMv,src/base/io/io.c,609,ch,read_blif_mv [-ch] <file>
+read_box,If_CommandReadBox,src/map/if/ifCom.c,404,evh,
+read_cell,If_CommandReadCell,src/map/if/ifCom.c,267,vh,
+read_cex,IoCommandReadCex,src/base/io/io.c,948,cxh,read_cex [-ch] <file>
+read_cnf,IoCommandReadCnf,src/base/io/io.c,1578,mh,read_cnf [-mh] <file>
+read_constr,Scl_CommandReadConstr,src/map/scl/scl.c,2011,nvh,read_constr [-nvh] <file>
+read_eqn,IoCommandReadEqn,src/base/io/io.c,1162,ch,read_eqn [-ch] <file>
+read_fins,IoCommandReadFins,src/base/io/io.c,1217,vh,read_fins [-vh] <file>
+read_formula,IoCommandReadDsd,src/base/io/io.c,1045,ch,read_formula [-h] <formula>
+read_genlib,Mio_CommandReadGenlib,src/map/mio/mio.c,393,WEKnvh,read_genlib [-W float] [-E filename] [-K num] [-nvh]
+read_init,IoCommandReadInit,src/base/io/io.c,1273,h,read_init [-h] <file>
+read_json,IoCommandReadJson,src/base/io/io.c,1830,h,read_json [-h] <file>
+read_jsonc,IoCommandReadJsonc,src/base/io/io.c,1891,h,read_jsonc [-h] <file>
+read_lib,Scl_CommandReadLib,src/map/scl/scl.c,177,SGMXdnuvwmpash,read_lib [-SG float] [-M num] [-dnuvwmpash] [-X cell_name] <file> <file2>
+read_library,Mio_CommandReadGenlib,src/map/mio/mio.c,393,WEKnvh,read_genlib [-W float] [-E filename] [-K num] [-nvh]
+read_lut,If_CommandReadLut,src/map/if/ifCom.c,104,vh,
+read_mm,IoCommandReadMM,src/base/io/io.c,2085,h,read_mm [-h] <file>
+read_pla,IoCommandReadPla,src/base/io/io.c,1341,zbdxch,read_pla [-zbdxch] <file>
+read_plamo,IoCommandReadPlaMo,src/base/io/io.c,1431,mvh,read_plamo [-mvh] <file>
+read_profile,Mio_CommandReadProfile,src/map/mio/mio.c,673,h,read_profile [-h] <file>
+read_rom,IoCommandReadRom,src/base/io/io.c,2018,h,read_rom [-h] <file>
+read_scl,Scl_CommandReadScl,src/map/scl/scl.c,575,dh,read_scl [-dh] <file>
+read_sf,IoCommandReadSF,src/base/io/io.c,1950,h,read_sf [-h] <file>
+read_status,IoCommandReadStatus,src/base/io/io.c,1717,h,read_status [-ch] <file>
+read_super,Map_CommandReadLibrary,src/map/mapper/mapper.c,82,eovh,
+read_truth,IoCommandReadTruth,src/base/io/io.c,1485,xfh,read_truth [-xfh] <truth> <file>
+read_verilog,IoCommandReadVerilog,src/base/io/io.c,1652,mcbh,read_verilog [-mcbh] <file>
+rec_add3,Abc_CommandRecAdd3,src/base/abcc/abcSweep.c,1931,gh,rec_add3 [-h]
+rec_collect3,Abc_CommandRecCollect3,src/base/abcc/abcSweep.c,1626,rsh,rec_collect3 [-r | -s] <samples.txt>
+rec_dump3,Abc_CommandRecDump3,src/base/abcc/abcSweep.c,1982,abh,rec_dump3 [-abh] <file>
+rec_embed3,Abc_CommandRecEmbed3,src/base/abcc/abcSweep.c,1859,dh,rec_embed3 [-h] <library.aig> <data.inc>
+rec_filter3,Abc_CommandRecFilter3,src/base/abcc/abcSweep.c,1591,cdvh,rec_filter3 [-c | -d | -v] [-h]
+rec_gen3,Abc_CommandRecGen3,src/base/abcc/abcSweep.c,1829,xh,rec_gen3 [-x] <samples.txt> <library.aig>
+rec_merge3,Abc_CommandRecMerge3,src/base/abcc/abcSweep.c,2066,dh,rec_merge3 [-h] <file>
+rec_ps3,Abc_CommandRecPs3,src/base/abcc/abcSweep.c,1888,ph,rec_ps3 [-h]
+rec_start3,Abc_CommandRecStart3,src/base/abcc/abcSweep.c,1423,KCfxvh,rec_start3 [-K num] [-C num] [-fxvh] <file>
+rec_stop3,Abc_CommandRecStop3,src/base/abcc/abcSweep.c,1551,dh,rec_stop3 [-h]
+recall,CmdCommandRecall,src/base/cmd/cmd.c,1081,h,recall -h <num>
+reconcile,Abc_CommandReconcile,src/base/abcc/abcAbstract.c,882,h,reconcile [-h] <fileOrigin> <fileReparam>
+refactor,Abc_CommandRefactor,src/base/abcc/abcRewrite.c,1007,NMClzvh,refactor [-NM <num>] [-lzvh]
+removepo,Abc_CommandRemovePo,src/base/abcc/abcNet.c,743,Nzh,removepo [-N <num>] [-zh]
+renamefiles,CmdCommandRenameFiles,src/base/cmd/cmd.c,1486,DENB,renamefiles [-DEN str] [-B num]
+renode,Abc_CommandRenode,src/base/abcc/abcLogic.c,563,KCFAabscivh,renode [-KCFA <num>] [-sbciav]
+reorder,Abc_CommandReorder,src/base/abcc/abcLogic.c,2242,vh,reorder [-vh]
+reset_constr,Scl_CommandResetConstr,src/map/scl/scl.c,2196,vh,reset_constr [-vh] <file>
+restore,Abc_CommandRestore,src/base/abcc/abcIo.c,291,h,restore [-h]
+resub,Abc_CommandResubstitute,src/base/abcc/abcResub.c,637,KNMFlzvwhPDV,resub [-KNMF <num>] [-lzvwh] [-PDV <num>]
+resub_check,Abc_CommandResubCheck,src/base/abcc/abcResub.c,1018,vh,resub_check [-vh] <file1> <file2>
+resub_core,Abc_CommandResubCore,src/base/abcc/abcResub.c,930,IRsvh,resub_core [-IR <num>] [-svh] <file>
+resub_unate,Abc_CommandResubUnate,src/base/abcc/abcResub.c,842,LDsvh,resub_unate [-LD <num>] [-svh] <file>
+retime,Abc_CommandRetime,src/base/abcc/abcSeq.c,1174,MDfbsovh,retime [-MD num] [-fbsovh]
+rewire,Abc_CommandRewire,src/base/abcc/abcRewrite.c,1914,IEGDFSTMALRCVdtch,rewire [-IEGDFLRMASTV <num>]
+rewrite,Abc_CommandRewrite,src/base/abcc/abcRewrite.c,893,lxzvwh,rewrite [-lzvwh]
+runeco,Abc_CommandRunEco,src/base/abcc/abcCec.c,153,Tcriuvwh,runeco [-T num] [-criuvwh] <implementation> <specification> <weights>
+runeco2,Acb_CommandRunEco2,src/base/acb/acbEco2.cpp,2176,,runeco2 [-T num] [-S num] [-R num] [-p file] [-o file] [-imvh] <implementation> <specification> [weights]
+rungen,Abc_CommandRunGen,src/base/abcc/abcGen.c,188,IMRSCvh,rungen [-IMRS num] [-C script] [-vh]
+runsat,Abc_CommandRunSat,src/base/abcc/abcSat.c,110,Ikwvh,runsat [-I num] [-kwvh] <cnf_file>
+runscript,Abc_CommandRunScript,src/base/abcc/abcGen.c,283,IBASrvh,runscript [-IBA num] [-S str] [-rvh]
+sat,Abc_CommandSat,src/base/abcc/abcSat.c,465,CIvh,sat [-C num] [-I num] [-vh]
+satclp,Abc_CommandSatClp,src/base/abcc/abcLogic.c,324,CLZcrsvh,satclp [-CLZ num] [-crsvh]
+satoko,Abc_CommandSatoko,src/base/abcc/abcSat.c,944,,satoko [-CPDEFGHIJKLMNOQRSTU num] [-hv]<file>.cnf
+saucy3,Abc_CommandSaucy,src/base/abcc/abcCec.c,1808,OFiosqvh,saucy3 [-O <name>] [-F <file>] [-iosqvh]
+save,Abc_CommandAbcSave,src/base/abcc/abcIo.c,377,ah,save [-ah]
+scandir,CmdCommandScanDir,src/base/cmd/cmd.c,1291,D,scandir [-D string]
+scleanup,Abc_CommandSeqCleanup,src/base/abcc/abcSeq.c,2629,cenmFSvwh,scleanup [-cenmFSvwh]
+scorr,Abc_CommandSeqSweep2,src/base/abcc/abcSeq.c,1889,PQFCLSIVMNXRBcmplkodsefqvwh,scorr [-PQFCLSIVMNXRB <num>] [-cmplkodsefqvwh]
+scrgen,CmdCommandScrGen,src/base/cmd/cmd.c,1750,FRCWch,scrgen -F <str> -R <str> -C <str> -W <str> -ch
+send_aig,Abc_CommandSendAig,src/base/abcc/abcIo.c,121,ah,send_aig -a
+send_status,Abc_CommandSendStatus,src/base/abcc/abcIo.c,200,h,send_status
+senseinput,Abc_CommandSenseInput,src/base/abcc/abcLogic.c,3260,Cvh,senseinput [-C num] [-vh]
+set,CmdCommandSetVariable,src/base/cmd/cmd.c,887,h,set [-h] <name> <value>
+sgen,CmdCommandSGen,src/base/cmd/cmd.c,3109,NIvh,sgen [-N num] [-I num] [-vh]
+short_names,Abc_CommandShortNames,src/base/abcc/abcNet.c,2187,akh,short_names [-akh]
+show,Abc_CommandShow,src/base/abcc/abcPrint.c,1943,rsgfdih,show [-srgfdih]
+show_bdd,Abc_CommandShowBdd,src/base/abcc/abcPrint.c,2031,cgrwh,show_bdd [-cgrwh] <node>
+show_cut,Abc_CommandShowCut,src/base/abcc/abcPrint.c,2141,NCh,show_cut [-N <num>] [-C <num>] [-h] <node>
+sim,Abc_CommandSim,src/base/abcc/abcSim.c,370,FWTALnmvh,sim [-FWT num] [-AL file] [-nmvh]
+sim3,Abc_CommandSim3,src/base/abcc/abcSim.c,513,FWBRSNTGLadivzh,sim3 [-FWBRSNTG num] [-L file] [-advzh]
+simsec,Abc_CommandSimSec,src/base/abcc/abcVerify.c,907,FDcymvh,simsec [-FD num] [-mcyv] <file1> <file2>
+sis,CmdCommandSis,src/base/cmd/cmd.c,2140,,sis [-h] <com>
+sleep,CmdCommandSleep,src/base/cmd/cmd.c,254,Nh,sleep [-N <num>] [-h] <file_name>
+sop,Abc_CommandSop,src/base/abcc/abcNet.c,1164,Csdnh,sop [-C num] [-sdnh]
+source,CmdCommandSource,src/base/cmd/cmd.c,704,ipsxh,source [-psxh] <file_name>
+sparsify,Abc_CommandSparsify,src/base/abcc/abcLogic.c,1426,Nvh,sparsify [-N num] [-vh]
+speedup,Abc_CommandSpeedup,src/base/abcc/abcSweep.c,160,PNlvwh,speedup [-PN <num>] [-lvwh]
+splitsop,Abc_CommandSplitSop,src/base/abcc/abcLogic.c,2598,Nvh,splitsop [-N num] [-vh]
+ssweep,Abc_CommandSeqSweep,src/base/abcc/abcSeq.c,1695,PQNFILirfletvh,ssweep [-PQNFL <num>] [-lrfetvh]
+st,Abc_CommandStrash,src/base/abcc/abcNet.c,190,acrih,strash [-acrih]
+starter,CmdCommandStarter,src/base/cmd/cmd.c,2679,PCvh,starter [-P num] [-C cmd] [-vh] <file>
+stime,Scl_CommandStime,src/map/scl/scl.c,944,Xcapdh,stime [-X num] [-capdth]
+stochmap,Abc_CommandStochMap,src/base/abcc/abcMapCell.c,1213,NITSPovh,stochmap [-NITSP <num>] [-ovh] <script>
+strash,Abc_CommandStrash,src/base/abcc/abcNet.c,190,acrih,strash [-acrih]
+super,Super_CommandSupergates,src/map/super/super.c,150,ILNTDAEsovh,super [-ILNT num] [-DA float] [-E file] [-sovh] <genlib_file>
+super2,Super_CommandSupergatesAnd,src/map/super/super.c,82,ILvh,super2 [-IL num] [-vh]
+superc,Abc_CommandSuperChoice,src/base/abcc/abcMapCell.c,1472,h,superc [-h]
+supercl,Abc_CommandSuperChoiceLut,src/base/abcc/abcMapLut.c,1337,KNh,supercl [-K num] [-N num] [-vh]
+swappos,Abc_CommandSwapPos,src/base/abcc/abcNet.c,668,Nh,swappos [-N <num>] [-h]
+sweep,Abc_CommandSweep,src/base/abcc/abcRewrite.c,431,svh,sweep [-svh]
+symfun,Abc_CommandSymFun,src/base/abcc/abcGen.c,1277,Ncvh,symfun [-N num] [-cvh] <ones>
+synch,Abc_CommandSynch,src/base/abcc/abcSeq.c,2989,Wvh,synch [-W <num>] [-vh] <file1> <file2>
+tempor,Abc_CommandTempor,src/base/abcc/abcAbstract.c,282,FTCbscvwh,tempor [-FTC <num>] [-bscvwh]
+test,Abc_CommandTest,src/base/abcc/abcGen.c,1045,CKDNMaovwh,test [-CKDNM] [-aovwh] <file_name>
+testcex,Abc_CommandTestCex,src/base/abcc/abcSim.c,742,Oah,testcex [-O num] [-ah]
+testcolor,Abc_CommandTestColor,src/base/abcc/abcGen.c,1027,,
+testdec,Abc_CommandTestDec,src/base/abcc/abcLogic.c,1707,ANvh,testdec [-AN <num>] [-vh] <file>
+testexact,Abc_CommandTestExact,src/base/abcc/abcExact.c,2446,vh,testexact <file>
+testnpn,Abc_CommandTestNpn,src/base/abcc/abcLogic.c,1800,ANdbvh,testnpn [-AN <num>] [-dbvh] <file>
+testrand,Abc_CommandTestRand,src/base/abcc/abcGen.c,110,NFMvh,testrand [-NFMvh] <file>
+testrpo,Abc_CommandTestRPO,src/base/abcc/abcLogic.c,1908,TNvh,testrpo [-NT <num>] [-vh] <file>
+testscorr,Abc_CommandTestScorr,src/base/abcc/abcSeq.c,2377,CSnfsvh,testscorr [-CS num] [-nfsvh] <file_in> <file_out>
+testssw,Abc_CommandTestSeqSweep,src/base/abcc/abcSeq.c,2213,PQNFILirfletvh,testssw [-PQNFL num] [-lrfetvh] <file>
+testsupp,Abc_CommandTestSupp,src/base/abcc/abcLogic.c,2031,vh,testsupp [-vh] <file>
+testtruth,Abc_CommandTestTruth,src/base/abcc/abcLogic.c,1984,vh,testtruth [-vh] <file>
+time,CmdCommandTime,src/base/cmd/cmd.c,182,cph,time [-cph]
+timescale,Abc_CommandTimeScale,src/base/abcc/abcMapCell.c,1535,Th,timescale [-T float] [-vh]
+topand,Abc_CommandTopAnd,src/base/abcc/abcNet.c,2040,h,topand [-h]
+topmost,Abc_CommandTopmost,src/base/abcc/abcNet.c,1880,Nh,topmost [-N num] [-h]
+topo,Scl_CommandTopo,src/map/scl/scl.c,1035,vh,topo [-vh]
+topoexact,Abc_CommandTopoExact,src/base/abcc/abcExact.c,2170,TSavh,topoexact [-TS num] [-avh] <file>
+trace,Abc_CommandTrace,src/base/abcc/abcMapLut.c,633,lvh,trace [-lvh]
+trim,Abc_CommandTrim,src/base/abcc/abcNet.c,2121,Nh,trim [-h]
+twoexact,Abc_CommandTwoExact,src/base/abcc/abcExact.c,1114,INTGSPCDEabdconugklmtxvh,twoexact [-INTGCDE <num>] [-S str] [-P str] [-abdconugklmtxvh] <hex>
+twoexact2,Abc_CommandTwoExact2,src/sat/bmc/bmcTwo.c,2183,NTSBmadckgevh,
+unalias,CmdCommandUnalias,src/base/cmd/cmd.c,598,h,unalias [-h] alias_names
+unbuffer,Scl_CommandUnBuffer,src/map/scl/scl.c,1096,ivh,unbuffer [-ivh]
+undc,Abc_CommandUndc,src/base/abcc/abcSeq.c,813,ch,undc [-ch]
+undo,CmdCommandUndo,src/base/cmd/cmd.c,1047,,undo
+unfold,Abc_CommandUnfold,src/base/abcc/abcAbstract.c,639,FCPsavh,unfold [-FCP num] [-savh]
+unfold2,Abc_CommandUnfold2,src/base/abci/abciUnfold2.c,13,CPvh,unfold2 [-FCP num] [-savh]
+unmap,Abc_CommandUnmap,src/base/abcc/abcMapCell.c,1363,h,unmap [-h]
+unpermute,Abc_CommandUnpermute,src/base/abcc/abcNet.c,3184,h,unpermute [-h]
+unset,CmdCommandUnsetVariable,src/base/cmd/cmd.c,992,h,unset [-h] <name>
+upsize,Scl_CommandUpsize,src/map/scl/scl.c,1562,IJWRNDGTXBcsdvwh,upsize [-IJWRNDGTXB num] [-csdvwh]
+varmin,Abc_CommandVarMin,src/base/abcc/abcLogic.c,2158,MNocvh,varmin [-MN <num>] [-ocvh]
+version,CmdCommandVersion,src/base/cmd/cmd.c,3072,h,version [-h]
+wrap,Abc_CommandWrap,src/base/abcc/abcNet.c,2882,h,wrap [-h] <file> <file2>
+write,IoCommandWrite,src/base/io/io.c,2178,h,write [-h] <file>
+write_aiger,IoCommandWriteAiger,src/base/io/io.c,2299,scuqvh,write_aiger [-scuqvh] <file>
+write_aiger_cex,IoCommandWriteAigerCex,src/base/io/io.c,2395,h,write_aiger_cex [-h] <file>
+write_baf,IoCommandWriteBaf,src/base/io/io.c,2441,h,write_baf [-h] <file>
+write_bblif,IoCommandWriteBblif,src/base/io/io.c,2489,h,write_bblif [-h] <file>
+write_bench,IoCommandWriteBench,src/base/io/io.c,2661,lh,write_bench [-lh] <file>
+write_blif,IoCommandWriteBlif,src/base/io/io.c,2537,Sjah,write_blif [-S str] [-jah] <file>
+write_blif_mv,IoCommandWriteBlifMv,src/base/io/io.c,2613,h,write_blif_mv [-h] <file>
+write_book,IoCommandWriteBook,src/base/io/io.c,2726,h,write_book [-h] <file> [-options]
+write_box,If_CommandWriteBox,src/map/if/ifCom.c,543,vh,
+write_cellnet,IoCommandWriteCellNet,src/base/io/io.c,2769,h,write_cellnet [-h] <file>
+write_cex,IoCommandWriteCex,src/base/io/io.c,3295,snmueocafzvhxt,write_cex [-snmueocfzvh] <file>
+write_cnf,IoCommandWriteCnf,src/base/io/io.c,2825,nfpcvh,write_cnf [-nfpcvh] <file>
+write_constr,Scl_CommandWriteConstr,src/map/scl/scl.c,2089,vh,write_constr [-vh] <file>
+write_dot,IoCommandWriteDot,src/base/io/io.c,3038,h,write_dot [-h] <file>
+write_edgelist,IoCommandWriteEdgelist,src/base/io/io.c,3532,Nh,write_edgelist [-N] <file>
+write_eqn,IoCommandWriteEqn,src/base/io/io.c,3484,h,write_eqn [-h] <file>
+write_genlib,Mio_CommandWriteGenlib,src/map/mio/mio.c,529,agvh,
+write_gml,IoCommandWriteGml,src/base/io/io.c,3738,h,write_gml [-h] <file>
+write_hie,IoCommandWriteHie,src/base/io/io.c,2242,mh,write_hie [-h] <orig> <file>
+write_hmetis,IoCommandWriteHMetis,src/base/io/io.c,3665,swvh,write_hmetis <file>
+write_json,IoCommandWriteJson,src/base/io/io.c,4439,ch,write_json [-ch] <file>
+write_jsonc,IoCommandWriteJsonC,src/base/io/io.c,4494,h,write_jsonc [-ch] <file>
+write_lib,Scl_CommandWriteLib,src/map/scl/scl.c,369,h,write_lib [-h] <file>
+write_library,Mio_CommandWriteGenlib,src/map/mio/mio.c,529,agvh,
+write_mm,IoCommandWriteMM,src/base/io/io.c,4593,h,write_mm [-h] <file>
+write_ntk,IoCommandWriteNtk,src/base/io/io.c,3593,Nh,write_ntk <file>
+write_pla,IoCommandWritePla,src/base/io/io.c,3850,Mmh,write_pla [-M <num>] [-mh] <file>
+write_profile,Mio_CommandWriteProfile,src/map/mio/mio.c,743,h,
+write_scl,Scl_CommandWriteScl,src/map/scl/scl.c,646,h,write_scl [-h] <file>
+write_smv,IoCommandWriteSmv,src/base/io/io.c,4391,h,write_smv [-h] <file>
+write_sorter_cnf,IoCommandWriteSortCnf,src/base/io/io.c,4014,NQh,write_sorter_cnf [-N <num>] [-Q <num>] <file>
+write_status,IoCommandWriteStatus,src/base/io/io.c,4348,h,write_status [-h] <file>
+write_truth,IoCommandWriteTruth,src/base/io/io.c,4084,xrh,write_truth [-xrh] <file>
+write_verilog,IoCommandWriteVerilog,src/base/io/io.c,3925,Kfamnh,write_verilog [-K num] [-famnh] <file>
+xec,Abc_CommandRunTest,src/base/abcc/abcCec.c,251,cfvh,xec [-cfvh] <file1> <file2>
+xsat,Abc_CommandXSat,src/base/abcc/abcSat.c,806,CILDEhv,xsat [-CILDE num] [-hv]<file>.cnf
+xsim,Abc_CommandXsim,src/base/abcc/abcSim.c,284,Fisvh,xsim [-F num] [-isvh]
+zero,Abc_CommandZero,src/base/abcc/abcSeq.c,748,h,zero [-h]
+zeropo,Abc_CommandZeroPo,src/base/abcc/abcNet.c,582,Nsoh,zeropo [-N <num>] [-soh]
+|gen,Abc_CommandGen,src/base/pla/plaCom.c,291,IOPSspvh,|gen [-IOPS num] [-spvh]
+|merge,Abc_CommandMerge,src/base/pla/plaCom.c,404,mvh,|merge [-mvh]
+|ps,Abc_CommandPs,src/base/pla/plaCom.c,232,madvh,|ps [-madvh]
+|read,Abc_CommandReadPla,src/base/pla/plaCom.c,111,vh,|read [-vh] <file_name>
+|test,Abc_CommandTest,src/base/pla/plaCom.c,452,Nvh,|test [-N num] [-vh]
+|write,Abc_CommandWritePla,src/base/pla/plaCom.c,177,vh,|write [-vh]
