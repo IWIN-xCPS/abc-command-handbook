@@ -2,11 +2,11 @@
 
 A searchable reference for **827 [Berkeley ABC](https://github.com/berkeley-abc/abc) commands**. Look up a line from a synthesis or verification script, unpack its options, and learn how to read the output.
 
-**[Read on GitHub](docs/en/index.md)** · [Learning paths](docs/en/paths.md) · [Glossary](docs/en/glossary.md) · [Experiments](docs/en/experiments.md) · [Website preview](#website-preview) · [Offline reader](#offline-reader) · [简体中文](README.zh-CN.md)
+**[Read online](https://iwin-xcps.github.io/abc-command-handbook/)** · [Command index](docs/en/index.md) · [Learning paths](docs/en/paths.md) · [Glossary](docs/en/glossary.md) · [Experiments](docs/en/experiments.md) · [Offline reader](#offline-reader) · [简体中文](README.zh-CN.md)
 
 ## Reading a script?
 
-Paste `&if -K 4` into the offline reader’s search box and press **Enter**, or [open the `&if` guide here](docs/en/commands/gia-if.md). You can explore the command without installing ABC.
+Paste `&if -K 4` into the [handbook search box](https://iwin-xcps.github.io/abc-command-handbook/) and press **Enter**, or [open the `&if` guide](https://iwin-xcps.github.io/abc-command-handbook/commands/gia-if.html). You can explore the command without installing ABC.
 
 [![The offline reader finds &if from the full line, shows the four-input LUT diagram and links to options, pitfalls and source code.](docs/assets/reader-en.png)](docs/en/commands/gia-if.md)
 
@@ -43,7 +43,7 @@ Open `build/web/index.html`. Each command has a shareable page under `commands/`
 
 ## Offline reader
 
-Open `ABC-Handbook.html` directly if you have the standalone file or the packaged `ABC-Handbook.zip`. Select **Run examples** for the circuit files, or **中文** to switch languages on the current page.
+Use **Download offline handbook** on the [homepage](https://iwin-xcps.github.io/abc-command-handbook/) and open `ABC-Handbook.html` in your browser. Select **Run examples** for the circuit files, or **中文** to switch languages on the current page.
 
 To build only the offline file from a checkout, run the following from the repository root with Python 3.12.
 

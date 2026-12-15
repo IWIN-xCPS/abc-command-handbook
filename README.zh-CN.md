@@ -2,11 +2,11 @@
 
 这本手册收录了 **827 个 [Berkeley ABC](https://github.com/berkeley-abc/abc) 命令**。读逻辑综合或形式验证脚本时，可以直接用脚本里的一行查命令、看参数、读懂输出。
 
-**[命令索引](docs/zh/index.md)** · [学习路线](docs/zh/paths.md) · [术语表](docs/zh/glossary.md) · [对照实验](docs/zh/experiments.md) · [网页预览](#网页预览) · [离线阅读](#离线阅读) · [English](README.md)
+**[在线阅读](https://iwin-xcps.github.io/abc-command-handbook/)** · [命令索引](docs/zh/index.md) · [学习路线](docs/zh/paths.md) · [术语表](docs/zh/glossary.md) · [对照实验](docs/zh/experiments.md) · [离线阅读](#离线阅读) · [English](README.md)
 
 ## 脚本里这一行是什么意思？
 
-把 `&if -K 4` 粘贴到离线阅读器的搜索框，按回车，或直接打开 [`&if` 手册页](docs/zh/commands/gia-if.md)。查阅手册无需安装 ABC。
+打开[网页版](https://iwin-xcps.github.io/abc-command-handbook/)，点击右上角的 **中文**。把 `&if -K 4` 粘贴到搜索框，按回车，或直接打开 [`&if` 手册页](https://iwin-xcps.github.io/abc-command-handbook/commands/gia-if.html)。查阅手册无需安装 ABC。
 
 [![在离线阅读器中搜索整行命令，打开 &if 手册页，查看四输入查找表图解、参数、易错点和源码入口。](docs/assets/reader-zh.png)](docs/zh/commands/gia-if.md)
 
@@ -43,7 +43,7 @@ python scripts/website.py build/web
 
 ## 离线阅读
 
-如果拿到的是独立网页或 `ABC-Handbook.zip` 发行包，直接打开 `ABC-Handbook.html`。首次打开默认显示英文，点 **中文** 即可切换。在“运行示例”中可下载配套电路。
+在[网页版首页](https://iwin-xcps.github.io/abc-command-handbook/)底部点击 **下载离线手册**，用浏览器打开 `ABC-Handbook.html`。首次打开默认显示英文，点 **中文** 即可切换。在“运行示例”中可下载配套电路。
 
 克隆仓库或下载 GitHub 源码后，可以直接阅读 [Markdown 手册](docs/zh/index.md)。若要生成带搜索功能的离线网页，在仓库根目录用 Python 3.12 运行以下命令。
 
